@@ -1,43 +1,37 @@
 <!DOCTYPE html>
+
 <html lang="ja">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" type="image/svg+xml" href="icon/icon-light.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="icon/favicon-32.png">
-<link rel="apple-touch-icon" href="icon/apple-touch-icon.png">
-<link rel="manifest" href="icon/manifest.webmanifest">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<link href="icon/icon-light.svg" rel="icon" type="image/svg+xml"/>
+<link href="icon/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="icon/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon/manifest.webmanifest" rel="manifest"/>
 <title>例題4 定積分で表された関数（積分） | 数ラボ</title>
-<meta name="description" content="f(x) の中に定積分が入った式から f(x) を求める方法を、例題1つで手順どおりに解説。">
-<link rel="stylesheet" href="katex/katex.min.css">
-<link rel="stylesheet" href="style.css">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259" crossorigin="anonymous"></script>
-</head>
+<meta content="f(x) の中に定積分が入った式から f(x) を求める方法を、例題1つで手順どおりに解説。" name="description"/>
+<link href="katex/katex.min.css" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259"></script>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&amp;display=swap" rel="stylesheet"/></head>
 <body class="ch2 zk">
 <header class="site-h"><div class="wrap">
-<a class="logo" href="index.html"><img src="logo.png" alt="数ラボ（SUU LAB）" width="291" height="108"></a>
+<a class="logo" href="index.html"><img alt="数ラボ（SUU LAB）" height="108" src="logo.png" width="291"/></a>
 <nav><a href="index.html">ホーム</a><a href="about.html">このサイトについて</a><a href="contact.html">お問い合わせ</a></nav>
 </div></header>
 <main class="wrap">
-
 <p class="crumb"><a href="index.html">ホーム</a> ＞ <a href="subject-2.html">数学II</a> ＞ <a href="unit-sekibun.html">積分</a> ＞ 例題4</p>
 <!-- 広告枠（上）：AdSense承認後、ここに広告コードを貼る -->
-
 <h1 class="lh"><span class="lbadge">例題 4</span><span class="lsub">数学II　微分・積分　積分</span></h1>
-<div class="qbox"><p>関数 \(f(x)\) が \(f(x)=x^2+2\displaystyle\int_0^1f(t)\,dt\) を満たすとき、\(f(x)\) を求めよ。</p></div>
-<section class="bar navy"><h2>解き方（まず考え方）</h2><p>定積分 \(\int_0^1f(t)\,dt\) は、<b>x を含まない定数</b>。これを \(a\) とおく。すると \(f(x)=x^2+2a\)。これを \(a=\int_0^1f(t)\,dt\) に代入して、<b>\(a\) についての方程式</b>を解く。</p></section>
-<section class="bar navy"><h2>解答</h2><div class="step"><div class="step-h"><span class="badge">STEP 1</span> 定数とおく</div><div class="step-b">\(a=\int_0^1f(t)\,dt\) とおく。\(f(x)=x^2+2a\)</div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> \(a\) の式を作る</div><div class="step-b">\(a=\int_0^1(t^2+2a)\,dt=\Big[\frac{t^3}{3}+2at\Big]_0^1=\frac13+2a\)</div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> 解く</div><div class="step-b">\(a=-\frac13\)。よって \(f(x)=x^2-\frac23\)</div></div></section>
-<div class="ktw"><section class="bar navy"><h2>解くコツ</h2><ul class="kt"><li>定積分 \(\int_0^1f(t)dt\) は<b>ただの定数</b>。\(a\) とおくと、\(f(x)\) が \(a\) の式で書ける。</li><li>その \(f\) を元の定積分に入れ直して、\(a\) の方程式を作る。</li></ul></section></div>
-
-<div class="abox tx"><p class="ah">【答案（テストに書く形）】</p><p>\(a=\displaystyle\int_0^1f(t)\,dt\)（定数）とおくと \(f(x)=x^2+2a\)</p><p>\(a=\displaystyle\int_0^1(t^2+2a)\,dt=\dfrac13+2a\) より \(a=-\dfrac13\)</p><p>\(f(x)=x^2-\dfrac23\)</p><p class="ans-mark">答</p><p class="check">\(\int_0^1(t^2-\frac23)dt=\frac13-\frac23=-\frac13=a\) で合っている。</p></div>
-<section class="bar navy"><h2>練習問題 4</h2><ol class="prac txt"><li>\(f(x)=3x+2\displaystyle\int_0^1f(t)\,dt\) を満たす \(f(x)\) を求めよ。</li><li>\(f(x)=6x^2+3\displaystyle\int_0^1f(t)\,dt\) を満たす \(f(x)\) を求めよ。</li><li>\(f(x)=x+\displaystyle\int_0^2f(t)\,dt\) を満たす \(f(x)\) を求めよ。</li></ol></section>
-
+<div class="qbox" data-v="q"><p>関数 \(f(x)\) が \(f(x)=x^2+2\displaystyle\int_0^1f(t)\,dt\) を満たすとき、\(f(x)\) を求めよ。</p></div>
+<section class="bar navy" data-v="h"><h2>使う公式とコツ</h2><div class="tip"><span class="tip-h">公式</span><p>定積分 \(\int_0^1f(t)\,dt\) は、<b>x を含まない定数</b>。これを \(a\) とおく。すると \(f(x)=x^2+2a\)。これを \(a=\int_0^1f(t)\,dt\) に代入して、<b>\(a\) についての方程式</b>を解く。</p></div></section>
+<section class="bar navy"><h2>解答</h2><div class="step" data-v="s1"><div class="step-h"><span class="badge">STEP 1</span> 定数とおく</div><div class="step-b">\(a=\int_0^1f(t)\,dt\) とおく。\(f(x)=x^2+2a\)</div></div><div class="step" data-v="s2"><div class="step-h"><span class="badge">STEP 2</span> \(a\) の式を作る</div><div class="step-b">\(a=\int_0^1(t^2+2a)\,dt=\Big[\frac{t^3}{3}+2at\Big]_0^1=\frac13+2a\)</div></div><div class="step" data-v="s3"><div class="step-h"><span class="badge">STEP 3</span> 解く</div><div class="step-b">\(a=-\frac13\)。よって \(f(x)=x^2-\frac23\)</div></div></section>
+<div class="abox tx" data-v="a"><p class="ah">【答案（テストに書く形）】</p><p>\(a=\displaystyle\int_0^1f(t)\,dt\)（定数）とおくと \(f(x)=x^2+2a\)</p><p>\(a=\displaystyle\int_0^1(t^2+2a)\,dt=\dfrac13+2a\) より \(a=-\dfrac13\)</p><p>\(f(x)=x^2-\dfrac23\)</p><p class="ans-mark">答</p><p class="check">\(\int_0^1(t^2-\frac23)dt=\frac13-\frac23=-\frac13=a\) で合っている。</p></div>
+<section class="bar navy"><h2>練習問題 4</h2><ol class="prac txt"><li data-v="p1">\(f(x)=3x+2\displaystyle\int_0^1f(t)\,dt\) を満たす \(f(x)\) を求めよ。</li><li data-v="p2">\(f(x)=6x^2+3\displaystyle\int_0^1f(t)\,dt\) を満たす \(f(x)\) を求めよ。</li><li data-v="p3">\(f(x)=x+\displaystyle\int_0^2f(t)\,dt\) を満たす \(f(x)\) を求めよ。</li></ol></section>
 <p><a class="btn" href="kaito-sb-4.html">解答を見る（別冊）</a></p>
 <!-- 広告枠（中）：AdSense承認後、ここに広告コードを貼る -->
 <nav class="pn"><a href="sb-3.html">← 前の例題</a><a href="sb-5.html">次の例題 →</a></nav>
 <!-- 広告枠（下）：AdSense承認後、ここに広告コードを貼る -->
-<p class="dl">PDF：<a href="pdf/bs-mondai.pdf">問題編（微分・積分 全ページ）</a>　<a href="pdf/bs-bessatsu.pdf">別冊 練習問題の解答（微分・積分）</a></p>
-
 </main>
 <footer class="site-f"><div class="wrap">
 <p><a href="about.html">このサイトについて</a>｜<a href="contact.html">お問い合わせ</a>｜<a href="privacy.html">プライバシーポリシー</a></p>
@@ -48,5 +42,6 @@
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],throwOnError:false});
 </script>
+<link rel="stylesheet" href="voice.css"><!--voice--><script type="application/json" id="voice-data">{"parts": [{"id": "q", "label": "問題", "text": "例題4。\n積分\n関数、エフかっこ、エックス、かっこ閉じ、が、エフかっこ、エックス、かっこ閉じ、イコール、エックスの、にじょうたす2、インテグラル、ゼロから1、エフかっこ、ティー、かっこ閉じ、ディーティー、を満たすとき、エフかっこ、エックス、かっこ閉じ、を求めます。", "h": "79049707a4"}, {"id": "h", "label": "考え方", "text": "使う公式とコツです。\n公式。\n定積分、インテグラル、ゼロから1、エフかっこ、ティー、かっこ閉じ、ディーティー、は、エックスを含まない定数。\nこれを、エー、とおく。\nすると、エフかっこ、エックス、かっこ閉じは、エックスの、にじょうたす2エーになります。\nこれを、エーは、インテグラル、ゼロから1、エフかっこ、ティー、かっこ閉じ、ディーティー、に代入して、エー、についての方程式を解く。", "h": "4127b6a0ca"}, {"id": "s1", "label": "STEP 1", "text": "ステップ1。\n定数とおく。", "h": "9cb791345c"}, {"id": "s2", "label": "STEP 2", "text": "ステップ2。\nエー、の式を作ります。", "h": "12eceedeb6"}, {"id": "s3", "label": "STEP 3", "text": "ステップ3。\n解きます。", "h": "55c3915413"}, {"id": "a", "label": "答案", "text": "答案は\nエーは、インテグラル、ゼロから1、エフかっこ、ティー、かっこ閉じ、ディーティー、（定数）とおくと、エフかっこ、エックス、かっこ閉じは、エックスの、にじょうたす2エーになります\nエーは、インテグラル、ゼロから1、かっこ、ティーの、にじょうたす2エー、かっこ閉じ、ディーティー。\nこれを計算して、3分の1たす2エー、より、エーは、マイナス3分の1になります\nエフかっこ、エックス、かっこ閉じは、エックスの、にじょうひく3分の2になります\nインテグラル、ゼロから1、かっこ、ティーの、にじょうひく3分の2、かっこ閉じ、ディーティーは、3分の1ひく3分の2。\nマイナス3分の1。\nこれを計算して、エー、で合っている。\nインテグラル、ゼロから1、かっこ、ティーの、にじょうひく3分の2、かっこ閉じ、ディーティーは、3分の1ひく3分の2。\nマイナス3分の1。\nこれを計算して、エー、で合っている。", "h": "d430655efb"}, {"id": "p1", "label": "練習1", "text": "練習問題、1。\nエフかっこ、エックス、かっこ閉じ、イコール、3エックスたす2、インテグラル、ゼロから1、エフかっこ、ティー、かっこ閉じ、ディーティー、を満たす、エフかっこ、エックス、かっこ閉じ、を求めよ。", "h": "4f85af0eb9"}, {"id": "p2", "label": "練習2", "text": "練習問題、2。\nエフかっこ、エックス、かっこ閉じ、イコール、6エックスの、にじょうたす3、インテグラル、ゼロから1、エフかっこ、ティー、かっこ閉じ、ディーティー、を満たす、エフかっこ、エックス、かっこ閉じ、を求めよ。", "h": "80949031d3"}, {"id": "p3", "label": "練習3", "text": "練習問題、3。\nエフかっこ、エックス、かっこ閉じ、イコール、エックスたす、インテグラル、ゼロから2、エフかっこ、ティー、かっこ閉じ、ディーティー、を満たす、エフかっこ、エックス、かっこ閉じ、を求めよ。", "h": "4eeaeada02"}]}</script><!--/voice--><script src="voice.js" defer></script><script src="sfx.js" defer></script><script src="stars.js"></script>
 </body>
 </html>

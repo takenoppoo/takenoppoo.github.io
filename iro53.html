@@ -1,42 +1,38 @@
 <!DOCTYPE html>
+
 <html lang="ja">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" type="image/svg+xml" href="icon/icon-light.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="icon/favicon-32.png">
-<link rel="apple-touch-icon" href="icon/apple-touch-icon.png">
-<link rel="manifest" href="icon/manifest.webmanifest">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<link href="icon/icon-light.svg" rel="icon" type="image/svg+xml"/>
+<link href="icon/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="icon/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon/manifest.webmanifest" rel="manifest"/>
 <title>例題8 判別式と解の種類・係数の範囲 | 数ラボ</title>
-<meta name="description" content="判別式と解の種類・係数の範囲の解き方を、例題・STEP解答・答案の形で解説。練習問題と解答つき。">
-<link rel="stylesheet" href="katex/katex.min.css">
-<link rel="stylesheet" href="style.css">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259" crossorigin="anonymous"></script>
-<link rel="stylesheet" href="keiryo.css">
-</head>
+<meta content="判別式と解の種類・係数の範囲の解き方を、例題・STEP解答・答案の形で解説。練習問題と解答つき。" name="description"/>
+<link href="katex/katex.min.css" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259"></script>
+<link href="keiryo.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&amp;display=swap" rel="stylesheet"/></head>
 <body>
 <header class="site-h"><div class="wrap">
-<a class="logo" href="index.html"><img src="logo.png" alt="数ラボ（SUU LAB）" width="291" height="108"></a>
+<a class="logo" href="index.html"><img alt="数ラボ（SUU LAB）" height="108" src="logo.png" width="291"/></a>
 <nav><a href="index.html">ホーム</a><a href="about.html">このサイトについて</a><a href="contact.html">お問い合わせ</a></nav>
 </div></header>
 <main class="wrap">
-
 <p class="crumb"><a href="index.html">ホーム</a> ＞ <a href="subject-2.html">数学II</a> ＞ <a href="unit-fukuso.html">複素数と2次方程式</a> ＞ 例題8</p>
 <!-- 広告枠（上）：AdSense承認後、ここに広告コードを貼る -->
-
 <h1 class="lh"><span class="lbadge">例題 8</span><span class="lsub">いろいろな式　判別式と解の種類・係数の範囲</span></h1>
-<div class="qbox"><div class="qt"><p>(1) \(x^2-2x+k=0\) の解の種類を、\(k\) の値で分類せよ。(2) \(2x^2+kx+2=0\) が重解をもつような \(k\) の値と、そのときの重解を求めよ。(3) \(x^2-kx+k+3=0\) が実数解をもつような \(k\) の範囲を求めよ。</p></div></div>
-<section class="bar navy"><h2>解き方（まず考え方）</h2><ul><li>判別式 \(D\)：\(D>0\) 異なる2つの実数解、\(D=0\) 重解、\(D<0\) 異なる2つの虚数解。\(x\) の係数が偶数のときは \(\dfrac D4=b'^2-ac\)。</li></ul><div class="tip"><span class="tip-h">コツ</span><p>「実数解をもつ」は \(D\geqq0\)（重解を含む）。「異なる2つの実数解」は \(D>0\)。等号の有無に注意。</p></div></section>
-<section class="bar navy"><h2>解答</h2><div class="step"><div class="step-h"><span class="badge">STEP 1</span> (1) \(\dfrac D4\)</div><div class="step-b"><p>\(\dfrac D4=1-k\)。\(k<1\) で異なる2実数解、\(k=1\) で重解、\(k>1\) で異なる2虚数解</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> (2) \(D=0\)</div><div class="step-b"><p>\(D=k^2-16=0\) より \(k=\pm4\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> (2) 重解</div><div class="step-b"><p>\(k=4\)：\(2(x+1)^2=0\) より \(x=-1\)。\(k=-4\)：\(x=1\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 4</span> (3) \(D\geqq0\)</div><div class="step-b"><p>\(D=k^2-4(k+3)=k^2-4k-12=(k-6)(k+2)\geqq0\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 5</span> (3) 解く</div><div class="step-b"><p>\(k\leqq-2,\ 6\leqq k\)</p></div></div></section>
-<div class="abox"><p class="ah">【答案（テストに書く形）】 </p>\[ (1)\ \text{上記}\quad(2)\ k=4\ (x=-1),\ k=-4\ (x=1)\quad(3)\ k\leqq-2,\ k\geqq6 \]<p class="ans-mark">答</p></div>
-<section class="bar navy"><h2>練習問題 8</h2><p class="pask-h">次を求めよ。</p><ol class="prac"><li>\(x^2+4x+k=0\) の解の種類を \(k\) で分類</li><li>\(3x^2+kx+3=0\) が重解をもつ \(k\) と重解</li><li>\(x^2-kx+k+8=0\) が実数解をもつ \(k\) の範囲</li></ol></section>
-
+<div class="qbox" data-v="q"><div class="qt"><p>(1) \(x^2-2x+k=0\) の解の種類を、\(k\) の値で分類せよ。(2) \(2x^2+kx+2=0\) が重解をもつような \(k\) の値と、そのときの重解を求めよ。(3) \(x^2-kx+k+3=0\) が実数解をもつような \(k\) の範囲を求めよ。</p></div></div>
+<section class="bar navy" data-v="h"><h2>使う公式とコツ</h2><div class="tip"><span class="tip-h">公式</span><ul><li>判別式 \(D\)：\(D&gt;0\) 異なる2つの実数解、\(D=0\) 重解、\(D&lt;0\) 異なる2つの虚数解。\(x\) の係数が偶数のときは \(\dfrac D4=b'^2-ac\)。</li></ul></div><div class="tip"><span class="tip-h">コツ</span><p>「実数解をもつ」は \(D\geqq0\)（重解を含む）。「異なる2つの実数解」は \(D&gt;0\)。等号の有無に注意。</p></div></section>
+<section class="bar navy"><h2>解答</h2><div class="step" data-v="s1"><div class="step-h"><span class="badge">STEP 1</span> (1) \(\dfrac D4\)</div><div class="step-b"><p>\(\dfrac D4=1-k\)。\(k&lt;1\) で異なる2実数解、\(k=1\) で重解、\(k&gt;1\) で異なる2虚数解</p></div></div><div class="step" data-v="s2"><div class="step-h"><span class="badge">STEP 2</span> (2) \(D=0\)</div><div class="step-b"><p>\(D=k^2-16=0\) より \(k=\pm4\)</p></div></div><div class="step" data-v="s3"><div class="step-h"><span class="badge">STEP 3</span> (2) 重解</div><div class="step-b"><p>\(k=4\)：\(2(x+1)^2=0\) より \(x=-1\)。\(k=-4\)：\(x=1\)</p></div></div><div class="step" data-v="s4"><div class="step-h"><span class="badge">STEP 4</span> (3) \(D\geqq0\)</div><div class="step-b"><p>\(D=k^2-4(k+3)=k^2-4k-12=(k-6)(k+2)\geqq0\)</p></div></div><div class="step" data-v="s5"><div class="step-h"><span class="badge">STEP 5</span> (3) 解く</div><div class="step-b"><p>\(k\leqq-2,\ 6\leqq k\)</p></div></div></section>
+<div class="abox" data-v="a"><p class="ah">【答案（テストに書く形）】 </p>\[ (1)\ \text{上記}\quad(2)\ k=4\ (x=-1),\ k=-4\ (x=1)\quad(3)\ k\leqq-2,\ k\geqq6 \]<p class="ans-mark">答</p></div>
+<section class="bar navy"><h2>練習問題 8</h2><p class="pask-h">次を求めよ。</p><ol class="prac"><li data-v="p1">\(x^2+4x+k=0\) の解の種類を \(k\) で分類</li><li data-v="p2">\(3x^2+kx+3=0\) が重解をもつ \(k\) と重解</li><li data-v="p3">\(x^2-kx+k+8=0\) が実数解をもつ \(k\) の範囲</li></ol></section>
 <p><a class="btn" href="kaito-iro53.html">解答を見る（別冊）</a></p>
 <!-- 広告枠（中）：AdSense承認後、ここに広告コードを貼る -->
 <nav class="pn"><a href="iro52.html">← 前の例題</a><a href="iro54.html">次の例題 →</a></nav>
 <!-- 広告枠（下）：AdSense承認後、ここに広告コードを貼る -->
-<p class="dl">PDF：<a href="pdf/iro-mondai.pdf">問題編（いろいろな式・全ページ）</a>　<a href="pdf/iro-bessatsu.pdf">別冊 練習問題の解答</a></p>
-
 </main>
 <footer class="site-f"><div class="wrap">
 <p><a href="about.html">このサイトについて</a>｜<a href="contact.html">お問い合わせ</a>｜<a href="privacy.html">プライバシーポリシー</a></p>
@@ -47,5 +43,6 @@
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],throwOnError:false});
 </script>
+<link rel="stylesheet" href="voice.css"><!--voice--><script type="application/json" id="voice-data">{"parts": [{"id": "q", "label": "問題", "text": "例題8。\n判別式と解の種類・係数の範囲\n(1)、エックスの、にじょうひく2エックスたすケー、イコール、ゼロ、の解の種類を、ケー、のあたいで分類せよ。\n(2)、2エックスの、にじょうたすケーエックスたす2、イコール、ゼロ、が重解をもつような、ケー、のあたいと、そのときの重解を求めます。\n(3)、エックスの、にじょうひくケーエックスたすケーたす3、イコール、ゼロ、が実数解をもつような、ケー、の範囲を求めます。", "h": "5434b8c3bb"}, {"id": "h", "label": "考え方", "text": "使う公式とコツです。\n公式。\n判別式、ディー、：、ディーが、ゼロより大きい、異なる2つの実数解、ディーは、ゼロ、重解、ディーが、ゼロより小さい、異なる2つの虚数解。\nエックス、の係数が偶数のときは、4分のディーは、ビーダッシュの、にじょうひくエーシーになります。\nコツ。\n「実数解をもつ」は、ディーが、ゼロ以上、（重解を含む）。\n「異なる2つの実数解」は、ディーが、ゼロより大きい。\n等号の有無に注意。", "h": "e29f91caa3"}, {"id": "s1", "label": "STEP 1", "text": "ステップ1。\n(1)、4分のディー。\n4分のディーは、1ひくケーになります。\nケーが、1より小さい、で異なる2実数解、ケーは、1、で重解、ケーが、1より大きい、で異なる2虚数解", "h": "1c849c3738"}, {"id": "s2", "label": "STEP 2", "text": "ステップ2。\n(2)、ディー、イコール、ゼロ。\nディーは、ケーの、にじょうひく16。\nこれを計算して、ゼロ、より、ケーは、プラスマイナス4", "h": "58c3b8c2e7"}, {"id": "s3", "label": "STEP 3", "text": "ステップ3。\n(2)重解。\nケーは、4、：、2かっこ、エックスたす1、かっこ閉じ、の、にじょうは、ゼロ、より、エックスは、マイナス1。\nケーは、マイナス4、：、エックスは、1", "h": "5df51f4576"}, {"id": "s4", "label": "STEP 4", "text": "ステップ4。\n(3)、ディーが、ゼロ以上。\nディーは、ケーの、にじょうひく4かっこ、ケーたす3、かっこ閉じ。\nケーの、にじょうひく4ケーひく12。\nこれを計算して、かっこ、ケーひく6、かっこ閉じ、かっこ、ケーたす2、かっこ閉じが、ゼロ以上になります", "h": "f5702b04f5"}, {"id": "s5", "label": "STEP 5", "text": "ステップ5。\n(3)解きます。\nケーが、マイナス2以下、6が、ケー以下", "h": "a5065c7df7"}, {"id": "a", "label": "答案", "text": "答案は、1番、上記、2番、ケーは、4かっこ、エックス。\nこれを計算して、マイナス1、かっこ閉じ、ケーは、マイナス4かっこ、エックス。\nこれを計算して、1、かっこ閉じ、3番、ケーが、マイナス2以下、ケーが、6以上になります", "h": "ee85b9b0be"}, {"id": "p1", "label": "練習1", "text": "練習問題、1。\nエックスの、にじょうたす4エックスたすケー、イコール、ゼロ、の解の種類を、ケー、で分類", "h": "b7c4aac584"}, {"id": "p2", "label": "練習2", "text": "練習問題、2。\n3エックスの、にじょうたすケーエックスたす3、イコール、ゼロ、が重解をもつ、ケー、と重解", "h": "d3f80c39ef"}, {"id": "p3", "label": "練習3", "text": "練習問題、3。\nエックスの、にじょうひくケーエックスたすケーたす8、イコール、ゼロ、が実数解をもつ、ケー、の範囲", "h": "8e6f2c7e56"}]}</script><!--/voice--><script src="voice.js" defer></script><script src="sfx.js" defer></script><script src="stars.js"></script>
 </body>
 </html>

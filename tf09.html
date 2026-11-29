@@ -1,42 +1,38 @@
 <!DOCTYPE html>
+
 <html lang="ja">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" type="image/svg+xml" href="icon/icon-light.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="icon/favicon-32.png">
-<link rel="apple-touch-icon" href="icon/apple-touch-icon.png">
-<link rel="manifest" href="icon/manifest.webmanifest">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<link href="icon/icon-light.svg" rel="icon" type="image/svg+xml"/>
+<link href="icon/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="icon/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon/manifest.webmanifest" rel="manifest"/>
 <title>例題3 三角関数の最大・最小 | 数ラボ</title>
-<meta name="description" content="三角関数の最大・最小の解き方を、例題・STEP解答・答案の形で解説。練習問題と解答つき。">
-<link rel="stylesheet" href="katex/katex.min.css">
-<link rel="stylesheet" href="style.css">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259" crossorigin="anonymous"></script>
-<link rel="stylesheet" href="keiryo.css">
-</head>
+<meta content="三角関数の最大・最小の解き方を、例題・STEP解答・答案の形で解説。練習問題と解答つき。" name="description"/>
+<link href="katex/katex.min.css" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259"></script>
+<link href="keiryo.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&amp;display=swap" rel="stylesheet"/></head>
 <body>
 <header class="site-h"><div class="wrap">
-<a class="logo" href="index.html"><img src="logo.png" alt="数ラボ（SUU LAB）" width="291" height="108"></a>
+<a class="logo" href="index.html"><img alt="数ラボ（SUU LAB）" height="108" src="logo.png" width="291"/></a>
 <nav><a href="index.html">ホーム</a><a href="about.html">このサイトについて</a><a href="contact.html">お問い合わせ</a></nav>
 </div></header>
 <main class="wrap">
-
 <p class="crumb"><a href="index.html">ホーム</a> ＞ <a href="subject-2.html">数学II</a> ＞ <a href="unit-tf-hoteishiki.html">三角関数の方程式・不等式・最大最小</a> ＞ 例題3</p>
 <!-- 広告枠（上）：AdSense承認後、ここに広告コードを貼る -->
-
 <h1 class="lh"><span class="lbadge">例題 3</span><span class="lsub">三角関数　三角関数の最大・最小</span></h1>
-<div class="qbox"><div class="qt"><p>\(0\leqq\theta<2\pi\) のとき、(1) \(y=\sin\theta+\sqrt3\cos\theta\)　(2) \(y=\cos^2\theta+\sin\theta\) の最大値・最小値と、そのときの \(\theta\) の値を求めよ。</p></div></div>
-<section class="bar navy"><h2>解き方（まず考え方）</h2><ul><li>\(a\sin\theta+b\cos\theta\) は<b>合成</b>して \(r\sin(\theta+\alpha)\) にする。範囲は \(\theta+\alpha\) で考える。</li><li>\(\sin^2\theta\) と \(\cos^2\theta\) が混ざるときは、\(\cos^2\theta=1-\sin^2\theta\) で<b>1種類にそろえ</b>、\(t=\sin\theta\)（\(-1\leqq t\leqq1\)）とおいて2次関数にする。</li></ul><div class="tip"><span class="tip-h">コツ</span><p>置き換えた \(t\) には必ず範囲（\(-1\leqq t\leqq1\)）をつける。合成のあとは、\(\theta+\alpha\) の範囲で最大・最小になる角が入っているかを確かめる。</p></div></section>
-<section class="bar navy"><h2>解答</h2><div class="step"><div class="step-h"><span class="badge">STEP 1</span> (1) 合成</div><div class="step-b"><p>\(y=2\sin\left(\theta+\dfrac\pi3\right)\)。\(\dfrac\pi3\leqq\theta+\dfrac\pi3<\dfrac{7\pi}3\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> (1) 最大・最小</div><div class="step-b"><p>\(\theta+\dfrac\pi3=\dfrac\pi2\)（\(\theta=\dfrac\pi6\)）で最大値 \(2\)、\(\theta+\dfrac\pi3=\dfrac{3\pi}2\)（\(\theta=\dfrac{7\pi}6\)）で最小値 \(-2\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> (2) \(\sin\) にそろえる</div><div class="step-b"><p>\(y=1-\sin^2\theta+\sin\theta\)。\(t=\sin\theta\) とおくと \(y=-t^2+t+1=-\left(t-\dfrac12\right)^2+\dfrac54\)\ \((-1\leqq t\leqq1)\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 4</span> (2) 最大</div><div class="step-b"><p>\(t=\dfrac12\) で最大値 \(\dfrac54\)。\(\sin\theta=\dfrac12\) より \(\theta=\dfrac\pi6,\ \dfrac{5\pi}6\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 5</span> (2) 最小</div><div class="step-b"><p>\(t=-1\) で \(y=-1-1+1=-1\)。\(\theta=\dfrac{3\pi}2\) で最小値 \(-1\)</p></div></div></section>
-<div class="abox"><p class="ah">【答案（テストに書く形）】 </p>\[ (1)\ \text{最大 }2\ (\theta=\tfrac\pi6),\ \text{最小 }-2\ (\theta=\tfrac{7\pi}6)\quad(2)\ \text{最大 }\tfrac54\ (\theta=\tfrac\pi6,\tfrac{5\pi}6),\ \text{最小 }-1\ (\theta=\tfrac{3\pi}2) \]<p class="ans-mark">答</p></div>
-<section class="bar navy"><h2>練習問題 3</h2><p class="pask-h">次を求めよ。</p><ol class="prac"><li>\(0\leqq\theta<2\pi\) のとき \(y=\sqrt3\sin\theta+\cos\theta\) の最大値・最小値と、そのときの \(\theta\)</li><li>\(0\leqq\theta<2\pi\) のとき \(y=\sin\theta-\cos\theta\) の最大値・最小値と、そのときの \(\theta\)</li><li>\(0\leqq\theta<2\pi\) のとき \(y=\sin^2\theta+\cos\theta\) の最大値・最小値と、そのときの \(\theta\)</li></ol></section>
-
+<div class="qbox" data-v="q"><div class="qt"><p>\(0\leqq\theta&lt;2\pi\) のとき、(1) \(y=\sin\theta+\sqrt3\cos\theta\)　(2) \(y=\cos^2\theta+\sin\theta\) の最大値・最小値と、そのときの \(\theta\) の値を求めよ。</p></div></div>
+<section class="bar navy" data-v="h"><h2>使う公式とコツ</h2><div class="tip"><span class="tip-h">公式</span><ul><li>\(a\sin\theta+b\cos\theta\) は<b>合成</b>して \(r\sin(\theta+\alpha)\) にする。範囲は \(\theta+\alpha\) で考える。</li><li>\(\sin^2\theta\) と \(\cos^2\theta\) が混ざるときは、\(\cos^2\theta=1-\sin^2\theta\) で<b>1種類にそろえ</b>、\(t=\sin\theta\)（\(-1\leqq t\leqq1\)）とおいて2次関数にする。</li></ul></div><div class="tip"><span class="tip-h">コツ</span><p>置き換えた \(t\) には必ず範囲（\(-1\leqq t\leqq1\)）をつける。合成のあとは、\(\theta+\alpha\) の範囲で最大・最小になる角が入っているかを確かめる。</p></div></section>
+<section class="bar navy"><h2>解答</h2><div class="step" data-v="s1"><div class="step-h"><span class="badge">STEP 1</span> (1) 合成</div><div class="step-b"><p>\(y=2\sin\left(\theta+\dfrac\pi3\right)\)。\(\dfrac\pi3\leqq\theta+\dfrac\pi3&lt;\dfrac{7\pi}3\)</p></div></div><div class="step" data-v="s2"><div class="step-h"><span class="badge">STEP 2</span> (1) 最大・最小</div><div class="step-b"><p>\(\theta+\dfrac\pi3=\dfrac\pi2\)（\(\theta=\dfrac\pi6\)）で最大値 \(2\)、\(\theta+\dfrac\pi3=\dfrac{3\pi}2\)（\(\theta=\dfrac{7\pi}6\)）で最小値 \(-2\)</p></div></div><div class="step" data-v="s3"><div class="step-h"><span class="badge">STEP 3</span> (2) \(\sin\) にそろえる</div><div class="step-b"><p>\(y=1-\sin^2\theta+\sin\theta\)。\(t=\sin\theta\) とおくと \(y=-t^2+t+1=-\left(t-\dfrac12\right)^2+\dfrac54\)\ \((-1\leqq t\leqq1)\)</p></div></div><div class="step" data-v="s4"><div class="step-h"><span class="badge">STEP 4</span> (2) 最大</div><div class="step-b"><p>\(t=\dfrac12\) で最大値 \(\dfrac54\)。\(\sin\theta=\dfrac12\) より \(\theta=\dfrac\pi6,\ \dfrac{5\pi}6\)</p></div></div><div class="step" data-v="s5"><div class="step-h"><span class="badge">STEP 5</span> (2) 最小</div><div class="step-b"><p>\(t=-1\) で \(y=-1-1+1=-1\)。\(\theta=\dfrac{3\pi}2\) で最小値 \(-1\)</p></div></div></section>
+<div class="abox" data-v="a"><p class="ah">【答案（テストに書く形）】 </p>\[ (1)\ \text{最大 }2\ (\theta=\tfrac\pi6),\ \text{最小 }-2\ (\theta=\tfrac{7\pi}6)\quad(2)\ \text{最大 }\tfrac54\ (\theta=\tfrac\pi6,\tfrac{5\pi}6),\ \text{最小 }-1\ (\theta=\tfrac{3\pi}2) \]<p class="ans-mark">答</p></div>
+<section class="bar navy"><h2>練習問題 3</h2><p class="pask-h">次を求めよ。</p><ol class="prac"><li data-v="p1">\(0\leqq\theta&lt;2\pi\) のとき \(y=\sqrt3\sin\theta+\cos\theta\) の最大値・最小値と、そのときの \(\theta\)</li><li data-v="p2">\(0\leqq\theta&lt;2\pi\) のとき \(y=\sin\theta-\cos\theta\) の最大値・最小値と、そのときの \(\theta\)</li><li data-v="p3">\(0\leqq\theta&lt;2\pi\) のとき \(y=\sin^2\theta+\cos\theta\) の最大値・最小値と、そのときの \(\theta\)</li></ol></section>
 <p><a class="btn" href="kaito-tf09.html">解答を見る（別冊）</a></p>
 <!-- 広告枠（中）：AdSense承認後、ここに広告コードを貼る -->
 <nav class="pn"><a href="tf08.html">← 前の例題</a><a href="tf32.html">次の例題 →</a></nav>
 <!-- 広告枠（下）：AdSense承認後、ここに広告コードを貼る -->
-<p class="dl">PDF：<a href="pdf/tf-mondai.pdf">問題編（三角関数・全ページ）</a>　<a href="pdf/tf-bessatsu.pdf">別冊 練習問題の解答</a></p>
-
 </main>
 <footer class="site-f"><div class="wrap">
 <p><a href="about.html">このサイトについて</a>｜<a href="contact.html">お問い合わせ</a>｜<a href="privacy.html">プライバシーポリシー</a></p>
@@ -47,5 +43,6 @@
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],throwOnError:false});
 </script>
+<link rel="stylesheet" href="voice.css"><!--voice--><script type="application/json" id="voice-data">{"parts": [{"id": "q", "label": "問題", "text": "例題3。\n三角関数の最大・最小\nシータが、ゼロ以上2パイ未満、のとき、(1)、ワイ、イコール、サインシータたすルート3コサインシータ、(2)、ワイ、イコール、コサインにじょうシータたすサインシータ、の最大値、最小値と、そのときの、シータ、のあたいを求めます。", "h": "a01566804b"}, {"id": "h", "label": "考え方", "text": "使う公式とコツです。\n公式。\nエーサインシータたすビーコサインシータ、は合成して、アールサイン、シータたすアルファ、にする。\n範囲は、シータたすアルファ、で考える。\nサインにじょうシータ、と、コサインにじょうシータ、が混ざるときは、コサインにじょうシータは、1ひくサインにじょうシータ、で1種類にそろえ、ティーは、サインシータ、（、ティーが、マイナス1以上1以下、）とおいて2次関数にする。\nコツ。\n置き換えた、ティー、には必ず範囲（、ティーが、マイナス1以上1以下、）をつける。\n合成のあとは、シータたすアルファ、の範囲で最大、最小になる角が入っているかを確かめる。", "h": "1e0e1bd2d0"}, {"id": "s1", "label": "STEP 1", "text": "ステップ1。\n(1)合成。\nワイは、2サイン、シータたす3分のパイになります。\nシータたす3分のパイが、3分のパイ以上3分の7パイ未満", "h": "13af1354bd"}, {"id": "s2", "label": "STEP 2", "text": "ステップ2。\n(1)最大、最小。\nシータたす3分のパイは、2分のパイ、（、シータは、6分のパイになります、）で最大値、2、シータたす3分のパイは、2分の3パイ、（、シータは、6分の7パイになります、）で最小値、マイナス2", "h": "bbb366270f"}, {"id": "s3", "label": "STEP 3", "text": "ステップ3。\n(2)サインにそろえます。\nワイは、1ひくサインにじょうシータたすサインシータになります。\nティーは、サインシータ、とおくと、ワイは、マイナスティーの、にじょうたすティーたす1です。\n平方完成すると、ワイは、マイナスかっこ、ティーひく2分の1、かっこ閉じ、の、にじょうたす4分の5になります。\nただし、ティーは、マイナス1以上、1以下です。", "h": "1f54591fd3"}, {"id": "s4", "label": "STEP 4", "text": "ステップ4。\n(2)最大。\nティーは、2分の1、で最大値、4分の5。\nサインシータは、2分の1、より、シータは、6分のパイ、6分の5パイになります", "h": "6a945a71c6"}, {"id": "s5", "label": "STEP 5", "text": "ステップ5。\n(2)最小。\nティーは、マイナス1、で、ワイは、マイナス1ひく1たす1。\nこれを計算して、マイナス1。\nシータは、2分の3パイ、で最小値、マイナス1になります", "h": "12813d9946"}, {"id": "a", "label": "答案", "text": "答案は、1番、最大2かっこ、シータは、6分のパイ、かっこ閉じ、最小ひく2かっこ、シータは、6分の7パイ、かっこ閉じ、2番、最大4分の5かっこ、シータは、6分のパイ、6分の5パイ、かっこ閉じ、最小ひく1かっこ、シータは、2分の3パイ、かっこ閉じになります", "h": "9e17ff3d80"}, {"id": "p1", "label": "練習1", "text": "練習問題、1。\nシータが、ゼロ以上2パイ未満、のとき、ワイ、イコール、ルート3サインシータたすコサインシータ、の最大値、最小値と、そのときの、シータ", "h": "1938d891fc"}, {"id": "p2", "label": "練習2", "text": "練習問題、2。\nシータが、ゼロ以上2パイ未満、のとき、ワイ、イコール、サインシータひくコサインシータ、の最大値、最小値と、そのときの、シータ", "h": "6e95849bad"}, {"id": "p3", "label": "練習3", "text": "練習問題、3。\nシータが、ゼロ以上2パイ未満、のとき、ワイ、イコール、サインにじょうシータたすコサインシータ、の最大値、最小値と、そのときの、シータ", "h": "c44bbfb2ce"}]}</script><!--/voice--><script src="voice.js" defer></script><script src="sfx.js" defer></script><script src="stars.js"></script>
 </body>
 </html>

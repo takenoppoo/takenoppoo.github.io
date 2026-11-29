@@ -1,41 +1,40 @@
 <!DOCTYPE html>
+
 <html lang="ja">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" type="image/svg+xml" href="icon/icon-light.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="icon/favicon-32.png">
-<link rel="apple-touch-icon" href="icon/apple-touch-icon.png">
-<link rel="manifest" href="icon/manifest.webmanifest">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<link href="icon/icon-light.svg" rel="icon" type="image/svg+xml"/>
+<link href="icon/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="icon/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon/manifest.webmanifest" rel="manifest"/>
 <title>例題14の練習問題の解答 二項定理で近似値 | 数ラボ</title>
-<meta name="description" content="いろいろな式 二項定理で近似値 の練習問題の解答。手順と答案つき。">
-<link rel="stylesheet" href="katex/katex.min.css">
-<link rel="stylesheet" href="style.css">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259" crossorigin="anonymous"></script>
-<link rel="stylesheet" href="keiryo.css">
-</head>
+<meta content="いろいろな式 二項定理で近似値 の練習問題の解答。手順と答案つき。" name="description"/>
+<link href="katex/katex.min.css" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259"></script>
+<link href="keiryo.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&amp;display=swap" rel="stylesheet"/></head>
 <body>
 <header class="site-h"><div class="wrap">
-<a class="logo" href="index.html"><img src="logo.png" alt="数ラボ（SUU LAB）" width="291" height="108"></a>
+<a class="logo" href="index.html"><img alt="数ラボ（SUU LAB）" height="108" src="logo.png" width="291"/></a>
 <nav><a href="index.html">ホーム</a><a href="about.html">このサイトについて</a><a href="contact.html">お問い合わせ</a></nav>
 </div></header>
 <main class="wrap">
-
 <p class="crumb"><a href="index.html">ホーム</a> ＞ <a href="subject-2.html">数学II</a> ＞ <a href="unit-nikoutei.html">二項定理</a> ＞ <a href="iro37.html">例題14</a> ＞ 解答（別冊）</p>
 <!-- 広告枠（上）：AdSense承認後、ここに広告コードを貼る -->
-<h1 class="lh"><span class="lbadge">別冊</span><span class="lsub">練習問題 14 の解答　二項定理で近似値</span></h1><section class="bar navy"><h2>練習問題 14 (1)</h2>
+<h1 class="lh"><span class="lbadge">別冊</span><span class="lsub">練習問題 14 の解答　二項定理で近似値</span></h1><section class="bar navy" data-v="k1"><h2>練習問題 14 (1)</h2>
 <div class="srow"><div class="stx"><p class="pq">\((1.02)^4\) の値を、小数第3位まで</p>
-<p><b>手順</b>　\(1+0.08+6(0.0004)+4(0.000008)\)。\(1.0824\) より小数第3位まで。</p></div></div>
-<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ 1.082 \]<p class="ans-mark">答</p></div></section><section class="bar navy"><h2>練習問題 14 (2)</h2>
+<div class="step"><div class="step-h"><span class="badge">STEP 1</span> \((1+h)^n\) の形にして展開する</div><div class="step-b"><p>\((1.02)^4=(1+0.02)^4=1+4(0.02)+6(0.02)^2+4(0.02)^3+\cdots\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> 小さい項を省く</div><div class="step-b"><p>\(1+0.08+0.0024+0.000032+\cdots\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> 小数第3位まで求める</div><div class="step-b"><p>\(1.0824\cdots\) なので、小数第3位まで求めて \(1.082\)</p></div></div></div></div>
+<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ 1.082 \]<p class="ans-mark">答</p></div></section><section class="bar navy" data-v="k2"><h2>練習問題 14 (2)</h2>
 <div class="srow"><div class="stx"><p class="pq">\((0.99)^5\) の値を、小数第3位まで（\(1-0.01\) と考える）</p>
-<p><b>手順</b>　\(1-0.05+0.001-\cdots\)。</p></div></div>
-<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ 0.951 \]<p class="ans-mark">答</p></div></section><section class="bar navy"><h2>練習問題 14 (3)</h2>
+<div class="step"><div class="step-h"><span class="badge">STEP 1</span> \((1+h)^n\) の形にして展開する</div><div class="step-b"><p>\((0.99)^5=(1-0.01)^5=1-5(0.01)+10(0.01)^2-10(0.01)^3+\cdots\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> 小さい項を省く</div><div class="step-b"><p>\(1-0.05+0.001-0.00001+\cdots\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> 小数第3位まで求める</div><div class="step-b"><p>\(0.95099\cdots\) なので、小数第3位まで求めて \(0.951\)</p></div></div></div></div>
+<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ 0.951 \]<p class="ans-mark">答</p></div></section><section class="bar navy" data-v="k3"><h2>練習問題 14 (3)</h2>
 <div class="srow"><div class="stx"><p class="pq">\((1.1)^3\) の値</p>
-<p><b>手順</b>　\(1+0.3+0.03+0.001\)。</p></div></div>
+<div class="step"><div class="step-h"><span class="badge">STEP 1</span> \((1+h)^n\) の形にして展開する</div><div class="step-b"><p>\((1.1)^3=(1+0.1)^3=1+3(0.1)+3(0.1)^2+(0.1)^3\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> 小さい項を省く</div><div class="step-b"><p>\(1+0.3+0.03+0.001\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> 小数第3位まで求める</div><div class="step-b"><p>\(1.331\)</p></div></div></div></div>
 <div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ 1.331 \]<p class="ans-mark">答</p></div></section>
 <!-- 広告枠（下）：AdSense承認後、ここに広告コードを貼る -->
 <p><a class="btn" href="iro37.html">← 例題14にもどる</a></p>
-
 </main>
 <footer class="site-f"><div class="wrap">
 <p><a href="about.html">このサイトについて</a>｜<a href="contact.html">お問い合わせ</a>｜<a href="privacy.html">プライバシーポリシー</a></p>
@@ -46,5 +45,6 @@
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],throwOnError:false});
 </script>
+<link rel="stylesheet" href="voice.css"><!--voice--><script type="application/json" id="voice-data">{"parts": [{"id": "k1", "label": "練習問題 14 (1)", "text": "練習問題14の1番。\nかっこ、1点ゼロに、かっこ閉じ、の、よんじょう、のあたいを、小数第3位まで\nステップ1。\nかっこ、1たすエイチ、かっこ閉じ、の、エヌじょう、の形にして展開します。\nかっこ、1点ゼロに、かっこ閉じ、の、よんじょうは、かっこ、1たすゼロ点ゼロに、かっこ閉じ、の、よんじょう。\nこれを計算して、1たす4かっこ、ゼロ点ゼロに、かっこ閉じ、たす6かっこ、ゼロ点ゼロに、かっこ閉じ、の、にじょうたす4かっこ、ゼロ点ゼロに、かっこ閉じ、の、さんじょうたす、以下くり返しになります\nステップ2。\n小さい項を省く。\n1たすゼロ点ゼロはちたすゼロ点ゼロゼロによんたすゼロ点ゼロゼロゼロゼロさんにたす、以下くり返し\nステップ3。\n小数第3位まで求めます。\n1点ゼロはちによん、以下くり返し、なので、小数第3位まで求めて、1点ゼロはちに", "h": "beaa56df18"}, {"id": "k2", "label": "練習問題 14 (2)", "text": "練習問題14の2番。\nかっこ、ゼロ点きゅうきゅう、かっこ閉じ、の、ごじょう、のあたいを、小数第3位まで（、1ひくゼロ点ゼロいち、と考える）\nステップ1。\nかっこ、1たすエイチ、かっこ閉じ、の、エヌじょう、の形にして展開します。\nかっこ、ゼロ点きゅうきゅう、かっこ閉じ、の、ごじょうは、かっこ、1ひくゼロ点ゼロいち、かっこ閉じ、の、ごじょう。\nこれを計算して、1ひく5かっこ、ゼロ点ゼロいち、かっこ閉じ、たす10かっこ、ゼロ点ゼロいち、かっこ閉じ、の、にじょうひく10かっこ、ゼロ点ゼロいち、かっこ閉じ、の、さんじょうたす、以下くり返しになります\nステップ2。\n小さい項を省く。\n1ひくゼロ点ゼロごたすゼロ点ゼロゼロいちひくゼロ点ゼロゼロゼロゼロいちたす、以下くり返し\nステップ3。\n小数第3位まで求めます。\nゼロ点きゅうごゼロきゅうきゅう、以下くり返し、なので、小数第3位まで求めて、ゼロ点きゅうごいち", "h": "7e3c034ca8"}, {"id": "k3", "label": "練習問題 14 (3)", "text": "練習問題14の3番。\nかっこ、1点いち、かっこ閉じ、の、さんじょう、のあたい\nステップ1。\nかっこ、1たすエイチ、かっこ閉じ、の、エヌじょう、の形にして展開します。\nかっこ、1点いち、かっこ閉じ、の、さんじょうは、かっこ、1たすゼロ点いち、かっこ閉じ、の、さんじょう。\nこれを計算して、1たす3かっこ、ゼロ点いち、かっこ閉じ、たす3かっこ、ゼロ点いち、かっこ閉じ、の、にじょうたすかっこ、ゼロ点いち、かっこ閉じ、の、さんじょうになります\nステップ2。\n小さい項を省く。\n1たすゼロ点さんたすゼロ点ゼロさんたすゼロ点ゼロゼロいち\nステップ3。\n小数第3位まで求めます。\n1点さんさんいち", "h": "59c599ac8a"}]}</script><!--/voice--><script src="voice.js" defer></script><script src="sfx.js" defer></script><script src="stars.js"></script>
 </body>
 </html>

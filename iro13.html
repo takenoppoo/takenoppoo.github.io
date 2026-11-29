@@ -1,43 +1,38 @@
 <!DOCTYPE html>
+
 <html lang="ja">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" type="image/svg+xml" href="icon/icon-light.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="icon/favicon-32.png">
-<link rel="apple-touch-icon" href="icon/apple-touch-icon.png">
-<link rel="manifest" href="icon/manifest.webmanifest">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<link href="icon/icon-light.svg" rel="icon" type="image/svg+xml"/>
+<link href="icon/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="icon/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon/manifest.webmanifest" rel="manifest"/>
 <title>例題2 因数定理と因数分解 | 数ラボ</title>
-<meta name="description" content="因数定理と因数分解の解き方を、例題・STEP解答・答案の形で解説。練習問題と解答つき。">
-<link rel="stylesheet" href="katex/katex.min.css">
-<link rel="stylesheet" href="style.css">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259" crossorigin="anonymous"></script>
-<link rel="stylesheet" href="keiryo.css">
-</head>
+<meta content="因数定理と因数分解の解き方を、例題・STEP解答・答案の形で解説。練習問題と解答つき。" name="description"/>
+<link href="katex/katex.min.css" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259"></script>
+<link href="keiryo.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&amp;display=swap" rel="stylesheet"/></head>
 <body>
 <header class="site-h"><div class="wrap">
-<a class="logo" href="index.html"><img src="logo.png" alt="数ラボ（SUU LAB）" width="291" height="108"></a>
+<a class="logo" href="index.html"><img alt="数ラボ（SUU LAB）" height="108" src="logo.png" width="291"/></a>
 <nav><a href="index.html">ホーム</a><a href="about.html">このサイトについて</a><a href="contact.html">お問い合わせ</a></nav>
 </div></header>
 <main class="wrap">
-
 <p class="crumb"><a href="index.html">ホーム</a> ＞ <a href="subject-2.html">数学II</a> ＞ <a href="unit-inshi.html">剰余定理・因数定理・高次方程式</a> ＞ 例題2</p>
 <!-- 広告枠（上）：AdSense承認後、ここに広告コードを貼る -->
-
 <h1 class="lh"><span class="lbadge">例題 2</span><span class="lsub">いろいろな式　因数定理と因数分解</span></h1>
-<div class="qbox"><div class="qt"><p>次の式を因数分解せよ。</p>\[ P(x)=x^3-6x^2+11x-6 \]</div></div>
-<section class="bar navy"><h2>解き方（まず考え方）</h2><p><b>因数定理</b>：\(P(a)=0\) ならば、\(P(x)\) は \(x-a\) で割り切れる。</p>
-<p>手順は、<b>① \(P(a)=0\) となる \(a\) を探す（定数項の約数）→ ② \(x-a\) で割る（組立除法）→ ③ 残りを因数分解</b>。</p><div class="tip"><span class="tip-h">コツ</span><p>最高次の係数が \(1\) でないとき、\(a\) の候補は「定数項の約数 ÷ 最高次の係数の約数」（\(\pm\frac12\) など）。\(x=1,-1,2,-2\) から順に試す。</p></div></section>
-<section class="bar navy"><h2>解答</h2><div class="step"><div class="step-h"><span class="badge">STEP 1</span> \(a\) を探す</div><div class="step-b"><p>定数項 \(-6\) の約数 \(\pm1,\pm2,\pm3,\pm6\) を代入。\(P(1)=1-6+11-6=0\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> 割り算</div><div class="step-b"><p>\(P(x)\) は \(x-1\) で割り切れ、\(x^3-6x^2+11x-6=(x-1)(x^2-5x+6)\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> さらに因数分解</div><div class="step-b"><p>\(x^2-5x+6=(x-2)(x-3)\)</p></div></div></section>
-<div class="abox"><p class="ah">【答案（テストに書く形）】 </p>\[ P(1)=0\ \Rightarrow\ P(x)=(x-1)(x^2-5x+6)=(x-1)(x-2)(x-3) \]<p class="ans-mark">答</p></div>
-<section class="bar navy"><h2>練習問題 2</h2><p class="pask-h">次の式を因数分解せよ。</p><ol class="prac"><li>\(\displaystyle x^3-3x^2-4x+12\)</li><li>\(\displaystyle x^3+2x^2-5x-6\)</li><li>\(\displaystyle 2x^3-3x^2-11x+6\)</li></ol></section>
-
+<div class="qbox" data-v="q"><div class="qt"><p>次の式を因数分解せよ。</p>\[ P(x)=x^3-6x^2+11x-6 \]</div></div>
+<section class="bar navy" data-v="h"><h2>使う公式とコツ</h2><div class="tip"><span class="tip-h">公式</span><p><b>因数定理</b>：\(P(a)=0\) ならば、\(P(x)\) は \(x-a\) で割り切れる。</p><p>手順は、<b>① \(P(a)=0\) となる \(a\) を探す（定数項の約数）→ ② \(x-a\) で割る（組立除法）→ ③ 残りを因数分解</b>。</p></div><div class="tip"><span class="tip-h">コツ</span><p>最高次の係数が \(1\) でないとき、\(a\) の候補は「定数項の約数 ÷ 最高次の係数の約数」（\(\pm\frac12\) など）。\(x=1,-1,2,-2\) から順に試す。</p></div></section>
+<section class="bar navy"><h2>解答</h2><div class="step" data-v="s1"><div class="step-h"><span class="badge">STEP 1</span> \(a\) を探す</div><div class="step-b"><p>定数項 \(-6\) の約数 \(\pm1,\pm2,\pm3,\pm6\) を代入。\(P(1)=1-6+11-6=0\)</p></div></div><div class="step" data-v="s2"><div class="step-h"><span class="badge">STEP 2</span> 割り算</div><div class="step-b"><p>\(P(x)\) は \(x-1\) で割り切れ、\(x^3-6x^2+11x-6=(x-1)(x^2-5x+6)\)</p></div></div><div class="step" data-v="s3"><div class="step-h"><span class="badge">STEP 3</span> さらに因数分解</div><div class="step-b"><p>\(x^2-5x+6=(x-2)(x-3)\)</p></div></div></section>
+<div class="abox" data-v="a"><p class="ah">【答案（テストに書く形）】 </p>\[ P(1)=0\ \Rightarrow\ P(x)=(x-1)(x^2-5x+6)=(x-1)(x-2)(x-3) \]<p class="ans-mark">答</p></div>
+<section class="bar navy"><h2>練習問題 2</h2><p class="pask-h">次の式を因数分解せよ。</p><ol class="prac"><li data-v="p1">\(\displaystyle x^3-3x^2-4x+12\)</li><li data-v="p2">\(\displaystyle x^3+2x^2-5x-6\)</li><li data-v="p3">\(\displaystyle 2x^3-3x^2-11x+6\)</li></ol></section>
 <p><a class="btn" href="kaito-iro13.html">解答を見る（別冊）</a></p>
 <!-- 広告枠（中）：AdSense承認後、ここに広告コードを貼る -->
 <nav class="pn"><a href="iro12.html">← 前の例題</a><a href="iro14.html">次の例題 →</a></nav>
 <!-- 広告枠（下）：AdSense承認後、ここに広告コードを貼る -->
-<p class="dl">PDF：<a href="pdf/iro-mondai.pdf">問題編（いろいろな式・全ページ）</a>　<a href="pdf/iro-bessatsu.pdf">別冊 練習問題の解答</a></p>
-
 </main>
 <footer class="site-f"><div class="wrap">
 <p><a href="about.html">このサイトについて</a>｜<a href="contact.html">お問い合わせ</a>｜<a href="privacy.html">プライバシーポリシー</a></p>
@@ -48,5 +43,6 @@
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],throwOnError:false});
 </script>
+<link rel="stylesheet" href="voice.css"><!--voice--><script type="application/json" id="voice-data">{"parts": [{"id": "q", "label": "問題", "text": "例題2。\n因数定理と因数分解\n次の式を因数分解せよ。\nピーかっこ、エックス、かっこ閉じ、イコール、エックスの、さんじょうひく6エックスの、にじょうたす11エックスひく6。", "h": "fdd38aa885"}, {"id": "h", "label": "考え方", "text": "使う公式とコツです。\n公式。\n因数定理：、ピーかっこ、エー、かっこ閉じは、ゼロ、ならば、ピーかっこ、エックス、かっこ閉じ、は、エックスひくエー、で割り切れる。\n手順は、①、ピーかっこ、エー、かっこ閉じは、ゼロ、となる、エー、を探す（定数項の約数）ならば②、エックスひくエー、で割る（組立除法）ならば③残りを因数分解。\nコツ。\n最高次の係数が、1、でないとき、エー、の候補は「定数項の約数わる最高次の係数の約数」（、プラスマイナス2分の1、など）。\nエックスは、1、マイナス1、2、マイナス2、から順に試す。", "h": "375675a055"}, {"id": "s1", "label": "STEP 1", "text": "ステップ1。\nエー、を探します。\n定数項、マイナス6、の約数、プラスマイナス1、プラスマイナス2、プラスマイナス3、プラスマイナス6、を代入。\nピーかっこ、1、かっこ閉じは、1ひく6たす11ひく6。\nこれを計算して、ゼロ", "h": "78d97ba842"}, {"id": "s2", "label": "STEP 2", "text": "ステップ2。\n割り算。\nピーかっこ、エックス、かっこ閉じ、は、エックスひく1、で割り切れ、エックスの、さんじょうひく6エックスの、にじょうたす11エックスひく6は、かっこ、エックスひく1、かっこ閉じ、かっこ、エックスの、にじょうひく5エックスたす6、かっこ閉じになります", "h": "a1d2651a46"}, {"id": "s3", "label": "STEP 3", "text": "ステップ3。\nさらに因数分解。\nエックスの、にじょうひく5エックスたす6は、かっこ、エックスひく2、かっこ閉じ、かっこ、エックスひく3、かっこ閉じになります", "h": "ee5736ac27"}, {"id": "a", "label": "答案", "text": "答案は、ピーかっこ、1、かっこ閉じは、ゼロならばピーかっこ、エックス、かっこ閉じ。\nかっこ、エックスひく1、かっこ閉じ、かっこ、エックスの、にじょうひく5エックスたす6、かっこ閉じ。\nこれを計算して、かっこ、エックスひく1、かっこ閉じ、かっこ、エックスひく2、かっこ閉じ、かっこ、エックスひく3、かっこ閉じになります", "h": "1c01f2d929"}, {"id": "p1", "label": "練習1", "text": "練習問題、1。\nエックスの、さんじょうひく3エックスの、にじょうひく4エックスたす12", "h": "0d2620ff7b"}, {"id": "p2", "label": "練習2", "text": "練習問題、2。\nエックスの、さんじょうたす2エックスの、にじょうひく5エックスひく6", "h": "edbbbd2cca"}, {"id": "p3", "label": "練習3", "text": "練習問題、3。\n2エックスの、さんじょうひく3エックスの、にじょうひく11エックスたす6", "h": "d4cef5e177"}]}</script><!--/voice--><script src="voice.js" defer></script><script src="sfx.js" defer></script><script src="stars.js"></script>
 </body>
 </html>

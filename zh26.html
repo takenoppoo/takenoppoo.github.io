@@ -1,42 +1,38 @@
 <!DOCTYPE html>
+
 <html lang="ja">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" type="image/svg+xml" href="icon/icon-light.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="icon/favicon-32.png">
-<link rel="apple-touch-icon" href="icon/apple-touch-icon.png">
-<link rel="manifest" href="icon/manifest.webmanifest">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<link href="icon/icon-light.svg" rel="icon" type="image/svg+xml"/>
+<link href="icon/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="icon/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon/manifest.webmanifest" rel="manifest"/>
 <title>例題8 円外の点から引いた接線の方程式 | 数ラボ</title>
-<meta name="description" content="円外の点から引いた接線の方程式の解き方を、例題・STEP解答・答案の形で解説。練習問題と解答つき。">
-<link rel="stylesheet" href="katex/katex.min.css">
-<link rel="stylesheet" href="style.css">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259" crossorigin="anonymous"></script>
-<link rel="stylesheet" href="keiryo.css">
-</head>
+<meta content="円外の点から引いた接線の方程式の解き方を、例題・STEP解答・答案の形で解説。練習問題と解答つき。" name="description"/>
+<link href="katex/katex.min.css" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259"></script>
+<link href="keiryo.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&amp;display=swap" rel="stylesheet"/></head>
 <body>
 <header class="site-h"><div class="wrap">
-<a class="logo" href="index.html"><img src="logo.png" alt="数ラボ（SUU LAB）" width="291" height="108"></a>
+<a class="logo" href="index.html"><img alt="数ラボ（SUU LAB）" height="108" src="logo.png" width="291"/></a>
 <nav><a href="index.html">ホーム</a><a href="about.html">このサイトについて</a><a href="contact.html">お問い合わせ</a></nav>
 </div></header>
 <main class="wrap">
-
 <p class="crumb"><a href="index.html">ホーム</a> ＞ <a href="subject-2.html">数学II</a> ＞ <a href="unit-en-hoteishiki.html">円</a> ＞ 例題8</p>
 <!-- 広告枠（上）：AdSense承認後、ここに広告コードを貼る -->
-
 <h1 class="lh"><span class="lbadge">例題 8</span><span class="lsub">図形と方程式　円外の点から引いた接線の方程式</span></h1>
-<div class="qbox qflex"><div class="qt"><p>円 \(x^2+y^2=25\) に、円外の点 P(7, 1) から引いた接線の方程式を求めよ。</p></div><div class="fig"><svg viewBox="0 0 320 210" role="img" aria-label="円外の点Pから引いた2本の接線" xmlns="http://www.w3.org/2000/svg"><defs><clipPath id="cp7301"><rect x="14" y="14" width="257.8" height="182.0"/></clipPath></defs><line x1="10.0" y1="105.0" x2="273.8" y2="105.0" stroke="#444" stroke-width="1.4" stroke-linecap="round"/><line x1="135.3" y1="200.0" x2="135.3" y2="12.0" stroke="#444" stroke-width="1.4" stroke-linecap="round"/><polygon points="280.8,105.0 272.8,101.5 272.8,108.5" fill="#444"/><polygon points="135.3,6.0 131.8,15.0 138.8,15.0" fill="#444"/><text x="278.8" y="123.6" font-size="15.9" text-anchor="middle" font-family="'Times New Roman','Liberation Serif','DejaVu Serif','Noto Serif CJK JP',serif" font-style="italic" font-weight="400" fill="#222"><tspan dy="0.0">x</tspan></text><text x="126.3" y="17.6" font-size="15.9" text-anchor="middle" font-family="'Times New Roman','Liberation Serif','DejaVu Serif','Noto Serif CJK JP',serif" font-style="italic" font-weight="400" fill="#222"><tspan dy="0.0">y</tspan></text><text x="127.3" y="122.1" font-size="14.6" text-anchor="middle" font-family="'Times New Roman','Liberation Serif','DejaVu Serif','Noto Serif CJK JP',serif" font-style="italic" font-weight="400" fill="#222"><tspan dy="0.0">O</tspan></text><g clip-path="url(#cp7301)"><line x1="-1.2" y1="413.4" x2="287.0" y2="29.2" stroke="#c0283c" stroke-width="2.2" stroke-linecap="round"/><line x1="-1.2" y1="-92.2" x2="287.0" y2="124.0" stroke="#c0283c" stroke-width="2.2" stroke-linecap="round"/><circle cx="135.3" cy="105.0" r="75.8" fill="none" stroke="#1F4E9A" stroke-width="2.2"/></g><circle cx="241.5" cy="89.8" r="3.6" fill="#c0283c"/><text x="249.5" y="86.4" font-size="15.9" text-anchor="start" font-family="'Times New Roman','Liberation Serif','DejaVu Serif','Noto Serif CJK JP',serif" font-style="italic" font-weight="400" fill="#222"><tspan dy="0.0">P</tspan></text></svg></div></div>
-<section class="bar navy"><h2>解き方（まず考え方）</h2><ul><li>点 P を通る直線を \(y-1=m(x-7)\) とおき、<b>円の中心から直線までの距離＝半径</b> として \(m\) を求める。</li></ul><div class="tip"><span class="tip-h">コツ</span><p>円外の点からの接線は2本。\(m\) の2次方程式の解が2つ出るのが確認になる。鉛直な接線（\(x=\) 定数）を落とさないよう注意。</p></div></section>
-<section class="bar navy"><h2>解答</h2><div class="step"><div class="step-h"><span class="badge">STEP 1</span> 直線</div><div class="step-b"><p>\(y-1=m(x-7)\)。\(mx-y+1-7m=0\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> 距離＝半径</div><div class="step-b"><p>\(\dfrac{|1-7m|}{\sqrt{m^2+1}}=5\)。2乗して \((1-7m)^2=25(m^2+1)\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> m を求める</div><div class="step-b"><p>\(24m^2-14m-24=0\)。\(12m^2-7m-12=0\)。\((3m-4)(4m+3)=0\)。\(m=\dfrac43,\ -\dfrac34\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 4</span> 接線</div><div class="step-b"><p>\(m=\dfrac43\)：\(4x-3y-25=0\)。\(m=-\dfrac34\)：\(3x+4y-25=0\)</p></div></div></section>
-<div class="abox"><p class="ah">【答案（テストに書く形）】 </p>\[ 4x-3y-25=0,\quad 3x+4y-25=0 \]<p class="ans-mark">答</p></div>
-<section class="bar navy"><h2>練習問題 8</h2><p class="pask-h">次を求めよ。</p><ol class="prac"><li>円 \(x^2+y^2=10\)、P(4, 2)</li><li>円 \(x^2+y^2=20\)、P(6, 2)</li><li>円 \(x^2+y^2=2\)、P(2, 0)</li></ol></section>
-
+<div class="qbox qflex" data-v="q"><div class="qt"><p>円 \(x^2+y^2=25\) に、円外の点 P(7, 1) から引いた接線の方程式を求めよ。</p></div><div class="fig"><svg aria-label="円外の点Pから引いた2本の接線" role="img" viewbox="0 0 320 210" xmlns="http://www.w3.org/2000/svg"><defs><clippath id="cp7301"><rect height="182.0" width="257.8" x="14" y="14"></rect></clippath></defs><line stroke="#444" stroke-linecap="round" stroke-width="1.4" x1="10.0" x2="273.8" y1="105.0" y2="105.0"></line><line stroke="#444" stroke-linecap="round" stroke-width="1.4" x1="135.3" x2="135.3" y1="200.0" y2="12.0"></line><polygon fill="#444" points="280.8,105.0 272.8,101.5 272.8,108.5"></polygon><polygon fill="#444" points="135.3,6.0 131.8,15.0 138.8,15.0"></polygon><text fill="#222" font-family="'Times New Roman','Liberation Serif','DejaVu Serif','Noto Serif CJK JP',serif" font-size="15.9" font-style="italic" font-weight="400" text-anchor="middle" x="278.8" y="123.6"><tspan dy="0.0">x</tspan></text><text fill="#222" font-family="'Times New Roman','Liberation Serif','DejaVu Serif','Noto Serif CJK JP',serif" font-size="15.9" font-style="italic" font-weight="400" text-anchor="middle" x="126.3" y="17.6"><tspan dy="0.0">y</tspan></text><text fill="#222" font-family="'Times New Roman','Liberation Serif','DejaVu Serif','Noto Serif CJK JP',serif" font-size="14.6" font-style="italic" font-weight="400" text-anchor="middle" x="127.3" y="122.1"><tspan dy="0.0">O</tspan></text><g clip-path="url(#cp7301)"><line stroke="#c0283c" stroke-linecap="round" stroke-width="2.2" x1="-1.2" x2="287.0" y1="413.4" y2="29.2"></line><line stroke="#c0283c" stroke-linecap="round" stroke-width="2.2" x1="-1.2" x2="287.0" y1="-92.2" y2="124.0"></line><circle cx="135.3" cy="105.0" fill="none" r="75.8" stroke="#1F4E9A" stroke-width="2.2"></circle></g><circle cx="241.5" cy="89.8" fill="#c0283c" r="3.6"></circle><text fill="#222" font-family="'Times New Roman','Liberation Serif','DejaVu Serif','Noto Serif CJK JP',serif" font-size="15.9" font-style="italic" font-weight="400" text-anchor="start" x="249.5" y="86.4"><tspan dy="0.0">P</tspan></text></svg></div></div>
+<section class="bar navy" data-v="h"><h2>使う公式とコツ</h2><div class="tip"><span class="tip-h">公式</span><ul><li>点 P を通る直線を \(y-1=m(x-7)\) とおき、<b>円の中心から直線までの距離＝半径</b> として \(m\) を求める。</li></ul></div><div class="tip"><span class="tip-h">コツ</span><p>円外の点からの接線は2本。\(m\) の2次方程式の解が2つ出るのが確認になる。鉛直な接線（\(x=\) 定数）を落とさないよう注意。</p></div></section>
+<section class="bar navy"><h2>解答</h2><div class="step" data-v="s1"><div class="step-h"><span class="badge">STEP 1</span> 直線</div><div class="step-b"><p>\(y-1=m(x-7)\)。\(mx-y+1-7m=0\)</p></div></div><div class="step" data-v="s2"><div class="step-h"><span class="badge">STEP 2</span> 距離＝半径</div><div class="step-b"><p>\(\dfrac{|1-7m|}{\sqrt{m^2+1}}=5\)。2乗して \((1-7m)^2=25(m^2+1)\)</p></div></div><div class="step" data-v="s3"><div class="step-h"><span class="badge">STEP 3</span> m を求める</div><div class="step-b"><p>\(24m^2-14m-24=0\)。\(12m^2-7m-12=0\)。\((3m-4)(4m+3)=0\)。\(m=\dfrac43,\ -\dfrac34\)</p></div></div><div class="step" data-v="s4"><div class="step-h"><span class="badge">STEP 4</span> 接線</div><div class="step-b"><p>\(m=\dfrac43\)：\(4x-3y-25=0\)。\(m=-\dfrac34\)：\(3x+4y-25=0\)</p></div></div></section>
+<div class="abox" data-v="a"><p class="ah">【答案（テストに書く形）】 </p>\[ 4x-3y-25=0,\quad 3x+4y-25=0 \]<p class="ans-mark">答</p></div>
+<section class="bar navy"><h2>練習問題 8</h2><p class="pask-h">次を求めよ。</p><ol class="prac"><li data-v="p1">円 \(x^2+y^2=10\)、P(4, 2)</li><li data-v="p2">円 \(x^2+y^2=20\)、P(6, 2)</li><li data-v="p3">円 \(x^2+y^2=2\)、P(2, 0)</li></ol></section>
 <p><a class="btn" href="kaito-zh26.html">解答を見る（別冊）</a></p>
 <!-- 広告枠（中）：AdSense承認後、ここに広告コードを貼る -->
 <nav class="pn"><a href="zh25.html">← 前の例題</a><a href="zh27.html">次の例題 →</a></nav>
 <!-- 広告枠（下）：AdSense承認後、ここに広告コードを貼る -->
-<p class="dl">PDF：<a href="pdf/zh-mondai.pdf">問題編（図形と方程式・全ページ）</a>　<a href="pdf/zh-bessatsu.pdf">別冊 練習問題の解答</a></p>
-
 </main>
 <footer class="site-f"><div class="wrap">
 <p><a href="about.html">このサイトについて</a>｜<a href="contact.html">お問い合わせ</a>｜<a href="privacy.html">プライバシーポリシー</a></p>
@@ -47,5 +43,6 @@
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],throwOnError:false});
 </script>
+<link rel="stylesheet" href="voice.css"><!--voice--><script type="application/json" id="voice-data">{"parts": [{"id": "q", "label": "問題", "text": "例題8。\n円外の点から引いた接線の方程式\n円、エックスの、にじょうたすワイの、にじょう、イコール、25、に、円外の点ピー(7、1)から引いた接線の方程式を求めます。", "h": "f8ed6fe3e3"}, {"id": "h", "label": "考え方", "text": "使う公式とコツです。\n公式。\n点ピーを通る直線を、ワイひく1は、エムかっこ、エックスひく7、かっこ閉じ、とおき、円の中心から直線までの距離＝半径として、エム、を求める。\nコツ。\n円外の点からの接線は2本。\nエム、の2次方程式の解が2つ出るのが確認になる。\n鉛直な接線（、エックスは、定数）を落とさないよう注意。", "h": "d303a8cf5a"}, {"id": "s1", "label": "STEP 1", "text": "ステップ1。\n直線。\nワイひく1は、エムかっこ、エックスひく7、かっこ閉じになります。\nエムエックスひくワイたす1ひく7エムは、ゼロ", "h": "4d55e56d1b"}, {"id": "s2", "label": "STEP 2", "text": "ステップ2。\n距離＝半径。\nルート、エムの、にじょうたす1、ここまで、分の、絶対値1ひく7エム絶対値は、5。\nにじょうして、かっこ、1ひく7エム、かっこ閉じ、の、にじょうは、25かっこ、エムの、にじょうたす1、かっこ閉じになります", "h": "7997029cbf"}, {"id": "s3", "label": "STEP 3", "text": "ステップ3。\nエムを求めます。\n24エムの、にじょうひく14エムひく24は、ゼロ。\n12エムの、にじょうひく7エムひく12は、ゼロ。\nかっこ、3エムひく4、かっこ閉じ、かっこ、4エムたす3、かっこ閉じは、ゼロ。\nエムは、3分の4、マイナス4分の3になります", "h": "abe23af87a"}, {"id": "s4", "label": "STEP 4", "text": "ステップ4。\n接線。\nエムは、3分の4、：、4エックスひく3ワイひく25は、ゼロ。\nエムは、マイナス4分の3、：、3エックスたす4ワイひく25は、ゼロになります", "h": "76cd7e5838"}, {"id": "a", "label": "答案", "text": "答案は、4エックスひく3ワイひく25は、ゼロ、3エックスたす4ワイひく25は、ゼロ", "h": "d111d7228e"}, {"id": "p1", "label": "練習1", "text": "練習問題、1。\n円、エックスの、にじょうたすワイの、にじょう、イコール、10、ピー(4、2)", "h": "f6199d9b1d"}, {"id": "p2", "label": "練習2", "text": "練習問題、2。\n円、エックスの、にじょうたすワイの、にじょう、イコール、20、ピー(6、2)", "h": "07a3ebd4d4"}, {"id": "p3", "label": "練習3", "text": "練習問題、3。\n円、エックスの、にじょうたすワイの、にじょう、イコール、2、ピー(2、ゼロ)", "h": "5057f04345"}]}</script><!--/voice--><script src="voice.js" defer></script><script src="sfx.js" defer></script><script src="stars.js"></script>
 </body>
 </html>

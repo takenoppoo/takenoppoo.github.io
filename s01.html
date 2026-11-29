@@ -1,44 +1,38 @@
 <!DOCTYPE html>
+
 <html lang="ja">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" type="image/svg+xml" href="icon/icon-light.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="icon/favicon-32.png">
-<link rel="apple-touch-icon" href="icon/apple-touch-icon.png">
-<link rel="manifest" href="icon/manifest.webmanifest">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<link href="icon/icon-light.svg" rel="icon" type="image/svg+xml"/>
+<link href="icon/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="icon/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon/manifest.webmanifest" rel="manifest"/>
 <title>例題1 指数の拡張（0・負・分数の指数） | 数ラボ</title>
-<meta name="description" content="0や負の指数、分数の指数の値を、底を素数の累乗に直して求める方法を、例題の手順で解説。練習問題と解答つき。">
-<link rel="stylesheet" href="katex/katex.min.css">
-<link rel="stylesheet" href="style.css">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259" crossorigin="anonymous"></script>
-<link rel="stylesheet" href="keiryo.css">
-</head>
+<meta content="0や負の指数、分数の指数の値を、底を素数の累乗に直して求める方法を、例題の手順で解説。練習問題と解答つき。" name="description"/>
+<link href="katex/katex.min.css" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259"></script>
+<link href="keiryo.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&amp;display=swap" rel="stylesheet"/></head>
 <body>
 <header class="site-h"><div class="wrap">
-<a class="logo" href="index.html"><img src="logo.png" alt="数ラボ（SUU LAB）" width="291" height="108"></a>
+<a class="logo" href="index.html"><img alt="数ラボ（SUU LAB）" height="108" src="logo.png" width="291"/></a>
 <nav><a href="index.html">ホーム</a><a href="about.html">このサイトについて</a><a href="contact.html">お問い合わせ</a></nav>
 </div></header>
 <main class="wrap">
-
 <p class="crumb"><a href="index.html">ホーム</a> ＞ <a href="subject-2.html">数学II</a> ＞ <a href="unit-shisuu.html">指数関数</a> ＞ 例題1</p>
 <!-- 広告枠（上）：AdSense承認後、ここに広告コードを貼る -->
-
 <h1 class="lh"><span class="lbadge">例題 1</span><span class="lsub">指数関数・対数関数　指数の拡張</span></h1>
-<div class="qbox"><div class="qt"><p>次の値を求めよ。</p><p>(1) \(2^{-3}\)　(2) \(27^{\frac23}\)　(3) \(\left(\dfrac1{16}\right)^{-\frac34}\)</p></div></div>
-<section class="bar navy"><h2>解き方（まず考え方）</h2><p>指数を整数から分数まで広げたときの約束は、次の3つ。</p>
-\[ a^0=1,\qquad a^{-n}=\frac1{a^n},\qquad a^{\frac mn}=\sqrt[n]{a^m}=\left(\sqrt[n]{a}\right)^m\quad(a>0) \]
-<p>分数の指数は、<b>底を素数の累乗に直して、指数どうしをかける</b>と計算しやすい。</p><div class="tip"><span class="tip-h">コツ</span><p>\(a^{\frac mn}\) は「分母 \(n\) で根をとり、分子 \(m\) でべき乗する」。\(27^{\frac23}\) なら、先に \(\sqrt[3]{27}=3\) を作ってから2乗すると、数が小さいまま計算できる。</p></div></section>
-<section class="bar navy"><h2>解答</h2><div class="step"><div class="step-h"><span class="badge">STEP 1</span> (1) 負の指数は、逆数にする</div><div class="step-b"><p>\(2^{-3}=\dfrac1{2^3}=\dfrac18\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> (2) 底を素数の累乗にして、指数をかける</div><div class="step-b"><p>\(27^{\frac23}=(3^3)^{\frac23}=3^{3\times\frac23}=3^2=9\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> (3) 底が分数のときも、まず素数の累乗に直す</div><div class="step-b"><p>\(\dfrac1{16}=2^{-4}\) なので \(\left(\dfrac1{16}\right)^{-\frac34}=(2^{-4})^{-\frac34}=2^{(-4)\times\left(-\frac34\right)}=2^3=8\)</p></div></div></section>
-<div class="abox"><p class="ah">【答案（テストに書く形）】 </p>\[ (1)\ \frac18\qquad(2)\ 9\qquad(3)\ 8 \]<p class="ans-mark">答</p></div>
-<section class="bar navy"><h2>練習問題 1</h2><ol class="prac pf dec"><li><div class="pw"><div class="pt">次の値を求めよ。(1) \(3^{-2}\)　(2) \(16^{\frac34}\)　(3) \(\left(\dfrac18\right)^{-\frac23}\)</div></div></li><li><div class="pw"><div class="pt">次の値を求めよ。(1) \(10^{-3}\)　(2) \(32^{\frac35}\)　(3) \(\left(\dfrac1{27}\right)^{-\frac43}\)</div></div></li><li><div class="pw"><div class="pt">次の値を求めよ。(1) \(\left(\dfrac23\right)^{-2}\)　(2) \(125^{\frac23}\)　(3) \(\left(\dfrac1{81}\right)^{-\frac34}\)</div></div></li></ol></section>
-
+<div class="qbox" data-v="q"><div class="qt"><p>次の値を求めよ。</p><p>(1) \(2^{-3}\)　(2) \(27^{\frac23}\)　(3) \(\left(\dfrac1{16}\right)^{-\frac34}\)</p></div></div>
+<section class="bar navy" data-v="h"><h2>使う公式とコツ</h2><div class="tip"><span class="tip-h">公式</span><p>指数を整数から分数まで広げたときの約束は、次の3つ。</p>\[ a^0=1,\qquad a^{-n}=\frac1{a^n},\qquad a^{\frac mn}=\sqrt[n]{a^m}=\left(\sqrt[n]{a}\right)^m\quad(a&gt;0) \]<p>分数の指数は、<b>底を素数の累乗に直して、指数どうしをかける</b>と計算しやすい。</p></div><div class="tip"><span class="tip-h">コツ</span><p>\(a^{\frac mn}\) は「分母 \(n\) で根をとり、分子 \(m\) でべき乗する」。\(27^{\frac23}\) なら、先に \(\sqrt[3]{27}=3\) を作ってから2乗すると、数が小さいまま計算できる。</p></div></section>
+<section class="bar navy"><h2>解答</h2><div class="step" data-v="s1"><div class="step-h"><span class="badge">STEP 1</span> (1) 負の指数は、逆数にする</div><div class="step-b"><p>\(2^{-3}=\dfrac1{2^3}=\dfrac18\)</p></div></div><div class="step" data-v="s2"><div class="step-h"><span class="badge">STEP 2</span> (2) 底を素数の累乗にして、指数をかける</div><div class="step-b"><p>\(27^{\frac23}=(3^3)^{\frac23}=3^{3\times\frac23}=3^2=9\)</p></div></div><div class="step" data-v="s3"><div class="step-h"><span class="badge">STEP 3</span> (3) 底が分数のときも、まず素数の累乗に直す</div><div class="step-b"><p>\(\dfrac1{16}=2^{-4}\) なので \(\left(\dfrac1{16}\right)^{-\frac34}=(2^{-4})^{-\frac34}=2^{(-4)\times\left(-\frac34\right)}=2^3=8\)</p></div></div></section>
+<div class="abox" data-v="a"><p class="ah">【答案（テストに書く形）】 </p>\[ (1)\ \frac18\qquad(2)\ 9\qquad(3)\ 8 \]<p class="ans-mark">答</p></div>
+<section class="bar navy"><h2>練習問題 1</h2><ol class="prac pf dec"><li data-v="p1"><div class="pw"><div class="pt">次の値を求めよ。(1) \(3^{-2}\)　(2) \(16^{\frac34}\)　(3) \(\left(\dfrac18\right)^{-\frac23}\)</div></div></li><li data-v="p2"><div class="pw"><div class="pt">次の値を求めよ。(1) \(10^{-3}\)　(2) \(32^{\frac35}\)　(3) \(\left(\dfrac1{27}\right)^{-\frac43}\)</div></div></li><li data-v="p3"><div class="pw"><div class="pt">次の値を求めよ。(1) \(\left(\dfrac23\right)^{-2}\)　(2) \(125^{\frac23}\)　(3) \(\left(\dfrac1{81}\right)^{-\frac34}\)</div></div></li></ol></section>
 <p><a class="btn" href="kaito-s01.html">解答を見る（別冊）</a></p>
 <!-- 広告枠（中）：AdSense承認後、ここに広告コードを貼る -->
 <nav class="pn"><a href="unit-shisuu.html">← 目次</a><a href="s02.html">次の例題 →</a></nav>
 <!-- 広告枠（下）：AdSense承認後、ここに広告コードを貼る -->
-<p class="dl">PDF：<a href="pdf/shitai-mondai.pdf">問題編（指数関数・対数関数・全ページ）</a>　<a href="pdf/shitai-bessatsu.pdf">別冊 練習問題の解答</a></p>
-
 </main>
 <footer class="site-f"><div class="wrap">
 <p><a href="about.html">このサイトについて</a>｜<a href="contact.html">お問い合わせ</a>｜<a href="privacy.html">プライバシーポリシー</a></p>
@@ -49,5 +43,6 @@
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],throwOnError:false});
 </script>
+<link rel="stylesheet" href="voice.css"><!--voice--><script type="application/json" id="voice-data">{"parts": [{"id": "q", "label": "問題", "text": "例題1。\n指数の拡張\n次のあたいを求めます。\n(1)、2の、マイナス3、じょう、(2)、27の、3分の2じょう、(3)、かっこ、16分の1、かっこ閉じ、の、マイナス4分の3、じょう。", "h": "913649963f"}, {"id": "h", "label": "考え方", "text": "使う公式とコツです。\n公式。\n指数を整数から分数まで広げたときの約束は、次の3つ。\nエーの、ゼロじょうは、1、エーの、マイナスエヌ、じょうは、エーの、エヌじょう、分の、1、エーの、エヌ分のエム、じょうは、エヌ乗根、エーの、エムじょう、ここまで。\nこれを計算して、かっこ、エヌ乗根エー、かっこ閉じ、の、エムじょう、かっこ、エーが、ゼロ、かっこ閉じより大きい、分数の指数は、ていを素数の累乗に直して、指数どうしをかけると計算しやすい。\nコツ。\nエーの、エヌ分のエム、じょう、は「分母、エヌ、で根をとり、分子、エム、でべき乗する」。\n27の、3分の2じょう、なら、先に、立方根27は、3、を作ってからにじょうすると、数が小さいまま計算できる。", "h": "58891530ce"}, {"id": "s1", "label": "STEP 1", "text": "ステップ1。\n(1)負の指数は、逆数にします。\n2の、マイナス3、じょうは、2の、さんじょう、分の、1。\nこれを計算して、8分の1になります", "h": "b88b4ffcbe"}, {"id": "s2", "label": "STEP 2", "text": "ステップ2。\n(2)ていを素数の累乗にして、指数をかけます。\n27の、3分の2じょうは、かっこ、3の、さんじょう、かっこ閉じ、の、3分の2じょう。\n3の、3かける3分の2、じょう。\n3の、にじょう。\nこれを計算して、9", "h": "965f579537"}, {"id": "s3", "label": "STEP 3", "text": "ステップ3。\n(3)ていが分数のときも、まず素数の累乗に直します。\n16分の1は、2の、マイナス4、じょう、なので、かっこ、16分の1、かっこ閉じ、の、マイナス4分の3、じょうは、かっこ、2の、マイナス4、じょう、かっこ閉じ、の、マイナス4分の3、じょう。\n2の、かっこ、マイナス4、かっこ閉じ、かけるかっこ、マイナス4分の3、かっこ閉じ、じょう。\n2の、さんじょう。\nこれを計算して、8になります", "h": "e794cd1c53"}, {"id": "a", "label": "答案", "text": "答案は、1番、8分の1、2番、9、3番、8", "h": "07bffd9c6d"}, {"id": "p1", "label": "練習1", "text": "練習問題、1。\n次のあたいを求めよ。\n(1)、3の、マイナス2、じょう、(2)、16の、4分の3じょう、(3)、かっこ、8分の1、かっこ閉じ、の、マイナス3分の2、じょう。", "h": "15cb055954"}, {"id": "p2", "label": "練習2", "text": "練習問題、2。\n次のあたいを求めよ。\n(1)、10の、マイナス3、じょう、(2)、32の、5分の3じょう、(3)、かっこ、27分の1、かっこ閉じ、の、マイナス3分の4、じょう。", "h": "71ee67743c"}, {"id": "p3", "label": "練習3", "text": "練習問題、3。\n次のあたいを求めよ。\n(1)、かっこ、3分の2、かっこ閉じ、の、マイナス2、じょう、(2)、125の、3分の2じょう、(3)、かっこ、81分の1、かっこ閉じ、の、マイナス4分の3、じょう。", "h": "241c1a838e"}]}</script><!--/voice--><script src="voice.js" defer></script><script src="sfx.js" defer></script><script src="stars.js"></script>
 </body>
 </html>

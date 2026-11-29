@@ -1,42 +1,38 @@
 <!DOCTYPE html>
+
 <html lang="ja">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" type="image/svg+xml" href="icon/icon-light.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="icon/favicon-32.png">
-<link rel="apple-touch-icon" href="icon/apple-touch-icon.png">
-<link rel="manifest" href="icon/manifest.webmanifest">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<link href="icon/icon-light.svg" rel="icon" type="image/svg+xml"/>
+<link href="icon/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="icon/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon/manifest.webmanifest" rel="manifest"/>
 <title>例題9 2円の共通弦 | 数ラボ</title>
-<meta name="description" content="2円の共通弦の解き方を、例題・STEP解答・答案の形で解説。練習問題と解答つき。">
-<link rel="stylesheet" href="katex/katex.min.css">
-<link rel="stylesheet" href="style.css">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259" crossorigin="anonymous"></script>
-<link rel="stylesheet" href="keiryo.css">
-</head>
+<meta content="2円の共通弦の解き方を、例題・STEP解答・答案の形で解説。練習問題と解答つき。" name="description"/>
+<link href="katex/katex.min.css" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259"></script>
+<link href="keiryo.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&amp;display=swap" rel="stylesheet"/></head>
 <body>
 <header class="site-h"><div class="wrap">
-<a class="logo" href="index.html"><img src="logo.png" alt="数ラボ（SUU LAB）" width="291" height="108"></a>
+<a class="logo" href="index.html"><img alt="数ラボ（SUU LAB）" height="108" src="logo.png" width="291"/></a>
 <nav><a href="index.html">ホーム</a><a href="about.html">このサイトについて</a><a href="contact.html">お問い合わせ</a></nav>
 </div></header>
 <main class="wrap">
-
 <p class="crumb"><a href="index.html">ホーム</a> ＞ <a href="subject-2.html">数学II</a> ＞ <a href="unit-en-hoteishiki.html">円</a> ＞ 例題9</p>
 <!-- 広告枠（上）：AdSense承認後、ここに広告コードを貼る -->
-
 <h1 class="lh"><span class="lbadge">例題 9</span><span class="lsub">図形と方程式　2円の共通弦</span></h1>
-<div class="qbox qflex"><div class="qt"><p>2つの円 \(x^2+y^2=4\)、\((x-2)^2+y^2=4\) が2点で交わるとき、(1) 共通弦を含む直線の方程式と、共通弦の長さ (2) 円 \(x^2+y^2-2x-4y=0\) と \(x^2+y^2-4x+2y=0\) の共通弦を含む直線の方程式 を求めよ。</p></div><div class="fig"><svg viewBox="0 0 300 190" role="img" aria-label="2円の共通弦" xmlns="http://www.w3.org/2000/svg"><defs><clipPath id="cp4084"><rect x="14" y="14" width="216.0" height="162.0"/></clipPath></defs><line x1="10.0" y1="95.0" x2="232.0" y2="95.0" stroke="#444" stroke-width="1.4" stroke-linecap="round"/><line x1="95.0" y1="180.0" x2="95.0" y2="12.0" stroke="#444" stroke-width="1.4" stroke-linecap="round"/><polygon points="239.0,95.0 231.0,91.5 231.0,98.5" fill="#444"/><polygon points="95.0,6.0 91.5,15.0 98.5,15.0" fill="#444"/><text x="237.0" y="113.6" font-size="15.9" text-anchor="middle" font-family="'Times New Roman','Liberation Serif','DejaVu Serif','Noto Serif CJK JP',serif" font-style="italic" font-weight="400" fill="#222"><tspan dy="0.0">x</tspan></text><text x="86.0" y="17.6" font-size="15.9" text-anchor="middle" font-family="'Times New Roman','Liberation Serif','DejaVu Serif','Noto Serif CJK JP',serif" font-style="italic" font-weight="400" fill="#222"><tspan dy="0.0">y</tspan></text><text x="87.0" y="112.1" font-size="14.6" text-anchor="middle" font-family="'Times New Roman','Liberation Serif','DejaVu Serif','Noto Serif CJK JP',serif" font-style="italic" font-weight="400" fill="#222"><tspan dy="0.0">O</tspan></text><g clip-path="url(#cp4084)"><circle cx="95.0" cy="95.0" r="54.0" fill="none" stroke="#1F4E9A" stroke-width="2.2"/><circle cx="149.0" cy="95.0" r="54.0" fill="none" stroke="#c0283c" stroke-width="2.2"/><line x1="122.0" y1="143.6" x2="122.0" y2="46.4" stroke="#00b050" stroke-width="2.4" stroke-linecap="round"/></g><circle cx="122.0" cy="48.2" r="3.6" fill="#c0283c"/><circle cx="122.0" cy="141.8" r="3.6" fill="#c0283c"/></svg></div></div>
-<section class="bar navy"><h2>解き方（まず考え方）</h2><ul><li>2円の式を<b>引き算</b>すると、\(x^2,\ y^2\) が消えて直線の式になる。それが<b>共通弦を含む直線</b>。弦の長さは、その直線と円の交点を求めるか、距離を使う。</li></ul><div class="tip"><span class="tip-h">コツ</span><p>引き算でできる直線は、2つの交点を通る（交点はどちらの式も満たすから）。</p></div></section>
-<section class="bar navy"><h2>解答</h2><div class="step"><div class="step-h"><span class="badge">STEP 1</span> (1) 引く</div><div class="step-b"><p>\(x^2+y^2-\{(x-2)^2+y^2\}=0\)。\(4x-4=0\)。\(x=1\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> (1) 交点</div><div class="step-b"><p>\(x=1\) を \(x^2+y^2=4\) に代入。\(y^2=3\)。\(y=\pm\sqrt3\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> (1) 長さ</div><div class="step-b"><p>共通弦の長さ \(=2\sqrt3\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 4</span> (2) 引く</div><div class="step-b"><p>\((x^2+y^2-2x-4y)-(x^2+y^2-4x+2y)=0\)。\(2x-6y=0\)。\(x-3y=0\)</p></div></div></section>
-<div class="abox"><p class="ah">【答案（テストに書く形）】 </p>\[ (1)\ x=1,\ \text{長さ}\ 2\sqrt3\qquad(2)\ x-3y=0 \]<p class="ans-mark">答</p></div>
-<section class="bar navy"><h2>練習問題 9</h2><p class="pask-h">次を求めよ。</p><ol class="prac"><li>円 \(x^2+y^2=9\), \((x-3)^2+y^2=9\) の共通弦の方程式と長さ</li><li>円 \(x^2+y^2-4x=0\) と \(x^2+y^2-4y=0\) の共通弦の方程式と長さ</li><li>円 \(x^2+y^2=1\) と \((x-1)^2+(y-1)^2=1\) の共通弦の方程式と長さ</li></ol></section>
-
+<div class="qbox qflex" data-v="q"><div class="qt"><p>2つの円 \(x^2+y^2=4\)、\((x-2)^2+y^2=4\) が2点で交わるとき、(1) 共通弦を含む直線の方程式と、共通弦の長さ (2) 円 \(x^2+y^2-2x-4y=0\) と \(x^2+y^2-4x+2y=0\) の共通弦を含む直線の方程式 を求めよ。</p></div><div class="fig"><svg aria-label="2円の共通弦" role="img" viewbox="0 0 300 190" xmlns="http://www.w3.org/2000/svg"><defs><clippath id="cp4084"><rect height="162.0" width="216.0" x="14" y="14"></rect></clippath></defs><line stroke="#444" stroke-linecap="round" stroke-width="1.4" x1="10.0" x2="232.0" y1="95.0" y2="95.0"></line><line stroke="#444" stroke-linecap="round" stroke-width="1.4" x1="95.0" x2="95.0" y1="180.0" y2="12.0"></line><polygon fill="#444" points="239.0,95.0 231.0,91.5 231.0,98.5"></polygon><polygon fill="#444" points="95.0,6.0 91.5,15.0 98.5,15.0"></polygon><text fill="#222" font-family="'Times New Roman','Liberation Serif','DejaVu Serif','Noto Serif CJK JP',serif" font-size="15.9" font-style="italic" font-weight="400" text-anchor="middle" x="237.0" y="113.6"><tspan dy="0.0">x</tspan></text><text fill="#222" font-family="'Times New Roman','Liberation Serif','DejaVu Serif','Noto Serif CJK JP',serif" font-size="15.9" font-style="italic" font-weight="400" text-anchor="middle" x="86.0" y="17.6"><tspan dy="0.0">y</tspan></text><text fill="#222" font-family="'Times New Roman','Liberation Serif','DejaVu Serif','Noto Serif CJK JP',serif" font-size="14.6" font-style="italic" font-weight="400" text-anchor="middle" x="87.0" y="112.1"><tspan dy="0.0">O</tspan></text><g clip-path="url(#cp4084)"><circle cx="95.0" cy="95.0" fill="none" r="54.0" stroke="#1F4E9A" stroke-width="2.2"></circle><circle cx="149.0" cy="95.0" fill="none" r="54.0" stroke="#c0283c" stroke-width="2.2"></circle><line stroke="#00b050" stroke-linecap="round" stroke-width="2.4" x1="122.0" x2="122.0" y1="143.6" y2="46.4"></line></g><circle cx="122.0" cy="48.2" fill="#c0283c" r="3.6"></circle><circle cx="122.0" cy="141.8" fill="#c0283c" r="3.6"></circle></svg></div></div>
+<section class="bar navy" data-v="h"><h2>使う公式とコツ</h2><div class="tip"><span class="tip-h">公式</span><ul><li>2円の式を<b>引き算</b>すると、\(x^2,\ y^2\) が消えて直線の式になる。それが<b>共通弦を含む直線</b>。弦の長さは、その直線と円の交点を求めるか、距離を使う。</li></ul></div><div class="tip"><span class="tip-h">コツ</span><p>引き算でできる直線は、2つの交点を通る（交点はどちらの式も満たすから）。</p></div></section>
+<section class="bar navy"><h2>解答</h2><div class="step" data-v="s1"><div class="step-h"><span class="badge">STEP 1</span> (1) 引く</div><div class="step-b"><p>\(x^2+y^2-\{(x-2)^2+y^2\}=0\)。\(4x-4=0\)。\(x=1\)</p></div></div><div class="step" data-v="s2"><div class="step-h"><span class="badge">STEP 2</span> (1) 交点</div><div class="step-b"><p>\(x=1\) を \(x^2+y^2=4\) に代入。\(y^2=3\)。\(y=\pm\sqrt3\)</p></div></div><div class="step" data-v="s3"><div class="step-h"><span class="badge">STEP 3</span> (1) 長さ</div><div class="step-b"><p>共通弦の長さ \(=2\sqrt3\)</p></div></div><div class="step" data-v="s4"><div class="step-h"><span class="badge">STEP 4</span> (2) 引く</div><div class="step-b"><p>\((x^2+y^2-2x-4y)-(x^2+y^2-4x+2y)=0\)。\(2x-6y=0\)。\(x-3y=0\)</p></div></div></section>
+<div class="abox" data-v="a"><p class="ah">【答案（テストに書く形）】 </p>\[ (1)\ x=1,\ \text{長さ}\ 2\sqrt3\qquad(2)\ x-3y=0 \]<p class="ans-mark">答</p></div>
+<section class="bar navy"><h2>練習問題 9</h2><p class="pask-h">次を求めよ。</p><ol class="prac"><li data-v="p1">円 \(x^2+y^2=9\), \((x-3)^2+y^2=9\) の共通弦の方程式と長さ</li><li data-v="p2">円 \(x^2+y^2-4x=0\) と \(x^2+y^2-4y=0\) の共通弦の方程式と長さ</li><li data-v="p3">円 \(x^2+y^2=1\) と \((x-1)^2+(y-1)^2=1\) の共通弦の方程式と長さ</li></ol></section>
 <p><a class="btn" href="kaito-zh27.html">解答を見る（別冊）</a></p>
 <!-- 広告枠（中）：AdSense承認後、ここに広告コードを貼る -->
 <nav class="pn"><a href="zh26.html">← 前の例題</a><a href="zh28.html">次の例題 →</a></nav>
 <!-- 広告枠（下）：AdSense承認後、ここに広告コードを貼る -->
-<p class="dl">PDF：<a href="pdf/zh-mondai.pdf">問題編（図形と方程式・全ページ）</a>　<a href="pdf/zh-bessatsu.pdf">別冊 練習問題の解答</a></p>
-
 </main>
 <footer class="site-f"><div class="wrap">
 <p><a href="about.html">このサイトについて</a>｜<a href="contact.html">お問い合わせ</a>｜<a href="privacy.html">プライバシーポリシー</a></p>
@@ -47,5 +43,6 @@
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],throwOnError:false});
 </script>
+<link rel="stylesheet" href="voice.css"><!--voice--><script type="application/json" id="voice-data">{"parts": [{"id": "q", "label": "問題", "text": "例題9。\n2円の共通弦\n2つの円、エックスの、にじょうたすワイの、にじょう、イコール、4、かっこ、エックスひく2、かっこ閉じ、の、にじょうたすワイの、にじょう、イコール、4、が2点で交わるとき、(1)共通弦を含む直線の方程式と、共通弦の長さ(2)円、エックスの、にじょうたすワイの、にじょうひく2エックスひく4ワイ、イコール、ゼロ、と、エックスの、にじょうたすワイの、にじょうひく4エックスたす2ワイ、イコール、ゼロ、の共通弦を含む直線の方程式を求めます。", "h": "5b07348023"}, {"id": "h", "label": "考え方", "text": "使う公式とコツです。\n公式。\n2円の式を引き算すると、エックスの、にじょう、ワイの、にじょう、が消えて直線の式になる。\nそれが共通弦を含む直線。\n弦の長さは、その直線と円の交点を求めるか、距離を使う。\nコツ。\n引き算でできる直線は、2つの交点を通る（交点はどちらの式も満たすから）。", "h": "ce815020bc"}, {"id": "s1", "label": "STEP 1", "text": "ステップ1。\n(1)引きます。\nエックスの、にじょうたすワイの、にじょうひくかっこ、かっこ、エックスひく2、かっこ閉じ、の、にじょうたすワイの、にじょう、かっこ閉じは、ゼロ。\n4エックスひく4は、ゼロ。\nエックスは、1", "h": "68137ad310"}, {"id": "s2", "label": "STEP 2", "text": "ステップ2。\n(1)交点。\nエックスは、1、を、エックスの、にじょうたすワイの、にじょうは、4、に代入。\nワイの、にじょうは、3。\nワイは、プラスマイナスルート3になります", "h": "44ab5e060e"}, {"id": "s3", "label": "STEP 3", "text": "ステップ3。\n(1)長さ。\n共通弦の長さは、2ルート3になります", "h": "a7078cf2fa"}, {"id": "s4", "label": "STEP 4", "text": "ステップ4。\n(2)引きます。\nかっこ、エックスの、にじょうたすワイの、にじょうひく2エックスひく4ワイ、かっこ閉じ、ひくかっこ、エックスの、にじょうたすワイの、にじょうひく4エックスたす2ワイ、かっこ閉じは、ゼロ。\n2エックスひく6ワイは、ゼロ。\nエックスひく3ワイは、ゼロになります", "h": "8732e59fdd"}, {"id": "a", "label": "答案", "text": "答案は、1番、エックスは、1、長さ2ルート3、2番、エックスひく3ワイは、ゼロ", "h": "329997c5b6"}, {"id": "p1", "label": "練習1", "text": "練習問題、1。\n円、エックスの、にじょうたすワイの、にじょう、イコール、9、かっこ、エックスひく3、かっこ閉じ、の、にじょうたすワイの、にじょう、イコール、9、の共通弦の方程式と長さ", "h": "f430928d38"}, {"id": "p2", "label": "練習2", "text": "練習問題、2。\n円、エックスの、にじょうたすワイの、にじょうひく4エックス、イコール、ゼロ、と、エックスの、にじょうたすワイの、にじょうひく4ワイ、イコール、ゼロ、の共通弦の方程式と長さ", "h": "0e575c13ff"}, {"id": "p3", "label": "練習3", "text": "練習問題、3。\n円、エックスの、にじょうたすワイの、にじょう、イコール、1、と、かっこ、エックスひく1、かっこ閉じ、の、にじょうたすかっこ、ワイひく1、かっこ閉じ、の、にじょう、イコール、1、の共通弦の方程式と長さ", "h": "8b79f60d7f"}]}</script><!--/voice--><script src="voice.js" defer></script><script src="sfx.js" defer></script><script src="stars.js"></script>
 </body>
 </html>

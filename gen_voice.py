@@ -25,6 +25,28 @@ def post(path, data=None, ctype=None):
     if ctype: req.add_header("Content-Type", ctype)
     return urllib.request.urlopen(req, timeout=120).read()
 
+
+# --- 読みの辞書（yomi_dict.json）をVOICEVOXに登録する。読み間違いはこのファイルに足すだけで直せる ---
+def register_dict():
+    try:
+        words = json.load(open("yomi_dict.json", encoding="utf-8"))
+    except Exception:
+        return
+    try:
+        have = {w["surface"] for w in json.loads(urllib.request.urlopen(HOST + "/user_dict", timeout=30).read().decode()).values()}
+    except Exception:
+        have = set()
+    ok = 0
+    for surface, yomi_ in words.items():
+        if surface in have: continue
+        try:
+            post("/user_dict_word?" + urllib.parse.urlencode(dict(surface=surface, pronunciation=yomi_, accent_type=1, priority=9))); ok += 1
+        except Exception as e:
+            print("  辞書登録できず:", surface, e)
+    if ok: print("読みの辞書を %d 語登録しました" % ok)
+
+register_dict()
+
 def synth(line):
     for t in range(3):
         try:

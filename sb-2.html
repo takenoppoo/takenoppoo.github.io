@@ -1,43 +1,37 @@
 <!DOCTYPE html>
+
 <html lang="ja">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" type="image/svg+xml" href="icon/icon-light.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="icon/favicon-32.png">
-<link rel="apple-touch-icon" href="icon/apple-touch-icon.png">
-<link rel="manifest" href="icon/manifest.webmanifest">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<link href="icon/icon-light.svg" rel="icon" type="image/svg+xml"/>
+<link href="icon/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="icon/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon/manifest.webmanifest" rel="manifest"/>
 <title>例題2 定積分の計算（積分） | 数ラボ</title>
-<meta name="description" content="多項式の定積分の計算を、例題1つで手順どおりに解説。練習問題と解答つき。">
-<link rel="stylesheet" href="katex/katex.min.css">
-<link rel="stylesheet" href="style.css">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259" crossorigin="anonymous"></script>
-</head>
+<meta content="多項式の定積分の計算を、例題1つで手順どおりに解説。練習問題と解答つき。" name="description"/>
+<link href="katex/katex.min.css" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259"></script>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&amp;display=swap" rel="stylesheet"/></head>
 <body class="ch2 zk">
 <header class="site-h"><div class="wrap">
-<a class="logo" href="index.html"><img src="logo.png" alt="数ラボ（SUU LAB）" width="291" height="108"></a>
+<a class="logo" href="index.html"><img alt="数ラボ（SUU LAB）" height="108" src="logo.png" width="291"/></a>
 <nav><a href="index.html">ホーム</a><a href="about.html">このサイトについて</a><a href="contact.html">お問い合わせ</a></nav>
 </div></header>
 <main class="wrap">
-
 <p class="crumb"><a href="index.html">ホーム</a> ＞ <a href="subject-2.html">数学II</a> ＞ <a href="unit-sekibun.html">積分</a> ＞ 例題2</p>
 <!-- 広告枠（上）：AdSense承認後、ここに広告コードを貼る -->
-
 <h1 class="lh"><span class="lbadge">例題 2</span><span class="lsub">数学II　微分・積分　積分</span></h1>
-<div class="qbox"><p>定積分 \(\displaystyle\int_0^2(3x^2-2x+1)\,dx\) を求めよ。</p></div>
-<section class="bar navy"><h2>解き方（まず考え方）</h2><p>まず不定積分 \(F(x)\) を求める（\(C\) は不要）。そして<b>上端の値 \(-\) 下端の値</b>：\[\int_a^b f(x)\,dx=\Big[F(x)\Big]_a^b=F(b)-F(a)\]</p></section>
-<section class="bar navy"><h2>解答</h2><div class="step"><div class="step-h"><span class="badge">STEP 1</span> 不定積分を出す</div><div class="step-b">\(F(x)=x^3-x^2+x\)</div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> 上端−下端</div><div class="step-b">\(\Big[x^3-x^2+x\Big]_0^2=(8-4+2)-0=6\)</div></div></section>
-<div class="ktw"><section class="bar navy"><h2>解くコツ</h2><ul class="kt"><li>定積分は「<b>上端の値 − 下端の値</b>」。かっこ \(\big[\ \big]\) の中で不定積分を作ってから代入する。</li><li>負の数を代入するときは、かっこをつけて符号ミスを防ぐ。</li></ul></section></div>
-
-<div class="abox tx"><p class="ah">【答案（テストに書く形）】</p><p>\(\displaystyle\int_0^2(3x^2-2x+1)\,dx=\Big[x^3-x^2+x\Big]_0^2=(8-4+2)-0=6\)</p><p class="ans-mark">答</p><p class="check">下端が \(0\) のときは、下端の値は \(0\)。</p></div>
-<section class="bar navy"><h2>練習問題 2</h2><ol class="prac txt"><li>\(\displaystyle\int_1^3(2x-1)\,dx\) を求めよ。</li><li>\(\displaystyle\int_{-1}^2(3x^2+2x)\,dx\) を求めよ。</li><li>\(\displaystyle\int_0^3(x^2-2x)\,dx\) を求めよ。</li></ol></section>
-
+<div class="qbox" data-v="q"><p>定積分 \(\displaystyle\int_0^2(3x^2-2x+1)\,dx\) を求めよ。</p></div>
+<section class="bar navy" data-v="h"><h2>使う公式とコツ</h2><div class="tip"><span class="tip-h">公式</span><p>まず不定積分 \(F(x)\) を求める（\(C\) は不要）。そして<b>上端の値 \(-\) 下端の値</b>：\[\int_a^b f(x)\,dx=\Big[F(x)\Big]_a^b=F(b)-F(a)\]</p></div></section>
+<section class="bar navy"><h2>解答</h2><div class="step" data-v="s1"><div class="step-h"><span class="badge">STEP 1</span> 不定積分を出す</div><div class="step-b">\(F(x)=x^3-x^2+x\)</div></div><div class="step" data-v="s2"><div class="step-h"><span class="badge">STEP 2</span> 上端−下端</div><div class="step-b">\(\Big[x^3-x^2+x\Big]_0^2=(8-4+2)-0=6\)</div></div></section>
+<div class="abox tx" data-v="a"><p class="ah">【答案（テストに書く形）】</p><p>\(\displaystyle\int_0^2(3x^2-2x+1)\,dx=\Big[x^3-x^2+x\Big]_0^2=(8-4+2)-0=6\)</p><p class="ans-mark">答</p><p class="check">下端が \(0\) のときは、下端の値は \(0\)。</p></div>
+<section class="bar navy"><h2>練習問題 2</h2><ol class="prac txt"><li data-v="p1">\(\displaystyle\int_1^3(2x-1)\,dx\) を求めよ。</li><li data-v="p2">\(\displaystyle\int_{-1}^2(3x^2+2x)\,dx\) を求めよ。</li><li data-v="p3">\(\displaystyle\int_0^3(x^2-2x)\,dx\) を求めよ。</li></ol></section>
 <p><a class="btn" href="kaito-sb-2.html">解答を見る（別冊）</a></p>
 <!-- 広告枠（中）：AdSense承認後、ここに広告コードを貼る -->
 <nav class="pn"><a href="sb-1.html">← 前の例題</a><a href="sb-3.html">次の例題 →</a></nav>
 <!-- 広告枠（下）：AdSense承認後、ここに広告コードを貼る -->
-<p class="dl">PDF：<a href="pdf/bs-mondai.pdf">問題編（微分・積分 全ページ）</a>　<a href="pdf/bs-bessatsu.pdf">別冊 練習問題の解答（微分・積分）</a></p>
-
 </main>
 <footer class="site-f"><div class="wrap">
 <p><a href="about.html">このサイトについて</a>｜<a href="contact.html">お問い合わせ</a>｜<a href="privacy.html">プライバシーポリシー</a></p>
@@ -48,5 +42,6 @@
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],throwOnError:false});
 </script>
+<link rel="stylesheet" href="voice.css"><!--voice--><script type="application/json" id="voice-data">{"parts": [{"id": "q", "label": "問題", "text": "例題2。\n積分\n定積分、インテグラル、ゼロから2、かっこ、3エックスの、にじょうひく2エックスたす1、かっこ閉じ、ディーエックス、を求めます。", "h": "d48a3183f5"}, {"id": "h", "label": "考え方", "text": "使う公式とコツです。\n公式。\nまず不定積分、エフかっこ、エックス、かっこ閉じ、を求める（、シー、は不要）。\nそして上端のあたい、マイナス、下端のあたい：、インテグラル、エーからビー、エフかっこ、エックス、かっこ閉じ、ディーエックスは、かっこ、エフかっこ、エックス、かっこ閉じ、かっこ閉じ、エーからビー。\nこれを計算して、エフかっこ、ビー、かっこ閉じ、ひくエフかっこ、エー、かっこ閉じになります", "h": "f03960f876"}, {"id": "s1", "label": "STEP 1", "text": "ステップ1。\n不定積分を出します。", "h": "b6c4db3c08"}, {"id": "s2", "label": "STEP 2", "text": "ステップ2。\n上端−下端。", "h": "64909c1622"}, {"id": "a", "label": "答案", "text": "答案は\nインテグラル、ゼロから2、かっこ、3エックスの、にじょうひく2エックスたす1、かっこ閉じ、ディーエックスは、かっこ、エックスの、さんじょうひくエックスの、にじょうたすエックス、かっこ閉じ、ゼロから2。\nかっこ、8ひく4たす2、かっこ閉じ、ひくゼロ。\nこれを計算して、6\n下端が、ゼロ、のときは、下端のあたいは、ゼロ。\n下端が、ゼロ、のときは、下端のあたいは、ゼロ。", "h": "4456a3d112"}, {"id": "p1", "label": "練習1", "text": "練習問題、1。\nインテグラル、1から3、かっこ、2エックスひく1、かっこ閉じ、ディーエックス、を求めよ。", "h": "b41d10a7f0"}, {"id": "p2", "label": "練習2", "text": "練習問題、2。\nインテグラル、マイナス1から2、かっこ、3エックスの、にじょうたす2エックス、かっこ閉じ、ディーエックス、を求めよ。", "h": "72bc3acf7a"}, {"id": "p3", "label": "練習3", "text": "練習問題、3。\nインテグラル、ゼロから3、かっこ、エックスの、にじょうひく2エックス、かっこ閉じ、ディーエックス、を求めよ。", "h": "bff213405a"}]}</script><!--/voice--><script src="voice.js" defer></script><script src="sfx.js" defer></script><script src="stars.js"></script>
 </body>
 </html>
