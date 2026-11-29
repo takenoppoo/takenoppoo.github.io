@@ -25,7 +25,7 @@
 <!-- 広告枠（上）：AdSense承認後、ここに広告コードを貼る -->
 
 <h1 class="lh"><span class="lbadge">例題 9</span><span class="lsub">2次関数　2つの変数の最大・最小（条件式を代入）</span></h1>
-<div class="qbox"><div class="qt"><p>\(x\geqq0\), \(y\geqq0\), \(x+y=4\) のとき、(1) \(xy\) の最大値 (2) \(x^2+y^2\) の最小値 を求めよ。また、そのときの \(x\), \(y\) の値を求めよ。</p></div></div>
+<div class="qbox"><div class="qt"><p>\(x\geqq0\), \(y\geqq0\), \(x+y=4\) のとき、<br>(1) \(xy\) の最大値<br>(2) \(x^2+y^2\) の最小値 を求めよ。また、そのときの \(x\), \(y\) の値を求めよ。</p></div></div>
 <section class="bar navy"><h2>解き方（まず考え方）</h2><ul><li>条件式から \(y=4-x\) と<b>1文字に直す</b>。</li><li>\(y\geqq0\) から \(x\) の範囲 \(0\leqq x\leqq4\) が決まる。</li><li>2次関数にして、平方完成で最大・最小を調べる。</li></ul><div class="tip"><span class="tip-h">コツ</span><p>1文字に直すとき、<b>もう一方の変数の条件</b>（\(y\geqq0\) など）を \(x\) の範囲に直すのを忘れない。</p></div></section>
 <section class="bar navy"><h2>解答</h2><div class="step"><div class="step-h"><span class="badge">STEP 1</span> 1文字にして範囲を調べる</div><div class="step-b"><p>\(y=4-x\)。\(y\geqq0\) より \(x\leqq4\)。よって \(0\leqq x\leqq4\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> (1) \(xy\)</div><div class="step-b"><p>\(xy=x(4-x)=-(x-2)^2+4\)。\(x=2\)（範囲内）で最大値 \(4\)。\(y=2\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> (2) \(x^2+y^2\)</div><div class="step-b"><p>\(x^2+(4-x)^2=2x^2-8x+16=2(x-2)^2+8\)。\(x=2\) で最小値 \(8\)。\(y=2\)</p></div></div></section>
 <div class="abox"><p class="ah">【答案（テストに書く形）】 </p>\[ (1)\ \text{最大値 }4\ (x=y=2)\quad(2)\ \text{最小値 }8\ (x=y=2) \]<p class="ans-mark">答</p></div>
@@ -48,5 +48,5 @@
 renderMathInElement(document.body,{delimiters:[{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],throwOnError:false});
 </script>
 <script src="stars.js"></script>
-</body>
+<script src="sfx.js" defer></script></body>
 </html>

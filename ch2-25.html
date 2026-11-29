@@ -25,7 +25,7 @@
 <!-- 広告枠（上）：AdSense承認後、ここに広告コードを貼る -->
 
 <h1 class="lh"><span class="lbadge">例題 6</span><span class="lsub">第2章　集合と命題　必要条件・十分条件（反例で調べる）</span></h1>
-<div class="qbox"><div class="qt"><p>\(x\), \(y\) は実数とする。次の \(p\) は \(q\) の何条件か。(1) \(p:\ n\) は 6 の倍数，\(q:\ n\) は 3 の倍数（\(n\) は整数） (2) \(p:\ xy=0\)，\(q:\ x=0\) (3) \(p:\ x+y>0\)，\(q:\ x>0\) かつ \(y>0\)</p></div></div>
+<div class="qbox"><div class="qt"><p>\(x\), \(y\) は実数とする。次の \(p\) は \(q\) の何条件か。<br>(1) \(p:\ n\) は 6 の倍数，\(q:\ n\) は 3 の倍数（\(n\) は整数）<br>(2) \(p:\ xy=0\)，\(q:\ x=0\)<br>(3) \(p:\ x+y>0\)，\(q:\ x>0\) かつ \(y>0\)</p></div></div>
 <section class="bar navy"><h2>解き方（まず考え方）</h2><ul><li>「\(p\Rightarrow q\)」「\(q\Rightarrow p\)」を<b>それぞれ</b>調べる。真なら証明（文字でおく）、偽なら<b>反例</b>。</li><li>\(p\Rightarrow q\) だけ真 → 十分条件。\(q\Rightarrow p\) だけ真 → 必要条件。両方真 → 必要十分条件。両方偽 → どちらでもない。</li></ul><div class="tip"><span class="tip-h">コツ</span><p>反例は<b>「p を満たすが q を満たさない」</b>例。向きを取りちがえないよう、\(p\Rightarrow q\) の反例は「p は成り立つが q は成り立たない」と言葉で確認する。</p></div></section>
 <section class="bar navy"><h2>解答</h2><div class="step"><div class="step-h"><span class="badge">STEP 1</span> (1) 2つの向きを調べる</div><div class="step-b"><p>\(p\Rightarrow q\)：\(n=6k=3\cdot2k\) で真。\(q\Rightarrow p\)：\(n=3\) が反例で偽。十分条件</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> (2) 2つの向きを調べる</div><div class="step-b"><p>\(p\Rightarrow q\)：\(x=1,\ y=0\) が反例で偽。\(q\Rightarrow p\)：\(x=0\) なら \(xy=0\) で真。必要条件</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> (3) 2つの向きを調べる</div><div class="step-b"><p>\(p\Rightarrow q\)：\(x=3,\ y=-1\) が反例で偽。\(q\Rightarrow p\)：正の数どうしの和は正で真。必要条件</p></div></div></section>
 <div class="abox"><p class="ah">【答案（テストに書く形）】 </p>\[ (1)\ \text{十分条件}\quad(2)\ \text{必要条件}\quad(3)\ \text{必要条件} \]<p class="ans-mark">答</p></div>
@@ -48,5 +48,5 @@
 renderMathInElement(document.body,{delimiters:[{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],throwOnError:false});
 </script>
 <script src="stars.js"></script>
-</body>
+<script src="sfx.js" defer></script></body>
 </html>

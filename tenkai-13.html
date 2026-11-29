@@ -25,7 +25,7 @@
 <!-- 広告枠（上）：AdSense承認後、ここに広告コードを貼る -->
 
 <h1 class="lh"><span class="lbadge">例題 10</span><span class="lsub">第1章　式の展開　3乗の展開公式（和・差の3乗）</span></h1>
-<div class="qbox"><div class="qt"><p>次の式を展開せよ。</p><p>(1) \((x+2)^3\) (2) \((2x-3y)^3\)</p></div></div>
+<div class="qbox"><div class="qt"><p>次の式を展開せよ。</p><p>(1) \((x+2)^3\)<br>(2) \((2x-3y)^3\)</p></div></div>
 <section class="bar navy"><h2>解き方（まず考え方）</h2>\[ (a+b)^3=a^3+3a^2b+3ab^2+b^3,\qquad (a-b)^3=a^3-3a^2b+3ab^2-b^3 \]<ul><li>\(a,\ b\) に何が入るかを決めてから、4つの項を順に作る。</li><li>差の3乗では、<b>符号が交互</b>（\(+,-,+,-\)）になる。</li></ul><div class="tip"><span class="tip-h">コツ</span><p>中の2つの項は「\(3a^2b\)」「\(3ab^2\)」。<b>係数 3</b> を落とさない。検算は \(x=1\) を代入して左辺と右辺を比べる。</p></div></section>
 <section class="bar navy"><h2>解答</h2><div class="step"><div class="step-h"><span class="badge">STEP 1</span> (1) \(a=x,\ b=2\)</div><div class="step-b"><p>\(x^3+3x^2\cdot2+3x\cdot2^2+2^3=x^3+6x^2+12x+8\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> (2) \(a=2x,\ b=3y\)</div><div class="step-b"><p>\((2x)^3-3(2x)^2(3y)+3(2x)(3y)^2-(3y)^3\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> (2) 計算する</div><div class="step-b"><p>\(8x^3-36x^2y+54xy^2-27y^3\)</p></div></div></section>
 <div class="abox"><p class="ah">【答案（テストに書く形）】 </p>\[ (1)\ x^3+6x^2+12x+8\quad(2)\ 8x^3-36x^2y+54xy^2-27y^3 \]<p class="ans-mark">答</p></div>
@@ -48,5 +48,5 @@
 renderMathInElement(document.body,{delimiters:[{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],throwOnError:false});
 </script>
 <script src="stars.js"></script>
-</body>
+<script src="sfx.js" defer></script></body>
 </html>

@@ -25,7 +25,7 @@
 <!-- 広告枠（上）：AdSense承認後、ここに広告コードを貼る -->
 
 <h1 class="lh"><span class="lbadge">例題 2</span><span class="lsub">第1章　式の展開　指数法則と単項式の計算</span></h1>
-<div class="qbox"><div class="qt"><p>次の計算をせよ。</p><p>(1) \(a^3\times a^4\) (2) \((a^2)^3\) (3) \((2xy^2)^3\) (4) \((-3x^2y)^2\times2xy^3\)</p></div></div>
+<div class="qbox"><div class="qt"><p>次の計算をせよ。</p><p>(1) \(a^3\times a^4\)<br>(2) \((a^2)^3\)<br>(3) \((2xy^2)^3\)<br>(4) \((-3x^2y)^2\times2xy^3\)</p></div></div>
 <section class="bar navy"><h2>解き方（まず考え方）</h2>\[ a^m\times a^n=a^{m+n},\qquad (a^m)^n=a^{mn},\qquad (ab)^n=a^nb^n \]<ul><li>係数どうし、同じ文字どうしを分けて計算する。</li><li>かっこの中の<b>係数にも指数がかかる</b>ことに注意する。</li></ul><div class="tip"><span class="tip-h">コツ</span><p>\((-3x^2y)^2\) の係数は \(-3\) の<b>2乗</b>で \(9\)。符号は偶数乗で \(+\)、奇数乗で \(-\)。</p></div></section>
 <section class="bar navy"><h2>解答</h2><div class="step"><div class="step-h"><span class="badge">STEP 1</span> (1) 同じ文字のかけ算</div><div class="step-b"><p>指数をたす：\(a^{3+4}=a^7\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> (2) 累乗の累乗</div><div class="step-b"><p>指数をかける：\(a^{2\times3}=a^6\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> (3) 積の累乗</div><div class="step-b"><p>\(2^3x^3(y^2)^3=8x^3y^6\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 4</span> (4) 累乗してからかける</div><div class="step-b"><p>\((-3x^2y)^2=9x^4y^2\)。\(9x^4y^2\times2xy^3=18x^5y^5\)</p></div></div></section>
 <div class="abox"><p class="ah">【答案（テストに書く形）】 </p>\[ (1)\ a^7\quad(2)\ a^6\quad(3)\ 8x^3y^6\quad(4)\ 18x^5y^5 \]<p class="ans-mark">答</p></div>
@@ -48,5 +48,5 @@
 renderMathInElement(document.body,{delimiters:[{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],throwOnError:false});
 </script>
 <script src="stars.js"></script>
-</body>
+<script src="sfx.js" defer></script></body>
 </html>

@@ -25,7 +25,7 @@
 <!-- 広告枠（上）：AdSense承認後、ここに広告コードを貼る -->
 
 <h1 class="lh"><span class="lbadge">例題 2</span><span class="lsub">第2章　集合と命題　整数の命題の真偽</span></h1>
-<div class="qbox"><div class="qt"><p>整数 \(n\) について、次の命題の真偽を調べよ。偽ならば反例をあげよ。(1) 「\(n\) が 6 の倍数ならば、\(n\) は 3 の倍数である」 (2) 「\(n\) が 4 の倍数ならば、\(n\) は 8 の倍数である」 (3) 「\(n\) が 3 の倍数ならば、\(n^2\) は 9 の倍数である」</p></div></div>
+<div class="qbox"><div class="qt"><p>整数 \(n\) について、次の命題の真偽を調べよ。偽ならば反例をあげよ。<br>(1) 「\(n\) が 6 の倍数ならば、\(n\) は 3 の倍数である」<br>(2) 「\(n\) が 4 の倍数ならば、\(n\) は 8 の倍数である」<br>(3) 「\(n\) が 3 の倍数ならば、\(n^2\) は 9 の倍数である」</p></div></div>
 <section class="bar navy"><h2>解き方（まず考え方）</h2><ul><li>「\(p\) ならば \(q\)」が<b>真</b>：\(p\) をみたすものが<b>すべて</b>\(q\) をみたす（文字を使って示す）。</li><li><b>偽</b>：\(p\) をみたすが \(q\) をみたさない例（<b>反例</b>）が 1 つでもある。</li><li>倍数は、\(n=6k\)（\(k\) は整数）のようにおいて調べる。</li></ul><div class="tip"><span class="tip-h">コツ</span><p>「真」と言うには<b>文字で一般に示す</b>。「偽」と言うには<b>1つの反例</b>で十分。数をいくつか試しただけでは真とはいえない。</p></div></section>
 <section class="bar navy"><h2>解答</h2><div class="step"><div class="step-h"><span class="badge">STEP 1</span> (1) 文字でおく</div><div class="step-b"><p>\(n=6k\) とおくと \(n=3\cdot2k\)。3 の倍数になる。真</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> (2) 反例を探す</div><div class="step-b"><p>\(n=4\) は 4 の倍数だが、8 の倍数ではない。偽（反例 \(n=4\)）</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> (3) 文字でおく</div><div class="step-b"><p>\(n=3k\) とおくと \(n^2=9k^2\)。9 の倍数になる。真</p></div></div></section>
 <div class="abox"><p class="ah">【答案（テストに書く形）】 </p>\[ (1)\ \text{真}\quad(2)\ \text{偽（反例 }n=4\text{）}\quad(3)\ \text{真} \]<p class="ans-mark">答</p></div>
@@ -48,5 +48,5 @@
 renderMathInElement(document.body,{delimiters:[{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],throwOnError:false});
 </script>
 <script src="stars.js"></script>
-</body>
+<script src="sfx.js" defer></script></body>
 </html>

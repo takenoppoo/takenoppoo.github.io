@@ -25,7 +25,7 @@
 <!-- 広告枠（上）：AdSense承認後、ここに広告コードを貼る -->
 
 <h1 class="lh"><span class="lbadge">例題 11</span><span class="lsub">第2章　集合と命題　対偶で真偽を調べる</span></h1>
-<div class="qbox"><div class="qt"><p>次の命題の対偶をつくり、その真偽から、もとの命題の真偽を答えよ。偽ならば反例をあげよ。(1) 「\(x+y\) が偶数ならば、\(x\), \(y\) はともに偶数である」（\(x\), \(y\) は整数） (2) 「\(a\neq0\) かつ \(b\neq0\) ならば、\(ab\neq0\)」（\(a\), \(b\) は実数）</p></div></div>
+<div class="qbox"><div class="qt"><p>次の命題の対偶をつくり、その真偽から、もとの命題の真偽を答えよ。偽ならば反例をあげよ。<br>(1) 「\(x+y\) が偶数ならば、\(x\), \(y\) はともに偶数である」（\(x\), \(y\) は整数）<br>(2) 「\(a\neq0\) かつ \(b\neq0\) ならば、\(ab\neq0\)」（\(a\), \(b\) は実数）</p></div></div>
 <section class="bar navy"><h2>解き方（まず考え方）</h2><ul><li>命題とその<b>対偶</b>は、真偽が<b>いつも同じ</b>。もとの命題が調べにくいときは、対偶を調べる。</li><li>「\(p\) ならば \(q\)」の対偶は「\(\overline q\) ならば \(\overline p\)」。「かつ」「または」の否定に注意（ド・モルガンの法則）。</li></ul><div class="tip"><span class="tip-h">コツ</span><p>対偶の真偽が<b>そのままもとの命題の真偽</b>。「偽」のとき、反例は対偶の反例と同じものが使える（もとの命題でも確かめる）。</p></div></section>
 <section class="bar navy"><h2>解答</h2><div class="step"><div class="step-h"><span class="badge">STEP 1</span> (1) 対偶をつくる</div><div class="step-b"><p>「\(x,\ y\) の少なくとも一方が奇数ならば、\(x+y\) は奇数」</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> (1) 対偶の真偽</div><div class="step-b"><p>\(x=1,\ y=3\) は両方奇数で \(x+y=4\) は偶数。対偶は偽。よってもとの命題も偽（反例 \(x=1,\ y=3\)）</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> (2) 対偶をつくる</div><div class="step-b"><p>「\(ab=0\) ならば、\(a=0\) または \(b=0\)」（「\(a\neq0\) かつ \(b\neq0\)」の否定は「\(a=0\) または \(b=0\)」）</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 4</span> (2) 対偶の真偽</div><div class="step-b"><p>積が 0 なら、どちらかは 0。対偶は真。よってもとの命題も真</p></div></div></section>
 <div class="abox"><p class="ah">【答案（テストに書く形）】 </p>\[ (1)\ \text{偽（反例 }x=1,\ y=3\text{）}\quad(2)\ \text{真} \]<p class="ans-mark">答</p></div>
@@ -48,5 +48,5 @@
 renderMathInElement(document.body,{delimiters:[{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],throwOnError:false});
 </script>
 <script src="stars.js"></script>
-</body>
+<script src="sfx.js" defer></script></body>
 </html>

@@ -25,7 +25,7 @@
 <!-- 広告枠（上）：AdSense承認後、ここに広告コードを貼る -->
 
 <h1 class="lh"><span class="lbadge">例題 12</span><span class="lsub">2次関数　2次不等式が解をもたない条件</span></h1>
-<div class="qbox"><div class="qt"><p>(1) 不等式 \(x^2-4x+k\leqq0\) が解をもたないような、定数 \(k\) の値の範囲を求めよ。(2) 不等式 \(x^2+kx+k+3>0\) がすべての実数 \(x\) について成り立つような、定数 \(k\) の値の範囲を求めよ。</p></div></div>
+<div class="qbox"><div class="qt"><p>(1) 不等式 \(x^2-4x+k\leqq0\) が解をもたないような、定数 \(k\) の値の範囲を求めよ。<br>(2) 不等式 \(x^2+kx+k+3>0\) がすべての実数 \(x\) について成り立つような、定数 \(k\) の値の範囲を求めよ。</p></div></div>
 <section class="bar navy"><h2>解き方（まず考え方）</h2><ul><li>「\(f(x)\leqq0\) が解をもたない」⇔「すべての \(x\) で <b>\(f(x)>0\)</b>」。下に凸のグラフが \(x\) 軸と<b>共有点をもたず上にある</b> ⇔ <b>\(D<0\)</b>。</li><li>「\(f(x)<0\) が解をもたない」⇔「すべての \(x\) で \(f(x)\geqq0\)」⇔ <b>\(D\leqq0\)</b>（接するのは OK）。</li></ul><div class="tip"><span class="tip-h">コツ</span><p>「\(>0\)」「\(<0\)」は \(D<0\)、「\(\geqq0\)」「\(\leqq0\)」は \(D\leqq0\)。<b>等号の有無</b>で \(D=0\) を含めるかが変わる。</p></div></section>
 <section class="bar navy"><h2>解答</h2><div class="step"><div class="step-h"><span class="badge">STEP 1</span> (1) 言いかえる</div><div class="step-b"><p>「\(x^2-4x+k\leqq0\) が解をもたない」＝「すべての \(x\) で \(x^2-4x+k>0\)」</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> (1) 判別式</div><div class="step-b"><p>\(D=16-4k<0\) より \(k>4\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> (2) 判別式</div><div class="step-b"><p>\(D=k^2-4(k+3)=k^2-4k-12=(k-6)(k+2)<0\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 4</span> (2) \(k\) の範囲</div><div class="step-b"><p>\(-2&lt;k<6\)</p></div></div></section>
 <div class="abox"><p class="ah">【答案（テストに書く形）】 </p>\[ (1)\ k>4\quad(2)\ -2&lt;k<6 \]<p class="ans-mark">答</p></div>
@@ -48,5 +48,5 @@
 renderMathInElement(document.body,{delimiters:[{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],throwOnError:false});
 </script>
 <script src="stars.js"></script>
-</body>
+<script src="sfx.js" defer></script></body>
 </html>
