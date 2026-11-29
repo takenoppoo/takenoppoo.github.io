@@ -1,41 +1,40 @@
 <!DOCTYPE html>
+
 <html lang="ja">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" type="image/svg+xml" href="icon/icon-light.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="icon/favicon-32.png">
-<link rel="apple-touch-icon" href="icon/apple-touch-icon.png">
-<link rel="manifest" href="icon/manifest.webmanifest">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<link href="icon/icon-light.svg" rel="icon" type="image/svg+xml"/>
+<link href="icon/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="icon/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon/manifest.webmanifest" rel="manifest"/>
 <title>例題8の練習問題の解答 相関係数（共分散の公式を使う） | 数ラボ</title>
-<meta name="description" content="データの分析 相関係数（共分散の公式を使う） の練習問題の解答。手順と答案つき。">
-<link rel="stylesheet" href="katex/katex.min.css">
-<link rel="stylesheet" href="style.css">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259" crossorigin="anonymous"></script>
-<link rel="stylesheet" href="keiryo.css">
-</head>
+<meta content="データの分析 相関係数（共分散の公式を使う） の練習問題の解答。手順と答案つき。" name="description"/>
+<link href="katex/katex.min.css" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259"></script>
+<link href="keiryo.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&amp;display=swap" rel="stylesheet"/></head>
 <body>
 <header class="site-h"><div class="wrap">
-<a class="logo" href="index.html"><img src="logo.png" alt="数ラボ（SUU LAB）" width="291" height="108"></a>
+<a class="logo" href="index.html"><img alt="数ラボ（SUU LAB）" height="108" src="logo.png" width="291"/></a>
 <nav><a href="index.html">ホーム</a><a href="about.html">このサイトについて</a><a href="contact.html">お問い合わせ</a></nav>
 </div></header>
 <main class="wrap">
-
 <p class="crumb"><a href="index.html">ホーム</a> ＞ <a href="subject-1.html">数学I</a> ＞ <a href="unit-bunsan.html">分散・標準偏差・相関</a> ＞ <a href="dat14.html">例題8</a> ＞ 解答（別冊）</p>
 <!-- 広告枠（上）：AdSense承認後、ここに広告コードを貼る -->
-<h1 class="lh"><span class="lbadge">別冊</span><span class="lsub">練習問題 8 の解答　相関係数（共分散の公式を使う）</span></h1><section class="bar navy"><h2>練習問題 8 (1)</h2>
+<h1 class="lh"><span class="lbadge">別冊</span><span class="lsub">練習問題 8 の解答　相関係数（共分散の公式を使う）</span></h1><section class="bar navy" data-v="k1"><h2>練習問題 8 (1)</h2>
 <div class="srow"><div class="stx"><p class="pq">\((x,y)=(1,2)\), \((2,3)\), \((3,5)\), \((4,6)\) の共分散と相関係数</p>
-<p><b>手順</b>　\(\overline x=\frac52,\ \overline y=4\)。\(\overline{xy}=\frac{2+6+15+24}4=\frac{47}4\)。\(s_{xy}=\frac{47}4-10=\frac74\)。\(s_x^2=\frac54,\ s_y^2=\frac52\)。\(r=\frac{7/4}{5/(2\sqrt2)}\)。</p></div></div>
-<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ s_{xy}=\dfrac74,\ r=\dfrac{7\sqrt2}{10} \]<p class="ans-mark">答</p></div></section><section class="bar navy"><h2>練習問題 8 (2)</h2>
+<div class="step"><div class="step-h"><span class="badge">STEP 1</span> 平均を求める</div><div class="step-b"><p>\(\overline{x}=\dfrac52,\ \overline{y}=\dfrac{2+3+5+6}{4}=4\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> 共分散を求める</div><div class="step-b"><p>\(\overline{xy}=\dfrac{2+6+15+24}{4}=\dfrac{47}{4}\)。\(s_{xy}=\dfrac{47}{4}-\dfrac52\times4=\dfrac74\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> 分散と相関係数を求める</div><div class="step-b"><p>\(s_x^2=\dfrac54\)、\(s_y^2=\dfrac{4+9+25+36}{4}-16=\dfrac52\)</p><p>\(s_xs_y=\sqrt{\dfrac54\times\dfrac52}=\sqrt{\dfrac{25}{8}}=\dfrac{5}{2\sqrt2}\)</p><p>\(r=\dfrac74\div\dfrac{5}{2\sqrt2}=\dfrac74\times\dfrac{2\sqrt2}{5}=\dfrac{7\sqrt2}{10}\)</p></div></div></div></div>
+<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ s_{xy}=\dfrac74,\ r=\dfrac{7\sqrt2}{10} \]<p class="ans-mark">答</p></div></section><section class="bar navy" data-v="k2"><h2>練習問題 8 (2)</h2>
 <div class="srow"><div class="stx"><p class="pq">\((x,y)=(1,1)\), \((2,3)\), \((3,2)\), \((4,4)\) の共分散と相関係数</p>
-<p><b>手順</b>　\(\overline x=\overline y=\frac52\)。\(\overline{xy}=\frac{1+6+6+16}4=\frac{29}4\)。\(s_{xy}=\frac{29}4-\frac{25}4=1\)。\(s_x^2=s_y^2=\frac54\)。\(r=\frac1{5/4}\)。</p></div></div>
-<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ s_{xy}=1,\ r=\dfrac45 \]<p class="ans-mark">答</p></div></section><section class="bar navy"><h2>練習問題 8 (3)</h2>
+<div class="step"><div class="step-h"><span class="badge">STEP 1</span> 平均を求める</div><div class="step-b"><p>\(\overline{x}=\dfrac52,\ \overline{y}=\dfrac{1+3+2+4}{4}=\dfrac52\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> 共分散を求める</div><div class="step-b"><p>\(\overline{xy}=\dfrac{1+6+6+16}{4}=\dfrac{29}{4}\)。\(s_{xy}=\dfrac{29}{4}-\dfrac{25}{4}=1\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> 分散と相関係数を求める</div><div class="step-b"><p>\(s_x^2=\dfrac{1+4+9+16}{4}-\dfrac{25}{4}=\dfrac54\)、\(s_y^2=\dfrac{1+9+4+16}{4}-\dfrac{25}{4}=\dfrac54\)</p><p>\(s_xs_y=\sqrt{\dfrac54\times\dfrac54}=\dfrac54\)</p><p>\(r=1\div\dfrac54=\dfrac45\)</p></div></div></div></div>
+<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ s_{xy}=1,\ r=\dfrac45 \]<p class="ans-mark">答</p></div></section><section class="bar navy" data-v="k3"><h2>練習問題 8 (3)</h2>
 <div class="srow"><div class="stx"><p class="pq">\((x,y)=(1,3)\), \((2,2)\), \((3,1)\) の共分散と相関係数</p>
-<p><b>手順</b>　\(\overline x=\overline y=2\)。\(\overline{xy}=\frac{3+4+3}3=\frac{10}3\)。\(s_{xy}=\frac{10}3-4=-\frac23\)。\(s_x^2=s_y^2=\frac23\)。\(r=\frac{-2/3}{2/3}\)。</p></div></div>
+<div class="step"><div class="step-h"><span class="badge">STEP 1</span> 平均を求める</div><div class="step-b"><p>\(\overline{x}=2,\ \overline{y}=\dfrac{3+2+1}{3}=2\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> 共分散を求める</div><div class="step-b"><p>\(\overline{xy}=\dfrac{3+4+3}{3}=\dfrac{10}{3}\)。\(s_{xy}=\dfrac{10}{3}-4=-\dfrac23\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> 分散と相関係数を求める</div><div class="step-b"><p>\(s_x^2=\dfrac{1+4+9}{3}-4=\dfrac23\)、\(s_y^2=\dfrac23\)</p><p>\(s_xs_y=\sqrt{\dfrac23\times\dfrac23}=\dfrac23\)</p><p>\(r=-\dfrac23\div\dfrac23=-1\)</p></div></div></div></div>
 <div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ s_{xy}=-\dfrac23,\ r=-1 \]<p class="ans-mark">答</p></div></section>
 <!-- 広告枠（下）：AdSense承認後、ここに広告コードを貼る -->
 <p><a class="btn" href="dat14.html">← 例題8にもどる</a></p>
-
 </main>
 <footer class="site-f"><div class="wrap">
 <p><a href="about.html">このサイトについて</a>｜<a href="contact.html">お問い合わせ</a>｜<a href="privacy.html">プライバシーポリシー</a></p>
@@ -46,5 +45,5 @@
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],throwOnError:false});
 </script>
-</body>
+<link rel="stylesheet" href="voice.css"><!--voice--><script type="application/json" id="voice-data">{"parts": [{"id": "k1", "label": "練習問題 8 (1)", "text": "練習問題8の1番。\nかっこ、エックス、ワイ、かっこ閉じ、イコール、かっこ、1、2、かっこ閉じ、かっこ、2、3、かっこ閉じ、かっこ、3、5、かっこ閉じ、かっこ、4、6、かっこ閉じ、の共分散と相関係数\nステップ1。\n平均を求めます。\nエックスバーは、2分の5、ワイバーは、4、分の、2たす3たす5たす6。\nこれを計算して、4\nステップ2。\n共分散を求めます。\nエックスワイの平均は、4、分の、2たす6たす15たす24。\nこれを計算して、4分の47になります。\nエスエックスワイは、4分の47ひく2分の5かける4。\nこれを計算して、4分の7になります\nステップ3。\n分散と相関係数を求めます。\nエスエックスの、にじょうは、4分の5になります、エスワイの、にじょうは、4、分の、4たす9たす25たす36、ひく16。\nこれを計算して、2分の5になります\nエスエックスエスワイは、ルート、4分の5かける2分の5、ここまで。\nルート、8分の25、ここまで。\nこれを計算して、2ルート2、分の、5になります\nアールは、4分の7わる、2ルート2、分の、5。\n4分の7かける、5、分の、2ルート2。\nこれを計算して、10、分の、7ルート2になります", "h": "e87cdd8398"}, {"id": "k2", "label": "練習問題 8 (2)", "text": "練習問題8の2番。\nかっこ、エックス、ワイ、かっこ閉じ、イコール、かっこ、1、1、かっこ閉じ、かっこ、2、3、かっこ閉じ、かっこ、3、2、かっこ閉じ、かっこ、4、4、かっこ閉じ、の共分散と相関係数\nステップ1。\n平均を求めます。\nエックスバーは、2分の5、ワイバーは、4、分の、1たす3たす2たす4。\nこれを計算して、2分の5になります\nステップ2。\n共分散を求めます。\nエックスワイの平均は、4、分の、1たす6たす6たす16。\nこれを計算して、4分の29になります。\nエスエックスワイは、4分の29ひく4分の25。\nこれを計算して、1\nステップ3。\n分散と相関係数を求めます。\nエスエックスの、にじょうは、4、分の、1たす4たす9たす16、ひく4分の25。\nこれを計算して、4分の5になります、エスワイの、にじょうは、4、分の、1たす9たす4たす16、ひく4分の25。\nこれを計算して、4分の5になります\nエスエックスエスワイは、ルート、4分の5かける4分の5、ここまで。\nこれを計算して、4分の5になります\nアールは、1わる4分の5。\nこれを計算して、5分の4になります", "h": "f8c81a8a3f"}, {"id": "k3", "label": "練習問題 8 (3)", "text": "練習問題8の3番。\nかっこ、エックス、ワイ、かっこ閉じ、イコール、かっこ、1、3、かっこ閉じ、かっこ、2、2、かっこ閉じ、かっこ、3、1、かっこ閉じ、の共分散と相関係数\nステップ1。\n平均を求めます。\nエックスバーは、2、ワイバーは、3、分の、3たす2たす1。\nこれを計算して、2\nステップ2。\n共分散を求めます。\nエックスワイの平均は、3、分の、3たす4たす3。\nこれを計算して、3分の10になります。\nエスエックスワイは、3分の10ひく4。\nこれを計算して、マイナス3分の2になります\nステップ3。\n分散と相関係数を求めます。\nエスエックスの、にじょうは、3、分の、1たす4たす9、ひく4。\nこれを計算して、3分の2になります、エスワイの、にじょうは、3分の2になります\nエスエックスエスワイは、ルート、3分の2かける3分の2、ここまで。\nこれを計算して、3分の2になります\nアールは、マイナス3分の2わる3分の2。\nこれを計算して、マイナス1になります", "h": "a5f108bb0e"}]}</script><!--/voice--><script src="voice.js" defer></script><script src="sfx.js" defer></script></body>
 </html>

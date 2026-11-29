@@ -1,42 +1,38 @@
 <!DOCTYPE html>
+
 <html lang="ja">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" type="image/svg+xml" href="icon/icon-light.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="icon/favicon-32.png">
-<link rel="apple-touch-icon" href="icon/apple-touch-icon.png">
-<link rel="manifest" href="icon/manifest.webmanifest">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<link href="icon/icon-light.svg" rel="icon" type="image/svg+xml"/>
+<link href="icon/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="icon/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon/manifest.webmanifest" rel="manifest"/>
 <title>例題2 度数分布表から平均値・最頻値・中央値 | 数ラボ</title>
-<meta name="description" content="度数分布表から平均値・最頻値・中央値の解き方を、例題・STEP解答・答案の形で解説。練習問題と解答つき。">
-<link rel="stylesheet" href="katex/katex.min.css">
-<link rel="stylesheet" href="style.css">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259" crossorigin="anonymous"></script>
-<link rel="stylesheet" href="keiryo.css">
-</head>
+<meta content="度数分布表から平均値・最頻値・中央値の解き方を、例題・STEP解答・答案の形で解説。練習問題と解答つき。" name="description"/>
+<link href="katex/katex.min.css" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259"></script>
+<link href="keiryo.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&amp;display=swap" rel="stylesheet"/></head>
 <body>
 <header class="site-h"><div class="wrap">
-<a class="logo" href="index.html"><img src="logo.png" alt="数ラボ（SUU LAB）" width="291" height="108"></a>
+<a class="logo" href="index.html"><img alt="数ラボ（SUU LAB）" height="108" src="logo.png" width="291"/></a>
 <nav><a href="index.html">ホーム</a><a href="about.html">このサイトについて</a><a href="contact.html">お問い合わせ</a></nav>
 </div></header>
 <main class="wrap">
-
 <p class="crumb"><a href="index.html">ホーム</a> ＞ <a href="subject-1.html">数学I</a> ＞ <a href="unit-daihyo.html">代表値・四分位数・箱ひげ図</a> ＞ 例題2</p>
 <!-- 広告枠（上）：AdSense承認後、ここに広告コードを貼る -->
-
 <h1 class="lh"><span class="lbadge">例題 2</span><span class="lsub">データの分析　度数分布表から平均値・最頻値・中央値</span></h1>
-<div class="qbox"><div class="qt"><p>10人の数学の得点を、階級の幅 \(10\) で整理した。0点以上10点未満が \(3\) 人、10点以上20点未満が \(5\) 人、20点以上30点未満が \(2\) 人である。(1) 平均値（階級値を使う）　(2) 最頻値　(3) 中央値がふくまれる階級 を求めよ。</p></div></div>
-<section class="bar navy"><h2>解き方（まず考え方）</h2><ul><li>度数分布表では、各階級の<b>階級値</b>（階級の真ん中の値）を使う。</li><li>平均値 \(=\dfrac{\sum(\text{階級値}\times\text{度数})}{\text{度数の合計}}\)。最頻値は度数が最大の階級の階級値。</li><li>中央値は、<b>度数を小さい方から数えて</b>真ん中の順位が入る階級。</li></ul><div class="tip"><span class="tip-h">コツ</span><p>度数分布表の平均値は、元のデータの平均値と少しずれることがある（階級の中を真ん中の値で代表させているため）。</p></div></section>
-<section class="bar navy"><h2>解答</h2><div class="step"><div class="step-h"><span class="badge">STEP 1</span> 階級値</div><div class="step-b"><p>\(5,\ 15,\ 25\)（それぞれ \(3,\ 5,\ 2\) 人）</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> (1) 平均値</div><div class="step-b"><p>\(\dfrac{5\cdot3+15\cdot5+25\cdot2}{10}=\dfrac{15+75+50}{10}=14\)（点）</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> (2) 最頻値</div><div class="step-b"><p>度数が最大（\(5\) 人）の階級 \(10\sim20\) の階級値 \(15\)（点）</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 4</span> (3) 中央値の階級</div><div class="step-b"><p>\(10\) 人なので \(5\) 番目と \(6\) 番目の平均。累積度数は \(3,\ 8,\ 10\)。\(5\) 番目・\(6\) 番目はともに \(10\sim20\) 点の階級</p></div></div></section>
-<div class="abox"><p class="ah">【答案（テストに書く形）】 </p>\[ (1)\ 14\text{点}\qquad(2)\ 15\text{点}\qquad(3)\ 10\text{点以上}20\text{点未満} \]<p class="ans-mark">答</p></div>
-<section class="bar navy"><h2>練習問題 2</h2><p class="pask-h">次を求めよ。</p><ol class="prac"><li>10人の得点：10点以上20点未満が2人、20点以上30点未満が6人、30点以上40点未満が2人。平均値・最頻値・中央値がふくまれる階級</li><li>20人の得点：0点以上4点未満が4人、4点以上8点未満が10人、8点以上12点未満が6人。平均値・最頻値・中央値がふくまれる階級</li><li>10人の得点：0点以上5点未満が1人、5点以上10点未満が3人、10点以上15点未満が4人、15点以上20点未満が2人。平均値・最頻値・中央値がふくまれる階級</li></ol></section>
-
+<div class="qbox" data-v="q"><div class="qt"><p>10人の数学の得点を、階級の幅 \(10\) で整理した。0点以上10点未満が \(3\) 人、10点以上20点未満が \(5\) 人、20点以上30点未満が \(2\) 人である。(1) 平均値（階級値を使う）　(2) 最頻値　(3) 中央値がふくまれる階級 を求めよ。</p></div></div>
+<section class="bar navy" data-v="h"><h2>使う公式とコツ</h2><div class="tip"><span class="tip-h">公式</span><p>度数分布表では、各階級の階級値（階級の真ん中の値）を使う</p>\[ \text{平均値}=\dfrac{\sum(\text{階級値}\times\text{度数})}{\text{度数の合計}} \]<p>最頻値：度数が最大の階級の階級値。中央値：度数を小さいほうから数えて、真ん中の順位が入る階級</p></div><div class="tip"><span class="tip-h">コツ</span><p>度数分布表の平均値は、もとのデータの平均値と少しずれることがある。階級の中を、真ん中の値で代表させているため。</p></div></section>
+<section class="bar navy"><h2>解答</h2><div class="step" data-v="s1"><div class="step-h"><span class="badge">STEP 1</span> 階級値</div><div class="step-b"><p>\(5,\ 15,\ 25\)（それぞれ \(3,\ 5,\ 2\) 人）</p></div></div><div class="step" data-v="s2"><div class="step-h"><span class="badge">STEP 2</span> (1) 平均値</div><div class="step-b"><p>\(\dfrac{5\cdot3+15\cdot5+25\cdot2}{10}=\dfrac{15+75+50}{10}=14\)（点）</p></div></div><div class="step" data-v="s3"><div class="step-h"><span class="badge">STEP 3</span> (2) 最頻値</div><div class="step-b"><p>度数が最大（\(5\) 人）の階級 \(10\sim20\) の階級値 \(15\)（点）</p></div></div><div class="step" data-v="s4"><div class="step-h"><span class="badge">STEP 4</span> (3) 中央値の階級</div><div class="step-b"><p>\(10\) 人なので \(5\) 番目と \(6\) 番目の平均。累積度数は \(3,\ 8,\ 10\)。\(5\) 番目・\(6\) 番目はともに \(10\sim20\) 点の階級</p></div></div></section>
+<div class="abox" data-v="a"><p class="ah">【答案（テストに書く形）】 </p>\[ (1)\ 14\text{点}\qquad(2)\ 15\text{点}\qquad(3)\ 10\text{点以上}20\text{点未満} \]<p class="ans-mark">答</p></div>
+<section class="bar navy"><h2>練習問題 2</h2><p class="pask-h">次を求めよ。</p><ol class="prac"><li data-v="p1">10人の得点：10点以上20点未満が2人、20点以上30点未満が6人、30点以上40点未満が2人。平均値・最頻値・中央値がふくまれる階級</li><li data-v="p2">20人の得点：0点以上4点未満が4人、4点以上8点未満が10人、8点以上12点未満が6人。平均値・最頻値・中央値がふくまれる階級</li><li data-v="p3">10人の得点：0点以上5点未満が1人、5点以上10点未満が3人、10点以上15点未満が4人、15点以上20点未満が2人。平均値・最頻値・中央値がふくまれる階級</li></ol></section>
 <p><a class="btn" href="kaito-dat10.html">解答を見る（別冊）</a></p>
 <!-- 広告枠（中）：AdSense承認後、ここに広告コードを貼る -->
 <nav class="pn"><a href="dat01.html">← 前の例題</a><a href="dat02.html">次の例題 →</a></nav>
 <!-- 広告枠（下）：AdSense承認後、ここに広告コードを貼る -->
-<p class="dl">PDF：<a href="pdf/data-mondai.pdf">問題編（データの分析・全ページ）</a>　<a href="pdf/data-bessatsu.pdf">別冊 練習問題の解答</a></p>
-
 </main>
 <footer class="site-f"><div class="wrap">
 <p><a href="about.html">このサイトについて</a>｜<a href="contact.html">お問い合わせ</a>｜<a href="privacy.html">プライバシーポリシー</a></p>
@@ -47,5 +43,5 @@
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],throwOnError:false});
 </script>
-</body>
+<link rel="stylesheet" href="voice.css"><!--voice--><script type="application/json" id="voice-data">{"parts": [{"id": "q", "label": "問題", "text": "例題2。\n度数分布表から平均値・最頻値・中央値\n10人の数学の得点を、階級の幅、10、で整理した。\nゼロ点以上10点未満が、3、人、10点以上20点未満が、5、人、20点以上30点未満が、2、人である。\n(1)平均値（階級値を使う）(2)最頻値(3)中央値がふくまれる階級を求めます。", "h": "34ba7f40ca"}, {"id": "h", "label": "考え方", "text": "使う公式とコツです。\n公式。\n度数分布表では、各階級の、階級値を使います。\n階級値とは、階級の真ん中の値です。\n平均値は、階級値かける度数の合計を、度数の合計でわります。\n最頻値は、度数が最大の階級の、階級値です。\n中央値は、度数を小さいほうから数えて、真ん中の順位が入る階級です。\nコツ。\n度数分布表の平均値は、もとのデータの平均値と、少しずれることがあります。\n階級の中を、真ん中の値で代表させているためです。", "h": "d32ac16372"}, {"id": "s1", "label": "STEP 1", "text": "ステップ1。\n階級値。\n5、15、25、（それぞれ、3、5、2、人）", "h": "0e88bb677e"}, {"id": "s2", "label": "STEP 2", "text": "ステップ2。\n(1)平均値。\n10、分の、5かける3たす15かける5たす25かける2は、10、分の、15たす75たす50。\nこれを計算して、14、（点）", "h": "f65aaef01b"}, {"id": "s3", "label": "STEP 3", "text": "ステップ3。\n(2)最頻値。\n度数が最大（、5、人）の階級、10相似20、の階級値、15、（点）", "h": "22d8b90961"}, {"id": "s4", "label": "STEP 4", "text": "ステップ4。\n(3)中央値の階級。\n10、人なので、5、番目と、6、番目の平均。\n累積度数は、3、8、10。\n5、番目、6、番目はともに、10相似20、点の階級", "h": "db62d5e1e8"}, {"id": "a", "label": "答案", "text": "答案は、1番、14点、2番、15点、3番、10点以上20点未満", "h": "73f89e2f73"}, {"id": "p1", "label": "練習1", "text": "練習問題、1。\n10人の得点：10点以上20点未満が2人、20点以上30点未満が6人、30点以上40点未満が2人。\n平均値、最頻値、中央値がふくまれる階級", "h": "d736eb94a1"}, {"id": "p2", "label": "練習2", "text": "練習問題、2。\n20人の得点：ゼロ点以上4点未満が4人、4点以上8点未満が10人、8点以上12点未満が6人。\n平均値、最頻値、中央値がふくまれる階級", "h": "9c2e2d20b3"}, {"id": "p3", "label": "練習3", "text": "練習問題、3。\n10人の得点：ゼロ点以上5点未満が1人、5点以上10点未満が3人、10点以上15点未満が4人、15点以上20点未満が2人。\n平均値、最頻値、中央値がふくまれる階級", "h": "f3c25f073e"}]}</script><!--/voice--><script src="voice.js" defer></script><script src="sfx.js" defer></script></body>
 </html>

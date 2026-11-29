@@ -1,42 +1,38 @@
 <!DOCTYPE html>
+
 <html lang="ja">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" type="image/svg+xml" href="icon/icon-light.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="icon/favicon-32.png">
-<link rel="apple-touch-icon" href="icon/apple-touch-icon.png">
-<link rel="manifest" href="icon/manifest.webmanifest">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<link href="icon/icon-light.svg" rel="icon" type="image/svg+xml"/>
+<link href="icon/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="icon/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon/manifest.webmanifest" rel="manifest"/>
 <title>例題2 分散・標準偏差（偏差を使う） | 数ラボ</title>
-<meta name="description" content="分散・標準偏差（偏差を使う）の解き方を、例題・STEP解答・答案の形で解説。練習問題と解答つき。">
-<link rel="stylesheet" href="katex/katex.min.css">
-<link rel="stylesheet" href="style.css">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259" crossorigin="anonymous"></script>
-<link rel="stylesheet" href="keiryo.css">
-</head>
+<meta content="分散・標準偏差（偏差を使う）の解き方を、例題・STEP解答・答案の形で解説。練習問題と解答つき。" name="description"/>
+<link href="katex/katex.min.css" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259"></script>
+<link href="keiryo.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&amp;display=swap" rel="stylesheet"/></head>
 <body>
 <header class="site-h"><div class="wrap">
-<a class="logo" href="index.html"><img src="logo.png" alt="数ラボ（SUU LAB）" width="291" height="108"></a>
+<a class="logo" href="index.html"><img alt="数ラボ（SUU LAB）" height="108" src="logo.png" width="291"/></a>
 <nav><a href="index.html">ホーム</a><a href="about.html">このサイトについて</a><a href="contact.html">お問い合わせ</a></nav>
 </div></header>
 <main class="wrap">
-
 <p class="crumb"><a href="index.html">ホーム</a> ＞ <a href="subject-1.html">数学I</a> ＞ <a href="unit-bunsan.html">分散・標準偏差・相関</a> ＞ 例題2</p>
 <!-- 広告枠（上）：AdSense承認後、ここに広告コードを貼る -->
-
 <h1 class="lh"><span class="lbadge">例題 2</span><span class="lsub">データの分析　分散・標準偏差（偏差を使う）</span></h1>
-<div class="qbox"><div class="qt"><p>次のデータの平均値、分散、標準偏差を求めよ。</p><p>(1) \(1\), \(3\), \(3\), \(5\)　(2) \(2\), \(4\), \(4\), \(4\), \(5\), \(5\), \(7\), \(9\)</p></div></div>
-<section class="bar navy"><h2>解き方（まず考え方）</h2><ul><li>偏差 \(=\) 値 \(-\) 平均値。<b>分散 \(s^2=\dfrac{(\text{偏差})^2\text{の和}}{\text{データの個数}}\)</b>。標準偏差 \(s=\sqrt{s^2}\)。</li><li>偏差の和は \(0\) になる（検算に使える）。</li></ul><div class="tip"><span class="tip-h">コツ</span><p>分散は「偏差の2乗の<b>平均</b>」。2乗の和を個数 \(n\) で割る（\(n-1\) ではない：数Iではこの定義）。</p></div></section>
-<section class="bar navy"><h2>解答</h2><div class="step"><div class="step-h"><span class="badge">STEP 1</span> (1) 平均値</div><div class="step-b"><p>\(\dfrac{1+3+3+5}4=3\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> (1) 偏差の2乗</div><div class="step-b"><p>偏差 \(-2,\ 0,\ 0,\ 2\)。2乗は \(4,\ 0,\ 0,\ 4\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> (1) 分散・標準偏差</div><div class="step-b"><p>\(s^2=\dfrac84=2\)、\(s=\sqrt2\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 4</span> (2) 平均値</div><div class="step-b"><p>\(\dfrac{2+4+4+4+5+5+7+9}8=5\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 5</span> (2) 偏差の2乗</div><div class="step-b"><p>偏差 \(-3,-1,-1,-1,0,0,2,4\)。2乗の和 \(9+1+1+1+0+0+4+16=32\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 6</span> (2) 分散・標準偏差</div><div class="step-b"><p>\(s^2=\dfrac{32}8=4\)、\(s=2\)</p></div></div></section>
-<div class="abox"><p class="ah">【答案（テストに書く形）】 </p>\[ (1)\ \overline x=3,\ s^2=2,\ s=\sqrt2\qquad(2)\ \overline x=5,\ s^2=4,\ s=2 \]<p class="ans-mark">答</p></div>
-<section class="bar navy"><h2>練習問題 2</h2><p class="pask-h">次を求めよ。</p><ol class="prac"><li>\(3\), \(5\), \(5\), \(7\)</li><li>\(6\), \(8\), \(10\), \(12\)</li><li>\(1\), \(3\), \(5\), \(5\), \(5\), \(5\), \(7\), \(9\)</li></ol></section>
-
+<div class="qbox" data-v="q"><div class="qt"><p>次のデータの平均値、分散、標準偏差を求めよ。</p><p>(1) \(1\), \(3\), \(3\), \(5\)　(2) \(2\), \(4\), \(4\), \(4\), \(5\), \(5\), \(7\), \(9\)</p></div></div>
+<section class="bar navy" data-v="h"><h2>使う公式とコツ</h2><div class="tip"><span class="tip-h">公式</span>\[ \text{偏差}=\text{値}-\text{平均値},\qquad s^2=\dfrac{(\text{偏差})^2\text{ の和}}{\text{データの個数}},\qquad s=\sqrt{s^2} \]<p>偏差の和は \(0\) になる（検算に使える）</p></div><div class="tip"><span class="tip-h">コツ</span><p>分散は「偏差の2乗の平均」。2乗の和を個数 \(n\) でわる（\(n-1\) ではない。数Ⅰではこの定義）。</p></div></section>
+<section class="bar navy"><h2>解答</h2><div class="step" data-v="s1"><div class="step-h"><span class="badge">STEP 1</span> (1) 平均値</div><div class="step-b"><p>\(\dfrac{1+3+3+5}4=3\)</p></div></div><div class="step" data-v="s2"><div class="step-h"><span class="badge">STEP 2</span> (1) 偏差の2乗</div><div class="step-b"><p>偏差 \(-2,\ 0,\ 0,\ 2\)。2乗は \(4,\ 0,\ 0,\ 4\)</p></div></div><div class="step" data-v="s3"><div class="step-h"><span class="badge">STEP 3</span> (1) 分散・標準偏差</div><div class="step-b"><p>\(s^2=\dfrac84=2\)、\(s=\sqrt2\)</p></div></div><div class="step" data-v="s4"><div class="step-h"><span class="badge">STEP 4</span> (2) 平均値</div><div class="step-b"><p>\(\dfrac{2+4+4+4+5+5+7+9}8=5\)</p></div></div><div class="step" data-v="s5"><div class="step-h"><span class="badge">STEP 5</span> (2) 偏差の2乗</div><div class="step-b"><p>偏差 \(-3,-1,-1,-1,0,0,2,4\)。2乗の和 \(9+1+1+1+0+0+4+16=32\)</p></div></div><div class="step" data-v="s6"><div class="step-h"><span class="badge">STEP 6</span> (2) 分散・標準偏差</div><div class="step-b"><p>\(s^2=\dfrac{32}8=4\)、\(s=2\)</p></div></div></section>
+<div class="abox" data-v="a"><p class="ah">【答案（テストに書く形）】 </p>\[ (1)\ \overline x=3,\ s^2=2,\ s=\sqrt2\qquad(2)\ \overline x=5,\ s^2=4,\ s=2 \]<p class="ans-mark">答</p></div>
+<section class="bar navy"><h2>練習問題 2</h2><p class="pask-h">次を求めよ。</p><ol class="prac"><li data-v="p1">\(3\), \(5\), \(5\), \(7\)</li><li data-v="p2">\(6\), \(8\), \(10\), \(12\)</li><li data-v="p3">\(1\), \(3\), \(5\), \(5\), \(5\), \(5\), \(7\), \(9\)</li></ol></section>
 <p><a class="btn" href="kaito-dat12.html">解答を見る（別冊）</a></p>
 <!-- 広告枠（中）：AdSense承認後、ここに広告コードを貼る -->
 <nav class="pn"><a href="dat05.html">← 前の例題</a><a href="dat06.html">次の例題 →</a></nav>
 <!-- 広告枠（下）：AdSense承認後、ここに広告コードを貼る -->
-<p class="dl">PDF：<a href="pdf/data-mondai.pdf">問題編（データの分析・全ページ）</a>　<a href="pdf/data-bessatsu.pdf">別冊 練習問題の解答</a></p>
-
 </main>
 <footer class="site-f"><div class="wrap">
 <p><a href="about.html">このサイトについて</a>｜<a href="contact.html">お問い合わせ</a>｜<a href="privacy.html">プライバシーポリシー</a></p>
@@ -47,5 +43,5 @@
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],throwOnError:false});
 </script>
-</body>
+<link rel="stylesheet" href="voice.css"><!--voice--><script type="application/json" id="voice-data">{"parts": [{"id": "q", "label": "問題", "text": "例題2。\n分散・標準偏差（偏差を使う）\n次のデータの平均値、分散、標準偏差を求めます。\n(1)、1、3、3、5、(2)、2、4、4、4、5、5、7、9。", "h": "597a1f25fd"}, {"id": "h", "label": "考え方", "text": "使う公式とコツです。\n公式。\n偏差は、値ひく平均値です。\n分散は、偏差のにじょうの和を、データの個数でわります。\n標準偏差は、分散の平方根です。\n偏差の和は、ゼロになるので、検算に使えます。\nコツ。\n分散は、偏差のにじょうの平均です。\nにじょうの和を、個数エヌでわります。\nエヌひく1ではありません。\n数学1では、この定義を使います。", "h": "f1b2ee953c"}, {"id": "s1", "label": "STEP 1", "text": "ステップ1。\n(1)平均値。\n4、分の、1たす3たす3たす5は、3", "h": "34dc182baf"}, {"id": "s2", "label": "STEP 2", "text": "ステップ2。\n(1)偏差のにじょう。\n偏差、マイナス2、ゼロ、ゼロ、2。\nにじょうは、4、ゼロ、ゼロ、4", "h": "6428745aac"}, {"id": "s3", "label": "STEP 3", "text": "ステップ3。\n(1)分散、標準偏差。\nエスの、にじょうは、4分の8。\nこれを計算して、2、エスは、ルート2になります", "h": "4388f6c801"}, {"id": "s4", "label": "STEP 4", "text": "ステップ4。\n(2)平均値。\n8、分の、2たす4たす4たす4たす5たす5たす7たす9は、5", "h": "9203076275"}, {"id": "s5", "label": "STEP 5", "text": "ステップ5。\n(2)偏差のにじょう。\n偏差、マイナス3、マイナス1、マイナス1、マイナス1、ゼロ、ゼロ、2、4。\nにじょうの和、9たす1たす1たす1たすゼロたすゼロたす4たす16は、32", "h": "f8282a4d3a"}, {"id": "s6", "label": "STEP 6", "text": "ステップ6。\n(2)分散、標準偏差。\nエスの、にじょうは、8分の32。\nこれを計算して、4、エスは、2になります", "h": "7cc5f6c681"}, {"id": "a", "label": "答案", "text": "答案は、1番、エックスバーは、3、エスの、にじょうは、2、エスは、ルート2、2番、エックスバーは、5、エスの、にじょうは、4、エスは、2", "h": "9f1f466952"}, {"id": "p1", "label": "練習1", "text": "練習問題、1。\n3、5、5、7", "h": "48922e0dd9"}, {"id": "p2", "label": "練習2", "text": "練習問題、2。\n6、8、10、12", "h": "f524256814"}, {"id": "p3", "label": "練習3", "text": "練習問題、3。\n1、3、5、5、5、5、7、9", "h": "48732ef87b"}]}</script><!--/voice--><script src="voice.js" defer></script><script src="sfx.js" defer></script></body>
 </html>

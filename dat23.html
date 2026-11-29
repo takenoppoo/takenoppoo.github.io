@@ -1,42 +1,38 @@
 <!DOCTYPE html>
+
 <html lang="ja">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" type="image/svg+xml" href="icon/icon-light.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="icon/favicon-32.png">
-<link rel="apple-touch-icon" href="icon/apple-touch-icon.png">
-<link rel="manifest" href="icon/manifest.webmanifest">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<link href="icon/icon-light.svg" rel="icon" type="image/svg+xml"/>
+<link href="icon/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="icon/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon/manifest.webmanifest" rel="manifest"/>
 <title>例題9 度数分布表から分散・標準偏差を求める | 数ラボ</title>
-<meta name="description" content="度数分布表から分散・標準偏差を求めるの解き方を、例題・STEP解答・答案の形で解説。練習問題と解答つき。">
-<link rel="stylesheet" href="katex/katex.min.css">
-<link rel="stylesheet" href="style.css">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259" crossorigin="anonymous"></script>
-<link rel="stylesheet" href="keiryo.css">
-</head>
+<meta content="度数分布表から分散・標準偏差を求めるの解き方を、例題・STEP解答・答案の形で解説。練習問題と解答つき。" name="description"/>
+<link href="katex/katex.min.css" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259"></script>
+<link href="keiryo.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&amp;display=swap" rel="stylesheet"/></head>
 <body>
 <header class="site-h"><div class="wrap">
-<a class="logo" href="index.html"><img src="logo.png" alt="数ラボ（SUU LAB）" width="291" height="108"></a>
+<a class="logo" href="index.html"><img alt="数ラボ（SUU LAB）" height="108" src="logo.png" width="291"/></a>
 <nav><a href="index.html">ホーム</a><a href="about.html">このサイトについて</a><a href="contact.html">お問い合わせ</a></nav>
 </div></header>
 <main class="wrap">
-
 <p class="crumb"><a href="index.html">ホーム</a> ＞ <a href="subject-1.html">数学I</a> ＞ <a href="unit-bunsan.html">分散・標準偏差・相関</a> ＞ 例題9</p>
 <!-- 広告枠（上）：AdSense承認後、ここに広告コードを貼る -->
-
 <h1 class="lh"><span class="lbadge">例題 9</span><span class="lsub">データの分析　度数分布表から分散・標準偏差を求める</span></h1>
-<div class="qbox"><div class="qt"><p>階級値が 10, 20, 30, 40 で、度数がそれぞれ 2, 3, 4, 1（計10人）の度数分布表がある。階級値を使って、平均値、分散を求めよ。</p></div></div>
-<section class="bar navy"><h2>解き方（まず考え方）</h2>\[ s^2=\overline{x^2}-\bar x^2\quad(\text{2乗の平均}-\text{平均の2乗}) \]<ul><li>階級値 \(\times\) 度数 を足して平均。2乗の平均も、<b>階級値の2乗 \(\times\) 度数</b>を足して求める。</li></ul><div class="tip"><span class="tip-h">コツ</span><p>標準偏差は分散の平方根（上の問題で \(\sqrt{84}=2\sqrt{21}\) など）。単位がデータと同じになる。</p></div></section>
-<section class="bar navy"><h2>解答</h2><div class="step"><div class="step-h"><span class="badge">STEP 1</span> 平均値</div><div class="step-b"><p>\((10\cdot2+20\cdot3+30\cdot4+40\cdot1)\div10=240\div10=24\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> 2乗の平均</div><div class="step-b"><p>\((100\cdot2+400\cdot3+900\cdot4+1600\cdot1)\div10=6600\div10=660\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> 分散</div><div class="step-b"><p>\(660-24^2=660-576=84\)</p></div></div></section>
-<div class="abox"><p class="ah">【答案（テストに書く形）】 </p>\[ \text{平均}24,\ \ \text{分散}84 \]<p class="ans-mark">答</p></div>
-<section class="bar navy"><h2>練習問題 9</h2><p class="pask-h">次を求めよ。</p><ol class="prac"><li>階級値 10, 20, 30、度数 1, 2, 1 の平均値と分散</li><li>階級値 20, 40, 60、度数 2, 5, 3 の平均値と分散</li><li>階級値 5, 15, 25, 35、度数 1, 3, 4, 2 の平均値と分散</li></ol></section>
-
+<div class="qbox" data-v="q"><div class="qt"><p>階級値が 10, 20, 30, 40 で、度数がそれぞれ 2, 3, 4, 1（計10人）の度数分布表がある。階級値を使って、平均値、分散を求めよ。</p></div></div>
+<section class="bar navy" data-v="h"><h2>使う公式とコツ</h2><div class="tip"><span class="tip-h">公式</span>\[ s^2=\overline{x^2}-\overline{x}^2 \]<p>度数分布表では、階級値 × 度数 を足して平均する。2乗の平均も、階級値の2乗 × 度数 を足して求める</p></div><div class="tip"><span class="tip-h">コツ</span><p>標準偏差は分散の平方根。単位がデータと同じになる。</p></div></section>
+<section class="bar navy"><h2>解答</h2><div class="step" data-v="s1"><div class="step-h"><span class="badge">STEP 1</span> 平均値</div><div class="step-b"><p>\((10\cdot2+20\cdot3+30\cdot4+40\cdot1)\div10=240\div10=24\)</p></div></div><div class="step" data-v="s2"><div class="step-h"><span class="badge">STEP 2</span> 2乗の平均</div><div class="step-b"><p>\((100\cdot2+400\cdot3+900\cdot4+1600\cdot1)\div10=6600\div10=660\)</p></div></div><div class="step" data-v="s3"><div class="step-h"><span class="badge">STEP 3</span> 分散</div><div class="step-b"><p>\(660-24^2=660-576=84\)</p></div></div></section>
+<div class="abox" data-v="a"><p class="ah">【答案（テストに書く形）】 </p>\[ \text{平均}24,\ \ \text{分散}84 \]<p class="ans-mark">答</p></div>
+<section class="bar navy"><h2>練習問題 9</h2><p class="pask-h">次を求めよ。</p><ol class="prac"><li data-v="p1">階級値 10, 20, 30、度数 1, 2, 1 の平均値と分散</li><li data-v="p2">階級値 20, 40, 60、度数 2, 5, 3 の平均値と分散</li><li data-v="p3">階級値 5, 15, 25, 35、度数 1, 3, 4, 2 の平均値と分散</li></ol></section>
 <p><a class="btn" href="kaito-dat23.html">解答を見る（別冊）</a></p>
 <!-- 広告枠（中）：AdSense承認後、ここに広告コードを貼る -->
 <nav class="pn"><a href="dat14.html">← 前の例題</a><a href="dat24.html">次の例題 →</a></nav>
 <!-- 広告枠（下）：AdSense承認後、ここに広告コードを貼る -->
-<p class="dl">PDF：<a href="pdf/data-mondai.pdf">問題編（データの分析・全ページ）</a>　<a href="pdf/data-bessatsu.pdf">別冊 練習問題の解答</a></p>
-
 </main>
 <footer class="site-f"><div class="wrap">
 <p><a href="about.html">このサイトについて</a>｜<a href="contact.html">お問い合わせ</a>｜<a href="privacy.html">プライバシーポリシー</a></p>
@@ -47,5 +43,5 @@
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],throwOnError:false});
 </script>
-</body>
+<link rel="stylesheet" href="voice.css"><!--voice--><script type="application/json" id="voice-data">{"parts": [{"id": "q", "label": "問題", "text": "例題9。\n度数分布表から分散・標準偏差を求める\n階級値が10、20、30、40で、度数がそれぞれ2、3、4、1（計10人）の度数分布表がある。\n階級値を使って、平均値、分散を求めます。", "h": "d1cc3edeee"}, {"id": "h", "label": "考え方", "text": "使う公式とコツです。\n公式。\n分散は、にじょうの平均、ひく、平均のにじょうです。\n度数分布表では、階級値かける度数を足して、平均を求めます。\nにじょうの平均も、階級値のにじょうかける度数を足して、求めます。\nコツ。\n標準偏差は、分散の平方根です。\n単位が、データと同じになります。", "h": "3eebf6ffa2"}, {"id": "s1", "label": "STEP 1", "text": "ステップ1。\n平均値。\nかっこ、10かける2たす20かける3たす30かける4たす40かける1、かっこ閉じ、わる10は、240わる10。\nこれを計算して、24", "h": "dfa5d1d973"}, {"id": "s2", "label": "STEP 2", "text": "ステップ2。\nにじょうの平均。\nかっこ、100かける2たす400かける3たす900かける4たす1600かける1、かっこ閉じ、わる10は、6600わる10。\nこれを計算して、660", "h": "7fe13a8992"}, {"id": "s3", "label": "STEP 3", "text": "ステップ3。\n分散。\n660ひく24の、にじょうは、660ひく576。\nこれを計算して、84になります", "h": "712b7874ed"}, {"id": "a", "label": "答案", "text": "答案は、平均24、分散84", "h": "8a4ee2a2a3"}, {"id": "p1", "label": "練習1", "text": "練習問題、1。\n階級値10、20、30、度数1、2、1の平均値と分散", "h": "6b034f1216"}, {"id": "p2", "label": "練習2", "text": "練習問題、2。\n階級値20、40、60、度数2、5、3の平均値と分散", "h": "81b1caca7f"}, {"id": "p3", "label": "練習3", "text": "練習問題、3。\n階級値5、15、25、35、度数1、3、4、2の平均値と分散", "h": "ff18c7ee25"}]}</script><!--/voice--><script src="voice.js" defer></script><script src="sfx.js" defer></script></body>
 </html>

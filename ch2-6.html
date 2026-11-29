@@ -1,44 +1,37 @@
 <!DOCTYPE html>
+
 <html lang="ja">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" type="image/svg+xml" href="icon/icon-light.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="icon/favicon-32.png">
-<link rel="apple-touch-icon" href="icon/apple-touch-icon.png">
-<link rel="manifest" href="icon/manifest.webmanifest">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<link href="icon/icon-light.svg" rel="icon" type="image/svg+xml"/>
+<link href="icon/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="icon/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon/manifest.webmanifest" rel="manifest"/>
 <title>例題6 要素の個数（「または」の個数） | 数ラボ</title>
-<meta name="description" content="n(A∪B)=n(A)+n(B)−n(A∩B) を使った、倍数の個数の求め方を解説。練習問題と解答つき。">
-<link rel="stylesheet" href="katex/katex.min.css">
-<link rel="stylesheet" href="style.css">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259" crossorigin="anonymous"></script>
-
-</head>
+<meta content="n(A∪B)=n(A)+n(B)−n(A∩B) を使った、倍数の個数の求め方を解説。練習問題と解答つき。" name="description"/>
+<link href="katex/katex.min.css" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259"></script>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&amp;display=swap" rel="stylesheet"/></head>
 <body class="ch2">
 <header class="site-h"><div class="wrap">
-<a class="logo" href="index.html"><img src="logo.png" alt="数ラボ（SUU LAB）" width="291" height="108"></a>
+<a class="logo" href="index.html"><img alt="数ラボ（SUU LAB）" height="108" src="logo.png" width="291"/></a>
 <nav><a href="index.html">ホーム</a><a href="about.html">このサイトについて</a><a href="contact.html">お問い合わせ</a></nav>
 </div></header>
 <main class="wrap">
-
 <p class="crumb"><a href="index.html">ホーム</a> ＞ <a href="subject-1.html">数学I</a> ＞ <a href="unit-shugo.html">集合</a> ＞ 例題6</p>
 <!-- 広告枠（上）：AdSense承認後、ここに広告コードを貼る -->
-
 <h1 class="lh"><span class="lbadge">例題 6</span><span class="lsub">第2章　集合と命題　要素の個数（和集合）</span></h1>
-<div class="qbox"><p>\(1\) から \(100\) までの整数のうち、\(3\) の倍数または \(5\) の倍数は何個あるか。</p></div>
-<section class="bar navy"><h2>解き方（まず考え方）</h2><p>集合 \(A\) の要素の個数を \(n(A)\) と書く。「または」の個数は、次の式で求める。</p>\[ n(A\cup B)=n(A)+n(B)-n(A\cap B) \]<p>\(A\) と \(B\) の両方に入る要素は2回数えてしまうので、\(n(A\cap B)\) を<b>1回ぶん引く</b>。「\(3\) の倍数かつ \(5\) の倍数」は、\(3\) と \(5\) の<b>最小公倍数 \(15\) の倍数</b>。</p><div class="fig"><svg viewBox="0 0 240 120" role="img" aria-label="図"><defs><clipPath id="a5"><circle cx="95" cy="60" r="42"/></clipPath><clipPath id="b5"><circle cx="145" cy="60" r="42"/></clipPath></defs><circle cx="95" cy="60" r="42" fill="#9fb8e8"/><circle cx="145" cy="60" r="42" fill="#9fb8e8"/><rect x="4" y="4" width="232" height="112" rx="6" fill="none" stroke="#555" stroke-width="1.5"/><circle cx="95" cy="60" r="42" fill="none" stroke="#1F4E9A" stroke-width="2"/><circle cx="145" cy="60" r="42" fill="none" stroke="#1F4E9A" stroke-width="2"/><text x="14" y="20" font-size="14" font-weight="700">U</text><text x="60" y="24" font-size="15" font-weight="700" fill="#1F4E9A">A</text><text x="176" y="24" font-size="15" font-weight="700" fill="#1F4E9A">B</text><text x="70" y="64" font-size="15" text-anchor="middle">27</text><text x="120" y="64" font-size="15" text-anchor="middle">6</text><text x="170" y="64" font-size="15" text-anchor="middle">14</text><text x="211" y="104" font-size="15" text-anchor="middle"></text></svg><p class="figcap">4つの領域に分けて数を書く：\(n(A)=27+6=33\)、\(n(B)=14+6=20\)。色の部分の合計が \(n(A\cup B)=27+6+14=47\)</p></div></section>
-<section class="bar navy"><h2>解答</h2><div class="step"><div class="step-h"><span class="badge">STEP 1</span> \(A\)：\(3\) の倍数、\(B\)：\(5\) の倍数 とおいて、個数を数える</div><div class="step-b"><p>\(3\times33=99\le100<3\times34\) より \(n(A)=33\)<br>\(5\times20=100\) より \(n(B)=20\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> \(A\cap B\)（\(15\) の倍数）の個数を数える</div><div class="step-b"><p>\(15\times6=90\le100<15\times7\) より \(n(A\cap B)=6\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> 公式に入れる</div><div class="step-b"><p>\(n(A\cup B)=33+20-6=47\)</p></div></div></section>
-<div class="ktw"><section class="bar navy"><h2>解くコツ</h2><ul class="kt"><li>数が出る問題は、ベン図の4つの領域（\(A\) だけ・共通・\(B\) だけ・どちらでもない）に分けて数を書きこむ。</li><li>「\(a\) の倍数かつ \(b\) の倍数」は最小公倍数の倍数。個数は \(N\div a\) の商（余りは切り捨て）。</li></ul></section></div>
-
-<div class="abox tx"><p class="ah">【答案（テストに書く形）】</p>\[ n(A\cup B)=n(A)+n(B)-n(A\cap B)=33+20-6=47 \]<p>（\(A\)：\(3\) の倍数、\(B\)：\(5\) の倍数）</p><p class="ans-mark">答　47 個</p></div>
-<section class="bar navy"><h2>練習問題 6</h2><ol class="prac txt"><li>\(1\) から \(100\) までの整数のうち、\(4\) の倍数または \(6\) の倍数は何個あるか。</li><li>\(1\) から \(200\) までの整数のうち、\(3\) の倍数または \(7\) の倍数は何個あるか。</li><li>\(1\) から \(120\) までの整数のうち、\(5\) の倍数または \(8\) の倍数は何個あるか。</li></ol></section>
-
+<div class="qbox" data-v="q"><p>\(1\) から \(100\) までの整数のうち、\(3\) の倍数または \(5\) の倍数は何個あるか。</p></div>
+<section class="bar navy" data-v="h"><h2>使う公式とコツ</h2><div class="tip"><span class="tip-h">公式</span>\[ n(A\cup B)=n(A)+n(B)-n(A\cap B) \]<p>\(n(A)\) は、集合 \(A\) の要素の個数。両方に入る要素は2回数えてしまうので、\(n(A\cap B)\) を1回ぶん引く</p><div class="fig"><svg aria-label="図" role="img" viewbox="0 0 240 120"><defs><clippath id="a5"><circle cx="95" cy="60" r="42"></circle></clippath><clippath id="b5"><circle cx="145" cy="60" r="42"></circle></clippath></defs><circle cx="95" cy="60" fill="#9fb8e8" r="42"></circle><circle cx="145" cy="60" fill="#9fb8e8" r="42"></circle><rect fill="none" height="112" rx="6" stroke="#555" stroke-width="1.5" width="232" x="4" y="4"></rect><circle cx="95" cy="60" fill="none" r="42" stroke="#1F4E9A" stroke-width="2"></circle><circle cx="145" cy="60" fill="none" r="42" stroke="#1F4E9A" stroke-width="2"></circle><text font-size="14" font-weight="700" x="14" y="20">U</text><text fill="#1F4E9A" font-size="15" font-weight="700" x="60" y="24">A</text><text fill="#1F4E9A" font-size="15" font-weight="700" x="176" y="24">B</text><text font-size="15" text-anchor="middle" x="70" y="64">27</text><text font-size="15" text-anchor="middle" x="120" y="64">6</text><text font-size="15" text-anchor="middle" x="170" y="64">14</text><text font-size="15" text-anchor="middle" x="211" y="104"></text></svg><p class="figcap">4つの領域に分けて数を書く：\(n(A)=27+6=33\)、\(n(B)=14+6=20\)。色の部分の合計が \(n(A\cup B)=27+6+14=47\)</p></div></div><div class="tip"><span class="tip-h">コツ</span><p>4つの領域（\(A\) だけ・共通・\(B\) だけ・どちらでもない）に分けて数を書きこむ。「\(a\) の倍数かつ \(b\) の倍数」は最小公倍数の倍数。個数は \(N\div a\) の商（余りは切り捨て）。</p></div></section>
+<section class="bar navy"><h2>解答</h2><div class="step" data-v="s1"><div class="step-h"><span class="badge">STEP 1</span> \(A\)：\(3\) の倍数、\(B\)：\(5\) の倍数 とおいて、個数を数える</div><div class="step-b"><p>\(3\times33=99\le100&lt;3\times34\) より \(n(A)=33\)<br/>\(5\times20=100\) より \(n(B)=20\)</p></div></div><div class="step" data-v="s2"><div class="step-h"><span class="badge">STEP 2</span> \(A\cap B\)（\(15\) の倍数）の個数を数える</div><div class="step-b"><p>\(15\times6=90\le100&lt;15\times7\) より \(n(A\cap B)=6\)</p></div></div><div class="step" data-v="s3"><div class="step-h"><span class="badge">STEP 3</span> 公式に入れる</div><div class="step-b"><p>\(n(A\cup B)=33+20-6=47\)</p></div></div></section>
+<div class="abox tx" data-v="a"><p class="ah">【答案（テストに書く形）】</p>\[ n(A\cup B)=n(A)+n(B)-n(A\cap B)=33+20-6=47 \]<p>（\(A\)：\(3\) の倍数、\(B\)：\(5\) の倍数）</p><p class="ans-mark">答　47 個</p></div>
+<section class="bar navy"><h2>練習問題 6</h2><ol class="prac txt"><li data-v="p1">\(1\) から \(100\) までの整数のうち、\(4\) の倍数または \(6\) の倍数は何個あるか。</li><li data-v="p2">\(1\) から \(200\) までの整数のうち、\(3\) の倍数または \(7\) の倍数は何個あるか。</li><li data-v="p3">\(1\) から \(120\) までの整数のうち、\(5\) の倍数または \(8\) の倍数は何個あるか。</li></ol></section>
 <p><a class="btn" href="kaito-ch2-6.html">解答を見る（別冊）</a></p>
 <!-- 広告枠（中）：AdSense承認後、ここに広告コードを貼る -->
 <nav class="pn"><a href="ch2-5.html">← 前の例題</a><a href="ch2-7.html">次の例題 →</a></nav>
 <!-- 広告枠（下）：AdSense承認後、ここに広告コードを貼る -->
-<p class="dl">PDF：<a href="pdf/ch2-mondai.pdf">問題編（第2章 全ページ）</a>　<a href="pdf/ch2-bessatsu.pdf">別冊 練習問題の解答（第2章）</a></p>
-
 </main>
 <footer class="site-f"><div class="wrap">
 <p><a href="about.html">このサイトについて</a>｜<a href="contact.html">お問い合わせ</a>｜<a href="privacy.html">プライバシーポリシー</a></p>
@@ -49,5 +42,5 @@
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],throwOnError:false});
 </script>
-</body>
+<script defer="" src="sfx.js"></script><link rel="stylesheet" href="voice.css"><!--voice--><script type="application/json" id="voice-data">{"parts": [{"id": "q", "label": "問題", "text": "例題6。\n要素の個数（和集合）\n1、から、100、までの整数のうち、3、の倍数または、5、の倍数は何個あるか。", "h": "7b7c0b1394"}, {"id": "h", "label": "考え方", "text": "使う公式とコツです。\n公式。\nエーまたはビーの要素の個数は、エーの個数たすビーの個数ひく共通部分の個数、です。\n両方に入る要素は、2回数えてしまうので、共通部分を1回ぶん引きます。\nコツ。\n4つの領域に分けて、数を書きこみます。\n『エーの倍数かつビーの倍数』は、最小公倍数の倍数です。\n個数は、割り算の商で、余りは切り捨てます。", "h": "3d5ee4efe6"}, {"id": "s1", "label": "STEP 1", "text": "ステップ1。\nエー、：、3、の倍数、ビー、：、5、の倍数とおいて、個数を数えます。\n3かける33は、100が、99以上3かける34未満、より、エーの要素の個数は、33\n5かける20は、100、より、ビーの要素の個数は、20", "h": "78ba510c86"}, {"id": "s2", "label": "STEP 2", "text": "ステップ2。\nエー、共通部分、ビー、（、15、の倍数）の個数を数えます。\n15かける6は、100が、90以上15かける7未満、より、エー、共通部分、ビーの要素の個数は、6", "h": "b4215a3ec5"}, {"id": "s3", "label": "STEP 3", "text": "ステップ3。\n公式に入れます。\nエー、和集合、ビーの要素の個数は、33たす20ひく6。\nこれを計算して、47になります", "h": "14bf8aa778"}, {"id": "a", "label": "答案", "text": "答案は、エー、和集合、ビーの要素の個数は、エーの要素の個数たすビーの要素の個数ひくエー、共通部分、ビーの要素の個数。\n33たす20ひく6。\nこれを計算して、47", "h": "00f33125e1"}, {"id": "p1", "label": "練習1", "text": "練習問題、1。\n1、から、100、までの整数のうち、4、の倍数または、6、の倍数は何個あるか。", "h": "f82675f0e0"}, {"id": "p2", "label": "練習2", "text": "練習問題、2。\n1、から、200、までの整数のうち、3、の倍数または、7、の倍数は何個あるか。", "h": "c12ed43078"}, {"id": "p3", "label": "練習3", "text": "練習問題、3。\n1、から、120、までの整数のうち、5、の倍数または、8、の倍数は何個あるか。", "h": "e33f8ec899"}]}</script><!--/voice--><script src="voice.js" defer></script></body>
 </html>

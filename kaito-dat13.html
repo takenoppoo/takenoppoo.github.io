@@ -1,41 +1,40 @@
 <!DOCTYPE html>
+
 <html lang="ja">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" type="image/svg+xml" href="icon/icon-light.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="icon/favicon-32.png">
-<link rel="apple-touch-icon" href="icon/apple-touch-icon.png">
-<link rel="manifest" href="icon/manifest.webmanifest">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<link href="icon/icon-light.svg" rel="icon" type="image/svg+xml"/>
+<link href="icon/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="icon/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon/manifest.webmanifest" rel="manifest"/>
 <title>例題5の練習問題の解答 変量の変換と標準化 | 数ラボ</title>
-<meta name="description" content="データの分析 変量の変換と標準化 の練習問題の解答。手順と答案つき。">
-<link rel="stylesheet" href="katex/katex.min.css">
-<link rel="stylesheet" href="style.css">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259" crossorigin="anonymous"></script>
-<link rel="stylesheet" href="keiryo.css">
-</head>
+<meta content="データの分析 変量の変換と標準化 の練習問題の解答。手順と答案つき。" name="description"/>
+<link href="katex/katex.min.css" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259"></script>
+<link href="keiryo.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&amp;display=swap" rel="stylesheet"/></head>
 <body>
 <header class="site-h"><div class="wrap">
-<a class="logo" href="index.html"><img src="logo.png" alt="数ラボ（SUU LAB）" width="291" height="108"></a>
+<a class="logo" href="index.html"><img alt="数ラボ（SUU LAB）" height="108" src="logo.png" width="291"/></a>
 <nav><a href="index.html">ホーム</a><a href="about.html">このサイトについて</a><a href="contact.html">お問い合わせ</a></nav>
 </div></header>
 <main class="wrap">
-
 <p class="crumb"><a href="index.html">ホーム</a> ＞ <a href="subject-1.html">数学I</a> ＞ <a href="unit-bunsan.html">分散・標準偏差・相関</a> ＞ <a href="dat13.html">例題5</a> ＞ 解答（別冊）</p>
 <!-- 広告枠（上）：AdSense承認後、ここに広告コードを貼る -->
-<h1 class="lh"><span class="lbadge">別冊</span><span class="lsub">練習問題 5 の解答　変量の変換と標準化</span></h1><section class="bar navy"><h2>練習問題 5 (1)</h2>
+<h1 class="lh"><span class="lbadge">別冊</span><span class="lsub">練習問題 5 の解答　変量の変換と標準化</span></h1><section class="bar navy" data-v="k1"><h2>練習問題 5 (1)</h2>
 <div class="srow"><div class="stx"><p class="pq">\(y=3x-2\)、\(x\) の平均 \(10\)、標準偏差 \(4\) のときの \(y\) の平均と標準偏差</p>
-<p><b>手順</b>　平均 \(3\cdot10-2=28\)。標準偏差 \(3\cdot4=12\)。</p></div></div>
-<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ \overline y=28,\ s_y=12 \]<p class="ans-mark">答</p></div></section><section class="bar navy"><h2>練習問題 5 (2)</h2>
+<div class="step"><div class="step-h"><span class="badge">STEP 1</span> エー・ビーを読みとる</div><div class="step-b"><p>\(y=3x-2\) なので \(a=3,\ b=-2\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> 平均を求める</div><div class="step-b"><p>\(\overline{y}=3\times10-2=28\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> 標準偏差を求める</div><div class="step-b"><p>\(s_y=3\times4=12\)</p></div></div></div></div>
+<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ \overline y=28,\ s_y=12 \]<p class="ans-mark">答</p></div></section><section class="bar navy" data-v="k2"><h2>練習問題 5 (2)</h2>
 <div class="srow"><div class="stx"><p class="pq">平均 \(60\)、標準偏差 \(8\) のテストで \(80\) 点の人の標準化した値 \(z\)</p>
-<p><b>手順</b>　\(\frac{80-60}8=2.5\)。</p></div></div>
-<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ z=2.5 \]<p class="ans-mark">答</p></div></section><section class="bar navy"><h2>練習問題 5 (3)</h2>
+<div class="step"><div class="step-h"><span class="badge">STEP 1</span> 標準化の公式に入れる</div><div class="step-b"><p>\(z=\dfrac{x-\overline{x}}{s}\) に \(x=80,\ \overline{x}=60,\ s=8\) を入れる</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> 計算する</div><div class="step-b"><p>\(z=\dfrac{80-60}{8}=\dfrac{20}{8}\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> 小数にする</div><div class="step-b"><p>\(z=2.5\)</p></div></div></div></div>
+<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ z=2.5 \]<p class="ans-mark">答</p></div></section><section class="bar navy" data-v="k3"><h2>練習問題 5 (3)</h2>
 <div class="srow"><div class="stx"><p class="pq">全員の得点を \(2\) 倍したとき、平均・分散・標準偏差はそれぞれ何倍になるか</p>
-<p><b>手順</b>　平均は \(2\) 倍、標準偏差は \(2\) 倍、分散は \(2^2=4\) 倍。</p></div></div>
+<div class="step"><div class="step-h"><span class="badge">STEP 1</span> \(2\) 倍を式にする</div><div class="step-b"><p>\(y=2x\) なので \(a=2,\ b=0\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> 平均と標準偏差を求める</div><div class="step-b"><p>\(\overline{y}=2\overline{x}\)、\(s_y=2s_x\)。平均も標準偏差も \(2\) 倍</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> 分散を求める</div><div class="step-b"><p>\(s_y^2=2^2s_x^2=4s_x^2\) なので、分散は \(4\) 倍</p></div></div></div></div>
 <div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ \text{平均}2\text{倍},\ \text{分散}4\text{倍},\ \text{標準偏差}2\text{倍} \]<p class="ans-mark">答</p></div></section>
 <!-- 広告枠（下）：AdSense承認後、ここに広告コードを貼る -->
 <p><a class="btn" href="dat13.html">← 例題5にもどる</a></p>
-
 </main>
 <footer class="site-f"><div class="wrap">
 <p><a href="about.html">このサイトについて</a>｜<a href="contact.html">お問い合わせ</a>｜<a href="privacy.html">プライバシーポリシー</a></p>
@@ -46,5 +45,5 @@
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],throwOnError:false});
 </script>
-</body>
+<link rel="stylesheet" href="voice.css"><!--voice--><script type="application/json" id="voice-data">{"parts": [{"id": "k1", "label": "練習問題 5 (1)", "text": "練習問題5の1番。\nワイ、イコール、3エックスひく2、エックス、の平均、10、標準偏差、4、のときの、ワイ、の平均と標準偏差\nステップ1。\nエー、ビーを読みとります。\nワイは、3エックスひく2、なので、エーは、3、ビーは、マイナス2\nステップ2。\n平均を求めます。\nワイバーは、3かける10ひく2。\nこれを計算して、28\nステップ3。\n標準偏差を求めます。\nエスワイは、3かける4。\nこれを計算して、12になります", "h": "013eb14400"}, {"id": "k2", "label": "練習問題 5 (2)", "text": "練習問題5の2番。\n平均、60、標準偏差、8、のテストで、80、点の人の標準化した値、ゼット\nステップ1。\n標準化の公式に入れます。\nゼットは、エス、分の、エックスひくエックスバー、に、エックスは、80、エックスバーは、60、エスは、8、を入れる\nステップ2。\n計算します。\nゼットは、8、分の、80ひく60。\nこれを計算して、8分の20になります\nステップ3。\n小数にします。\nゼットは、2点ご", "h": "dd69b2bb19"}, {"id": "k3", "label": "練習問題 5 (3)", "text": "練習問題5の3番。\n全員の得点を、2、倍したとき、平均、分散、標準偏差はそれぞれ何倍になるか\nステップ1。\n2、倍を式にします。\nワイは、2エックス、なので、エーは、2、ビーは、ゼロ\nステップ2。\n平均と標準偏差を求めます。\nワイバーは、2エックスバー、エスワイは、2エスエックス。\n平均も標準偏差も、2、倍\nステップ3。\n分散を求めます。\nエスワイの、にじょうは、2の、にじょうエスエックスの、にじょう。\nこれを計算して、4エスエックスの、にじょう、なので、分散は、4、倍になります", "h": "fde1b3899c"}]}</script><!--/voice--><script src="voice.js" defer></script><script src="sfx.js" defer></script></body>
 </html>

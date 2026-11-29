@@ -1,44 +1,37 @@
 <!DOCTYPE html>
+
 <html lang="ja">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" type="image/svg+xml" href="icon/icon-light.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="icon/favicon-32.png">
-<link rel="apple-touch-icon" href="icon/apple-touch-icon.png">
-<link rel="manifest" href="icon/manifest.webmanifest">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<link href="icon/icon-light.svg" rel="icon" type="image/svg+xml"/>
+<link href="icon/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="icon/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon/manifest.webmanifest" rel="manifest"/>
 <title>例題3 共通部分と和集合 | 数ラボ</title>
-<meta name="description" content="集合の共通部分 A∩B と和集合 A∪B の求め方を、手順どおりに解説。練習問題と解答つき。">
-<link rel="stylesheet" href="katex/katex.min.css">
-<link rel="stylesheet" href="style.css">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259" crossorigin="anonymous"></script>
-
-</head>
+<meta content="集合の共通部分 A∩B と和集合 A∪B の求め方を、手順どおりに解説。練習問題と解答つき。" name="description"/>
+<link href="katex/katex.min.css" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259"></script>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&amp;display=swap" rel="stylesheet"/></head>
 <body class="ch2">
 <header class="site-h"><div class="wrap">
-<a class="logo" href="index.html"><img src="logo.png" alt="数ラボ（SUU LAB）" width="291" height="108"></a>
+<a class="logo" href="index.html"><img alt="数ラボ（SUU LAB）" height="108" src="logo.png" width="291"/></a>
 <nav><a href="index.html">ホーム</a><a href="about.html">このサイトについて</a><a href="contact.html">お問い合わせ</a></nav>
 </div></header>
 <main class="wrap">
-
 <p class="crumb"><a href="index.html">ホーム</a> ＞ <a href="subject-1.html">数学I</a> ＞ <a href="unit-shugo.html">集合</a> ＞ 例題3</p>
 <!-- 広告枠（上）：AdSense承認後、ここに広告コードを貼る -->
-
 <h1 class="lh"><span class="lbadge">例題 3</span><span class="lsub">第2章　集合と命題　共通部分と和集合</span></h1>
-<div class="qbox"><p>\(A=\{1,2,3,4,6,12\},\ B=\{1,2,4,8,16\}\) のとき、\(A\cap B\) と \(A\cup B\) を求めよ。</p></div>
-<section class="bar navy"><h2>解き方（まず考え方）</h2><p>\(A\cap B\)（共通部分）：<b>両方に</b>属する要素の集合。</p><p>\(A\cup B\)（和集合）：<b>少なくとも一方に</b>属する要素の集合。両方に入る要素は <b>1回だけ</b>書く。</p><div class="fig"><svg viewBox="0 0 240 120" role="img" aria-label="図"><defs><clipPath id="a1"><circle cx="95" cy="60" r="42"/></clipPath><clipPath id="b1"><circle cx="145" cy="60" r="42"/></clipPath></defs><rect x="4" y="4" width="232" height="112" rx="6" fill="none" stroke="#555" stroke-width="1.5"/><circle cx="95" cy="60" r="42" fill="none" stroke="#1F4E9A" stroke-width="2"/><circle cx="145" cy="60" r="42" fill="none" stroke="#1F4E9A" stroke-width="2"/><text x="14" y="20" font-size="14" font-weight="700">U</text><text x="60" y="24" font-size="15" font-weight="700" fill="#1F4E9A">A</text><text x="176" y="24" font-size="15" font-weight="700" fill="#1F4E9A">B</text><text x="70" y="64" font-size="11" text-anchor="middle">3,6,12</text><text x="120" y="64" font-size="11" text-anchor="middle">1,2,4</text><text x="170" y="64" font-size="11" text-anchor="middle">8,16</text></svg><p class="figcap">\(A\cap B\)＝まん中、\(A\cup B\)＝2つの円ぜんぶ（要素を図に書きこむと、もれが防げる）</p></div></section>
-<section class="bar navy"><h2>解答</h2><div class="step"><div class="step-h"><span class="badge">STEP 1</span> \(A\cap B\)：\(A\) の要素を順に、\(B\) に入っているか調べる</div><div class="step-b"><p>\(1\)○　\(2\)○　\(3\)×　\(4\)○　\(6\)×　\(12\)×　→　\(\{1,2,4\}\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> \(A\cup B\)：\(A\) の要素に、\(B\) にだけある要素を加える</div><div class="step-b"><p>\(B\) にだけある要素は \(8,\ 16\)。\(\{1,2,3,4,6,12\}\) に加えて、小さい順に並べる。</p></div></div></section>
-<div class="ktw"><section class="bar navy"><h2>解くコツ</h2><ul class="kt"><li>図に要素を書きこむと、もれが防げる。共通の要素はまん中に置く。</li><li>\(\cap\) は「かつ」、\(\cup\) は「または」と言いかえると、取りちがえない。</li></ul></section></div>
-
-<div class="abox"><p class="ah">【答案（テストに書く形）】</p>\[ A\cap B=\{1,2,4\},\qquad A\cup B=\{1,2,3,4,6,8,12,16\} \]<p class="ans-mark">答</p><p class="check">検算：\(n(A)+n(B)-n(A\cap B)=6+5-3=8\)（\(A\cup B\) の要素の個数と一致）</p></div>
-<section class="bar navy"><h2>練習問題 3</h2><ol class="prac txt"><li>\(A=\{1,3,5,7,9\},\ B=\{3,6,9,12\}\) のとき、\(A\cap B\) と \(A\cup B\) を求めよ。</li><li>\(A=\{2,4,6,8,10\},\ B=\{1,2,3,4,5\}\) のとき、\(A\cap B\) と \(A\cup B\) を求めよ。</li><li>\(A=\{1,2,3,4,5,6\},\ B=\{4,5,6,7,8\}\) のとき、\(A\cap B\) と \(A\cup B\) を求めよ。</li></ol></section>
-
+<div class="qbox" data-v="q"><p>\(A=\{1,2,3,4,6,12\},\ B=\{1,2,4,8,16\}\) のとき、\(A\cap B\) と \(A\cup B\) を求めよ。</p></div>
+<section class="bar navy" data-v="h"><h2>使う公式とコツ</h2><div class="tip"><span class="tip-h">公式</span><p>\(A\cap B\)（共通部分）：両方に属する要素の集合。\(A\cup B\)（和集合）：少なくとも一方に属する要素の集合。両方に入る要素は、1回だけ書く</p><div class="fig"><svg aria-label="図" role="img" viewbox="0 0 240 120"><defs><clippath id="a1"><circle cx="95" cy="60" r="42"></circle></clippath><clippath id="b1"><circle cx="145" cy="60" r="42"></circle></clippath></defs><rect fill="none" height="112" rx="6" stroke="#555" stroke-width="1.5" width="232" x="4" y="4"></rect><circle cx="95" cy="60" fill="none" r="42" stroke="#1F4E9A" stroke-width="2"></circle><circle cx="145" cy="60" fill="none" r="42" stroke="#1F4E9A" stroke-width="2"></circle><text font-size="14" font-weight="700" x="14" y="20">U</text><text fill="#1F4E9A" font-size="15" font-weight="700" x="60" y="24">A</text><text fill="#1F4E9A" font-size="15" font-weight="700" x="176" y="24">B</text><text font-size="11" text-anchor="middle" x="70" y="64">3,6,12</text><text font-size="11" text-anchor="middle" x="120" y="64">1,2,4</text><text font-size="11" text-anchor="middle" x="170" y="64">8,16</text></svg><p class="figcap">\(A\cap B\)＝まん中、\(A\cup B\)＝2つの円ぜんぶ（要素を図に書きこむと、もれが防げる）</p></div></div><div class="tip"><span class="tip-h">コツ</span><p>図に要素を書きこむと、もれが防げる。共通の要素は、まん中に置く。\(\cap\) は「かつ」、\(\cup\) は「または」と言いかえると、取りちがえない。</p></div></section>
+<section class="bar navy"><h2>解答</h2><div class="step" data-v="s1"><div class="step-h"><span class="badge">STEP 1</span> \(A\cap B\)：\(A\) の要素を順に、\(B\) に入っているか調べる</div><div class="step-b"><p>\(1\)○　\(2\)○　\(3\)×　\(4\)○　\(6\)×　\(12\)×　→　\(\{1,2,4\}\)</p></div></div><div class="step" data-v="s2"><div class="step-h"><span class="badge">STEP 2</span> \(A\cup B\)：\(A\) の要素に、\(B\) にだけある要素を加える</div><div class="step-b"><p>\(B\) にだけある要素は \(8,\ 16\)。\(\{1,2,3,4,6,12\}\) に加えて、小さい順に並べる。</p></div></div></section>
+<div class="abox" data-v="a"><p class="ah">【答案（テストに書く形）】</p>\[ A\cap B=\{1,2,4\},\qquad A\cup B=\{1,2,3,4,6,8,12,16\} \]<p class="ans-mark">答</p><p class="check">検算：\(n(A)+n(B)-n(A\cap B)=6+5-3=8\)（\(A\cup B\) の要素の個数と一致）</p></div>
+<section class="bar navy"><h2>練習問題 3</h2><ol class="prac txt"><li data-v="p1">\(A=\{1,3,5,7,9\},\ B=\{3,6,9,12\}\) のとき、\(A\cap B\) と \(A\cup B\) を求めよ。</li><li data-v="p2">\(A=\{2,4,6,8,10\},\ B=\{1,2,3,4,5\}\) のとき、\(A\cap B\) と \(A\cup B\) を求めよ。</li><li data-v="p3">\(A=\{1,2,3,4,5,6\},\ B=\{4,5,6,7,8\}\) のとき、\(A\cap B\) と \(A\cup B\) を求めよ。</li></ol></section>
 <p><a class="btn" href="kaito-ch2-3.html">解答を見る（別冊）</a></p>
 <!-- 広告枠（中）：AdSense承認後、ここに広告コードを貼る -->
 <nav class="pn"><a href="ch2-2.html">← 前の例題</a><a href="ch2-4.html">次の例題 →</a></nav>
 <!-- 広告枠（下）：AdSense承認後、ここに広告コードを貼る -->
-<p class="dl">PDF：<a href="pdf/ch2-mondai.pdf">問題編（第2章 全ページ）</a>　<a href="pdf/ch2-bessatsu.pdf">別冊 練習問題の解答（第2章）</a></p>
-
 </main>
 <footer class="site-f"><div class="wrap">
 <p><a href="about.html">このサイトについて</a>｜<a href="contact.html">お問い合わせ</a>｜<a href="privacy.html">プライバシーポリシー</a></p>
@@ -49,5 +42,5 @@
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],throwOnError:false});
 </script>
-</body>
+<script defer="" src="sfx.js"></script><link rel="stylesheet" href="voice.css"><!--voice--><script type="application/json" id="voice-data">{"parts": [{"id": "q", "label": "問題", "text": "例題3。\n共通部分と和集合\nエー、イコール、かっこ、1、2、3、4、6、12、かっこ閉じ、ビー、イコール、かっこ、1、2、4、8、16、かっこ閉じ、のとき、エー、共通部分、ビー、と、エー、和集合、ビー、を求めます。", "h": "a2c2b01283"}, {"id": "h", "label": "考え方", "text": "使う公式とコツです。\n公式。\nエーキャップビー、つまり共通部分は、両方に属する要素の集合です。\nエーカップビー、つまり和集合は、少なくとも一方に属する要素の集合です。\n両方に入る要素は、1回だけ書きます。\nコツ。\n図に要素を書きこむと、もれが防げます。\n共通の要素は、まん中に置きます。\nキャップは『かつ』、カップは『または』と言いかえると、取りちがえません。", "h": "76e21048f2"}, {"id": "s1", "label": "STEP 1", "text": "ステップ1。\nエー、共通部分、ビー、：、エー、の要素を順に、ビー、に入っているか調べます。\n1、まる、2、まる、3、ばつ、4、まる、6、ばつ、12、ばつ、ならば、かっこ、1、2、4、かっこ閉じ", "h": "54db214962"}, {"id": "s2", "label": "STEP 2", "text": "ステップ2。\nエー、和集合、ビー、：、エー、の要素に、ビー、にだけある要素を加えます。\nビー、にだけある要素は、8、16。\nかっこ、1、2、3、4、6、12、かっこ閉じ、に加えて、小さい順に並べる。", "h": "e69f06515e"}, {"id": "a", "label": "答案", "text": "答案は、エー、共通部分、ビーは、かっこ、1、2、4、かっこ閉じ、エー、和集合、ビーは、かっこ、1、2、3、4、6、8、12、16、かっこ閉じ\n検算：、エーの要素の個数たすビーの要素の個数ひくエー、共通部分、ビーの要素の個数は、6たす5ひく3。\nこれを計算して、8、（、エー、和集合、ビー、の要素の個数と一致）", "h": "1b90b053e7"}, {"id": "p1", "label": "練習1", "text": "練習問題、1。\nエー、イコール、かっこ、1、3、5、7、9、かっこ閉じ、ビー、イコール、かっこ、3、6、9、12、かっこ閉じ、のとき、エー、共通部分、ビー、と、エー、和集合、ビー、を求めよ。", "h": "8cf76bce79"}, {"id": "p2", "label": "練習2", "text": "練習問題、2。\nエー、イコール、かっこ、2、4、6、8、10、かっこ閉じ、ビー、イコール、かっこ、1、2、3、4、5、かっこ閉じ、のとき、エー、共通部分、ビー、と、エー、和集合、ビー、を求めよ。", "h": "cdef426c1d"}, {"id": "p3", "label": "練習3", "text": "練習問題、3。\nエー、イコール、かっこ、1、2、3、4、5、6、かっこ閉じ、ビー、イコール、かっこ、4、5、6、7、8、かっこ閉じ、のとき、エー、共通部分、ビー、と、エー、和集合、ビー、を求めよ。", "h": "60bb281da1"}]}</script><!--/voice--><script src="voice.js" defer></script></body>
 </html>

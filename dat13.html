@@ -1,42 +1,38 @@
 <!DOCTYPE html>
+
 <html lang="ja">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" type="image/svg+xml" href="icon/icon-light.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="icon/favicon-32.png">
-<link rel="apple-touch-icon" href="icon/apple-touch-icon.png">
-<link rel="manifest" href="icon/manifest.webmanifest">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<link href="icon/icon-light.svg" rel="icon" type="image/svg+xml"/>
+<link href="icon/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="icon/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon/manifest.webmanifest" rel="manifest"/>
 <title>例題5 変量の変換と標準化 | 数ラボ</title>
-<meta name="description" content="変量の変換と標準化の解き方を、例題・STEP解答・答案の形で解説。練習問題と解答つき。">
-<link rel="stylesheet" href="katex/katex.min.css">
-<link rel="stylesheet" href="style.css">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259" crossorigin="anonymous"></script>
-<link rel="stylesheet" href="keiryo.css">
-</head>
+<meta content="変量の変換と標準化の解き方を、例題・STEP解答・答案の形で解説。練習問題と解答つき。" name="description"/>
+<link href="katex/katex.min.css" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259"></script>
+<link href="keiryo.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&amp;display=swap" rel="stylesheet"/></head>
 <body>
 <header class="site-h"><div class="wrap">
-<a class="logo" href="index.html"><img src="logo.png" alt="数ラボ（SUU LAB）" width="291" height="108"></a>
+<a class="logo" href="index.html"><img alt="数ラボ（SUU LAB）" height="108" src="logo.png" width="291"/></a>
 <nav><a href="index.html">ホーム</a><a href="about.html">このサイトについて</a><a href="contact.html">お問い合わせ</a></nav>
 </div></header>
 <main class="wrap">
-
 <p class="crumb"><a href="index.html">ホーム</a> ＞ <a href="subject-1.html">数学I</a> ＞ <a href="unit-bunsan.html">分散・標準偏差・相関</a> ＞ 例題5</p>
 <!-- 広告枠（上）：AdSense承認後、ここに広告コードを貼る -->
-
 <h1 class="lh"><span class="lbadge">例題 5</span><span class="lsub">データの分析　変量の変換と標準化</span></h1>
-<div class="qbox"><div class="qt"><p>次を答えよ。</p><p>(1) 気温 \(C\)（℃）の平均が \(20\)、標準偏差が \(5\) のとき、華氏 \(F=1.8C+32\) の平均と標準偏差　(2) 平均 \(50\)、標準偏差 \(10\) のテストで \(65\) 点の人の標準化した値 \(z\)　(3) 全員に \(5\) 点を加えたとき、平均・分散・標準偏差はどう変わるか</p></div></div>
-<section class="bar navy"><h2>解き方（まず考え方）</h2><ul><li>\(y=ax+b\) のとき：平均 \(\overline y=a\overline x+b\)、分散 \(s_y^2=a^2s_x^2\)、標準偏差 \(s_y=|a|s_x\)。（\(b\) は平均だけを動かし、散らばりは変えない。）</li><li>標準化：\(z=\dfrac{x-\overline x}{s}\)（平均 \(0\)、標準偏差 \(1\) になる）。</li></ul><div class="tip"><span class="tip-h">コツ</span><p>分散は2乗の量なので \(a^2\) 倍、標準偏差は \(|a|\) 倍。\(a\) が負でも、散らばりは負にならない。</p></div></section>
-<section class="bar navy"><h2>解答</h2><div class="step"><div class="step-h"><span class="badge">STEP 1</span> (1) 平均</div><div class="step-b"><p>\(\overline F=1.8\times20+32=68\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> (1) 標準偏差</div><div class="step-b"><p>\(s_F=1.8\times5=9\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> (2) 標準化</div><div class="step-b"><p>\(z=\dfrac{65-50}{10}=1.5\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 4</span> (3) \(a=1,\ b=5\)</div><div class="step-b"><p>平均は \(5\) 増える。分散・標準偏差は<b>変わらない</b></p></div></div></section>
-<div class="abox"><p class="ah">【答案（テストに書く形）】 </p>\[ (1)\ \overline F=68,\ s_F=9\qquad(2)\ z=1.5\qquad(3)\ \text{平均}+5,\ \text{分散・標準偏差は不変} \]<p class="ans-mark">答</p></div>
-<section class="bar navy"><h2>練習問題 5</h2><p class="pask-h">次を答えよ。</p><ol class="prac"><li>\(y=3x-2\)、\(x\) の平均 \(10\)、標準偏差 \(4\) のときの \(y\) の平均と標準偏差</li><li>平均 \(60\)、標準偏差 \(8\) のテストで \(80\) 点の人の標準化した値 \(z\)</li><li>全員の得点を \(2\) 倍したとき、平均・分散・標準偏差はそれぞれ何倍になるか</li></ol></section>
-
+<div class="qbox" data-v="q"><div class="qt"><p>次を答えよ。</p><p>(1) 気温 \(C\)（℃）の平均が \(20\)、標準偏差が \(5\) のとき、華氏 \(F=1.8C+32\) の平均と標準偏差　(2) 平均 \(50\)、標準偏差 \(10\) のテストで \(65\) 点の人の標準化した値 \(z\)　(3) 全員に \(5\) 点を加えたとき、平均・分散・標準偏差はどう変わるか</p></div></div>
+<section class="bar navy" data-v="h"><h2>使う公式とコツ</h2><div class="tip"><span class="tip-h">公式</span>\[ y=ax+b\ \text{のとき}\quad \overline{y}=a\overline{x}+b,\qquad s_y^2=a^2s_x^2,\qquad s_y=|a|s_x \]<p>標準化：\(z=\dfrac{x-\overline{x}}{s}\)（平均 \(0\)、標準偏差 \(1\) になる）</p></div><div class="tip"><span class="tip-h">コツ</span><p>分散は2乗の量なので \(a^2\) 倍、標準偏差は \(|a|\) 倍。\(a\) が負でも、散らばりは負にならない。</p></div></section>
+<section class="bar navy"><h2>解答</h2><div class="step" data-v="s1"><div class="step-h"><span class="badge">STEP 1</span> (1) 平均</div><div class="step-b"><p>\(\overline F=1.8\times20+32=68\)</p></div></div><div class="step" data-v="s2"><div class="step-h"><span class="badge">STEP 2</span> (1) 標準偏差</div><div class="step-b"><p>\(s_F=1.8\times5=9\)</p></div></div><div class="step" data-v="s3"><div class="step-h"><span class="badge">STEP 3</span> (2) 標準化</div><div class="step-b"><p>\(z=\dfrac{65-50}{10}=1.5\)</p></div></div><div class="step" data-v="s4"><div class="step-h"><span class="badge">STEP 4</span> (3) \(a=1,\ b=5\)</div><div class="step-b"><p>平均は \(5\) 増える。分散・標準偏差は<b>変わらない</b></p></div></div></section>
+<div class="abox" data-v="a"><p class="ah">【答案（テストに書く形）】 </p>\[ (1)\ \overline F=68,\ s_F=9\qquad(2)\ z=1.5\qquad(3)\ \text{平均}+5,\ \text{分散・標準偏差は不変} \]<p class="ans-mark">答</p></div>
+<section class="bar navy"><h2>練習問題 5</h2><p class="pask-h">次を答えよ。</p><ol class="prac"><li data-v="p1">\(y=3x-2\)、\(x\) の平均 \(10\)、標準偏差 \(4\) のときの \(y\) の平均と標準偏差</li><li data-v="p2">平均 \(60\)、標準偏差 \(8\) のテストで \(80\) 点の人の標準化した値 \(z\)</li><li data-v="p3">全員の得点を \(2\) 倍したとき、平均・分散・標準偏差はそれぞれ何倍になるか</li></ol></section>
 <p><a class="btn" href="kaito-dat13.html">解答を見る（別冊）</a></p>
 <!-- 広告枠（中）：AdSense承認後、ここに広告コードを貼る -->
 <nav class="pn"><a href="dat07.html">← 前の例題</a><a href="dat08.html">次の例題 →</a></nav>
 <!-- 広告枠（下）：AdSense承認後、ここに広告コードを貼る -->
-<p class="dl">PDF：<a href="pdf/data-mondai.pdf">問題編（データの分析・全ページ）</a>　<a href="pdf/data-bessatsu.pdf">別冊 練習問題の解答</a></p>
-
 </main>
 <footer class="site-f"><div class="wrap">
 <p><a href="about.html">このサイトについて</a>｜<a href="contact.html">お問い合わせ</a>｜<a href="privacy.html">プライバシーポリシー</a></p>
@@ -47,5 +43,5 @@
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],throwOnError:false});
 </script>
-</body>
+<link rel="stylesheet" href="voice.css"><!--voice--><script type="application/json" id="voice-data">{"parts": [{"id": "q", "label": "問題", "text": "例題5。\n変量の変換と標準化\n次を答えます。\n(1)気温、シー、（℃）の平均が、20、標準偏差が、5、のとき、華氏、エフ、イコール、1点はちシーたす32、の平均と標準偏差(2)平均、50、標準偏差、10、のテストで、65、点の人の標準化した値、ゼット、(3)全員に、5、点を加えたとき、平均、分散、標準偏差はどう変わるか。", "h": "c8af88b733"}, {"id": "h", "label": "考え方", "text": "使う公式とコツです。\n公式。\nワイが、エーエックス、たす、ビーのとき、平均は、エーかける平均、たすビー。\n分散は、エーのにじょう倍。\n標準偏差は、エーの絶対値倍です。\nビーは、平均だけを動かして、散らばりは変えません。\n標準化は、エックスひく平均、わる標準偏差です。\n平均がゼロ、標準偏差が1になります。\nコツ。\n分散はにじょうの量なので、エーのにじょう倍。\n標準偏差は、エーの絶対値倍です。\nエーが負でも、散らばりは負になりません。", "h": "ad37eaf249"}, {"id": "s1", "label": "STEP 1", "text": "ステップ1。\n(1)平均。\nエフバーは、1点はちかける20たす32。\nこれを計算して、68", "h": "3fa807f597"}, {"id": "s2", "label": "STEP 2", "text": "ステップ2。\n(1)標準偏差。\nエスエフは、1点はちかける5。\nこれを計算して、9", "h": "fcf8171ea2"}, {"id": "s3", "label": "STEP 3", "text": "ステップ3。\n(2)標準化。\nゼットは、10、分の、65ひく50。\nこれを計算して、1点ご", "h": "299e73fdc9"}, {"id": "s4", "label": "STEP 4", "text": "ステップ4。\n(3)、エー、イコール、1、ビー、イコール、5。\n平均は、5、増える。\n分散、標準偏差は変わらない", "h": "f9fba368a3"}, {"id": "a", "label": "答案", "text": "答案は、1番、エフバーは、68、エスエフは、9、2番、ゼットは、1点ご、3番、平均たす5、分散、標準偏差は不変になります", "h": "24c30d1a69"}, {"id": "p1", "label": "練習1", "text": "練習問題、1。\nワイ、イコール、3エックスひく2、エックス、の平均、10、標準偏差、4、のときの、ワイ、の平均と標準偏差", "h": "4d4be541d9"}, {"id": "p2", "label": "練習2", "text": "練習問題、2。\n平均、60、標準偏差、8、のテストで、80、点の人の標準化した値、ゼット", "h": "520e6d4a3e"}, {"id": "p3", "label": "練習3", "text": "練習問題、3。\n全員の得点を、2、倍したとき、平均、分散、標準偏差はそれぞれ何倍になるか", "h": "7224c0c3ac"}]}</script><!--/voice--><script src="voice.js" defer></script><script src="sfx.js" defer></script></body>
 </html>

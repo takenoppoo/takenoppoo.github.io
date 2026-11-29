@@ -1,44 +1,37 @@
 <!DOCTYPE html>
+
 <html lang="ja">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" type="image/svg+xml" href="icon/icon-light.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="icon/favicon-32.png">
-<link rel="apple-touch-icon" href="icon/apple-touch-icon.png">
-<link rel="manifest" href="icon/manifest.webmanifest">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<link href="icon/icon-light.svg" rel="icon" type="image/svg+xml"/>
+<link href="icon/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="icon/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon/manifest.webmanifest" rel="manifest"/>
 <title>例題9 文字が2つの式（次数の低い文字で整理） | 数ラボ</title>
-<meta name="description" content="文字が2つある式を、次数の低い文字で整理して因数分解する方法を、手順どおりに解説。練習問題と解答つき。">
-<link rel="stylesheet" href="katex/katex.min.css">
-<link rel="stylesheet" href="style.css">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259" crossorigin="anonymous"></script>
-
-</head>
+<meta content="文字が2つある式を、次数の低い文字で整理して因数分解する方法を、手順どおりに解説。練習問題と解答つき。" name="description"/>
+<link href="katex/katex.min.css" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259"></script>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&amp;display=swap" rel="stylesheet"/></head>
 <body>
 <header class="site-h"><div class="wrap">
-<a class="logo" href="index.html"><img src="logo.png" alt="数ラボ（SUU LAB）" width="291" height="108"></a>
+<a class="logo" href="index.html"><img alt="数ラボ（SUU LAB）" height="108" src="logo.png" width="291"/></a>
 <nav><a href="index.html">ホーム</a><a href="about.html">このサイトについて</a><a href="contact.html">お問い合わせ</a></nav>
 </div></header>
 <main class="wrap">
-
 <p class="crumb"><a href="index.html">ホーム</a> ＞ <a href="subject-1.html">数学I</a> ＞ <a href="unit-inshu.html">因数分解</a> ＞ 例題9</p>
 <!-- 広告枠（上）：AdSense承認後、ここに広告コードを貼る -->
-
 <h1 class="lh"><span class="lbadge">例題 9</span><span class="lsub">第1章　因数分解　次数の低い文字で整理</span></h1>
-<div class="qbox"><p>次の式を因数分解せよ。</p>\[ x^2+xy-x-3y-6 \]</div>
-<section class="bar navy"><h2>解き方（まず考え方）</h2><p>文字が2つあるときは、<b>次数の低いほうの文字</b>（ここでは \(y\) が1次）について整理して、共通因数を探す。</p>
-<ol class="cond"><li>\(y\) を含む項と、含まない項に分ける</li><li>含まない項を因数分解する</li><li>共通のかたまりでくくる</li></ol></section>
-<section class="bar navy"><h2>解答</h2><div class="step"><div class="step-h"><span class="badge">STEP 1</span> \(y\) について整理する</div><div class="step-b"><p>\(y\) を含む項：\(xy-3y=y(x-3)\)<br>\(y\) を含まない項：\(x^2-x-6\)<br>\(x^2+xy-x-3y-6=y(x-3)+(x^2-x-6)\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> \(x^2-x-6\) を因数分解する</div><div class="step-b"><p>かけて \(-6\)、足して \(-1\) になる2数は \(2,\ -3\) より \((x+2)(x-3)\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> 共通の \((x-3)\) でくくる</div><div class="step-b"><p>\(y(x-3)+(x+2)(x-3)=(x-3)\{y+(x+2)\}=(x-3)(x+y+2)\)</p></div></div></section>
-<div class="abox"><p class="ah">【答案（テストに書く形）】 </p>\[ \begin{aligned}(\text{与式})&=y(x-3)+(x^2-x-6)\\&=y(x-3)+(x+2)(x-3)\\&=(x-3)(x+y+2)\end{aligned} \]<p class="ans-mark">答</p></div>
-
-<section class="bar navy"><h2>練習問題 9</h2><p class="pnote">次の式を因数分解せよ。</p><ol class="prac"><li>\(x^2+xy+x-2y-6\)</li><li>\(x^2+xy-3x-4y-4\)</li><li>\(x^2+xy+6x+y+5\)</li></ol></section>
-
+<div class="qbox" data-v="q"><p>次の式を因数分解せよ。</p>\[ x^2+xy-x-3y-6 \]</div>
+<section class="bar navy" data-v="h"><h2>使う公式とコツ</h2><div class="tip"><span class="tip-h">公式</span>\[ Py+QP=P(y+Q) \]</div><div class="tip"><span class="tip-h">コツ</span><p>文字が2つあるときは、次数の低いほうの文字について整理する。文字を含まない項を因数分解すると、共通のかたまりが現れる。</p></div></section>
+<section class="bar navy"><h2>解答</h2><div class="step" data-v="s1"><div class="step-h"><span class="badge">STEP 1</span> \(y\) について整理する</div><div class="step-b"><p>\(y\) を含む項：\(xy-3y=y(x-3)\)<br/>\(y\) を含まない項：\(x^2-x-6\)<br/>\(x^2+xy-x-3y-6=y(x-3)+(x^2-x-6)\)</p></div></div><div class="step" data-v="s2"><div class="step-h"><span class="badge">STEP 2</span> \(x^2-x-6\) を因数分解する</div><div class="step-b"><p>かけて \(-6\)、足して \(-1\) になる2数は \(2,\ -3\) より \((x+2)(x-3)\)</p></div></div><div class="step" data-v="s3"><div class="step-h"><span class="badge">STEP 3</span> 共通の \((x-3)\) でくくる</div><div class="step-b"><p>\(y(x-3)+(x+2)(x-3)=(x-3)\{y+(x+2)\}=(x-3)(x+y+2)\)</p></div></div></section>
+<div class="abox" data-v="a"><p class="ah">【答案（テストに書く形）】 </p>\[ \begin{aligned}(\text{与式})&amp;=y(x-3)+(x^2-x-6)\\&amp;=y(x-3)+(x+2)(x-3)\\&amp;=(x-3)(x+y+2)\end{aligned} \]<p class="ans-mark">答</p></div>
+<section class="bar navy"><h2>練習問題 9</h2><p class="pnote">次の式を因数分解せよ。</p><ol class="prac"><li data-v="p1">\(x^2+xy+x-2y-6\)</li><li data-v="p2">\(x^2+xy-3x-4y-4\)</li><li data-v="p3">\(x^2+xy+6x+y+5\)</li></ol></section>
 <p><a class="btn" href="kaito-jisu.html">解答を見る（別冊）</a></p>
 <!-- 広告枠（中）：AdSense承認後、ここに広告コードを貼る -->
 <nav class="pn"><a href="okikae-2.html">← 前の例題</a><a href="fuku-1.html">次の例題 →</a></nav>
 <!-- 広告枠（下）：AdSense承認後、ここに広告コードを貼る -->
-<p class="dl">PDF：<a href="pdf/mondai.pdf">問題編（全ページ）</a>　<a href="pdf/bessatsu.pdf">別冊 練習問題の解答</a></p>
-
 </main>
 <footer class="site-f"><div class="wrap">
 <p><a href="about.html">このサイトについて</a>｜<a href="contact.html">お問い合わせ</a>｜<a href="privacy.html">プライバシーポリシー</a></p>
@@ -49,5 +42,5 @@
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],throwOnError:false});
 </script>
-</body>
+<script defer="" src="sfx.js"></script><link rel="stylesheet" href="voice.css"><!--voice--><script type="application/json" id="voice-data">{"parts": [{"id": "q", "label": "問題", "text": "例題9。\n次数の低い文字で整理\n次の式を因数分解せよ。\nエックスの、にじょうたすエックスワイひくエックスひく3ワイひく6", "h": "28ec8c3412"}, {"id": "h", "label": "考え方", "text": "使う公式とコツです。\n公式。\nピーワイたすキューピーは、ピーかっこワイたすキューかっこ閉じ、になります。\nピーが、共通のかたまりです。\nコツ。\n文字が2つあるときは、次数の低いほうの文字について整理します。\n文字を含まない項を因数分解すると、共通のかたまりが現れます。", "h": "0387a952f5"}, {"id": "s1", "label": "STEP 1", "text": "ステップ1。\nワイ、について整理します。\nワイ、を含む項：、エックスワイひく3ワイは、ワイかっこ、エックスひく3、かっこ閉じになります\nワイ、を含まない項：、エックスの、にじょうひくエックスひく6\nエックスの、にじょうたすエックスワイひくエックスひく3ワイひく6は、ワイかっこ、エックスひく3、かっこ閉じ、たすかっこ、エックスの、にじょうひくエックスひく6、かっこ閉じになります", "h": "ab2f5e1920"}, {"id": "s2", "label": "STEP 2", "text": "ステップ2。\nエックスの、にじょうひくエックスひく6、を因数分解します。\nかけて、マイナス6、足して、マイナス1、になる2数は、2、マイナス3、より、かっこ、エックスたす2、かっこ閉じ、かっこ、エックスひく3、かっこ閉じ", "h": "f114b799db"}, {"id": "s3", "label": "STEP 3", "text": "ステップ3。\n共通の、かっこ、エックスひく3、かっこ閉じ、でくくる。\nワイかっこ、エックスひく3、かっこ閉じ、たすかっこ、エックスたす2、かっこ閉じ、かっこ、エックスひく3、かっこ閉じは、かっこ、エックスひく3、かっこ閉じ、かっこワイたすかっこ、エックスたす2、かっこ閉じ、かっこ閉じ。\nこれを計算して、かっこ、エックスひく3、かっこ閉じ、かっこ、エックスたすワイたす2、かっこ閉じになります", "h": "f89575d2dd"}, {"id": "a", "label": "答案", "text": "答案は、与式は、ワイかっこ、エックスひく3、かっこ閉じ、たすかっこ、エックスの、にじょうひくエックスひく6、かっこ閉じ。\nワイかっこ、エックスひく3、かっこ閉じ、たすかっこ、エックスたす2、かっこ閉じ、かっこ、エックスひく3、かっこ閉じ。\nこれを計算して、かっこ、エックスひく3、かっこ閉じ、かっこ、エックスたすワイたす2、かっこ閉じになります", "h": "8e208c7c1c"}, {"id": "p1", "label": "練習1", "text": "練習問題、1。\nエックスの、にじょうたすエックスワイたすエックスひく2ワイひく6", "h": "7bb0704c2e"}, {"id": "p2", "label": "練習2", "text": "練習問題、2。\nエックスの、にじょうたすエックスワイひく3エックスひく4ワイひく4", "h": "60808b9ffc"}, {"id": "p3", "label": "練習3", "text": "練習問題、3。\nエックスの、にじょうたすエックスワイたす6エックスたすワイたす5", "h": "e872ada76f"}]}</script><!--/voice--><script src="voice.js" defer></script></body>
 </html>

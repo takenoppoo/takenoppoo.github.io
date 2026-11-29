@@ -1,41 +1,40 @@
 <!DOCTYPE html>
+
 <html lang="ja">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" type="image/svg+xml" href="icon/icon-light.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="icon/favicon-32.png">
-<link rel="apple-touch-icon" href="icon/apple-touch-icon.png">
-<link rel="manifest" href="icon/manifest.webmanifest">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<link href="icon/icon-light.svg" rel="icon" type="image/svg+xml"/>
+<link href="icon/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="icon/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon/manifest.webmanifest" rel="manifest"/>
 <title>例題3の練習問題の解答 四分位数・範囲・四分位範囲 | 数ラボ</title>
-<meta name="description" content="データの分析 四分位数・範囲・四分位範囲 の練習問題の解答。手順と答案つき。">
-<link rel="stylesheet" href="katex/katex.min.css">
-<link rel="stylesheet" href="style.css">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259" crossorigin="anonymous"></script>
-<link rel="stylesheet" href="keiryo.css">
-</head>
+<meta content="データの分析 四分位数・範囲・四分位範囲 の練習問題の解答。手順と答案つき。" name="description"/>
+<link href="katex/katex.min.css" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259"></script>
+<link href="keiryo.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&amp;display=swap" rel="stylesheet"/></head>
 <body>
 <header class="site-h"><div class="wrap">
-<a class="logo" href="index.html"><img src="logo.png" alt="数ラボ（SUU LAB）" width="291" height="108"></a>
+<a class="logo" href="index.html"><img alt="数ラボ（SUU LAB）" height="108" src="logo.png" width="291"/></a>
 <nav><a href="index.html">ホーム</a><a href="about.html">このサイトについて</a><a href="contact.html">お問い合わせ</a></nav>
 </div></header>
 <main class="wrap">
-
 <p class="crumb"><a href="index.html">ホーム</a> ＞ <a href="subject-1.html">数学I</a> ＞ <a href="unit-daihyo.html">代表値・四分位数・箱ひげ図</a> ＞ <a href="dat02.html">例題3</a> ＞ 解答（別冊）</p>
 <!-- 広告枠（上）：AdSense承認後、ここに広告コードを貼る -->
-<h1 class="lh"><span class="lbadge">別冊</span><span class="lsub">練習問題 3 の解答　四分位数・範囲・四分位範囲</span></h1><section class="bar navy"><h2>練習問題 3 (1)</h2>
+<h1 class="lh"><span class="lbadge">別冊</span><span class="lsub">練習問題 3 の解答　四分位数・範囲・四分位範囲</span></h1><section class="bar navy" data-v="k1"><h2>練習問題 3 (1)</h2>
 <div class="srow"><div class="stx"><p class="pq">データ \(3\), \(6\), \(7\), \(9\), \(11\), \(12\), \(18\) の \(Q_1\), \(Q_2\), \(Q_3\)、範囲、四分位範囲</p>
-<p><b>手順</b>　7個。\(Q_2=9\)。前半 \(3,6,7\) で \(Q_1=6\)、後半 \(11,12,18\) で \(Q_3=12\)。範囲 \(15\)、四分位範囲 \(6\)。</p></div></div>
-<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ 6,\ 9,\ 12,\ 15,\ 6 \]<p class="ans-mark">答</p></div></section><section class="bar navy"><h2>練習問題 3 (2)</h2>
+<div class="step"><div class="step-h"><span class="badge">STEP 1</span> 中央値 \(Q_2\) を求める</div><div class="step-b"><p>\(7\) 個なので、\(4\) 番目。\(Q_2=9\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> 前半・後半に分ける</div><div class="step-b"><p>前半 \(3,\ 6,\ 7\)、後半 \(11,\ 12,\ 18\)（\(9\) は入れない）</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> \(Q_1,\ Q_3\) と範囲を求める</div><div class="step-b"><p>\(Q_1=6\)、\(Q_3=12\)</p><p>範囲 \(18-3=15\)、四分位範囲 \(12-6=6\)</p></div></div></div></div>
+<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ 6,\ 9,\ 12,\ 15,\ 6 \]<p class="ans-mark">答</p></div></section><section class="bar navy" data-v="k2"><h2>練習問題 3 (2)</h2>
 <div class="srow"><div class="stx"><p class="pq">データ \(6\), \(8\), \(9\), \(12\), \(14\), \(17\), \(20\), \(25\) の \(Q_1\), \(Q_2\), \(Q_3\)、範囲、四分位範囲</p>
-<p><b>手順</b>　8個。\(Q_2=\frac{12+14}2=13\)。前半 \(6,8,9,12\) で \(Q_1=8.5\)、後半 \(14,17,20,25\) で \(Q_3=18.5\)。範囲 \(19\)、四分位範囲 \(10\)。</p></div></div>
-<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ 8.5,\ 13,\ 18.5,\ 19,\ 10 \]<p class="ans-mark">答</p></div></section><section class="bar navy"><h2>練習問題 3 (3)</h2>
+<div class="step"><div class="step-h"><span class="badge">STEP 1</span> 中央値 \(Q_2\) を求める</div><div class="step-b"><p>\(8\) 個なので、\(4\) 番目と \(5\) 番目の平均。\(Q_2=\dfrac{12+14}{2}=13\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> 前半・後半に分ける</div><div class="step-b"><p>前半 \(6,\ 8,\ 9,\ 12\)、後半 \(14,\ 17,\ 20,\ 25\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> \(Q_1,\ Q_3\) と範囲を求める</div><div class="step-b"><p>\(Q_1=\dfrac{8+9}{2}=8.5\)、\(Q_3=\dfrac{17+20}{2}=18.5\)</p><p>範囲 \(25-6=19\)、四分位範囲 \(18.5-8.5=10\)</p></div></div></div></div>
+<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ 8.5,\ 13,\ 18.5,\ 19,\ 10 \]<p class="ans-mark">答</p></div></section><section class="bar navy" data-v="k3"><h2>練習問題 3 (3)</h2>
 <div class="srow"><div class="stx"><p class="pq">データ \(1\), \(3\), \(4\), \(6\), \(7\), \(9\), \(10\), \(12\), \(13\), \(15\) の \(Q_1\), \(Q_2\), \(Q_3\)、範囲、四分位範囲</p>
-<p><b>手順</b>　10個。\(Q_2=\frac{7+9}2=8\)。前半 \(1,3,4,6,7\) で \(Q_1=4\)、後半 \(9,10,12,13,15\) で \(Q_3=12\)。範囲 \(14\)、四分位範囲 \(8\)。</p></div></div>
+<div class="step"><div class="step-h"><span class="badge">STEP 1</span> 中央値 \(Q_2\) を求める</div><div class="step-b"><p>\(10\) 個なので、\(5\) 番目と \(6\) 番目の平均。\(Q_2=\dfrac{7+9}{2}=8\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> 前半・後半に分ける</div><div class="step-b"><p>前半 \(1,\ 3,\ 4,\ 6,\ 7\)、後半 \(9,\ 10,\ 12,\ 13,\ 15\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> \(Q_1,\ Q_3\) と範囲を求める</div><div class="step-b"><p>\(Q_1=4\)、\(Q_3=12\)</p><p>範囲 \(15-1=14\)、四分位範囲 \(12-4=8\)</p></div></div></div></div>
 <div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ 4,\ 8,\ 12,\ 14,\ 8 \]<p class="ans-mark">答</p></div></section>
 <!-- 広告枠（下）：AdSense承認後、ここに広告コードを貼る -->
 <p><a class="btn" href="dat02.html">← 例題3にもどる</a></p>
-
 </main>
 <footer class="site-f"><div class="wrap">
 <p><a href="about.html">このサイトについて</a>｜<a href="contact.html">お問い合わせ</a>｜<a href="privacy.html">プライバシーポリシー</a></p>
@@ -46,5 +45,5 @@
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],throwOnError:false});
 </script>
-</body>
+<link rel="stylesheet" href="voice.css"><!--voice--><script type="application/json" id="voice-data">{"parts": [{"id": "k1", "label": "練習問題 3 (1)", "text": "練習問題3の1番。\nデータ、3、6、7、9、11、12、18、の、キュー1、キュー2、キュー3、範囲、四分位範囲\nステップ1。\n中央値、キュー2、を求めます。\n7、個なので、4、番目。\nキュー2は、9\nステップ2。\n前半、後半に分けます。\n前半、3、6、7、後半、11、12、18、（、9、は入れない）\nステップ3。\nキュー1、キュー3、と範囲を求めます。\nキュー1は、6、キュー3は、12\n範囲、18ひく3は、15、四分位範囲、12ひく6は、6になります", "h": "9121c15485"}, {"id": "k2", "label": "練習問題 3 (2)", "text": "練習問題3の2番。\nデータ、6、8、9、12、14、17、20、25、の、キュー1、キュー2、キュー3、範囲、四分位範囲\nステップ1。\n中央値、キュー2、を求めます。\n8、個なので、4、番目と、5、番目の平均。\nキュー2は、2、分の、12たす14。\nこれを計算して、13\nステップ2。\n前半、後半に分けます。\n前半、6、8、9、12、後半、14、17、20、25\nステップ3。\nキュー1、キュー3、と範囲を求めます。\nキュー1は、2、分の、8たす9。\nこれを計算して、8点ご、キュー3は、2、分の、17たす20。\nこれを計算して、18点ご\n範囲、25ひく6は、19、四分位範囲、18点ごひく8点ごは、10になります", "h": "411d05e515"}, {"id": "k3", "label": "練習問題 3 (3)", "text": "練習問題3の3番。\nデータ、1、3、4、6、7、9、10、12、13、15、の、キュー1、キュー2、キュー3、範囲、四分位範囲\nステップ1。\n中央値、キュー2、を求めます。\n10、個なので、5、番目と、6、番目の平均。\nキュー2は、2、分の、7たす9。\nこれを計算して、8\nステップ2。\n前半、後半に分けます。\n前半、1、3、4、6、7、後半、9、10、12、13、15\nステップ3。\nキュー1、キュー3、と範囲を求めます。\nキュー1は、4、キュー3は、12\n範囲、15ひく1は、14、四分位範囲、12ひく4は、8になります", "h": "234ad4b2bf"}]}</script><!--/voice--><script src="voice.js" defer></script><script src="sfx.js" defer></script></body>
 </html>

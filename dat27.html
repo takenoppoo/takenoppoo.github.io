@@ -1,42 +1,38 @@
 <!DOCTYPE html>
+
 <html lang="ja">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" type="image/svg+xml" href="icon/icon-light.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="icon/favicon-32.png">
-<link rel="apple-touch-icon" href="icon/apple-touch-icon.png">
-<link rel="manifest" href="icon/manifest.webmanifest">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<link href="icon/icon-light.svg" rel="icon" type="image/svg+xml"/>
+<link href="icon/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="icon/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon/manifest.webmanifest" rel="manifest"/>
 <title>例題12 共分散の計算 | 数ラボ</title>
-<meta name="description" content="共分散の計算の解き方を、例題・STEP解答・答案の形で解説。練習問題と解答つき。">
-<link rel="stylesheet" href="katex/katex.min.css">
-<link rel="stylesheet" href="style.css">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259" crossorigin="anonymous"></script>
-<link rel="stylesheet" href="keiryo.css">
-</head>
+<meta content="共分散の計算の解き方を、例題・STEP解答・答案の形で解説。練習問題と解答つき。" name="description"/>
+<link href="katex/katex.min.css" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259"></script>
+<link href="keiryo.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&amp;display=swap" rel="stylesheet"/></head>
 <body>
 <header class="site-h"><div class="wrap">
-<a class="logo" href="index.html"><img src="logo.png" alt="数ラボ（SUU LAB）" width="291" height="108"></a>
+<a class="logo" href="index.html"><img alt="数ラボ（SUU LAB）" height="108" src="logo.png" width="291"/></a>
 <nav><a href="index.html">ホーム</a><a href="about.html">このサイトについて</a><a href="contact.html">お問い合わせ</a></nav>
 </div></header>
 <main class="wrap">
-
 <p class="crumb"><a href="index.html">ホーム</a> ＞ <a href="subject-1.html">数学I</a> ＞ <a href="unit-bunsan.html">分散・標準偏差・相関</a> ＞ 例題12</p>
 <!-- 広告枠（上）：AdSense承認後、ここに広告コードを貼る -->
-
 <h1 class="lh"><span class="lbadge">例題 12</span><span class="lsub">データの分析　共分散の計算</span></h1>
-<div class="qbox"><div class="qt"><p>5人の2つのテストの得点を \(x\)：1, 2, 3, 4, 5、\(y\)：1, 3, 2, 5, 4 とする。\(x\) と \(y\) の共分散を求めよ。</p></div></div>
-<section class="bar navy"><h2>解き方（まず考え方）</h2>\[ s_{xy}=\dfrac1n\sum(x-\bar x)(y-\bar y) \quad(\text{偏差の積の平均}) \]<ul><li>平均を求め、各データの<b>偏差の積</b>を計算して平均する。</li></ul><div class="tip"><span class="tip-h">コツ</span><p>共分散が正なら正の相関、負なら負の相関。ただし、単位によって大きさが変わるので、強さは相関係数で比べる。</p></div></section>
-<section class="bar navy"><h2>解答</h2><div class="step"><div class="step-h"><span class="badge">STEP 1</span> 平均</div><div class="step-b"><p>\(\bar x=3,\ \ \bar y=3\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> 偏差</div><div class="step-b"><p>\(x-\bar x:\ -2,-1,0,1,2\)　\(y-\bar y:\ -2,0,-1,2,1\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> 偏差の積</div><div class="step-b"><p>\(4,\ 0,\ 0,\ 2,\ 2\)。合計 \(8\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 4</span> 共分散</div><div class="step-b"><p>\(\dfrac85=1.6\)</p></div></div></section>
-<div class="abox"><p class="ah">【答案（テストに書く形）】 </p>\[ s_{xy}=\dfrac85 \]<p class="ans-mark">答</p></div>
-<section class="bar navy"><h2>練習問題 12</h2><p class="pask-h">次を求めよ。</p><ol class="prac"><li>\(x\)：1, 2, 3, 4, 5、\(y\)：5, 4, 3, 2, 1</li><li>\(x\)：2, 4, 6, 8、\(y\)：5, 4, 2, 1</li><li>\(x\)：1, 2, 3, 4, 5、\(y\)：1, 3, 2, 5, 4（上の例題と同じ）の \(y\) を 2倍にしたとき</li></ol></section>
-
+<div class="qbox" data-v="q"><div class="qt"><p>5人の2つのテストの得点を \(x\)：1, 2, 3, 4, 5、\(y\)：1, 3, 2, 5, 4 とする。\(x\) と \(y\) の共分散を求めよ。</p></div></div>
+<section class="bar navy" data-v="h"><h2>使う公式とコツ</h2><div class="tip"><span class="tip-h">公式</span>\[ s_{xy}=\dfrac1n\sum(x-\overline{x})(y-\overline{y})\quad(\text{偏差の積の平均}) \]<p>平均を求め、各データの偏差の積を計算して、平均する</p></div><div class="tip"><span class="tip-h">コツ</span><p>共分散が正なら正の相関、負なら負の相関。ただし、単位によって大きさが変わるので、強さは相関係数で比べる。</p></div></section>
+<section class="bar navy"><h2>解答</h2><div class="step" data-v="s1"><div class="step-h"><span class="badge">STEP 1</span> 平均</div><div class="step-b"><p>\(\bar x=3,\ \ \bar y=3\)</p></div></div><div class="step" data-v="s2"><div class="step-h"><span class="badge">STEP 2</span> 偏差</div><div class="step-b"><p>\(x-\bar x:\ -2,-1,0,1,2\)　\(y-\bar y:\ -2,0,-1,2,1\)</p></div></div><div class="step" data-v="s3"><div class="step-h"><span class="badge">STEP 3</span> 偏差の積</div><div class="step-b"><p>\(4,\ 0,\ 0,\ 2,\ 2\)。合計 \(8\)</p></div></div><div class="step" data-v="s4"><div class="step-h"><span class="badge">STEP 4</span> 共分散</div><div class="step-b"><p>\(\dfrac85=1.6\)</p></div></div></section>
+<div class="abox" data-v="a"><p class="ah">【答案（テストに書く形）】 </p>\[ s_{xy}=\dfrac85 \]<p class="ans-mark">答</p></div>
+<section class="bar navy"><h2>練習問題 12</h2><p class="pask-h">次を求めよ。</p><ol class="prac"><li data-v="p1">\(x\)：1, 2, 3, 4, 5、\(y\)：5, 4, 3, 2, 1</li><li data-v="p2">\(x\)：2, 4, 6, 8、\(y\)：5, 4, 2, 1</li><li data-v="p3">\(x\)：1, 2, 3, 4, 5、\(y\)：1, 3, 2, 5, 4（上の例題と同じ）の \(y\) を 2倍にしたとき</li></ol></section>
 <p><a class="btn" href="kaito-dat27.html">解答を見る（別冊）</a></p>
 <!-- 広告枠（中）：AdSense承認後、ここに広告コードを貼る -->
 <nav class="pn"><a href="dat26.html">← 前の例題</a><a href="dat28.html">次の例題 →</a></nav>
 <!-- 広告枠（下）：AdSense承認後、ここに広告コードを貼る -->
-<p class="dl">PDF：<a href="pdf/data-mondai.pdf">問題編（データの分析・全ページ）</a>　<a href="pdf/data-bessatsu.pdf">別冊 練習問題の解答</a></p>
-
 </main>
 <footer class="site-f"><div class="wrap">
 <p><a href="about.html">このサイトについて</a>｜<a href="contact.html">お問い合わせ</a>｜<a href="privacy.html">プライバシーポリシー</a></p>
@@ -47,5 +43,5 @@
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],throwOnError:false});
 </script>
-</body>
+<link rel="stylesheet" href="voice.css"><!--voice--><script type="application/json" id="voice-data">{"parts": [{"id": "q", "label": "問題", "text": "例題12。\n共分散の計算\n5人の2つのテストの得点を、エックス、：1、2、3、4、5、ワイ、：1、3、2、5、4とするよ。\nエックス、と、ワイ、の共分散を求めます。", "h": "a5a6014077"}, {"id": "h", "label": "考え方", "text": "使う公式とコツです。\n公式。\n共分散は、偏差の積の平均です。\n平均を求めて、各データの偏差の積を計算して、平均します。\nコツ。\n共分散が正なら、正の相関、負なら、負の相関です。\nただし、単位によって大きさが変わるので、強さは、相関係数で比べます。", "h": "a43802613c"}, {"id": "s1", "label": "STEP 1", "text": "ステップ1。\n平均。\nエックスバーは、3、ワイバーは、3", "h": "47601c7c15"}, {"id": "s2", "label": "STEP 2", "text": "ステップ2。\n偏差。\nエックスひくエックスバー対マイナス2、マイナス1、ゼロ、1、2、ワイひくワイバー対マイナス2、ゼロ、マイナス1、2、1", "h": "6e2d9f7db6"}, {"id": "s3", "label": "STEP 3", "text": "ステップ3。\n偏差の積。\n4、ゼロ、ゼロ、2、2。\n合計、8", "h": "72f645706a"}, {"id": "s4", "label": "STEP 4", "text": "ステップ4。\n共分散。\n5分の8は、1点ろく", "h": "1288db5fcd"}, {"id": "a", "label": "答案", "text": "答案は、エスエックスワイは、5分の8になります", "h": "bbb3a215de"}, {"id": "p1", "label": "練習1", "text": "練習問題、1。\nエックス、：1、2、3、4、5、ワイ、：5、4、3、2、1", "h": "f096b8a298"}, {"id": "p2", "label": "練習2", "text": "練習問題、2。\nエックス、：2、4、6、8、ワイ、：5、4、2、1", "h": "fb51eaaba8"}, {"id": "p3", "label": "練習3", "text": "練習問題、3。\nエックス、：1、2、3、4、5、ワイ、：1、3、2、5、4（上の例題と同じ）の、ワイ、を2倍にしたとき", "h": "c92b9ede68"}]}</script><!--/voice--><script src="voice.js" defer></script><script src="sfx.js" defer></script></body>
 </html>

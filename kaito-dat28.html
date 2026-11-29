@@ -1,41 +1,40 @@
 <!DOCTYPE html>
+
 <html lang="ja">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" type="image/svg+xml" href="icon/icon-light.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="icon/favicon-32.png">
-<link rel="apple-touch-icon" href="icon/apple-touch-icon.png">
-<link rel="manifest" href="icon/manifest.webmanifest">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<link href="icon/icon-light.svg" rel="icon" type="image/svg+xml"/>
+<link href="icon/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="icon/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon/manifest.webmanifest" rel="manifest"/>
 <title>例題13の練習問題の解答 相関係数の計算 | 数ラボ</title>
-<meta name="description" content="データの分析 相関係数の計算 の練習問題の解答。手順と答案つき。">
-<link rel="stylesheet" href="katex/katex.min.css">
-<link rel="stylesheet" href="style.css">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259" crossorigin="anonymous"></script>
-<link rel="stylesheet" href="keiryo.css">
-</head>
+<meta content="データの分析 相関係数の計算 の練習問題の解答。手順と答案つき。" name="description"/>
+<link href="katex/katex.min.css" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259"></script>
+<link href="keiryo.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&amp;display=swap" rel="stylesheet"/></head>
 <body>
 <header class="site-h"><div class="wrap">
-<a class="logo" href="index.html"><img src="logo.png" alt="数ラボ（SUU LAB）" width="291" height="108"></a>
+<a class="logo" href="index.html"><img alt="数ラボ（SUU LAB）" height="108" src="logo.png" width="291"/></a>
 <nav><a href="index.html">ホーム</a><a href="about.html">このサイトについて</a><a href="contact.html">お問い合わせ</a></nav>
 </div></header>
 <main class="wrap">
-
 <p class="crumb"><a href="index.html">ホーム</a> ＞ <a href="subject-1.html">数学I</a> ＞ <a href="unit-bunsan.html">分散・標準偏差・相関</a> ＞ <a href="dat28.html">例題13</a> ＞ 解答（別冊）</p>
 <!-- 広告枠（上）：AdSense承認後、ここに広告コードを貼る -->
-<h1 class="lh"><span class="lbadge">別冊</span><span class="lsub">練習問題 13 の解答　相関係数の計算</span></h1><section class="bar navy"><h2>練習問題 13 (1)</h2>
+<h1 class="lh"><span class="lbadge">別冊</span><span class="lsub">練習問題 13 の解答　相関係数の計算</span></h1><section class="bar navy" data-v="k1"><h2>練習問題 13 (1)</h2>
 <div class="srow"><div class="stx"><p class="pq">\(x\)：1, 2, 3, 4, 5、\(y\)：1, 3, 2, 5, 4</p>
-<p><b>手順</b>　\(s_{xy}=1.6\)、\(s_x^2=s_y^2=2\)。\(\frac{1.6}2\)。</p></div></div>
-<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ 0.8 \]<p class="ans-mark">答</p></div></section><section class="bar navy"><h2>練習問題 13 (2)</h2>
+<div class="step"><div class="step-h"><span class="badge">STEP 1</span> 平均と共分散を求める</div><div class="step-b"><p>\(\overline{x}=3,\ \overline{y}=3\)。偏差の積は \(4,0,0,2,2\) で \(s_{xy}=\dfrac85=1.6\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> 標準偏差を求める</div><div class="step-b"><p>\(s_x^2=\dfrac{4+1+0+1+4}{5}=2\)、\(s_y^2=\dfrac{4+0+1+4+1}{5}=2\)。\(s_x=s_y=\sqrt2\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> 相関係数を求める</div><div class="step-b"><p>\(r=\dfrac{1.6}{\sqrt2\times\sqrt2}=\dfrac{1.6}{2}=0.8\)</p></div></div></div></div>
+<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ 0.8 \]<p class="ans-mark">答</p></div></section><section class="bar navy" data-v="k2"><h2>練習問題 13 (2)</h2>
 <div class="srow"><div class="stx"><p class="pq">\(x\)：1, 2, 3, 4, 5、\(y\)：5, 4, 3, 2, 1</p>
-<p><b>手順</b>　\(s_{xy}=-2\)、\(s_x^2=s_y^2=2\)。\(\frac{-2}2\)。</p></div></div>
-<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ -1 \]<p class="ans-mark">答</p></div></section><section class="bar navy"><h2>練習問題 13 (3)</h2>
+<div class="step"><div class="step-h"><span class="badge">STEP 1</span> 平均と共分散を求める</div><div class="step-b"><p>\(\overline{x}=3,\ \overline{y}=3\)。偏差の積は \(-4,-1,0,-1,-4\) で \(s_{xy}=\dfrac{-10}{5}=-2\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> 標準偏差を求める</div><div class="step-b"><p>\(s_x^2=2\)、\(s_y^2=2\)。\(s_x=s_y=\sqrt2\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> 相関係数を求める</div><div class="step-b"><p>\(r=\dfrac{-2}{\sqrt2\times\sqrt2}=\dfrac{-2}{2}=-1\)</p></div></div></div></div>
+<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ -1 \]<p class="ans-mark">答</p></div></section><section class="bar navy" data-v="k3"><h2>練習問題 13 (3)</h2>
 <div class="srow"><div class="stx"><p class="pq">\(x\)：1, 2, 3, 4, 5、\(y\)：2, 4, 6, 8, 10</p>
-<p><b>手順</b>　\(\bar y=6\)、\(s_{xy}=4\)、\(s_x^2=2,\ s_y^2=8\)。\(\frac4{\sqrt2\cdot2\sqrt2}\)。</p></div></div>
+<div class="step"><div class="step-h"><span class="badge">STEP 1</span> 平均と共分散を求める</div><div class="step-b"><p>\(\overline{x}=3,\ \overline{y}=6\)。偏差の積は \(8,2,0,2,8\) で \(s_{xy}=\dfrac{20}{5}=4\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> 標準偏差を求める</div><div class="step-b"><p>\(s_x^2=2\)、\(s_y^2=\dfrac{16+4+0+4+16}{5}=8\)。\(s_x=\sqrt2,\ s_y=2\sqrt2\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> 相関係数を求める</div><div class="step-b"><p>\(r=\dfrac{4}{\sqrt2\times2\sqrt2}=\dfrac44=1\)</p></div></div></div></div>
 <div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ 1 \]<p class="ans-mark">答</p></div></section>
 <!-- 広告枠（下）：AdSense承認後、ここに広告コードを貼る -->
 <p><a class="btn" href="dat28.html">← 例題13にもどる</a></p>
-
 </main>
 <footer class="site-f"><div class="wrap">
 <p><a href="about.html">このサイトについて</a>｜<a href="contact.html">お問い合わせ</a>｜<a href="privacy.html">プライバシーポリシー</a></p>
@@ -46,5 +45,5 @@
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],throwOnError:false});
 </script>
-</body>
+<link rel="stylesheet" href="voice.css"><!--voice--><script type="application/json" id="voice-data">{"parts": [{"id": "k1", "label": "練習問題 13 (1)", "text": "練習問題13の1番。\nエックス、：1、2、3、4、5、ワイ、：1、3、2、5、4\nステップ1。\n平均と共分散を求めます。\nエックスバーは、3、ワイバーは、3。\n偏差の積は、4、ゼロ、ゼロ、2、2、で、エスエックスワイは、5分の8。\nこれを計算して、1点ろく\nステップ2。\n標準偏差を求めます。\nエスエックスの、にじょうは、5、分の、4たす1たすゼロたす1たす4。\nこれを計算して、2、エスワイの、にじょうは、5、分の、4たすゼロたす1たす4たす1。\nこれを計算して、2。\nエスエックスは、エスワイ。\nこれを計算して、ルート2になります\nステップ3。\n相関係数を求めます。\nアールは、ルート2かけるルート2、分の、1点ろく。\n2分の1点ろく。\nこれを計算して、ゼロ点はち", "h": "a6b8a0eb51"}, {"id": "k2", "label": "練習問題 13 (2)", "text": "練習問題13の2番。\nエックス、：1、2、3、4、5、ワイ、：5、4、3、2、1\nステップ1。\n平均と共分散を求めます。\nエックスバーは、3、ワイバーは、3。\n偏差の積は、マイナス4、マイナス1、ゼロ、マイナス1、マイナス4、で、エスエックスワイは、5、分の、マイナス10。\nこれを計算して、マイナス2\nステップ2。\n標準偏差を求めます。\nエスエックスの、にじょうは、2、エスワイの、にじょうは、2。\nエスエックスは、エスワイ。\nこれを計算して、ルート2になります\nステップ3。\n相関係数を求めます。\nアールは、ルート2かけるルート2、分の、マイナス2。\n2、分の、マイナス2。\nこれを計算して、マイナス1になります", "h": "be8d880a0b"}, {"id": "k3", "label": "練習問題 13 (3)", "text": "練習問題13の3番。\nエックス、：1、2、3、4、5、ワイ、：2、4、6、8、10\nステップ1。\n平均と共分散を求めます。\nエックスバーは、3、ワイバーは、6。\n偏差の積は、8、2、ゼロ、2、8、で、エスエックスワイは、5分の20。\nこれを計算して、4\nステップ2。\n標準偏差を求めます。\nエスエックスの、にじょうは、2、エスワイの、にじょうは、5、分の、16たす4たすゼロたす4たす16。\nこれを計算して、8。\nエスエックスは、ルート2、エスワイは、2ルート2になります\nステップ3。\n相関係数を求めます。\nアールは、ルート2かける2ルート2、分の、4。\n4分の4。\nこれを計算して、1になります", "h": "617e163727"}]}</script><!--/voice--><script src="voice.js" defer></script><script src="sfx.js" defer></script></body>
 </html>

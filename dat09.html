@@ -1,42 +1,38 @@
 <!DOCTYPE html>
+
 <html lang="ja">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" type="image/svg+xml" href="icon/icon-light.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="icon/favicon-32.png">
-<link rel="apple-touch-icon" href="icon/apple-touch-icon.png">
-<link rel="manifest" href="icon/manifest.webmanifest">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<link href="icon/icon-light.svg" rel="icon" type="image/svg+xml"/>
+<link href="icon/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="icon/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon/manifest.webmanifest" rel="manifest"/>
 <title>例題7 共分散・標準偏差と相関係数 | 数ラボ</title>
-<meta name="description" content="共分散・標準偏差と相関係数の解き方を、例題・STEP解答・答案の形で解説。練習問題と解答つき。">
-<link rel="stylesheet" href="katex/katex.min.css">
-<link rel="stylesheet" href="style.css">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259" crossorigin="anonymous"></script>
-<link rel="stylesheet" href="keiryo.css">
-</head>
+<meta content="共分散・標準偏差と相関係数の解き方を、例題・STEP解答・答案の形で解説。練習問題と解答つき。" name="description"/>
+<link href="katex/katex.min.css" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259"></script>
+<link href="keiryo.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&amp;display=swap" rel="stylesheet"/></head>
 <body>
 <header class="site-h"><div class="wrap">
-<a class="logo" href="index.html"><img src="logo.png" alt="数ラボ（SUU LAB）" width="291" height="108"></a>
+<a class="logo" href="index.html"><img alt="数ラボ（SUU LAB）" height="108" src="logo.png" width="291"/></a>
 <nav><a href="index.html">ホーム</a><a href="about.html">このサイトについて</a><a href="contact.html">お問い合わせ</a></nav>
 </div></header>
 <main class="wrap">
-
 <p class="crumb"><a href="index.html">ホーム</a> ＞ <a href="subject-1.html">数学I</a> ＞ <a href="unit-bunsan.html">分散・標準偏差・相関</a> ＞ 例題7</p>
 <!-- 広告枠（上）：AdSense承認後、ここに広告コードを貼る -->
-
 <h1 class="lh"><span class="lbadge">例題 7</span><span class="lsub">データの分析　共分散・標準偏差と相関係数</span></h1>
-<div class="qbox"><div class="qt"><p>(1) \(s_x=4\), \(s_y=5\), \(s_{xy}=15\) のとき、相関係数 \(r\) を求めよ。<br>(2) \(r=-0.8\), \(s_x=5\), \(s_y=3\) のとき、共分散 \(s_{xy}\) を求めよ。</p></div></div>
-<section class="bar navy"><h2>解き方（まず考え方）</h2><p>\(r=\dfrac{s_{xy}}{s_xs_y}\)。この式を変形すれば、\(s_{xy}=r\,s_xs_y\) も求められる。</p><p>分散が与えられたときは、標準偏差にするために<b>平方根をとる</b>のを忘れない。</p><div class="tip"><span class="tip-h">コツ</span><p>\(s_{xy}\) の符号と \(r\) の符号は必ず同じ。計算結果の符号が逆なら、どこかで間違えている。</p></div></section>
-<section class="bar navy"><h2>解答</h2><div class="step"><div class="step-h"><span class="badge">STEP 1</span> (1) 公式に入れる</div><div class="step-b"><p>\(r=\dfrac{15}{4\times5}=\dfrac{15}{20}=0.75\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> (2) 変形して使う</div><div class="step-b"><p>\(s_{xy}=r\,s_xs_y=-0.8\times5\times3=-12\)</p></div></div></section>
-<div class="abox"><p class="ah">【答案（テストに書く形）】 </p>\[ (1)\ r=0.75\qquad(2)\ s_{xy}=-12 \]<p class="ans-mark">答</p></div>
-<section class="bar navy"><h2>練習問題 7</h2><p class="pask-h">次を求めよ。</p><ol class="prac"><li>\(s_x=2\), \(s_y=3\), \(s_{xy}=-3\) のときの相関係数 \(r\)</li><li>\(s_x^2=9\), \(s_y^2=16\), \(s_{xy}=9.6\) のときの相関係数 \(r\)</li><li>\(r=0.6\), \(s_x=10\), \(s_y=2\) のときの共分散 \(s_{xy}\)</li></ol></section>
-
+<div class="qbox" data-v="q"><div class="qt"><p>(1) \(s_x=4\), \(s_y=5\), \(s_{xy}=15\) のとき、相関係数 \(r\) を求めよ。<br/>(2) \(r=-0.8\), \(s_x=5\), \(s_y=3\) のとき、共分散 \(s_{xy}\) を求めよ。</p></div></div>
+<section class="bar navy" data-v="h"><h2>使う公式とコツ</h2><div class="tip"><span class="tip-h">公式</span>\[ r=\dfrac{s_{xy}}{s_xs_y},\qquad s_{xy}=r\,s_xs_y \]<p>分散が与えられたときは、標準偏差にするために、平方根をとるのを忘れない</p></div><div class="tip"><span class="tip-h">コツ</span><p>\(s_{xy}\) の符号と \(r\) の符号は必ず同じ。計算結果の符号が逆なら、どこかで間違えている。</p></div></section>
+<section class="bar navy"><h2>解答</h2><div class="step" data-v="s1"><div class="step-h"><span class="badge">STEP 1</span> (1) 公式に入れる</div><div class="step-b"><p>\(r=\dfrac{15}{4\times5}=\dfrac{15}{20}=0.75\)</p></div></div><div class="step" data-v="s2"><div class="step-h"><span class="badge">STEP 2</span> (2) 変形して使う</div><div class="step-b"><p>\(s_{xy}=r\,s_xs_y=-0.8\times5\times3=-12\)</p></div></div></section>
+<div class="abox" data-v="a"><p class="ah">【答案（テストに書く形）】 </p>\[ (1)\ r=0.75\qquad(2)\ s_{xy}=-12 \]<p class="ans-mark">答</p></div>
+<section class="bar navy"><h2>練習問題 7</h2><p class="pask-h">次を求めよ。</p><ol class="prac"><li data-v="p1">\(s_x=2\), \(s_y=3\), \(s_{xy}=-3\) のときの相関係数 \(r\)</li><li data-v="p2">\(s_x^2=9\), \(s_y^2=16\), \(s_{xy}=9.6\) のときの相関係数 \(r\)</li><li data-v="p3">\(r=0.6\), \(s_x=10\), \(s_y=2\) のときの共分散 \(s_{xy}\)</li></ol></section>
 <p><a class="btn" href="kaito-dat09.html">解答を見る（別冊）</a></p>
 <!-- 広告枠（中）：AdSense承認後、ここに広告コードを貼る -->
 <nav class="pn"><a href="dat08.html">← 前の例題</a><a href="dat14.html">次の例題 →</a></nav>
 <!-- 広告枠（下）：AdSense承認後、ここに広告コードを貼る -->
-<p class="dl">PDF：<a href="pdf/data-mondai.pdf">問題編（データの分析・全ページ）</a>　<a href="pdf/data-bessatsu.pdf">別冊 練習問題の解答</a></p>
-
 </main>
 <footer class="site-f"><div class="wrap">
 <p><a href="about.html">このサイトについて</a>｜<a href="contact.html">お問い合わせ</a>｜<a href="privacy.html">プライバシーポリシー</a></p>
@@ -47,5 +43,5 @@
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],throwOnError:false});
 </script>
-</body>
+<link rel="stylesheet" href="voice.css"><!--voice--><script type="application/json" id="voice-data">{"parts": [{"id": "q", "label": "問題", "text": "例題7。\n共分散・標準偏差と相関係数\n(1)、エスエックス、イコール、4、エスワイ、イコール、5、エスエックスワイ、イコール、15、のとき、相関係数、アール、を求めます。\n(2)、アール、イコール、マイナスゼロ点はち、エスエックス、イコール、5、エスワイ、イコール、3、のとき、共分散、エスエックスワイ、を求めます。", "h": "07e7e2d793"}, {"id": "h", "label": "考え方", "text": "使う公式とコツです。\n公式。\n相関係数アールは、共分散を、エックスの標準偏差と、ワイの標準偏差の積で、わったものです。\nこの式を変形すると、共分散は、アールかけるエスエックスかけるエスワイ、でも求められます。\n分散が与えられたときは、標準偏差にするために、平方根をとるのを忘れません。\nコツ。\n共分散の符号と、相関係数の符号は、必ず同じです。\n計算結果の符号が逆なら、どこかで間違えています。", "h": "53a25974b7"}, {"id": "s1", "label": "STEP 1", "text": "ステップ1。\n(1)公式に入れます。\nアールは、4かける5、分の、15。\n20分の15。\nこれを計算して、ゼロ点ななご", "h": "b8068ed6ff"}, {"id": "s2", "label": "STEP 2", "text": "ステップ2。\n(2)変形して使います。\nエスエックスワイは、アールエスエックスエスワイ。\nマイナスゼロ点はちかける5かける3。\nこれを計算して、マイナス12になります", "h": "eeddc5b5eb"}, {"id": "a", "label": "答案", "text": "答案は、1番、アールは、ゼロ点ななご、2番、エスエックスワイは、マイナス12", "h": "20cf179049"}, {"id": "p1", "label": "練習1", "text": "練習問題、1。\nエスエックス、イコール、2、エスワイ、イコール、3、エスエックスワイ、イコール、マイナス3、のときの相関係数、アール", "h": "2b38ced7ca"}, {"id": "p2", "label": "練習2", "text": "練習問題、2。\nエスエックスの、にじょう、イコール、9、エスワイの、にじょう、イコール、16、エスエックスワイ、イコール、9点ろく、のときの相関係数、アール", "h": "5de220c727"}, {"id": "p3", "label": "練習3", "text": "練習問題、3。\nアール、イコール、ゼロ点ろく、エスエックス、イコール、10、エスワイ、イコール、2、のときの共分散、エスエックスワイ", "h": "057479f799"}]}</script><!--/voice--><script src="voice.js" defer></script><script src="sfx.js" defer></script></body>
 </html>

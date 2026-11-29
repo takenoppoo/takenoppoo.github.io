@@ -1,43 +1,37 @@
 <!DOCTYPE html>
+
 <html lang="ja">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" type="image/svg+xml" href="icon/icon-light.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="icon/favicon-32.png">
-<link rel="apple-touch-icon" href="icon/apple-touch-icon.png">
-<link rel="manifest" href="icon/manifest.webmanifest">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<link href="icon/icon-light.svg" rel="icon" type="image/svg+xml"/>
+<link href="icon/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="icon/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon/manifest.webmanifest" rel="manifest"/>
 <title>例題10 x⁴を含む式（x²=tとおく） | 数ラボ</title>
-<meta name="description" content="x⁴を含む式を、x²=tと置き換えて因数分解する方法を、手順どおりに解説。練習問題と解答つき。">
-<link rel="stylesheet" href="katex/katex.min.css">
-<link rel="stylesheet" href="style.css">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259" crossorigin="anonymous"></script>
-
-</head>
+<meta content="x⁴を含む式を、x²=tと置き換えて因数分解する方法を、手順どおりに解説。練習問題と解答つき。" name="description"/>
+<link href="katex/katex.min.css" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259"></script>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&amp;display=swap" rel="stylesheet"/></head>
 <body>
 <header class="site-h"><div class="wrap">
-<a class="logo" href="index.html"><img src="logo.png" alt="数ラボ（SUU LAB）" width="291" height="108"></a>
+<a class="logo" href="index.html"><img alt="数ラボ（SUU LAB）" height="108" src="logo.png" width="291"/></a>
 <nav><a href="index.html">ホーム</a><a href="about.html">このサイトについて</a><a href="contact.html">お問い合わせ</a></nav>
 </div></header>
 <main class="wrap">
-
 <p class="crumb"><a href="index.html">ホーム</a> ＞ <a href="subject-1.html">数学I</a> ＞ <a href="unit-inshu.html">因数分解</a> ＞ 例題10</p>
 <!-- 広告枠（上）：AdSense承認後、ここに広告コードを貼る -->
-
 <h1 class="lh"><span class="lbadge">例題 10</span><span class="lsub">第1章　因数分解　x⁴を含む式（x²=tとおく）</span></h1>
-<div class="qbox"><p>次の式を因数分解せよ。</p>\[ x^4-10x^2+9 \]</div>
-<section class="bar navy"><h2>解き方（まず考え方）</h2><p>\(x^4=(x^2)^2\) なので、<b>\(x^2\) を \(t\) とおく</b>と、\(t\) の2次式になる。置き換えの考え方は例題7と同じ。</p></section>
-<section class="bar navy"><h2>解答</h2><div class="step"><div class="step-h"><span class="badge">STEP 1</span> \(x^2=t\) とおく</div><div class="step-b"><p>\(x^4-10x^2+9=t^2-10t+9\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> かけて \(9\)、足して \(-10\) になる2数を探す</div><div class="step-b"><table class="tbl"><tr><th>かけて \(9\) の組</th><th>足すと</th><th>判定</th></tr><tr><td>\((1,9)\)</td><td>\(10\)</td><td class="ng">×</td></tr><tr><td>\((-3,-3)\)</td><td>\(-6\)</td><td class="ng">×</td></tr><tr class="hit"><td>\((-1,-9)\)</td><td>\(-10\)</td><td class="ok">◎ これだ！</td></tr></table><p>よって \(t^2-10t+9=(t-1)(t-9)\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> \(t\) を \(x^2\) に戻す</div><div class="step-b"><p>\((x^2-1)(x^2-9)\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 4</span> さらに分解できるか確認する（平方の差）</div><div class="step-b"><p>\(x^2-1=(x+1)(x-1)\)、\(x^2-9=(x+3)(x-3)\)</p></div></div></section>
-<div class="abox"><p class="ah">【答案（テストに書く形）】 \(x^2=t\) とおくと</p>\[ \begin{aligned}(\text{与式})&=t^2-10t+9\\&=(t-1)(t-9)\\&=(x^2-1)(x^2-9)\\&=(x+1)(x-1)(x+3)(x-3)\end{aligned} \]<p class="ans-mark">答</p></div>
-
-<section class="bar navy"><h2>練習問題 10</h2><p class="pnote">次の式を因数分解せよ。</p><ol class="prac"><li>\(x^4-5x^2+4\)</li><li>\(x^4-13x^2+36\)</li><li>\(x^4-17x^2+16\)</li></ol></section>
-
+<div class="qbox" data-v="q"><p>次の式を因数分解せよ。</p>\[ x^4-10x^2+9 \]</div>
+<section class="bar navy" data-v="h"><h2>使う公式とコツ</h2><div class="tip"><span class="tip-h">公式</span>\[ t^2+(p+q)t+pq=(t+p)(t+q) \]</div><div class="tip"><span class="tip-h">コツ</span><p>\(x^4=(x^2)^2\) なので、\(x^2\) を \(t\) とおく。もとにもどしたあと、平方の差が使えないか確認する。</p></div></section>
+<section class="bar navy"><h2>解答</h2><div class="step" data-v="s1"><div class="step-h"><span class="badge">STEP 1</span> \(x^2=t\) とおく</div><div class="step-b"><p>\(x^4-10x^2+9=t^2-10t+9\)</p></div></div><div class="step" data-v="s2"><div class="step-h"><span class="badge">STEP 2</span> かけて \(9\)、足して \(-10\) になる2数を探す</div><div class="step-b"><table class="tbl"><tr><th>かけて \(9\) の組</th><th>足すと</th><th>判定</th></tr><tr><td>\((1,9)\)</td><td>\(10\)</td><td class="ng">×</td></tr><tr><td>\((-3,-3)\)</td><td>\(-6\)</td><td class="ng">×</td></tr><tr class="hit"><td>\((-1,-9)\)</td><td>\(-10\)</td><td class="ok">◎ これだ！</td></tr></table><p>よって \(t^2-10t+9=(t-1)(t-9)\)</p></div></div><div class="step" data-v="s3"><div class="step-h"><span class="badge">STEP 3</span> \(t\) を \(x^2\) に戻す</div><div class="step-b"><p>\((x^2-1)(x^2-9)\)</p></div></div><div class="step" data-v="s4"><div class="step-h"><span class="badge">STEP 4</span> さらに分解できるか確認する（平方の差）</div><div class="step-b"><p>\(x^2-1=(x+1)(x-1)\)、\(x^2-9=(x+3)(x-3)\)</p></div></div></section>
+<div class="abox" data-v="a"><p class="ah">【答案（テストに書く形）】 \(x^2=t\) とおくと</p>\[ \begin{aligned}(\text{与式})&amp;=t^2-10t+9\\&amp;=(t-1)(t-9)\\&amp;=(x^2-1)(x^2-9)\\&amp;=(x+1)(x-1)(x+3)(x-3)\end{aligned} \]<p class="ans-mark">答</p></div>
+<section class="bar navy"><h2>練習問題 10</h2><p class="pnote">次の式を因数分解せよ。</p><ol class="prac"><li data-v="p1">\(x^4-5x^2+4\)</li><li data-v="p2">\(x^4-13x^2+36\)</li><li data-v="p3">\(x^4-17x^2+16\)</li></ol></section>
 <p><a class="btn" href="kaito-fuku-1.html">解答を見る（別冊）</a></p>
 <!-- 広告枠（中）：AdSense承認後、ここに広告コードを貼る -->
 <nav class="pn"><a href="jisu.html">← 前の例題</a><a href="fuku-2.html">次の例題 →</a></nav>
 <!-- 広告枠（下）：AdSense承認後、ここに広告コードを貼る -->
-<p class="dl">PDF：<a href="pdf/mondai.pdf">問題編（全ページ）</a>　<a href="pdf/bessatsu.pdf">別冊 練習問題の解答</a></p>
-
 </main>
 <footer class="site-f"><div class="wrap">
 <p><a href="about.html">このサイトについて</a>｜<a href="contact.html">お問い合わせ</a>｜<a href="privacy.html">プライバシーポリシー</a></p>
@@ -48,5 +42,5 @@
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],throwOnError:false});
 </script>
-</body>
+<script defer="" src="sfx.js"></script><link rel="stylesheet" href="voice.css"><!--voice--><script type="application/json" id="voice-data">{"parts": [{"id": "q", "label": "問題", "text": "例題10。\nx⁴を含む式（x²=tとおく）\n次の式を因数分解せよ。\nエックスの、よんじょうひく10エックスの、にじょうたす9", "h": "ceb82c682b"}, {"id": "h", "label": "考え方", "text": "使う公式とコツです。\n公式。\nエックスのよんじょうは、エックスのにじょうの、にじょうです。\nなので、エックスのにじょうを、ティーとおきます。\nコツ。\nティーをもとにもどしたあと、平方の差が使えないか、確認します。", "h": "2dac51eb66"}, {"id": "s1", "label": "STEP 1", "text": "ステップ1。\nエックスの、にじょう、イコール、ティー、とおく。\nエックスの、よんじょうひく10エックスの、にじょうたす9は、ティーの、にじょうひく10ティーたす9になります", "h": "ed915d1de4"}, {"id": "s2", "label": "STEP 2", "text": "ステップ2。\nかけて9、足してマイナス10になる、2つの数を探します。\n1と9は、足して10で、だめです。\nマイナス3とマイナス3は、足してマイナス6で、だめです。\nマイナス1とマイナス9は、足してマイナス10。\nこれです。\nよって、ティーのにじょうひく10ティーたす9は、ティーひく1、かける、ティーひく9、になります。", "h": "7bbea5f8c7"}, {"id": "s3", "label": "STEP 3", "text": "ステップ3。\nティー、を、エックスの、にじょう、に戻す。\nかっこ、エックスの、にじょうひく1、かっこ閉じ、かっこ、エックスの、にじょうひく9、かっこ閉じ", "h": "943f6bffab"}, {"id": "s4", "label": "STEP 4", "text": "ステップ4。\nさらに分解できるか確認する（平方の差）。\nエックスの、にじょうひく1は、かっこ、エックスたす1、かっこ閉じ、かっこ、エックスひく1、かっこ閉じになります、エックスの、にじょうひく9は、かっこ、エックスたす3、かっこ閉じ、かっこ、エックスひく3、かっこ閉じになります", "h": "1ca59bc37f"}, {"id": "a", "label": "答案", "text": "答案は、エックスの、にじょうは、ティー、とおくと。\n与式は、ティーの、にじょうひく10ティーたす9。\nかっこ、ティーひく1、かっこ閉じ、かっこ、ティーひく9、かっこ閉じ。\nかっこ、エックスの、にじょうひく1、かっこ閉じ、かっこ、エックスの、にじょうひく9、かっこ閉じ。\nこれを計算して、かっこ、エックスたす1、かっこ閉じ、かっこ、エックスひく1、かっこ閉じ、かっこ、エックスたす3、かっこ閉じ、かっこ、エックスひく3、かっこ閉じになります", "h": "1fc77ac66c"}, {"id": "p1", "label": "練習1", "text": "練習問題、1。\nエックスの、よんじょうひく5エックスの、にじょうたす4", "h": "c42223d5dd"}, {"id": "p2", "label": "練習2", "text": "練習問題、2。\nエックスの、よんじょうひく13エックスの、にじょうたす36", "h": "76546fe30c"}, {"id": "p3", "label": "練習3", "text": "練習問題、3。\nエックスの、よんじょうひく17エックスの、にじょうたす16", "h": "847ea9c7aa"}]}</script><!--/voice--><script src="voice.js" defer></script></body>
 </html>
