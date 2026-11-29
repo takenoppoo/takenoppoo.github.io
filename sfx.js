@@ -122,7 +122,7 @@ function go(url,push){
     if(u.hash){var el=document.getElementById(u.hash.slice(1));if(el)el.scrollIntoView();else scrollTo(0,0)}else scrollTo(0,0)})
    .catch(function(){location.href=u.href});
 }
-var spaOK=false;try{spaOK=/^https?:$/.test(location.protocol)&&location.origin!=='null'&&window.top===window&&!!window.fetch;if(spaOK)history.replaceState(history.state,'')}catch(x){spaOK=false}
+var spaOK=false;try{spaOK=/^https?:$/.test(location.protocol)&&location.origin!=='null'&&window.top===window&&!!window.fetch&&!(window.matchMedia&&matchMedia('(pointer:coarse)').matches);if(spaOK)history.replaceState(history.state,'')}catch(x){spaOK=false}
 document.addEventListener('click',function(e){
   if(!spaOK||e.defaultPrevented||e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
   var a=e.target.closest&&e.target.closest('a[href]');if(!a||a.target||a.hasAttribute('download'))return;

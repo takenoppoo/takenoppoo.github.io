@@ -1,45 +1,41 @@
 <!DOCTYPE html>
+
 <html lang="ja">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" type="image/svg+xml" href="icon/icon-light.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="icon/favicon-32.png">
-<link rel="apple-touch-icon" href="icon/apple-touch-icon.png">
-<link rel="manifest" href="icon/manifest.webmanifest">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<link href="icon/icon-light.svg" rel="icon" type="image/svg+xml"/>
+<link href="icon/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="icon/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon/manifest.webmanifest" rel="manifest"/>
 <title>例題4 複素数の積・商と極形式 | 数ラボ</title>
-<meta name="description" content="複素数の積・商と極形式の解き方を、例題・STEP解答・答案の形で解説。練習問題と解答つき。">
-<link rel="stylesheet" href="katex/katex.min.css">
-<link rel="stylesheet" href="style.css">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259" crossorigin="anonymous"></script>
-<link rel="stylesheet" href="keiryo.css">
-</head>
+<meta content="複素数の積・商と極形式の解き方を、例題・STEP解答・答案の形で解説。練習問題と解答つき。" name="description"/>
+<link href="katex/katex.min.css" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259"></script>
+<link href="keiryo.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&amp;display=swap" rel="stylesheet"/></head>
 <body>
 <header class="site-h"><div class="wrap">
-<a class="logo" href="index.html"><img src="logo.png" alt="数ラボ（SUU LAB）" width="291" height="108"></a>
+<a class="logo" href="index.html"><img alt="数ラボ（SUU LAB）" height="108" src="logo.png" width="291"/></a>
 <nav><a href="index.html">ホーム</a><a href="about.html">このサイトについて</a><a href="contact.html">お問い合わせ</a></nav>
 </div></header>
 <main class="wrap">
-
 <p class="crumb"><a href="index.html">ホーム</a> ＞ <a href="subject-C.html">数学C</a> ＞ <a href="unit-fukuso-heimen.html">複素数平面</a> ＞ 例題4</p>
 <!-- 広告枠（上）：AdSense承認後、ここに広告コードを貼る -->
-
 <h1 class="lh"><span class="lbadge">例題 4</span><span class="lsub">平面上の曲線と複素数平面　複素数の積・商と極形式</span></h1>
-<div class="qbox"><div class="qt"><p>\(z_1=1+i\), \(z_2=\sqrt3+i\) のとき、(1) \(z_1z_2\)　(2) \(\dfrac{z_1}{z_2}\) を極形式で表せ（偏角は \(0\leqq\theta<2\pi\)）。(3) \(z_1=1+i\), \(z_2=1-i\) のとき、\(z_1z_2\) を求めよ。</p></div></div>
-<section class="bar navy"><h2>解き方（まず考え方）</h2>\[ z_1z_2=r_1r_2\{\cos(\theta_1+\theta_2)+i\sin(\theta_1+\theta_2)\},\quad\frac{z_1}{z_2}=\frac{r_1}{r_2}\{\cos(\theta_1-\theta_2)+i\sin(\theta_1-\theta_2)\} \]<ul><li>積は<b>絶対値の積・偏角の和</b>、商は<b>絶対値の商・偏角の差</b>。まず各々を極形式にする。</li></ul><div class="tip"><span class="tip-h">コツ</span><p>偏角の和・差が \(0\leqq\theta<2\pi\) からはみ出したら、\(2\pi\) をたして／ひいて範囲に直す。</p></div></section>
-<section class="bar navy"><h2>解答</h2><div class="step"><div class="step-h"><span class="badge">STEP 1</span> 極形式にする</div><div class="step-b"><p>\(z_1=\sqrt2\left(\cos\dfrac\pi4+i\sin\dfrac\pi4\right),\ z_2=2\left(\cos\dfrac\pi6+i\sin\dfrac\pi6\right)\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> (1) 積</div><div class="step-b"><p>絶対値 \(\sqrt2\cdot2=2\sqrt2\)、偏角 \(\dfrac\pi4+\dfrac\pi6=\dfrac{5\pi}{12}\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> (2) 商</div><div class="step-b"><p>絶対値 \(\dfrac{\sqrt2}2\)、偏角 \(\dfrac\pi4-\dfrac\pi6=\dfrac\pi{12}\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 4</span> (3) 展開して計算</div><div class="step-b"><p>\((1+i)(1-i)=1-i^2=2\)</p></div></div></section>
-<div class="abox"><p class="ah">【答案（テストに書く形）】 </p>\[ (1)\ 2\sqrt2\left(\cos\tfrac{5\pi}{12}+i\sin\tfrac{5\pi}{12}\right)\quad(2)\ \tfrac{\sqrt2}2\left(\cos\tfrac\pi{12}+i\sin\tfrac\pi{12}\right)\quad(3)\ 2 \]<p class="ans-mark">答</p></div>
-<section class="bar navy"><h2>練習問題 4</h2><p class="pask-h">次を求めよ。</p><ol class="prac"><li>\(z_1=1+\sqrt3i\), \(z_2=1+i\) のとき、\(z_1z_2\) を極形式で</li><li>\(z_1=1+\sqrt3i\), \(z_2=1+i\) のとき、\(\dfrac{z_1}{z_2}\) を極形式で</li><li>\(z_1=-1+i\), \(z_2=i\) のとき、\(z_1z_2\) を極形式で（\(0\leqq\theta<2\pi\)）</li></ol></section>
-
+<div class="qbox" data-v="q"><div class="qt"><p>\(z_1=1+i\), \(z_2=\sqrt3+i\) のとき、(1) \(z_1z_2\)　(2) \(\dfrac{z_1}{z_2}\) を極形式で表せ（偏角は \(0\leqq\theta&lt;2\pi\)）。(3) \(z_1=1+i\), \(z_2=1-i\) のとき、\(z_1z_2\) を求めよ。</p></div></div>
+<section class="bar navy" data-v="h"><h2>使う公式とコツ</h2><div class="tip"><span class="tip-h">公式</span>\[ z_1z_2=r_1r_2\{\cos(\theta_1+\theta_2)+i\sin(\theta_1+\theta_2)\},\quad\frac{z_1}{z_2}=\frac{r_1}{r_2}\{\cos(\theta_1-\theta_2)+i\sin(\theta_1-\theta_2)\} \]<ul><li>積は<b>絶対値の積・偏角の和</b>、商は<b>絶対値の商・偏角の差</b>。まず各々を極形式にする。</li></ul></div><div class="tip"><span class="tip-h">コツ</span><p>偏角の和・差が \(0\leqq\theta&lt;2\pi\) からはみ出したら、\(2\pi\) をたして／ひいて範囲に直す。</p></div></section>
+<section class="bar navy"><h2>解答</h2><div class="step" data-v="s1"><div class="step-h"><span class="badge">STEP 1</span> 極形式にする</div><div class="step-b"><p>\(z_1=\sqrt2\left(\cos\dfrac\pi4+i\sin\dfrac\pi4\right),\ z_2=2\left(\cos\dfrac\pi6+i\sin\dfrac\pi6\right)\)</p></div></div><div class="step" data-v="s2"><div class="step-h"><span class="badge">STEP 2</span> (1) 積</div><div class="step-b"><p>絶対値 \(\sqrt2\cdot2=2\sqrt2\)、偏角 \(\dfrac\pi4+\dfrac\pi6=\dfrac{5\pi}{12}\)</p></div></div><div class="step" data-v="s3"><div class="step-h"><span class="badge">STEP 3</span> (2) 商</div><div class="step-b"><p>絶対値 \(\dfrac{\sqrt2}2\)、偏角 \(\dfrac\pi4-\dfrac\pi6=\dfrac\pi{12}\)</p></div></div><div class="step" data-v="s4"><div class="step-h"><span class="badge">STEP 4</span> (3) 展開して計算</div><div class="step-b"><p>\((1+i)(1-i)=1-i^2=2\)</p></div></div></section>
+<div class="abox" data-v="a"><p class="ah">【答案（テストに書く形）】 </p>\[ (1)\ 2\sqrt2\left(\cos\tfrac{5\pi}{12}+i\sin\tfrac{5\pi}{12}\right)\quad(2)\ \tfrac{\sqrt2}2\left(\cos\tfrac\pi{12}+i\sin\tfrac\pi{12}\right)\quad(3)\ 2 \]<p class="ans-mark">答</p></div>
+<section class="bar navy"><h2>練習問題 4</h2><p class="pask-h">次を求めよ。</p><ol class="prac"><li data-v="p1">\(z_1=1+\sqrt3i\), \(z_2=1+i\) のとき、\(z_1z_2\) を極形式で</li><li data-v="p2">\(z_1=1+\sqrt3i\), \(z_2=1+i\) のとき、\(\dfrac{z_1}{z_2}\) を極形式で</li><li data-v="p3">\(z_1=-1+i\), \(z_2=i\) のとき、\(z_1z_2\) を極形式で（\(0\leqq\theta&lt;2\pi\)）</li></ol></section>
 <p><a class="btn" href="kaito-cx14.html">解答を見る（別冊）</a></p>
 <!-- 広告枠（中）：AdSense承認後、ここに広告コードを貼る -->
 <nav class="pn"><a href="cx08.html">← 前の例題</a><a href="cx33.html">次の例題 →</a></nav>
 <!-- 広告枠（下）：AdSense承認後、ここに広告コードを貼る -->
-<p class="dl">PDF：<a href="pdf/cx-mondai.pdf">問題編（平面上の曲線と複素数平面・全ページ）</a>　<a href="pdf/cx-bessatsu.pdf">別冊 練習問題の解答</a></p>
-
 </main>
 <footer class="site-f"><div class="wrap">
-<p><a href="about.html">このサイトについて</a>｜<a href="contact.html">お問い合わせ</a>｜<a href="privacy.html">プライバシーポリシー</a></p>
+<p><a href="index.html">ホーム</a>｜<a href="about.html">このサイトについて</a>｜<a href="contact.html">お問い合わせ</a>｜<a href="privacy.html">プライバシーポリシー</a></p>
 <p>© 数ラボ　掲載の問題・解説はすべてオリジナルです。</p>
 </div></footer>
 <script src="katex/katex.min.js"></script>
@@ -47,6 +43,5 @@
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],throwOnError:false});
 </script>
-<script src="stars.js"></script>
-</body>
+<link rel="stylesheet" href="voice.css"><!--voice--><script type="application/json" id="voice-data">{"parts": [{"id": "q", "label": "問題", "text": "例題4。\n複素数の積・商と極形式\nゼット1、イコール、1たすアイ、ゼット2、イコール、ルート3たすアイ、のとき、(1)、ゼット1ゼット2、(2)、ゼット2、分の、ゼット1、を極形式で表せ（偏角は、シータが、ゼロ以上2パイ未満、）。\n(3)、ゼット1、イコール、1たすアイ、ゼット2、イコール、1ひくアイ、のとき、ゼット1ゼット2、を求めます。", "h": "d232d5229c"}, {"id": "h", "label": "考え方", "text": "使う公式とコツです。\n公式。\nゼット1ゼット2は、アール1アール2かっこ、コサイン、シータ1たすシータ2、たすアイサイン、シータ1たすシータ2、ゼット2、分の、ゼット1は、アール2、分の、アール1、かっこ、コサイン、シータ1ひくシータ2、たすアイサイン、シータ1ひくシータ2、積はぜったいちの積、偏角の和、商はぜったいちの商、偏角の差。\nまず各々を極形式にする。\nコツ。\n偏角の和、差が、シータが、ゼロ以上2パイ未満、からはみ出したら、2パイ、をたして／ひいて範囲に直す。", "h": "25fc814629"}, {"id": "s1", "label": "STEP 1", "text": "ステップ1。\n極形式にします。\nゼット1は、ルート2かっこ、コサイン4分のパイたすアイサイン4分のパイ、ゼット2は、2かっこ、コサイン6分のパイたすアイサイン6分のパイ、になります", "h": "4d3ccd2fb7"}, {"id": "s2", "label": "STEP 2", "text": "ステップ2。\n(1)積。\nぜったいち、ルート2かける2は、2ルート2になります、偏角、4分のパイたす6分のパイは、12分の5パイになります", "h": "018cf8b2da"}, {"id": "s3", "label": "STEP 3", "text": "ステップ3。\n(2)商。\nぜったいち、2分のルート2、偏角、4分のパイひく6分のパイは、12分のパイになります", "h": "4d24573811"}, {"id": "s4", "label": "STEP 4", "text": "ステップ4。\n(3)展開して計算。\nかっこ、1たすアイ、かっこ、1ひくアイ、は、1ひくアイの、にじょう。\nこれを計算して、2になります", "h": "1904d3a227"}, {"id": "a", "label": "答案", "text": "答案は、1番、2ルート2かっこ、コサイン12分の5パイたすアイサイン12分の5パイ、2番、2分のルート2かっこ、コサイン12分のパイたすアイサイン12分のパイ、3番、2", "h": "b91bdffea5"}, {"id": "p1", "label": "練習1", "text": "練習問題、1。\nゼット1、イコール、1たすルート3アイ、ゼット2、イコール、1たすアイ、のとき、ゼット1ゼット2、を極形式で", "h": "deb9e65a08"}, {"id": "p2", "label": "練習2", "text": "練習問題、2。\nゼット1、イコール、1たすルート3アイ、ゼット2、イコール、1たすアイ、のとき、ゼット2、分の、ゼット1、を極形式で", "h": "3bfbf9a313"}, {"id": "p3", "label": "練習3", "text": "練習問題、3。\nゼット1、イコール、マイナス1たすアイ、ゼット2、イコール、アイ、のとき、ゼット1ゼット2、を極形式で（、シータが、ゼロ以上2パイ未満、）", "h": "5979955261"}]}</script><!--/voice--><script src="voice.js" defer></script><script src="sfx.js" defer></script><script src="stars.js"></script></body>
 </html>

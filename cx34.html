@@ -1,45 +1,41 @@
 <!DOCTYPE html>
+
 <html lang="ja">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" type="image/svg+xml" href="icon/icon-light.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="icon/favicon-32.png">
-<link rel="apple-touch-icon" href="icon/apple-touch-icon.png">
-<link rel="manifest" href="icon/manifest.webmanifest">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<link href="icon/icon-light.svg" rel="icon" type="image/svg+xml"/>
+<link href="icon/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="icon/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon/manifest.webmanifest" rel="manifest"/>
 <title>例題6 複素数の四則計算 | 数ラボ</title>
-<meta name="description" content="複素数の四則計算の解き方を、例題・STEP解答・答案の形で解説。練習問題と解答つき。">
-<link rel="stylesheet" href="katex/katex.min.css">
-<link rel="stylesheet" href="style.css">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259" crossorigin="anonymous"></script>
-<link rel="stylesheet" href="keiryo.css">
-</head>
+<meta content="複素数の四則計算の解き方を、例題・STEP解答・答案の形で解説。練習問題と解答つき。" name="description"/>
+<link href="katex/katex.min.css" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259"></script>
+<link href="keiryo.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&amp;display=swap" rel="stylesheet"/></head>
 <body>
 <header class="site-h"><div class="wrap">
-<a class="logo" href="index.html"><img src="logo.png" alt="数ラボ（SUU LAB）" width="291" height="108"></a>
+<a class="logo" href="index.html"><img alt="数ラボ（SUU LAB）" height="108" src="logo.png" width="291"/></a>
 <nav><a href="index.html">ホーム</a><a href="about.html">このサイトについて</a><a href="contact.html">お問い合わせ</a></nav>
 </div></header>
 <main class="wrap">
-
 <p class="crumb"><a href="index.html">ホーム</a> ＞ <a href="subject-C.html">数学C</a> ＞ <a href="unit-fukuso-heimen.html">複素数平面</a> ＞ 例題6</p>
 <!-- 広告枠（上）：AdSense承認後、ここに広告コードを貼る -->
-
 <h1 class="lh"><span class="lbadge">例題 6</span><span class="lsub">平面上の曲線と複素数平面　複素数の四則計算</span></h1>
-<div class="qbox"><div class="qt"><p>次を \(a+bi\) の形で表せ。</p><p>(1) \((1+2i)(3-i)\)　(2) \(\dfrac{2+i}{1-i}\)　(3) \(z=1+i\) のとき \(z^2+2\overline z\)</p></div></div>
-<section class="bar navy"><h2>解き方（まず考え方）</h2><ul><li>積は展開して \(i^2=-1\)。商は、<b>分母の共役</b>を分母分子にかけて分母を実数にする。</li></ul><div class="tip"><span class="tip-h">コツ</span><p>商の計算は「分母の共役をかける」。分母は \((a+bi)(a-bi)=a^2+b^2\) で実数になる。</p></div></section>
-<section class="bar navy"><h2>解答</h2><div class="step"><div class="step-h"><span class="badge">STEP 1</span> (1) 展開</div><div class="step-b"><p>\(3-i+6i-2i^2=3+5i+2=5+5i\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> (2) 共役をかける</div><div class="step-b"><p>\(\dfrac{(2+i)(1+i)}{(1-i)(1+i)}=\dfrac{2+2i+i-1}{2}\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> (2) 整理</div><div class="step-b"><p>\(=\dfrac{1+3i}2=\dfrac12+\dfrac32i\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 4</span> (3) 計算</div><div class="step-b"><p>\(z^2=2i,\ \ \overline z=1-i\)。\(2i+2(1-i)=2\)</p></div></div></section>
-<div class="abox"><p class="ah">【答案（テストに書く形）】 </p>\[ (1)\ 5+5i\qquad(2)\ \dfrac12+\dfrac32i\qquad(3)\ 2 \]<p class="ans-mark">答</p></div>
-<section class="bar navy"><h2>練習問題 6</h2><p class="pask-h">次を表せ。</p><ol class="prac"><li>\((2-i)(1+2i)\)</li><li>\(\dfrac{3+i}{1+i}\)</li><li>\(z=2-i\) のとき \(z^2+3\overline z\)</li></ol></section>
-
+<div class="qbox" data-v="q"><div class="qt"><p>次を \(a+bi\) の形で表せ。</p><p>(1) \((1+2i)(3-i)\)　(2) \(\dfrac{2+i}{1-i}\)　(3) \(z=1+i\) のとき \(z^2+2\overline z\)</p></div></div>
+<section class="bar navy" data-v="h"><h2>使う公式とコツ</h2><div class="tip"><span class="tip-h">公式</span><ul><li>積は展開して \(i^2=-1\)。商は、<b>分母の共役</b>を分母分子にかけて分母を実数にする。</li></ul></div><div class="tip"><span class="tip-h">コツ</span><p>商の計算は「分母の共役をかける」。分母は \((a+bi)(a-bi)=a^2+b^2\) で実数になる。</p></div></section>
+<section class="bar navy"><h2>解答</h2><div class="step" data-v="s1"><div class="step-h"><span class="badge">STEP 1</span> (1) 展開</div><div class="step-b"><p>\(3-i+6i-2i^2=3+5i+2=5+5i\)</p></div></div><div class="step" data-v="s2"><div class="step-h"><span class="badge">STEP 2</span> (2) 共役をかける</div><div class="step-b"><p>\(\dfrac{(2+i)(1+i)}{(1-i)(1+i)}=\dfrac{2+2i+i-1}{2}\)</p></div></div><div class="step" data-v="s3"><div class="step-h"><span class="badge">STEP 3</span> (2) 整理</div><div class="step-b"><p>\(=\dfrac{1+3i}2=\dfrac12+\dfrac32i\)</p></div></div><div class="step" data-v="s4"><div class="step-h"><span class="badge">STEP 4</span> (3) 計算</div><div class="step-b"><p>\(z^2=2i,\ \ \overline z=1-i\)。\(2i+2(1-i)=2\)</p></div></div></section>
+<div class="abox" data-v="a"><p class="ah">【答案（テストに書く形）】 </p>\[ (1)\ 5+5i\qquad(2)\ \dfrac12+\dfrac32i\qquad(3)\ 2 \]<p class="ans-mark">答</p></div>
+<section class="bar navy"><h2>練習問題 6</h2><p class="pask-h">次を表せ。</p><ol class="prac"><li data-v="p1">\((2-i)(1+2i)\)</li><li data-v="p2">\(\dfrac{3+i}{1+i}\)</li><li data-v="p3">\(z=2-i\) のとき \(z^2+3\overline z\)</li></ol></section>
 <p><a class="btn" href="kaito-cx34.html">解答を見る（別冊）</a></p>
 <!-- 広告枠（中）：AdSense承認後、ここに広告コードを貼る -->
 <nav class="pn"><a href="cx33.html">← 前の例題</a><a href="cx35.html">次の例題 →</a></nav>
 <!-- 広告枠（下）：AdSense承認後、ここに広告コードを貼る -->
-<p class="dl">PDF：<a href="pdf/cx-mondai.pdf">問題編（平面上の曲線と複素数平面・全ページ）</a>　<a href="pdf/cx-bessatsu.pdf">別冊 練習問題の解答</a></p>
-
 </main>
 <footer class="site-f"><div class="wrap">
-<p><a href="about.html">このサイトについて</a>｜<a href="contact.html">お問い合わせ</a>｜<a href="privacy.html">プライバシーポリシー</a></p>
+<p><a href="index.html">ホーム</a>｜<a href="about.html">このサイトについて</a>｜<a href="contact.html">お問い合わせ</a>｜<a href="privacy.html">プライバシーポリシー</a></p>
 <p>© 数ラボ　掲載の問題・解説はすべてオリジナルです。</p>
 </div></footer>
 <script src="katex/katex.min.js"></script>
@@ -47,6 +43,5 @@
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],throwOnError:false});
 </script>
-<script src="stars.js"></script>
-</body>
+<link rel="stylesheet" href="voice.css"><!--voice--><script type="application/json" id="voice-data">{"parts": [{"id": "q", "label": "問題", "text": "例題6。\n複素数の四則計算\n次を、エーたすビーアイ、の形で表します。\n(1)、かっこ、1たす2アイ、かっこ、3ひくアイ、(2)、1ひくアイ、分の、2たすアイ、(3)、ゼット、イコール、1たすアイ、のとき、ゼットの、にじょうたす2ゼットバー。", "h": "22e48fc54a"}, {"id": "h", "label": "考え方", "text": "使う公式とコツです。\n公式。\n積は展開して、アイの、にじょうは、マイナス1。\n商は、分母の共役を分母分子にかけて分母を実数にする。\nコツ。\n商の計算は「分母の共役をかける」。\n分母は、かっこ、エーたすビーアイ、かっこ、エーひくビーアイ、は、エーの、にじょうたすビーの、にじょう、で実数になる。", "h": "eb6164b990"}, {"id": "s1", "label": "STEP 1", "text": "ステップ1。\n(1)展開。\n3ひくアイたす6アイひく2アイの、にじょうは、3たす5アイたす2。\nこれを計算して、5たす5アイになります", "h": "c8f2fd0f8d"}, {"id": "s2", "label": "STEP 2", "text": "ステップ2。\n(2)共役をかけます。\nかっこ、1ひくアイ、かっこ、1たすアイ、分の、かっこ、2たすアイ、かっこ、1たすアイ、は、2、分の、2たす2アイたすアイひく1になります", "h": "eee6c66bbf"}, {"id": "s3", "label": "STEP 3", "text": "ステップ3。\n(2)整理。\nは、2、分の、1たす3アイ。\nこれを計算して、2分の1たす2分の3アイになります", "h": "e7146067c7"}, {"id": "s4", "label": "STEP 4", "text": "ステップ4。\n(3)計算。\nゼットの、にじょうは、2アイ、ゼットバーは、1ひくアイになります。\n2アイたす2かっこ、1ひくアイ、は、2になります", "h": "537097a666"}, {"id": "a", "label": "答案", "text": "答案は、1番、5たす5アイ、2番、2分の1たす2分の3アイ、3番、2", "h": "bbf9998ea0"}, {"id": "p1", "label": "練習1", "text": "練習問題、1。\nかっこ、2ひくアイ、かっこ、1たす2アイ", "h": "3fbdd802a2"}, {"id": "p2", "label": "練習2", "text": "練習問題、2。\n1たすアイ、分の、3たすアイ", "h": "66bae18a21"}, {"id": "p3", "label": "練習3", "text": "練習問題、3。\nゼット、イコール、2ひくアイ、のとき、ゼットの、にじょうたす3ゼットバー", "h": "d91835dfc9"}]}</script><!--/voice--><script src="voice.js" defer></script><script src="sfx.js" defer></script><script src="stars.js"></script></body>
 </html>

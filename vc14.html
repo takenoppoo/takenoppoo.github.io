@@ -1,45 +1,41 @@
 <!DOCTYPE html>
+
 <html lang="ja">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" type="image/svg+xml" href="icon/icon-light.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="icon/favicon-32.png">
-<link rel="apple-touch-icon" href="icon/apple-touch-icon.png">
-<link rel="manifest" href="icon/manifest.webmanifest">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<link href="icon/icon-light.svg" rel="icon" type="image/svg+xml"/>
+<link href="icon/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="icon/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon/manifest.webmanifest" rel="manifest"/>
 <title>例題4 空間ベクトルの垂直・平行・なす角 | 数ラボ</title>
-<meta name="description" content="空間ベクトルの垂直・平行・なす角の解き方を、例題・STEP解答・答案の形で解説。練習問題と解答つき。">
-<link rel="stylesheet" href="katex/katex.min.css">
-<link rel="stylesheet" href="style.css">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259" crossorigin="anonymous"></script>
-<link rel="stylesheet" href="keiryo.css">
-</head>
+<meta content="空間ベクトルの垂直・平行・なす角の解き方を、例題・STEP解答・答案の形で解説。練習問題と解答つき。" name="description"/>
+<link href="katex/katex.min.css" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259"></script>
+<link href="keiryo.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&amp;display=swap" rel="stylesheet"/></head>
 <body>
 <header class="site-h"><div class="wrap">
-<a class="logo" href="index.html"><img src="logo.png" alt="数ラボ（SUU LAB）" width="291" height="108"></a>
+<a class="logo" href="index.html"><img alt="数ラボ（SUU LAB）" height="108" src="logo.png" width="291"/></a>
 <nav><a href="index.html">ホーム</a><a href="about.html">このサイトについて</a><a href="contact.html">お問い合わせ</a></nav>
 </div></header>
 <main class="wrap">
-
 <p class="crumb"><a href="index.html">ホーム</a> ＞ <a href="subject-C.html">数学C</a> ＞ <a href="unit-kukan-vec.html">空間ベクトル</a> ＞ 例題4</p>
 <!-- 広告枠（上）：AdSense承認後、ここに広告コードを貼る -->
-
 <h1 class="lh"><span class="lbadge">例題 4</span><span class="lsub">ベクトル　空間ベクトルの垂直・平行・なす角</span></h1>
-<div class="qbox"><div class="qt"><p>次を求めよ。</p><p>(1) \(\vec a=(2,\,1,\,-1),\ \vec b=(1,\,x,\,3)\) が垂直となる \(x\)　(2) \(\vec a=(1,\,2,\,-2),\ \vec b=(2,\,4,\,z)\) が平行となる \(z\)　(3) \(\vec a=(1,\,1,\,0),\ \vec b=(0,\,1,\,1)\) のなす角 \(\theta\)</p></div></div>
-<section class="bar navy"><h2>解き方（まず考え方）</h2><ul><li>垂直 \(\iff\) \(\vec a\cdot\vec b=0\)。</li><li>平行 \(\iff\) \(\vec b=k\vec a\)（<b>成分の比が全部同じ</b>）。</li><li>なす角：\(\cos\theta=\dfrac{\vec a\cdot\vec b}{|\vec a||\vec b|}\)。</li></ul><div class="tip"><span class="tip-h">コツ</span><p>平行の判定は、成分の比がすべて同じか確かめる（\(1\) 組だけで決めない）。</p></div></section>
-<section class="bar navy"><h2>解答</h2><div class="step"><div class="step-h"><span class="badge">STEP 1</span> (1) 内積 \(=0\)</div><div class="step-b"><p>\(2\cdot1+1\cdot x+(-1)\cdot3=0\)、\(x-1=0\) より \(x=1\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> (2) 比を比べる</div><div class="step-b"><p>\(\vec b=k\vec a\)：\(2=k\cdot1\) より \(k=2\)。よって \(z=2\cdot(-2)=-4\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> (3) 内積と大きさ</div><div class="step-b"><p>\(\vec a\cdot\vec b=0+1+0=1,\ |\vec a|=|\vec b|=\sqrt2\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 4</span> (3) 角を求める</div><div class="step-b"><p>\(\cos\theta=\dfrac1{\sqrt2\cdot\sqrt2}=\dfrac12\)、\(\theta=60^\circ\)</p><div class="ucf vf"><svg viewBox="0 0 330.0 312.9" role="img" aria-label="空間の図" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="0" width="330.0" height="312.9" fill="#fff" stroke="#c9d6e2"/><line x1="123.8" y1="206.2" x2="71.3" y2="243.7" stroke="#0b4a6f" stroke-width="1.8"/><polygon points="64.0,248.9 69.0,240.4 73.7,246.9" fill="#0b4a6f"/><line x1="123.8" y1="206.2" x2="257.0" y2="206.2" stroke="#0b4a6f" stroke-width="1.8"/><polygon points="266.0,206.2 257.0,210.2 257.0,202.2" fill="#0b4a6f"/><line x1="123.8" y1="206.2" x2="123.8" y2="73.0" stroke="#0b4a6f" stroke-width="1.8"/><polygon points="123.8,64.0 127.8,73.0 119.8,73.0" fill="#0b4a6f"/><line x1="123.8" y1="206.2" x2="156.1" y2="223.0" stroke="#e60012" stroke-width="2.6"/><polygon points="165.0,227.6 154.1,227.0 158.2,219.0" fill="#e60012"/><line x1="123.8" y1="206.2" x2="187.8" y2="142.2" stroke="#1f6fbf" stroke-width="2.6"/><polygon points="194.9,135.1 191.0,145.4 184.6,139.0" fill="#1f6fbf"/><text x="47.1" y="265.3" font-size="15" font-style="italic" font-family="'Times New Roman','Liberation Serif','DejaVu Serif','Noto Serif CJK JP',serif" fill="#0b4a6f">x</text><text x="277.0" y="211.2" font-size="15" font-style="italic" font-family="'Times New Roman','Liberation Serif','DejaVu Serif','Noto Serif CJK JP',serif" fill="#0b4a6f">y</text><text x="123.8" y="58.0" font-size="15" font-style="italic" font-family="'Times New Roman','Liberation Serif','DejaVu Serif','Noto Serif CJK JP',serif" fill="#0b4a6f">z</text><text x="109.8" y="221.2" font-size="14" font-style="italic" font-family="'Times New Roman','Liberation Serif','DejaVu Serif','Noto Serif CJK JP',serif" fill="#111">O</text><text x="154.4" y="234.9" font-size="15" text-anchor="middle" font-style="italic" font-family="'Times New Roman','Liberation Serif','DejaVu Serif','Noto Serif CJK JP',serif" fill="#e60012" stroke="#fff" stroke-width="3" paint-order="stroke">a</text><line x1="150.9" y1="220.9" x2="158.9" y2="220.9" stroke="#e60012" stroke-width="1.1"/><polyline points="155.9,218.4 158.9,220.9 155.9,223.4" fill="none" stroke="#e60012" stroke-width="1.1"/><text x="145.3" y="170.7" font-size="15" text-anchor="middle" font-style="italic" font-family="'Times New Roman','Liberation Serif','DejaVu Serif','Noto Serif CJK JP',serif" fill="#1f6fbf" stroke="#fff" stroke-width="3" paint-order="stroke">b</text><line x1="141.8" y1="156.7" x2="149.8" y2="156.7" stroke="#1f6fbf" stroke-width="1.1"/><polyline points="146.8,154.2 149.8,156.7 146.8,159.2" fill="none" stroke="#1f6fbf" stroke-width="1.1"/></svg><p class="cap">\(\cos\theta=\dfrac12\) → \(\theta=60^\circ\)</p></div></div></div></section>
-<div class="abox"><p class="ah">【答案（テストに書く形）】 </p>\[ (1)\ x=1\qquad(2)\ z=-4\qquad(3)\ \theta=60^\circ \]<p class="ans-mark">答</p></div>
-<section class="bar navy"><h2>練習問題 4</h2><p class="pask-h">次を求めよ。</p><ol class="prac"><li>\(\vec a=(3,1,2)\), \(\vec b=(x,-1,2)\) が垂直となる \(x\) の値</li><li>\(\vec a=(2,-1,3)\), \(\vec b=(-4,2,z)\) が平行となる \(z\) の値</li><li>\(\vec a=(2,0,2)\), \(\vec b=(0,0,3)\) のなす角 \(\theta\)</li></ol></section>
-
+<div class="qbox" data-v="q"><div class="qt"><p>次を求めよ。</p><p>(1) \(\vec a=(2,\,1,\,-1),\ \vec b=(1,\,x,\,3)\) が垂直となる \(x\)　(2) \(\vec a=(1,\,2,\,-2),\ \vec b=(2,\,4,\,z)\) が平行となる \(z\)　(3) \(\vec a=(1,\,1,\,0),\ \vec b=(0,\,1,\,1)\) のなす角 \(\theta\)</p></div></div>
+<section class="bar navy" data-v="h"><h2>使う公式とコツ</h2><div class="tip"><span class="tip-h">公式</span><ul><li>垂直 \(\iff\) \(\vec a\cdot\vec b=0\)。</li><li>平行 \(\iff\) \(\vec b=k\vec a\)（<b>成分の比が全部同じ</b>）。</li><li>なす角：\(\cos\theta=\dfrac{\vec a\cdot\vec b}{|\vec a||\vec b|}\)。</li></ul></div><div class="tip"><span class="tip-h">コツ</span><p>平行の判定は、成分の比がすべて同じか確かめる（\(1\) 組だけで決めない）。</p></div></section>
+<section class="bar navy"><h2>解答</h2><div class="step" data-v="s1"><div class="step-h"><span class="badge">STEP 1</span> (1) 内積 \(=0\)</div><div class="step-b"><p>\(2\cdot1+1\cdot x+(-1)\cdot3=0\)、\(x-1=0\) より \(x=1\)</p></div></div><div class="step" data-v="s2"><div class="step-h"><span class="badge">STEP 2</span> (2) 比を比べる</div><div class="step-b"><p>\(\vec b=k\vec a\)：\(2=k\cdot1\) より \(k=2\)。よって \(z=2\cdot(-2)=-4\)</p></div></div><div class="step" data-v="s3"><div class="step-h"><span class="badge">STEP 3</span> (3) 内積と大きさ</div><div class="step-b"><p>\(\vec a\cdot\vec b=0+1+0=1,\ |\vec a|=|\vec b|=\sqrt2\)</p></div></div><div class="step" data-v="s4"><div class="step-h"><span class="badge">STEP 4</span> (3) 角を求める</div><div class="step-b"><p>\(\cos\theta=\dfrac1{\sqrt2\cdot\sqrt2}=\dfrac12\)、\(\theta=60^\circ\)</p><div class="ucf vf"><svg aria-label="空間の図" role="img" viewbox="0 0 330.0 312.9" xmlns="http://www.w3.org/2000/svg"><rect fill="#fff" height="312.9" stroke="#c9d6e2" width="330.0" x="0" y="0"></rect><line stroke="#0b4a6f" stroke-width="1.8" x1="123.8" x2="71.3" y1="206.2" y2="243.7"></line><polygon fill="#0b4a6f" points="64.0,248.9 69.0,240.4 73.7,246.9"></polygon><line stroke="#0b4a6f" stroke-width="1.8" x1="123.8" x2="257.0" y1="206.2" y2="206.2"></line><polygon fill="#0b4a6f" points="266.0,206.2 257.0,210.2 257.0,202.2"></polygon><line stroke="#0b4a6f" stroke-width="1.8" x1="123.8" x2="123.8" y1="206.2" y2="73.0"></line><polygon fill="#0b4a6f" points="123.8,64.0 127.8,73.0 119.8,73.0"></polygon><line stroke="#e60012" stroke-width="2.6" x1="123.8" x2="156.1" y1="206.2" y2="223.0"></line><polygon fill="#e60012" points="165.0,227.6 154.1,227.0 158.2,219.0"></polygon><line stroke="#1f6fbf" stroke-width="2.6" x1="123.8" x2="187.8" y1="206.2" y2="142.2"></line><polygon fill="#1f6fbf" points="194.9,135.1 191.0,145.4 184.6,139.0"></polygon><text fill="#0b4a6f" font-family="'Times New Roman','Liberation Serif','DejaVu Serif','Noto Serif CJK JP',serif" font-size="15" font-style="italic" x="47.1" y="265.3">x</text><text fill="#0b4a6f" font-family="'Times New Roman','Liberation Serif','DejaVu Serif','Noto Serif CJK JP',serif" font-size="15" font-style="italic" x="277.0" y="211.2">y</text><text fill="#0b4a6f" font-family="'Times New Roman','Liberation Serif','DejaVu Serif','Noto Serif CJK JP',serif" font-size="15" font-style="italic" x="123.8" y="58.0">z</text><text fill="#111" font-family="'Times New Roman','Liberation Serif','DejaVu Serif','Noto Serif CJK JP',serif" font-size="14" font-style="italic" x="109.8" y="221.2">O</text><text fill="#e60012" font-family="'Times New Roman','Liberation Serif','DejaVu Serif','Noto Serif CJK JP',serif" font-size="15" font-style="italic" paint-order="stroke" stroke="#fff" stroke-width="3" text-anchor="middle" x="154.4" y="234.9">a</text><line stroke="#e60012" stroke-width="1.1" x1="150.9" x2="158.9" y1="220.9" y2="220.9"></line><polyline fill="none" points="155.9,218.4 158.9,220.9 155.9,223.4" stroke="#e60012" stroke-width="1.1"></polyline><text fill="#1f6fbf" font-family="'Times New Roman','Liberation Serif','DejaVu Serif','Noto Serif CJK JP',serif" font-size="15" font-style="italic" paint-order="stroke" stroke="#fff" stroke-width="3" text-anchor="middle" x="145.3" y="170.7">b</text><line stroke="#1f6fbf" stroke-width="1.1" x1="141.8" x2="149.8" y1="156.7" y2="156.7"></line><polyline fill="none" points="146.8,154.2 149.8,156.7 146.8,159.2" stroke="#1f6fbf" stroke-width="1.1"></polyline></svg><p class="cap">\(\cos\theta=\dfrac12\) → \(\theta=60^\circ\)</p></div></div></div></section>
+<div class="abox" data-v="a"><p class="ah">【答案（テストに書く形）】 </p>\[ (1)\ x=1\qquad(2)\ z=-4\qquad(3)\ \theta=60^\circ \]<p class="ans-mark">答</p></div>
+<section class="bar navy"><h2>練習問題 4</h2><p class="pask-h">次を求めよ。</p><ol class="prac"><li data-v="p1">\(\vec a=(3,1,2)\), \(\vec b=(x,-1,2)\) が垂直となる \(x\) の値</li><li data-v="p2">\(\vec a=(2,-1,3)\), \(\vec b=(-4,2,z)\) が平行となる \(z\) の値</li><li data-v="p3">\(\vec a=(2,0,2)\), \(\vec b=(0,0,3)\) のなす角 \(\theta\)</li></ol></section>
 <p><a class="btn" href="kaito-vc14.html">解答を見る（別冊）</a></p>
 <!-- 広告枠（中）：AdSense承認後、ここに広告コードを貼る -->
 <nav class="pn"><a href="vc06.html">← 前の例題</a><a href="vc07.html">次の例題 →</a></nav>
 <!-- 広告枠（下）：AdSense承認後、ここに広告コードを貼る -->
-<p class="dl">PDF：<a href="pdf/vc-mondai.pdf">問題編（ベクトル・全ページ）</a>　<a href="pdf/vc-bessatsu.pdf">別冊 練習問題の解答</a></p>
-
 </main>
 <footer class="site-f"><div class="wrap">
-<p><a href="about.html">このサイトについて</a>｜<a href="contact.html">お問い合わせ</a>｜<a href="privacy.html">プライバシーポリシー</a></p>
+<p><a href="index.html">ホーム</a>｜<a href="about.html">このサイトについて</a>｜<a href="contact.html">お問い合わせ</a>｜<a href="privacy.html">プライバシーポリシー</a></p>
 <p>© 数ラボ　掲載の問題・解説はすべてオリジナルです。</p>
 </div></footer>
 <script src="katex/katex.min.js"></script>
@@ -47,6 +43,5 @@
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],throwOnError:false});
 </script>
-<script src="stars.js"></script>
-</body>
+<link rel="stylesheet" href="voice.css"><!--voice--><script type="application/json" id="voice-data">{"parts": [{"id": "q", "label": "問題", "text": "例題4。\n空間ベクトルの垂直・平行・なす角\n次を求めます。\n(1)、ベクトルエー、イコール、かっこ、2、1、マイナス1、ベクトルビー、イコール、かっこ、1、エックス、3、が垂直となる、エックス、(2)、ベクトルエー、イコール、かっこ、1、2、マイナス2、ベクトルビー、イコール、かっこ、2、4、ゼット、が平行となる、ゼット、(3)、ベクトルエー、イコール、かっこ、1、1、ゼロ、ベクトルビー、イコール、かっこ、ゼロ、1、1、のなす角、シータ。", "h": "1d93e62b7f"}, {"id": "h", "label": "考え方", "text": "使う公式とコツです。\n公式。\n垂直、どうち、ベクトルエーかけるベクトルビーは、ゼロ。\n平行、どうち、ベクトルビーは、ケーベクトルエー、（成分の比が全部同じ）。\nなす角：、コサインシータは、ぜったいちベクトルエーぜったいちぜったいちベクトルビーぜったいち、分の、ベクトルエーかけるベクトルビーになります。\nコツ。\n平行の判定は、成分の比がすべて同じか確かめる（、1、組だけで決めない）。", "h": "0e2b40a5fe"}, {"id": "s1", "label": "STEP 1", "text": "ステップ1。\n(1)内積、イコール、ゼロ。\n2かける1たす1かけるエックスたすかっこ、マイナス1、かける3は、ゼロ、エックスひく1は、ゼロ、より、エックスは、1", "h": "47093adce5"}, {"id": "s2", "label": "STEP 2", "text": "ステップ2。\n(2)比を比べます。\nベクトルビーは、ケーベクトルエー、：、2は、ケーかける1、より、ケーは、2。\nよって、ゼットは、2かけるかっこ、マイナス2。\nこれを計算して、マイナス4", "h": "eaa9d47713"}, {"id": "s3", "label": "STEP 3", "text": "ステップ3。\n(3)内積と大きさ。\nベクトルエーかけるベクトルビーは、ゼロたす1たすゼロ。\nこれを計算して、1、ぜったいちベクトルエーぜったいちは、ぜったいちベクトルビーぜったいち。\nこれを計算して、ルート2になります", "h": "bcbc981bea"}, {"id": "s4", "label": "STEP 4", "text": "ステップ4。\n(3)角を求めます。\nコサインシータは、ルート2かけるルート2、分の、1。\nこれを計算して、2分の1になります、シータは、60度\nコサインシータは、2分の1、ならば、シータは、60度", "h": "8c432e680c"}, {"id": "a", "label": "答案", "text": "答案は、1番、エックスは、1、2番、ゼットは、マイナス4、3番、シータは、60度になります", "h": "1a864a059b"}, {"id": "p1", "label": "練習1", "text": "練習問題、1。\nベクトルエー、イコール、かっこ、3、1、2、ベクトルビー、イコール、かっこ、エックス、マイナス1、2、が垂直となる、エックス、のあたい", "h": "215bf3a0fe"}, {"id": "p2", "label": "練習2", "text": "練習問題、2。\nベクトルエー、イコール、かっこ、2、マイナス1、3、ベクトルビー、イコール、かっこ、マイナス4、2、ゼット、が平行となる、ゼット、のあたい", "h": "f9ad493b99"}, {"id": "p3", "label": "練習3", "text": "練習問題、3。\nベクトルエー、イコール、かっこ、2、ゼロ、2、ベクトルビー、イコール、かっこ、ゼロ、ゼロ、3、のなす角、シータ", "h": "bb07631463"}]}</script><!--/voice--><script src="voice.js" defer></script><script src="sfx.js" defer></script><script src="stars.js"></script></body>
 </html>

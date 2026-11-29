@@ -241,3 +241,7 @@ main.wrap.panel{background:#fff;border-radius:12px;box-shadow:0 1px 8px rgba(0,0
 .ch2 .pit{font-size:.88rem}
 .ch2 .prac.txt{font-size:1.02rem}
 }
+/* mobile nav tap targets */
+.site-h nav{display:flex;flex-wrap:wrap;gap:6px}
+.site-h nav a{margin-left:0;padding:10px 12px;display:inline-block}
+@media(max-width:560px){.site-h .wrap{justify-content:center}.site-h nav a{font-size:.9rem;background:#fff;border:1px solid #cfd6e0;border-radius:6px}.site-f a{display:inline-block;padding:8px 6px}}

@@ -1,45 +1,41 @@
 <!DOCTYPE html>
+
 <html lang="ja">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" type="image/svg+xml" href="icon/icon-light.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="icon/favicon-32.png">
-<link rel="apple-touch-icon" href="icon/apple-touch-icon.png">
-<link rel="manifest" href="icon/manifest.webmanifest">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<link href="icon/icon-light.svg" rel="icon" type="image/svg+xml"/>
+<link href="icon/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="icon/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon/manifest.webmanifest" rel="manifest"/>
 <title>例題9 双曲線の方程式を求める | 数ラボ</title>
-<meta name="description" content="双曲線の方程式を求めるの解き方を、例題・STEP解答・答案の形で解説。練習問題と解答つき。">
-<link rel="stylesheet" href="katex/katex.min.css">
-<link rel="stylesheet" href="style.css">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259" crossorigin="anonymous"></script>
-<link rel="stylesheet" href="keiryo.css">
-</head>
+<meta content="双曲線の方程式を求めるの解き方を、例題・STEP解答・答案の形で解説。練習問題と解答つき。" name="description"/>
+<link href="katex/katex.min.css" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259"></script>
+<link href="keiryo.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&amp;display=swap" rel="stylesheet"/></head>
 <body>
 <header class="site-h"><div class="wrap">
-<a class="logo" href="index.html"><img src="logo.png" alt="数ラボ（SUU LAB）" width="291" height="108"></a>
+<a class="logo" href="index.html"><img alt="数ラボ（SUU LAB）" height="108" src="logo.png" width="291"/></a>
 <nav><a href="index.html">ホーム</a><a href="about.html">このサイトについて</a><a href="contact.html">お問い合わせ</a></nav>
 </div></header>
 <main class="wrap">
-
 <p class="crumb"><a href="index.html">ホーム</a> ＞ <a href="subject-C.html">数学C</a> ＞ <a href="unit-nijikyokusen.html">2次曲線</a> ＞ 例題9</p>
 <!-- 広告枠（上）：AdSense承認後、ここに広告コードを貼る -->
-
 <h1 class="lh"><span class="lbadge">例題 9</span><span class="lsub">平面上の曲線と複素数平面　双曲線の方程式を求める</span></h1>
-<div class="qbox"><div class="qt"><p>中心が原点で、焦点が \(x\) 軸上にある双曲線について、次の条件を満たす方程式を求めよ。</p><p>(1) 頂点が \((\pm2,\,0)\)、漸近線が \(y=\pm\dfrac32x\)　(2) 焦点が \((\pm5,\,0)\)、頂点が \((\pm3,\,0)\)　(3) 漸近線が \(y=\pm x\)、点 \((\sqrt5,\,2)\) を通る</p></div></div>
-<section class="bar navy"><h2>解き方（まず考え方）</h2><ul><li>\(\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}=1\) とおく。頂点 \((\pm a,0)\)、漸近線 \(y=\pm\dfrac bax\)、焦点 \((\pm c,0)\)（\(c^2=a^2+b^2\)）。</li></ul><div class="tip"><span class="tip-h">コツ</span><p>双曲線は \(c^2=a^2+b^2\)。\(c\) が最大。楕円とちがって、\(c\) が一番大きい。</p></div></section>
-<section class="bar navy"><h2>解答</h2><div class="step"><div class="step-h"><span class="badge">STEP 1</span> (1) \(a,\ b\)</div><div class="step-b"><p>頂点より \(a=2\)。漸近線の傾き \(\dfrac ba=\dfrac32\) より \(b=3\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> (1) 方程式</div><div class="step-b"><p>\(\dfrac{x^2}4-\dfrac{y^2}9=1\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> (2) \(a,\ c\)</div><div class="step-b"><p>\(a=3,\ c=5\)。\(b^2=c^2-a^2=16\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 4</span> (2) 方程式</div><div class="step-b"><p>\(\dfrac{x^2}9-\dfrac{y^2}{16}=1\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 5</span> (3) 直角双曲線</div><div class="step-b"><p>漸近線 \(y=\pm x\) より \(x^2-y^2=k\)。\((\sqrt5,2)\) を代入：\(5-4=1\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 6</span> (3) 方程式</div><div class="step-b"><p>\(x^2-y^2=1\)</p></div></div></section>
-<div class="abox"><p class="ah">【答案（テストに書く形）】 </p>\[ (1)\ \dfrac{x^2}4-\dfrac{y^2}9=1\quad(2)\ \dfrac{x^2}9-\dfrac{y^2}{16}=1\quad(3)\ x^2-y^2=1 \]<p class="ans-mark">答</p></div>
-<section class="bar navy"><h2>練習問題 9</h2><p class="pask-h">次を求めよ。</p><ol class="prac"><li>頂点 \((\pm4,0)\)、漸近線 \(y=\pm\dfrac12x\) の双曲線</li><li>焦点 \((\pm\sqrt{13},0)\)、頂点 \((\pm2,0)\) の双曲線</li><li>漸近線 \(y=\pm x\)、点 \((5,3)\) を通る双曲線</li></ol></section>
-
+<div class="qbox" data-v="q"><div class="qt"><p>中心が原点で、焦点が \(x\) 軸上にある双曲線について、次の条件を満たす方程式を求めよ。</p><p>(1) 頂点が \((\pm2,\,0)\)、漸近線が \(y=\pm\dfrac32x\)　(2) 焦点が \((\pm5,\,0)\)、頂点が \((\pm3,\,0)\)　(3) 漸近線が \(y=\pm x\)、点 \((\sqrt5,\,2)\) を通る</p></div></div>
+<section class="bar navy" data-v="h"><h2>使う公式とコツ</h2><div class="tip"><span class="tip-h">公式</span><ul><li>\(\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}=1\) とおく。頂点 \((\pm a,0)\)、漸近線 \(y=\pm\dfrac bax\)、焦点 \((\pm c,0)\)（\(c^2=a^2+b^2\)）。</li></ul></div><div class="tip"><span class="tip-h">コツ</span><p>双曲線は \(c^2=a^2+b^2\)。\(c\) が最大。楕円とちがって、\(c\) が一番大きい。</p></div></section>
+<section class="bar navy"><h2>解答</h2><div class="step" data-v="s1"><div class="step-h"><span class="badge">STEP 1</span> (1) \(a,\ b\)</div><div class="step-b"><p>頂点より \(a=2\)。漸近線の傾き \(\dfrac ba=\dfrac32\) より \(b=3\)</p></div></div><div class="step" data-v="s2"><div class="step-h"><span class="badge">STEP 2</span> (1) 方程式</div><div class="step-b"><p>\(\dfrac{x^2}4-\dfrac{y^2}9=1\)</p></div></div><div class="step" data-v="s3"><div class="step-h"><span class="badge">STEP 3</span> (2) \(a,\ c\)</div><div class="step-b"><p>\(a=3,\ c=5\)。\(b^2=c^2-a^2=16\)</p></div></div><div class="step" data-v="s4"><div class="step-h"><span class="badge">STEP 4</span> (2) 方程式</div><div class="step-b"><p>\(\dfrac{x^2}9-\dfrac{y^2}{16}=1\)</p></div></div><div class="step" data-v="s5"><div class="step-h"><span class="badge">STEP 5</span> (3) 直角双曲線</div><div class="step-b"><p>漸近線 \(y=\pm x\) より \(x^2-y^2=k\)。\((\sqrt5,2)\) を代入：\(5-4=1\)</p></div></div><div class="step" data-v="s6"><div class="step-h"><span class="badge">STEP 6</span> (3) 方程式</div><div class="step-b"><p>\(x^2-y^2=1\)</p></div></div></section>
+<div class="abox" data-v="a"><p class="ah">【答案（テストに書く形）】 </p>\[ (1)\ \dfrac{x^2}4-\dfrac{y^2}9=1\quad(2)\ \dfrac{x^2}9-\dfrac{y^2}{16}=1\quad(3)\ x^2-y^2=1 \]<p class="ans-mark">答</p></div>
+<section class="bar navy"><h2>練習問題 9</h2><p class="pask-h">次を求めよ。</p><ol class="prac"><li data-v="p1">頂点 \((\pm4,0)\)、漸近線 \(y=\pm\dfrac12x\) の双曲線</li><li data-v="p2">焦点 \((\pm\sqrt{13},0)\)、頂点 \((\pm2,0)\) の双曲線</li><li data-v="p3">漸近線 \(y=\pm x\)、点 \((5,3)\) を通る双曲線</li></ol></section>
 <p><a class="btn" href="kaito-cx17.html">解答を見る（別冊）</a></p>
 <!-- 広告枠（中）：AdSense承認後、ここに広告コードを貼る -->
 <nav class="pn"><a href="cx16.html">← 前の例題</a><a href="cx18.html">次の例題 →</a></nav>
 <!-- 広告枠（下）：AdSense承認後、ここに広告コードを貼る -->
-<p class="dl">PDF：<a href="pdf/cx-mondai.pdf">問題編（平面上の曲線と複素数平面・全ページ）</a>　<a href="pdf/cx-bessatsu.pdf">別冊 練習問題の解答</a></p>
-
 </main>
 <footer class="site-f"><div class="wrap">
-<p><a href="about.html">このサイトについて</a>｜<a href="contact.html">お問い合わせ</a>｜<a href="privacy.html">プライバシーポリシー</a></p>
+<p><a href="index.html">ホーム</a>｜<a href="about.html">このサイトについて</a>｜<a href="contact.html">お問い合わせ</a>｜<a href="privacy.html">プライバシーポリシー</a></p>
 <p>© 数ラボ　掲載の問題・解説はすべてオリジナルです。</p>
 </div></footer>
 <script src="katex/katex.min.js"></script>
@@ -47,6 +43,5 @@
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],throwOnError:false});
 </script>
-<script src="stars.js"></script>
-</body>
+<link rel="stylesheet" href="voice.css"><!--voice--><script type="application/json" id="voice-data">{"parts": [{"id": "q", "label": "問題", "text": "例題9。\n双曲線の方程式を求める\n中心が原点で、焦点が、エックス、軸上にある双曲線について、次の条件を満たす方程式を求めます。\n(1)頂点が、かっこ、プラスマイナス2、ゼロ、漸近線が、ワイ、イコール、プラスマイナス2分の3エックス、(2)焦点が、かっこ、プラスマイナス5、ゼロ、頂点が、かっこ、プラスマイナス3、ゼロ、(3)漸近線が、ワイ、イコール、プラスマイナスエックス、点、かっこ、ルート5、2、を通る。", "h": "3ed7d9b69e"}, {"id": "h", "label": "考え方", "text": "使う公式とコツです。\n公式。\nエーの、にじょう、分の、エックスの、にじょう、ひく、ビーの、にじょう、分の、ワイの、にじょうは、1、とおく。\n頂点、かっこ、プラスマイナスエー、ゼロ、漸近線、ワイは、プラスマイナスエー分のビーエックスになります、焦点、かっこ、プラスマイナスシー、ゼロ、（、シーの、にじょうは、エーの、にじょうたすビーの、にじょうになります、）。\nコツ。\n双曲線は、シーの、にじょうは、エーの、にじょうたすビーの、にじょうになります。\nシー、が最大。\n楕円とちがって、シー、が一番大きい。", "h": "b017937376"}, {"id": "s1", "label": "STEP 1", "text": "ステップ1。\n(1)、エー、ビー。\n頂点より、エーは、2。\n漸近線の傾き、エー分のビーは、2分の3、より、ビーは、3", "h": "2beb26e633"}, {"id": "s2", "label": "STEP 2", "text": "ステップ2。\n(1)方程式。\n4、分の、エックスの、にじょう、ひく、9、分の、ワイの、にじょうは、1", "h": "253b1b486e"}, {"id": "s3", "label": "STEP 3", "text": "ステップ3。\n(2)、エー、シー。\nエーは、3、シーは、5。\nビーの、にじょうは、シーの、にじょうひくエーの、にじょう。\nこれを計算して、16", "h": "f4bb058b94"}, {"id": "s4", "label": "STEP 4", "text": "ステップ4。\n(2)方程式。\n9、分の、エックスの、にじょう、ひく、16、分の、ワイの、にじょうは、1", "h": "efeceade56"}, {"id": "s5", "label": "STEP 5", "text": "ステップ5。\n(3)直角双曲線。\n漸近線、ワイは、プラスマイナスエックス、より、エックスの、にじょうひくワイの、にじょうは、ケー。\nかっこ、ルート5、2、を代入：、5ひく4は、1", "h": "bbd099ed27"}, {"id": "s6", "label": "STEP 6", "text": "ステップ6。\n(3)方程式。\nエックスの、にじょうひくワイの、にじょうは、1になります", "h": "8df8b4a4e8"}, {"id": "a", "label": "答案", "text": "答案は、1番、4、分の、エックスの、にじょう、ひく、9、分の、ワイの、にじょうは、1、2番、9、分の、エックスの、にじょう、ひく、16、分の、ワイの、にじょうは、1、3番、エックスの、にじょうひくワイの、にじょうは、1", "h": "6c6e67a19e"}, {"id": "p1", "label": "練習1", "text": "練習問題、1。\n頂点、かっこ、プラスマイナス4、ゼロ、漸近線、ワイ、イコール、プラスマイナス2分の1エックス、の双曲線", "h": "d5d2988f3d"}, {"id": "p2", "label": "練習2", "text": "練習問題、2。\n焦点、かっこ、プラスマイナスルート13、ゼロ、頂点、かっこ、プラスマイナス2、ゼロ、の双曲線", "h": "260e7e2b9d"}, {"id": "p3", "label": "練習3", "text": "練習問題、3。\n漸近線、ワイ、イコール、プラスマイナスエックス、点、かっこ、5、3、を通る双曲線", "h": "6c09ec2bc9"}]}</script><!--/voice--><script src="voice.js" defer></script><script src="sfx.js" defer></script><script src="stars.js"></script></body>
 </html>
