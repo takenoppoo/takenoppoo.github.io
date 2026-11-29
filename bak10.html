@@ -1,42 +1,38 @@
 <!DOCTYPE html>
+
 <html lang="ja">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" type="image/svg+xml" href="icon/icon-light.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="icon/favicon-32.png">
-<link rel="apple-touch-icon" href="icon/apple-touch-icon.png">
-<link rel="manifest" href="icon/manifest.webmanifest">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<link href="icon/icon-light.svg" rel="icon" type="image/svg+xml"/>
+<link href="icon/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="icon/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon/manifest.webmanifest" rel="manifest"/>
 <title>例題2 余事象・約数の個数・積の法則 | 数ラボ</title>
-<meta name="description" content="余事象・約数の個数・積の法則の解き方を、例題・STEP解答・答案の形で解説。練習問題と解答つき。">
-<link rel="stylesheet" href="katex/katex.min.css">
-<link rel="stylesheet" href="style.css">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259" crossorigin="anonymous"></script>
-<link rel="stylesheet" href="keiryo.css">
-</head>
+<meta content="余事象・約数の個数・積の法則の解き方を、例題・STEP解答・答案の形で解説。練習問題と解答つき。" name="description"/>
+<link href="katex/katex.min.css" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259"></script>
+<link href="keiryo.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&amp;display=swap" rel="stylesheet"/></head>
 <body>
 <header class="site-h"><div class="wrap">
-<a class="logo" href="index.html"><img src="logo.png" alt="数ラボ（SUU LAB）" width="291" height="108"></a>
+<a class="logo" href="index.html"><img alt="数ラボ（SUU LAB）" height="108" src="logo.png" width="291"/></a>
 <nav><a href="index.html">ホーム</a><a href="about.html">このサイトについて</a><a href="contact.html">お問い合わせ</a></nav>
 </div></header>
 <main class="wrap">
-
 <p class="crumb"><a href="index.html">ホーム</a> ＞ <a href="subject-A.html">数学A</a> ＞ <a href="unit-kazu.html">場合の数（順列・組合せ）</a> ＞ 例題2</p>
 <!-- 広告枠（上）：AdSense承認後、ここに広告コードを貼る -->
-
 <h1 class="lh"><span class="lbadge">例題 2</span><span class="lsub">場合の数と確率　余事象・約数の個数・積の法則</span></h1>
-<div class="qbox"><div class="qt"><p>(1) 1から100までの整数のうち、2でも3でも割り切れない数は何個あるか。(2) 72の正の約数は何個あるか。(3) 大小2個のさいころを投げるとき、目の積が偶数になる場合は何通りあるか。</p></div></div>
-<section class="bar navy"><h2>解き方（まず考え方）</h2><ul><li>「〜でない」「少なくとも」は、<b>全体から余事象を引く</b>。\(n(\overline A)=n(U)-n(A)\)。</li><li>\(n(A\cup B)=n(A)+n(B)-n(A\cap B)\)。</li><li>約数の個数：\(p^aq^b\) なら \((a+1)(b+1)\)（積の法則）。</li></ul><div class="tip"><span class="tip-h">コツ</span><p>「少なくとも」「〜の倍数または〜」は、余事象や包除（\(A+B-A\cap B\)）を思い出す。直接数えるより、ほぼ必ず楽になる。</p></div></section>
-<section class="bar navy"><h2>解答</h2><div class="step"><div class="step-h"><span class="badge">STEP 1</span> (1) 2または3の倍数</div><div class="step-b"><p>\(2\) の倍数 \(50\)、\(3\) の倍数 \(33\)、\(6\) の倍数 \(16\)。\(50+33-16=67\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> (1) 余事象</div><div class="step-b"><p>\(100-67=33\)（個）</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> (2) 素因数分解</div><div class="step-b"><p>\(72=2^3\cdot3^2\)。\((3+1)(2+1)=12\)（個）</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 4</span> (3) 余事象（積が奇数）</div><div class="step-b"><p>積が奇数 \(\iff\) 両方とも奇数：\(3\times3=9\)（通り）</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 5</span> (3) 全体から引く</div><div class="step-b"><p>\(36-9=27\)（通り）</p></div></div></section>
-<div class="abox"><p class="ah">【答案（テストに書く形）】 </p>\[ (1)\ 33\text{ 個}\qquad(2)\ 12\text{ 個}\qquad(3)\ 27\text{ 通り} \]<p class="ans-mark">答</p></div>
-<section class="bar navy"><h2>練習問題 2</h2><p class="pask-h">次を求めよ。</p><ol class="prac"><li>1から200までの整数のうち、3でも5でも割り切れない数は何個あるか</li><li>540の正の約数は何個あるか</li><li>大小2個のさいころを投げるとき、目の積が3の倍数になる場合は何通りあるか</li></ol></section>
-
+<div class="qbox" data-v="q"><div class="qt"><p>(1) 1から100までの整数のうち、2でも3でも割り切れない数は何個あるか。(2) 72の正の約数は何個あるか。(3) 大小2個のさいころを投げるとき、目の積が偶数になる場合は何通りあるか。</p></div></div>
+<section class="bar navy" data-v="h"><h2>使う公式とコツ</h2><div class="tip"><span class="tip-h">公式</span><ul><li>「〜でない」「少なくとも」は、<b>全体から余事象を引く</b>。\(n(\overline A)=n(U)-n(A)\)。</li><li>\(n(A\cup B)=n(A)+n(B)-n(A\cap B)\)。</li><li>約数の個数：\(p^aq^b\) なら \((a+1)(b+1)\)（積の法則）。</li></ul></div><div class="tip"><span class="tip-h">コツ</span><p>「少なくとも」「〜の倍数または〜」は、余事象や包除（\(A+B-A\cap B\)）を思い出す。直接数えるより、ほぼ必ず楽になる。</p></div></section>
+<section class="bar navy"><h2>解答</h2><div class="step" data-v="s1"><div class="step-h"><span class="badge">STEP 1</span> (1) 2または3の倍数</div><div class="step-b"><p>\(2\) の倍数 \(50\)、\(3\) の倍数 \(33\)、\(6\) の倍数 \(16\)。\(50+33-16=67\)</p></div></div><div class="step" data-v="s2"><div class="step-h"><span class="badge">STEP 2</span> (1) 余事象</div><div class="step-b"><p>\(100-67=33\)（個）</p></div></div><div class="step" data-v="s3"><div class="step-h"><span class="badge">STEP 3</span> (2) 素因数分解</div><div class="step-b"><p>\(72=2^3\cdot3^2\)。\((3+1)(2+1)=12\)（個）</p></div></div><div class="step" data-v="s4"><div class="step-h"><span class="badge">STEP 4</span> (3) 余事象（積が奇数）</div><div class="step-b"><p>積が奇数 \(\iff\) 両方とも奇数：\(3\times3=9\)（通り）</p></div></div><div class="step" data-v="s5"><div class="step-h"><span class="badge">STEP 5</span> (3) 全体から引く</div><div class="step-b"><p>\(36-9=27\)（通り）</p></div></div></section>
+<div class="abox" data-v="a"><p class="ah">【答案（テストに書く形）】 </p>\[ (1)\ 33\text{ 個}\qquad(2)\ 12\text{ 個}\qquad(3)\ 27\text{ 通り} \]<p class="ans-mark">答</p></div>
+<section class="bar navy"><h2>練習問題 2</h2><p class="pask-h">次を求めよ。</p><ol class="prac"><li data-v="p1">1から200までの整数のうち、3でも5でも割り切れない数は何個あるか</li><li data-v="p2">540の正の約数は何個あるか</li><li data-v="p3">大小2個のさいころを投げるとき、目の積が3の倍数になる場合は何通りあるか</li></ol></section>
 <p><a class="btn" href="kaito-bak10.html">解答を見る（別冊）</a></p>
 <!-- 広告枠（中）：AdSense承認後、ここに広告コードを貼る -->
 <nav class="pn"><a href="bak01.html">← 前の例題</a><a href="bak02.html">次の例題 →</a></nav>
 <!-- 広告枠（下）：AdSense承認後、ここに広告コードを貼る -->
-<p class="dl">PDF：<a href="pdf/bak-mondai.pdf">問題編（場合の数と確率・全ページ）</a>　<a href="pdf/bak-bessatsu.pdf">別冊 練習問題の解答</a></p>
-
 </main>
 <footer class="site-f"><div class="wrap">
 <p><a href="about.html">このサイトについて</a>｜<a href="contact.html">お問い合わせ</a>｜<a href="privacy.html">プライバシーポリシー</a></p>
@@ -47,5 +43,6 @@
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],throwOnError:false});
 </script>
+<link rel="stylesheet" href="voice.css"><!--voice--><script type="application/json" id="voice-data">{"parts": [{"id": "q", "label": "問題", "text": "例題2。\n余事象・約数の個数・積の法則\n(1)1から100までの整数のうち、2でも3でも割り切れない数は何個あるか。\n(2)72の正の約数は何個あるか。\n(3)大小2個のさいころを投げるとき、目の積が偶数になる場合は何通りあるか。", "h": "1cc86c301d"}, {"id": "h", "label": "考え方", "text": "使う公式とコツです。\n公式。\n「〜でない」「少なくとも」は、全体から余事象を引く。\nエーバーの要素の個数は、ユーの要素の個数ひくエーの要素の個数になります。\nエー、和集合、ビーの要素の個数は、エーの要素の個数たすビーの要素の個数ひくエー、共通部分、ビーの要素の個数になります。\n約数の個数：、ピーの、エーじょうキューの、ビーじょう、なら、かっこ、エーたす1、かっこ、ビーたす1、（積の法則）。\nコツ。\n「少なくとも」「〜の倍数または〜」は、余事象や包除（、エーたすビーひくエー、共通部分、ビー、）を思い出す。\n直接数えるより、ほぼ必ず楽になる。", "h": "cc2c8092c2"}, {"id": "s1", "label": "STEP 1", "text": "ステップ1。\n(1)2または3の倍数。\n2、の倍数、50、3、の倍数、33、6、の倍数、16。\n50たす33ひく16は、67", "h": "8e539f7b93"}, {"id": "s2", "label": "STEP 2", "text": "ステップ2。\n(1)余事象。\n100ひく67は、33、（個）", "h": "14c47fc97a"}, {"id": "s3", "label": "STEP 3", "text": "ステップ3。\n(2)素因数分解。\n72は、2の、さんじょうかける3の、にじょうになります。\nかっこ、3たす1、かっこ、2たす1、は、12、（個）", "h": "e5ea6e5f51"}, {"id": "s4", "label": "STEP 4", "text": "ステップ4。\n(3)余事象（積が奇数）。\n積が奇数、どうち、両方とも奇数：、3かける3は、9、（通り）", "h": "e9cbfeccd1"}, {"id": "s5", "label": "STEP 5", "text": "ステップ5。\n(3)全体から引きます。\n36ひく9は、27、（通り）", "h": "02c3317263"}, {"id": "a", "label": "答案", "text": "答案は、1番、33個、2番、12個、3番、27通り", "h": "d6c78d4745"}, {"id": "p1", "label": "練習1", "text": "練習問題、1。\n1から200までの整数のうち、3でも5でも割り切れない数は何個あるか", "h": "7110c2d13f"}, {"id": "p2", "label": "練習2", "text": "練習問題、2。\n540の正の約数は何個あるか", "h": "e9115b877b"}, {"id": "p3", "label": "練習3", "text": "練習問題、3。\n大小2個のさいころを投げるとき、目の積が3の倍数になる場合は何通りあるか", "h": "ccc6ecfea3"}]}</script><!--/voice--><script src="voice.js" defer></script><script src="sfx.js" defer></script><script src="stars.js"></script>
 </body>
 </html>

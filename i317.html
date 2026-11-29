@@ -1,42 +1,38 @@
 <!DOCTYPE html>
+
 <html lang="ja">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" type="image/svg+xml" href="icon/icon-light.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="icon/favicon-32.png">
-<link rel="apple-touch-icon" href="icon/apple-touch-icon.png">
-<link rel="manifest" href="icon/manifest.webmanifest">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<link href="icon/icon-light.svg" rel="icon" type="image/svg+xml"/>
+<link href="icon/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="icon/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon/manifest.webmanifest" rel="manifest"/>
 <title>例題11 置換積分（指数関数・\(\log\)） | 数ラボ</title>
-<meta name="description" content="置換積分（指数関数・\(\log\)）の解き方を、例題・STEP解答・答案の形で解説。練習問題と解答つき。">
-<link rel="stylesheet" href="katex/katex.min.css">
-<link rel="stylesheet" href="style.css">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259" crossorigin="anonymous"></script>
-<link rel="stylesheet" href="keiryo.css">
-</head>
+<meta content="置換積分（指数関数・\(\log\)）の解き方を、例題・STEP解答・答案の形で解説。練習問題と解答つき。" name="description"/>
+<link href="katex/katex.min.css" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259"></script>
+<link href="keiryo.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&amp;display=swap" rel="stylesheet"/></head>
 <body>
 <header class="site-h"><div class="wrap">
-<a class="logo" href="index.html"><img src="logo.png" alt="数ラボ（SUU LAB）" width="291" height="108"></a>
+<a class="logo" href="index.html"><img alt="数ラボ（SUU LAB）" height="108" src="logo.png" width="291"/></a>
 <nav><a href="index.html">ホーム</a><a href="about.html">このサイトについて</a><a href="contact.html">お問い合わせ</a></nav>
 </div></header>
 <main class="wrap">
-
 <p class="crumb"><a href="index.html">ホーム</a> ＞ <a href="subject-3.html">数学III</a> ＞ <a href="unit-futei-sekibun.html">不定積分・置換積分・部分積分</a> ＞ 例題11</p>
 <!-- 広告枠（上）：AdSense承認後、ここに広告コードを貼る -->
-
 <h1 class="lh"><span class="lbadge">例題 11</span><span class="lsub">積分法　置換積分（指数関数・\(\log\)）</span></h1>
-<div class="qbox"><div class="qt"><p>次を求めよ。</p><p>(1) \(\displaystyle\int\dfrac{e^x}{e^x+1}dx\)　(2) \(\displaystyle\int\dfrac{(\log x)^2}x\,dx\)　(3) \(\displaystyle\int xe^{x^2}dx\)</p></div></div>
-<section class="bar navy"><h2>解き方（まず考え方）</h2><ul><li>置き換えた式の<b>微分が、残りの部分にある</b>形を探す。\(u=e^x+1\)、\(u=\log x\)、\(u=x^2\)。</li></ul><div class="tip"><span class="tip-h">コツ</span><p>置換のあと、\(dx\) を \(du\) で表す。残りの \(x\) が全部 \(u\) で書けているか、確認する。</p></div></section>
-<section class="bar navy"><h2>解答</h2><div class="step"><div class="step-h"><span class="badge">STEP 1</span> (1) \(u=e^x+1\)</div><div class="step-b"><p>\(du=e^xdx\)。\(\displaystyle\int\dfrac1udu=\log|u|+C=\log(e^x+1)+C\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> (2) \(u=\log x\)</div><div class="step-b"><p>\(du=\dfrac1xdx\)。\(\displaystyle\int u^2du=\dfrac{u^3}3+C=\dfrac{(\log x)^3}3+C\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> (3) \(u=x^2\)</div><div class="step-b"><p>\(du=2x\,dx\)。\(\displaystyle\int\dfrac12e^udu=\dfrac12e^{x^2}+C\)</p></div></div></section>
-<div class="abox"><p class="ah">【答案（テストに書く形）】 </p>\[ (1)\ \log(e^x+1)+C\quad(2)\ \tfrac{(\log x)^3}3+C\quad(3)\ \tfrac12e^{x^2}+C \]<p class="ans-mark">答</p></div>
-<section class="bar navy"><h2>練習問題 11</h2><p class="pask-h">次を求めよ。</p><ol class="prac"><li>\(\displaystyle\int\dfrac{e^x}{e^x+2}dx\)</li><li>\(\displaystyle\int\dfrac{\log x}{x}dx\)</li><li>\(\displaystyle\int xe^{-x^2}dx\)</li></ol></section>
-
+<div class="qbox" data-v="q"><div class="qt"><p>次を求めよ。</p><p>(1) \(\displaystyle\int\dfrac{e^x}{e^x+1}dx\)　(2) \(\displaystyle\int\dfrac{(\log x)^2}x\,dx\)　(3) \(\displaystyle\int xe^{x^2}dx\)</p></div></div>
+<section class="bar navy" data-v="h"><h2>使う公式とコツ</h2><div class="tip"><span class="tip-h">公式</span><ul><li>置き換えた式の<b>微分が、残りの部分にある</b>形を探す。\(u=e^x+1\)、\(u=\log x\)、\(u=x^2\)。</li></ul></div><div class="tip"><span class="tip-h">コツ</span><p>置換のあと、\(dx\) を \(du\) で表す。残りの \(x\) が全部 \(u\) で書けているか、確認する。</p></div></section>
+<section class="bar navy"><h2>解答</h2><div class="step" data-v="s1"><div class="step-h"><span class="badge">STEP 1</span> (1) \(u=e^x+1\)</div><div class="step-b"><p>\(du=e^xdx\)。\(\displaystyle\int\dfrac1udu=\log|u|+C=\log(e^x+1)+C\)</p></div></div><div class="step" data-v="s2"><div class="step-h"><span class="badge">STEP 2</span> (2) \(u=\log x\)</div><div class="step-b"><p>\(du=\dfrac1xdx\)。\(\displaystyle\int u^2du=\dfrac{u^3}3+C=\dfrac{(\log x)^3}3+C\)</p></div></div><div class="step" data-v="s3"><div class="step-h"><span class="badge">STEP 3</span> (3) \(u=x^2\)</div><div class="step-b"><p>\(du=2x\,dx\)。\(\displaystyle\int\dfrac12e^udu=\dfrac12e^{x^2}+C\)</p></div></div></section>
+<div class="abox" data-v="a"><p class="ah">【答案（テストに書く形）】 </p>\[ (1)\ \log(e^x+1)+C\quad(2)\ \tfrac{(\log x)^3}3+C\quad(3)\ \tfrac12e^{x^2}+C \]<p class="ans-mark">答</p></div>
+<section class="bar navy"><h2>練習問題 11</h2><p class="pask-h">次を求めよ。</p><ol class="prac"><li data-v="p1">\(\displaystyle\int\dfrac{e^x}{e^x+2}dx\)</li><li data-v="p2">\(\displaystyle\int\dfrac{\log x}{x}dx\)</li><li data-v="p3">\(\displaystyle\int xe^{-x^2}dx\)</li></ol></section>
 <p><a class="btn" href="kaito-i317.html">解答を見る（別冊）</a></p>
 <!-- 広告枠（中）：AdSense承認後、ここに広告コードを貼る -->
 <nav class="pn"><a href="i316.html">← 前の例題</a><a href="i318.html">次の例題 →</a></nav>
 <!-- 広告枠（下）：AdSense承認後、ここに広告コードを貼る -->
-<p class="dl">PDF：<a href="pdf/i3-mondai.pdf">問題編（積分法・全ページ）</a>　<a href="pdf/i3-bessatsu.pdf">別冊 練習問題の解答</a></p>
-
 </main>
 <footer class="site-f"><div class="wrap">
 <p><a href="about.html">このサイトについて</a>｜<a href="contact.html">お問い合わせ</a>｜<a href="privacy.html">プライバシーポリシー</a></p>
@@ -47,5 +43,6 @@
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],throwOnError:false});
 </script>
+<link rel="stylesheet" href="voice.css"><!--voice--><script type="application/json" id="voice-data">{"parts": [{"id": "q", "label": "問題", "text": "例題11。\n置換積分（指数関数・\\(\\log\\)）\n次を求めます。\n(1)、インテグラル、イーの、エックスじょうたす1、分の、イーの、エックスじょう、ディーエックス、(2)、インテグラル、エックス、分の、かっこ、ログエックス、の、にじょう、ディーエックス、(3)、インテグラルエックスイーの、エックスの、にじょう、じょうディーエックス。", "h": "60390b47cb"}, {"id": "h", "label": "考え方", "text": "使う公式とコツです。\n公式。\n置き換えた式の微分が、残りの部分にある形を探す。\nユーは、イーの、エックスじょうたす1になります、ユーは、ログエックス、ユーは、エックスの、にじょう。\nコツ。\n置換のあと、ディーエックス、を、ディーユー、で表す。\n残りの、エックス、が全部、ユー、で書けているか、確認する。", "h": "2031f451d2"}, {"id": "s1", "label": "STEP 1", "text": "ステップ1。\n(1)、ユー、イコール、イーの、エックスじょうたす1。\nディーユーは、イーの、エックスじょうディーエックス。\nインテグラルユー分の1ディーユーは、ログぜったいちユーぜったいちたすシー。\nこれを計算して、ログかっこ、イーの、エックスじょうたす1、たすシーになります", "h": "8adae9dc8c"}, {"id": "s2", "label": "STEP 2", "text": "ステップ2。\n(2)、ユー、イコール、ログエックス。\nディーユーは、エックス分の1ディーエックスになります。\nインテグラルユーの、にじょうディーユーは、3、分の、ユーの、さんじょう、たすシー。\nこれを計算して、3、分の、かっこ、ログエックス、の、さんじょう、たすシーになります", "h": "ac2549fa0a"}, {"id": "s3", "label": "STEP 3", "text": "ステップ3。\n(3)、ユー、イコール、エックスの、にじょう。\nディーユーは、2エックスディーエックス。\nインテグラル2分の1イーの、ユーじょうディーユーは、2分の1イーの、エックスの、にじょう、じょうたすシーになります", "h": "3d757463c0"}, {"id": "a", "label": "答案", "text": "答案は、1番、ログかっこ、イーの、エックスじょうたす1、たすシー、2番、3、分の、かっこ、ログエックス、の、さんじょう、たすシー、3番、2分の1イーの、エックスの、にじょう、じょうたすシー", "h": "8f0af7b614"}, {"id": "p1", "label": "練習1", "text": "練習問題、1。\nインテグラル、イーの、エックスじょうたす2、分の、イーの、エックスじょう、ディーエックス", "h": "be47dee457"}, {"id": "p2", "label": "練習2", "text": "練習問題、2。\nインテグラル、エックス、分の、ログエックス、ディーエックス", "h": "26a835b953"}, {"id": "p3", "label": "練習3", "text": "練習問題、3。\nインテグラルエックスイーの、マイナスエックスの、にじょう、じょうディーエックス", "h": "3c75ccf7a3"}]}</script><!--/voice--><script src="voice.js" defer></script><script src="sfx.js" defer></script><script src="stars.js"></script>
 </body>
 </html>

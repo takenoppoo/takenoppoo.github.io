@@ -1,41 +1,40 @@
 <!DOCTYPE html>
+
 <html lang="ja">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" type="image/svg+xml" href="icon/icon-light.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="icon/favicon-32.png">
-<link rel="apple-touch-icon" href="icon/apple-touch-icon.png">
-<link rel="manifest" href="icon/manifest.webmanifest">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<link href="icon/icon-light.svg" rel="icon" type="image/svg+xml"/>
+<link href="icon/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="icon/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon/manifest.webmanifest" rel="manifest"/>
 <title>例題4の練習問題の解答 正規分布表の逆引き | 数ラボ</title>
-<meta name="description" content="統計的な推測 正規分布表の逆引き の練習問題の解答。手順と答案つき。">
-<link rel="stylesheet" href="katex/katex.min.css">
-<link rel="stylesheet" href="style.css">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259" crossorigin="anonymous"></script>
-<link rel="stylesheet" href="keiryo.css">
-</head>
+<meta content="統計的な推測 正規分布表の逆引き の練習問題の解答。手順と答案つき。" name="description"/>
+<link href="katex/katex.min.css" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259"></script>
+<link href="keiryo.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&amp;display=swap" rel="stylesheet"/></head>
 <body>
 <header class="site-h"><div class="wrap">
-<a class="logo" href="index.html"><img src="logo.png" alt="数ラボ（SUU LAB）" width="291" height="108"></a>
+<a class="logo" href="index.html"><img alt="数ラボ（SUU LAB）" height="108" src="logo.png" width="291"/></a>
 <nav><a href="index.html">ホーム</a><a href="about.html">このサイトについて</a><a href="contact.html">お問い合わせ</a></nav>
 </div></header>
 <main class="wrap">
-
 <p class="crumb"><a href="index.html">ホーム</a> ＞ <a href="subject-B.html">数学B</a> ＞ <a href="unit-nikou.html">二項分布・正規分布</a> ＞ <a href="t07.html">例題4</a> ＞ 解答（別冊）</p>
 <!-- 広告枠（上）：AdSense承認後、ここに広告コードを貼る -->
-<h1 class="lh"><span class="lbadge">別冊</span><span class="lsub">練習問題 4 の解答　正規分布表の逆引き</span></h1><section class="bar navy"><h2>練習問題 4 (1)</h2>
+<h1 class="lh"><span class="lbadge">別冊</span><span class="lsub">練習問題 4 の解答　正規分布表の逆引き</span></h1><section class="bar navy" data-v="k1"><h2>練習問題 4 (1)</h2>
 <div class="srow"><div class="stx"><p class="pq">\(X\sim N(50\), \(8^2)\) で、上位 \(2.5\%\) に入る点 \(x_0\) を求めよ。ただし \(p(1.96)=0.4750\)</p>
-<p><b>手順</b>　\(P(X\geqq x_0)=0.025\)、\(p(z_0)=0.475\) より \(z_0=1.96\)。\(x_0=50+8\times1.96=65.68\)。</p></div></div>
-<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ x_0=65.68 \]<p class="ans-mark">答</p></div></section><section class="bar navy"><h2>練習問題 4 (2)</h2>
+<div class="step"><div class="step-h"><span class="badge">STEP 1</span> 基準点を \(x_0\) とおいて式にする</div><div class="step-b"><p>\(P(X\geqq x_0)=0.025\)。標準化して \(z_0=\dfrac{x_0-50}{8}\) とおくと \(P(Z\geqq z_0)=0.025\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> 表から \(z_0\) を読む</div><div class="step-b"><p>\(p(z_0)=0.5-0.025=0.475\)。表より \(z_0=1.96\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> \(x_0\) にもどす</div><div class="step-b"><p>\(x_0=50+8\times1.96=65.68\)</p></div></div></div></div>
+<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ x_0=65.68 \]<p class="ans-mark">答</p></div></section><section class="bar navy" data-v="k2"><h2>練習問題 4 (2)</h2>
 <div class="srow"><div class="stx"><p class="pq">\(X\sim N(200\), \(20^2)\) で、下位 \(2.5\%\) に入る点 \(x_0\) を求めよ（\(x_0\) 以下）。ただし \(p(1.96)=0.4750\)</p>
-<p><b>手順</b>　左右対称なので、下位 \(2.5\%\) の点は \(z_0=-1.96\)。\(x_0=200+20\times(-1.96)=200-39.2=160.8\)。</p></div></div>
-<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ x_0=160.8\ (\text{以下}) \]<p class="ans-mark">答</p></div></section><section class="bar navy"><h2>練習問題 4 (3)</h2>
+<div class="step"><div class="step-h"><span class="badge">STEP 1</span> 基準点を \(x_0\) とおいて式にする</div><div class="step-b"><p>下位 \(2.5\%\) なので \(P(X\leqq x_0)=0.025\)。左右対称なので、\(z_0=\dfrac{x_0-200}{20}\) は上位の場合の符号を逆にした値</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> 表から \(z_0\) を読む</div><div class="step-b"><p>\(p(1.96)=0.4750\) より \(z_0=-1.96\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> \(x_0\) にもどす</div><div class="step-b"><p>\(x_0=200+20\times(-1.96)=200-39.2=160.8\)。\(160.8\) 以下</p></div></div></div></div>
+<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ x_0=160.8\ (\text{以下}) \]<p class="ans-mark">答</p></div></section><section class="bar navy" data-v="k3"><h2>練習問題 4 (3)</h2>
 <div class="srow"><div class="stx"><p class="pq">\(X\sim N(100\), \(10^2)\) で、中央の \(95\%\) を含む範囲を求めよ。ただし \(p(1.96)=0.4750\)</p>
-<p><b>手順</b>　\(P(-z_0\leqq Z\leqq z_0)=0.95\) より \(p(z_0)=0.475\)、\(z_0=1.96\)。\(100\pm10\times1.96=100\pm19.6\)。</p></div></div>
+<div class="step"><div class="step-h"><span class="badge">STEP 1</span> 基準点を \(x_0\) とおいて式にする</div><div class="step-b"><p>中央 \(95\%\) は \(P(-z_0\leqq Z\leqq z_0)=0.95\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> 表から \(z_0\) を読む</div><div class="step-b"><p>\(2p(z_0)=0.95\) より \(p(z_0)=0.475\)。表より \(z_0=1.96\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> \(x_0\) にもどす</div><div class="step-b"><p>\(100\pm10\times1.96=100\pm19.6\) なので \(80.4\leqq X\leqq119.6\)</p></div></div></div></div>
 <div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ 80.4\leqq X\leqq119.6 \]<p class="ans-mark">答</p></div></section>
 <!-- 広告枠（下）：AdSense承認後、ここに広告コードを貼る -->
 <p><a class="btn" href="t07.html">← 例題4にもどる</a></p>
-
 </main>
 <footer class="site-f"><div class="wrap">
 <p><a href="about.html">このサイトについて</a>｜<a href="contact.html">お問い合わせ</a>｜<a href="privacy.html">プライバシーポリシー</a></p>
@@ -46,5 +45,6 @@
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],throwOnError:false});
 </script>
+<link rel="stylesheet" href="voice.css"><!--voice--><script type="application/json" id="voice-data">{"parts": [{"id": "k1", "label": "練習問題 4 (1)", "text": "練習問題4の1番。\nエックス相似エヌかっこ、50、8の、にじょう、で、上位、2点ごパーセント、に入る点、エックスゼロ、を求めよ。\nただし、ピーかっこ、1点きゅうろく、イコール、ゼロ点よんななごゼロ\nステップ1。\n基準点を、エックスゼロ、とおいて式にします。\nピーかっこ、エックスが、エックスゼロ、以上は、ゼロ点ゼロにご。\n標準化して、ゼットゼロは、8、分の、エックスゼロひく50、とおくと、ピーかっこ、ゼットが、ゼットゼロ、以上は、ゼロ点ゼロにご\nステップ2。\n表から、ゼットゼロ、を読みます。\nピーかっこ、ゼットゼロ、は、ゼロ点ごひくゼロ点ゼロにご。\nこれを計算して、ゼロ点よんななご。\n表より、ゼットゼロは、1点きゅうろく\nステップ3。\nエックスゼロ、にもどす。\nエックスゼロは、50たす8かける1点きゅうろく。\nこれを計算して、65点ろくはち", "h": "b61094690e"}, {"id": "k2", "label": "練習問題 4 (2)", "text": "練習問題4の2番。\nエックス相似エヌかっこ、200、20の、にじょう、で、下位、2点ごパーセント、に入る点、エックスゼロ、を求めよ（、エックスゼロ、以下）。\nただし、ピーかっこ、1点きゅうろく、イコール、ゼロ点よんななごゼロ\nステップ1。\n基準点を、エックスゼロ、とおいて式にします。\n下位、2点ごパーセント、なので、ピーかっこ、エックスが、エックスゼロ、以下は、ゼロ点ゼロにご。\n左右対称なので、ゼットゼロは、20、分の、エックスゼロひく200、は上位の場合の符号を逆にしたあたい\nステップ2。\n表から、ゼットゼロ、を読みます。\nピーかっこ、1点きゅうろく、は、ゼロ点よんななごゼロ、より、ゼットゼロは、マイナス1点きゅうろく\nステップ3。\nエックスゼロ、にもどす。\nエックスゼロは、200たす20かけるかっこ、マイナス1点きゅうろく。\n200ひく39点に。\nこれを計算して、160点はち。\n160点はち、以下", "h": "1e08d5a32a"}, {"id": "k3", "label": "練習問題 4 (3)", "text": "練習問題4の3番。\nエックス相似エヌかっこ、100、10の、にじょう、で、中央の、95パーセント、を含む範囲を求めよ。\nただし、ピーかっこ、1点きゅうろく、イコール、ゼロ点よんななごゼロ\nステップ1。\n基準点を、エックスゼロ、とおいて式にします。\n中央、95パーセント、は、ゼットが、ピーかっこ、マイナスゼットゼロ以上ゼットゼロ、以下は、ゼロ点きゅうご\nステップ2。\n表から、ゼットゼロ、を読みます。\n2ピーかっこ、ゼットゼロ、は、ゼロ点きゅうご、より、ピーかっこ、ゼットゼロ、は、ゼロ点よんななご。\n表より、ゼットゼロは、1点きゅうろく\nステップ3。\nエックスゼロ、にもどす。\n100プラスマイナス10かける1点きゅうろくは、100プラスマイナス19点ろく、なので、エックスが、80点よん以上119点ろく以下になります", "h": "d7e0e498c3"}]}</script><!--/voice--><script src="voice.js" defer></script><script src="sfx.js" defer></script><script src="stars.js"></script>
 </body>
 </html>

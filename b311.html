@@ -1,42 +1,38 @@
 <!DOCTYPE html>
+
 <html lang="ja">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" type="image/svg+xml" href="icon/icon-light.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="icon/favicon-32.png">
-<link rel="apple-touch-icon" href="icon/apple-touch-icon.png">
-<link rel="manifest" href="icon/manifest.webmanifest">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<link href="icon/icon-light.svg" rel="icon" type="image/svg+xml"/>
+<link href="icon/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="icon/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon/manifest.webmanifest" rel="manifest"/>
 <title>例題6 対数微分法と指数関数 a^x の微分 | 数ラボ</title>
-<meta name="description" content="対数微分法と指数関数 a^x の微分の解き方を、例題・STEP解答・答案の形で解説。練習問題と解答つき。">
-<link rel="stylesheet" href="katex/katex.min.css">
-<link rel="stylesheet" href="style.css">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259" crossorigin="anonymous"></script>
-<link rel="stylesheet" href="keiryo.css">
-</head>
+<meta content="対数微分法と指数関数 a^x の微分の解き方を、例題・STEP解答・答案の形で解説。練習問題と解答つき。" name="description"/>
+<link href="katex/katex.min.css" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259"></script>
+<link href="keiryo.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&amp;display=swap" rel="stylesheet"/></head>
 <body>
 <header class="site-h"><div class="wrap">
-<a class="logo" href="index.html"><img src="logo.png" alt="数ラボ（SUU LAB）" width="291" height="108"></a>
+<a class="logo" href="index.html"><img alt="数ラボ（SUU LAB）" height="108" src="logo.png" width="291"/></a>
 <nav><a href="index.html">ホーム</a><a href="about.html">このサイトについて</a><a href="contact.html">お問い合わせ</a></nav>
 </div></header>
 <main class="wrap">
-
 <p class="crumb"><a href="index.html">ホーム</a> ＞ <a href="subject-3.html">数学III</a> ＞ <a href="unit-doukansu.html">導関数の計算</a> ＞ 例題6</p>
 <!-- 広告枠（上）：AdSense承認後、ここに広告コードを貼る -->
-
 <h1 class="lh"><span class="lbadge">例題 6</span><span class="lsub">微分法　対数微分法と指数関数 a^x の微分</span></h1>
-<div class="qbox"><div class="qt"><p>次の関数を微分せよ。</p><p>(1) \(y=3^x\)　(2) \(y=x^x\ (x>0)\)　(3) \(y=(x+1)^2(x+2)^3\)</p></div></div>
-<section class="bar navy"><h2>解き方（まず考え方）</h2><ul><li>\((a^x)'=a^x\log a\)。</li><li><b>対数微分法</b>：両辺の対数をとって微分する。\(\log y\) の微分は \(\dfrac{y'}y\)。\(y'=y\cdot(\log y)'\)。</li></ul><div class="tip"><span class="tip-h">コツ</span><p>変数が指数にある \(x^x\) は、ふつうの公式では微分できない。「対数をとる」と覚える。</p></div></section>
-<section class="bar navy"><h2>解答</h2><div class="step"><div class="step-h"><span class="badge">STEP 1</span> (1) 公式</div><div class="step-b"><p>\(y'=3^x\log3\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> (2) 対数をとる</div><div class="step-b"><p>\(\log y=x\log x\)。両辺を \(x\) で微分：\(\dfrac{y'}y=\log x+1\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> (2) \(y'\) を求める</div><div class="step-b"><p>\(y'=x^x(\log x+1)\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 4</span> (3) 対数をとる</div><div class="step-b"><p>\(\log y=2\log(x+1)+3\log(x+2)\)。微分：\(\dfrac{y'}y=\dfrac2{x+1}+\dfrac3{x+2}\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 5</span> (3) 整理</div><div class="step-b"><p>\(y'=(x+1)^2(x+2)^3\cdot\dfrac{2(x+2)+3(x+1)}{(x+1)(x+2)}=(x+1)(x+2)^2(5x+7)\)</p></div></div></section>
-<div class="abox"><p class="ah">【答案（テストに書く形）】 </p>\[ (1)\ 3^x\log3\quad(2)\ x^x(\log x+1)\quad(3)\ (x+1)(x+2)^2(5x+7) \]<p class="ans-mark">答</p></div>
-<section class="bar navy"><h2>練習問題 6</h2><p class="pask-h">次を微分せよ。</p><ol class="prac"><li>\(y=5^x\)</li><li>\(y=x^{2x}\ (x>0)\)</li><li>\(y=x^2(x+1)^3\)</li></ol></section>
-
+<div class="qbox" data-v="q"><div class="qt"><p>次の関数を微分せよ。</p><p>(1) \(y=3^x\)　(2) \(y=x^x\ (x&gt;0)\)　(3) \(y=(x+1)^2(x+2)^3\)</p></div></div>
+<section class="bar navy" data-v="h"><h2>使う公式とコツ</h2><div class="tip"><span class="tip-h">公式</span><ul><li>\((a^x)'=a^x\log a\)。</li><li><b>対数微分法</b>：両辺の対数をとって微分する。\(\log y\) の微分は \(\dfrac{y'}y\)。\(y'=y\cdot(\log y)'\)。</li></ul></div><div class="tip"><span class="tip-h">コツ</span><p>変数が指数にある \(x^x\) は、ふつうの公式では微分できない。「対数をとる」と覚える。</p></div></section>
+<section class="bar navy"><h2>解答</h2><div class="step" data-v="s1"><div class="step-h"><span class="badge">STEP 1</span> (1) 公式</div><div class="step-b"><p>\(y'=3^x\log3\)</p></div></div><div class="step" data-v="s2"><div class="step-h"><span class="badge">STEP 2</span> (2) 対数をとる</div><div class="step-b"><p>\(\log y=x\log x\)。両辺を \(x\) で微分：\(\dfrac{y'}y=\log x+1\)</p></div></div><div class="step" data-v="s3"><div class="step-h"><span class="badge">STEP 3</span> (2) \(y'\) を求める</div><div class="step-b"><p>\(y'=x^x(\log x+1)\)</p></div></div><div class="step" data-v="s4"><div class="step-h"><span class="badge">STEP 4</span> (3) 対数をとる</div><div class="step-b"><p>\(\log y=2\log(x+1)+3\log(x+2)\)。微分：\(\dfrac{y'}y=\dfrac2{x+1}+\dfrac3{x+2}\)</p></div></div><div class="step" data-v="s5"><div class="step-h"><span class="badge">STEP 5</span> (3) 整理</div><div class="step-b"><p>\(y'=(x+1)^2(x+2)^3\cdot\dfrac{2(x+2)+3(x+1)}{(x+1)(x+2)}=(x+1)(x+2)^2(5x+7)\)</p></div></div></section>
+<div class="abox" data-v="a"><p class="ah">【答案（テストに書く形）】 </p>\[ (1)\ 3^x\log3\quad(2)\ x^x(\log x+1)\quad(3)\ (x+1)(x+2)^2(5x+7) \]<p class="ans-mark">答</p></div>
+<section class="bar navy"><h2>練習問題 6</h2><p class="pask-h">次を微分せよ。</p><ol class="prac"><li data-v="p1">\(y=5^x\)</li><li data-v="p2">\(y=x^{2x}\ (x&gt;0)\)</li><li data-v="p3">\(y=x^2(x+1)^3\)</li></ol></section>
 <p><a class="btn" href="kaito-b311.html">解答を見る（別冊）</a></p>
 <!-- 広告枠（中）：AdSense承認後、ここに広告コードを貼る -->
 <nav class="pn"><a href="b303.html">← 前の例題</a><a href="b310.html">次の例題 →</a></nav>
 <!-- 広告枠（下）：AdSense承認後、ここに広告コードを貼る -->
-<p class="dl">PDF：<a href="pdf/b3-mondai.pdf">問題編（微分法・全ページ）</a>　<a href="pdf/b3-bessatsu.pdf">別冊 練習問題の解答</a></p>
-
 </main>
 <footer class="site-f"><div class="wrap">
 <p><a href="about.html">このサイトについて</a>｜<a href="contact.html">お問い合わせ</a>｜<a href="privacy.html">プライバシーポリシー</a></p>
@@ -47,5 +43,6 @@
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],throwOnError:false});
 </script>
+<link rel="stylesheet" href="voice.css"><!--voice--><script type="application/json" id="voice-data">{"parts": [{"id": "q", "label": "問題", "text": "例題6。\n対数微分法と指数関数a^xの微分\n次の関数を微分せよ。\n(1)、ワイ、イコール、3の、エックスじょう、(2)、ワイ、イコール、エックスの、エックスじょう、エックスが、ゼロより大きい、(3)、ワイ、イコール、かっこ、エックスたす1、の、にじょうかっこ、エックスたす2、の、さんじょう。", "h": "bbaf6814ae"}, {"id": "h", "label": "考え方", "text": "使う公式とコツです。\n公式。\nかっこ、エーの、エックスじょう、ダッシュは、エーの、エックスじょうログエー。\n対数微分法：両辺の対数をとって微分する。\nログワイ、の微分は、ワイ、分の、ワイダッシュ。\nワイダッシュは、ワイかけるかっこ、ログワイ、ダッシュになります。\nコツ。\n変数が指数にある、エックスの、エックスじょう、は、ふつうの公式では微分できない。\n「対数をとる」と覚える。", "h": "78d262b16a"}, {"id": "s1", "label": "STEP 1", "text": "ステップ1。\n(1)公式。\nワイダッシュは、3の、エックスじょうログ3", "h": "a6d62d0ea0"}, {"id": "s2", "label": "STEP 2", "text": "ステップ2。\n(2)対数をとります。\nログワイは、エックスログエックス。\n両辺を、エックス、で微分：、ワイ、分の、ワイダッシュは、ログエックスたす1になります", "h": "57679e9b94"}, {"id": "s3", "label": "STEP 3", "text": "ステップ3。\n(2)、ワイダッシュ、を求めます。\nワイダッシュは、エックスの、エックスじょうかっこ、ログエックスたす1、になります", "h": "1fed0bc852"}, {"id": "s4", "label": "STEP 4", "text": "ステップ4。\n(3)対数をとります。\nログワイは、2ログかっこ、エックスたす1、たす3ログかっこ、エックスたす2、になります。\n微分：、ワイ、分の、ワイダッシュは、エックスたす1、分の、2、たす、エックスたす2、分の、3になります", "h": "5918b6b15f"}, {"id": "s5", "label": "STEP 5", "text": "ステップ5。\n(3)整理。\nワイダッシュは、かっこ、エックスたす1、の、にじょうかっこ、エックスたす2、の、さんじょうかける、かっこ、エックスたす1、かっこ、エックスたす2、分の、2かっこ、エックスたす2、たす3かっこ、エックスたす1。\nこれを計算して、かっこ、エックスたす1、かっこ、エックスたす2、の、にじょうかっこ、5エックスたす7、になります", "h": "4fa920726a"}, {"id": "a", "label": "答案", "text": "答案は、1番、3の、エックスじょうログ3、2番、エックスの、エックスじょうかっこ、ログエックスたす1、3番、かっこ、エックスたす1、かっこ、エックスたす2、の、にじょうかっこ、5エックスたす7", "h": "68c27c72e9"}, {"id": "p1", "label": "練習1", "text": "練習問題、1。\nワイ、イコール、5の、エックスじょう", "h": "79284ef9da"}, {"id": "p2", "label": "練習2", "text": "練習問題、2。\nワイ、イコール、エックスの、2エックス、じょう、エックスが、ゼロより大きい", "h": "bebb6e0b13"}, {"id": "p3", "label": "練習3", "text": "練習問題、3。\nワイ、イコール、エックスの、にじょうかっこ、エックスたす1、の、さんじょう", "h": "7b454f031d"}]}</script><!--/voice--><script src="voice.js" defer></script><script src="sfx.js" defer></script><script src="stars.js"></script>
 </body>
 </html>

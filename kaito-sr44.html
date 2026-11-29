@@ -1,41 +1,40 @@
 <!DOCTYPE html>
+
 <html lang="ja">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" type="image/svg+xml" href="icon/icon-light.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="icon/favicon-32.png">
-<link rel="apple-touch-icon" href="icon/apple-touch-icon.png">
-<link rel="manifest" href="icon/manifest.webmanifest">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<link href="icon/icon-light.svg" rel="icon" type="image/svg+xml"/>
+<link href="icon/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="icon/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon/manifest.webmanifest" rel="manifest"/>
 <title>例題13の練習問題の解答 漸化式（分数の差を足す型） | 数ラボ</title>
-<meta name="description" content="数列 漸化式（分数の差を足す型） の練習問題の解答。手順と答案つき。">
-<link rel="stylesheet" href="katex/katex.min.css">
-<link rel="stylesheet" href="style.css">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259" crossorigin="anonymous"></script>
-<link rel="stylesheet" href="keiryo.css">
-</head>
+<meta content="数列 漸化式（分数の差を足す型） の練習問題の解答。手順と答案つき。" name="description"/>
+<link href="katex/katex.min.css" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259"></script>
+<link href="keiryo.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&amp;display=swap" rel="stylesheet"/></head>
 <body>
 <header class="site-h"><div class="wrap">
-<a class="logo" href="index.html"><img src="logo.png" alt="数ラボ（SUU LAB）" width="291" height="108"></a>
+<a class="logo" href="index.html"><img alt="数ラボ（SUU LAB）" height="108" src="logo.png" width="291"/></a>
 <nav><a href="index.html">ホーム</a><a href="about.html">このサイトについて</a><a href="contact.html">お問い合わせ</a></nav>
 </div></header>
 <main class="wrap">
-
 <p class="crumb"><a href="index.html">ホーム</a> ＞ <a href="subject-B.html">数学B</a> ＞ <a href="unit-zenkashiki.html">漸化式</a> ＞ <a href="sr44.html">例題13</a> ＞ 解答（別冊）</p>
 <!-- 広告枠（上）：AdSense承認後、ここに広告コードを貼る -->
-<h1 class="lh"><span class="lbadge">別冊</span><span class="lsub">練習問題 13 の解答　漸化式（分数の差を足す型）</span></h1><section class="bar navy"><h2>練習問題 13 (1)</h2>
+<h1 class="lh"><span class="lbadge">別冊</span><span class="lsub">練習問題 13 の解答　漸化式（分数の差を足す型）</span></h1><section class="bar navy" data-v="k1"><h2>練習問題 13 (1)</h2>
 <div class="srow"><div class="stx"><p class="pq">\(a_1=1\), \(\ a_{n+1}=a_n+\dfrac1{(n+1)(n+2)}\)</p>
-<p><b>手順</b>　\(b_k=\frac1{k+1}-\frac1{k+2}\)。\(a_n=1+\left(\frac12-\frac1{n+1}\right)\)。</p></div></div>
-<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ a_n=\dfrac32-\dfrac1{n+1} \]<p class="ans-mark">答</p></div></section><section class="bar navy"><h2>練習問題 13 (2)</h2>
+<div class="step"><div class="step-h"><span class="badge">STEP 1</span> 階差を部分分数に分ける</div><div class="step-b"><p>階差 \(b_k=\dfrac1{(k+1)(k+2)}=\dfrac1{k+1}-\dfrac1{k+2}\) と分ける</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> 書き並べて消す</div><div class="step-b"><p>\(n\geqq2\) で \(a_n=1+\displaystyle\sum_{k=1}^{n-1}\left(\dfrac1{k+1}-\dfrac1{k+2}\right)=1+\left(\dfrac12-\dfrac1{n+1}\right)\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> \(n=1\) の確認</div><div class="step-b"><p>\(a_n=\dfrac32-\dfrac1{n+1}\)。\(n=1\) を入れると \(1\) で \(a_1\) と一致する</p></div></div></div></div>
+<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ a_n=\dfrac32-\dfrac1{n+1} \]<p class="ans-mark">答</p></div></section><section class="bar navy" data-v="k2"><h2>練習問題 13 (2)</h2>
 <div class="srow"><div class="stx"><p class="pq">\(a_1=2\), \(\ a_{n+1}=a_n+\dfrac1{n(n+1)}\)</p>
-<p><b>手順</b>　\(a_n=2+\left(1-\frac1n\right)\)。</p></div></div>
-<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ a_n=3-\dfrac1n \]<p class="ans-mark">答</p></div></section><section class="bar navy"><h2>練習問題 13 (3)</h2>
+<div class="step"><div class="step-h"><span class="badge">STEP 1</span> 階差を部分分数に分ける</div><div class="step-b"><p>階差 \(b_k=\dfrac1{k(k+1)}=\dfrac1k-\dfrac1{k+1}\) と分ける</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> 書き並べて消す</div><div class="step-b"><p>\(n\geqq2\) で \(a_n=2+\displaystyle\sum_{k=1}^{n-1}\left(\dfrac1k-\dfrac1{k+1}\right)=2+\left(1-\dfrac1n\right)\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> \(n=1\) の確認</div><div class="step-b"><p>\(a_n=3-\dfrac1n\)。\(n=1\) を入れると \(2\) で \(a_1\) と一致する</p></div></div></div></div>
+<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ a_n=3-\dfrac1n \]<p class="ans-mark">答</p></div></section><section class="bar navy" data-v="k3"><h2>練習問題 13 (3)</h2>
 <div class="srow"><div class="stx"><p class="pq">\(a_1=1\), \(\ a_{n+1}=a_n+\dfrac1{(2n-1)(2n+1)}\)</p>
-<p><b>手順</b>　\(b_k=\frac12\left(\frac1{2k-1}-\frac1{2k+1}\right)\)。\(a_n=1+\frac12\left(1-\frac1{2n-1}\right)\)。</p></div></div>
+<div class="step"><div class="step-h"><span class="badge">STEP 1</span> 階差を部分分数に分ける</div><div class="step-b"><p>階差 \(b_k=\dfrac1{(2k-1)(2k+1)}=\dfrac12\left(\dfrac1{2k-1}-\dfrac1{2k+1}\right)\) と分ける</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> 書き並べて消す</div><div class="step-b"><p>\(n\geqq2\) で \(a_n=1+\dfrac12\displaystyle\sum_{k=1}^{n-1}\left(\dfrac1{2k-1}-\dfrac1{2k+1}\right)=1+\dfrac12\left(1-\dfrac1{2n-1}\right)\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> \(n=1\) の確認</div><div class="step-b"><p>\(a_n=\dfrac32-\dfrac1{2(2n-1)}\)。\(n=1\) を入れると \(1\) で \(a_1\) と一致する</p></div></div></div></div>
 <div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ a_n=\dfrac32-\dfrac1{2(2n-1)} \]<p class="ans-mark">答</p></div></section>
 <!-- 広告枠（下）：AdSense承認後、ここに広告コードを貼る -->
 <p><a class="btn" href="sr44.html">← 例題13にもどる</a></p>
-
 </main>
 <footer class="site-f"><div class="wrap">
 <p><a href="about.html">このサイトについて</a>｜<a href="contact.html">お問い合わせ</a>｜<a href="privacy.html">プライバシーポリシー</a></p>
@@ -46,5 +45,6 @@
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],throwOnError:false});
 </script>
+<link rel="stylesheet" href="voice.css"><!--voice--><script type="application/json" id="voice-data">{"parts": [{"id": "k1", "label": "練習問題 13 (1)", "text": "練習問題13の1番。\nエー1、イコール、1、エー、添え字、エヌたす1、イコール、エーエヌたす、かっこ、エヌたす1、かっこ、エヌたす2、分の、1\nステップ1。\n階差を部分分数に分けます。\n階差、ビーケーは、かっこ、ケーたす1、かっこ、ケーたす2、分の、1。\nこれを計算して、ケーたす1、分の、1、ひく、ケーたす2、分の、1、と分ける\nステップ2。\n書き並べて消す。\nエヌが、2以上、で、エーエヌは、1たす、シグマ、ケー、イコール、1からエヌひく1まで、かっこ、ケーたす1、分の、1、ひく、ケーたす2、分の、1。\nこれを計算して、1たすかっこ、2分の1ひく、エヌたす1、分の、1、になります\nステップ3。\nエヌ、イコール、1、の確認。\nエーエヌは、2分の3ひく、エヌたす1、分の、1になります。\nエヌは、1、を入れると、1、で、エー1、と一致する", "h": "dcec54da82"}, {"id": "k2", "label": "練習問題 13 (2)", "text": "練習問題13の2番。\nエー1、イコール、2、エー、添え字、エヌたす1、イコール、エーエヌたす、エヌかっこ、エヌたす1、分の、1\nステップ1。\n階差を部分分数に分けます。\n階差、ビーケーは、ケーかっこ、ケーたす1、分の、1。\nこれを計算して、ケー分の1ひく、ケーたす1、分の、1、と分ける\nステップ2。\n書き並べて消す。\nエヌが、2以上、で、エーエヌは、2たす、シグマ、ケー、イコール、1からエヌひく1まで、かっこ、ケー分の1ひく、ケーたす1、分の、1。\nこれを計算して、2たすかっこ、1ひくエヌ分の1、になります\nステップ3。\nエヌ、イコール、1、の確認。\nエーエヌは、3ひくエヌ分の1になります。\nエヌは、1、を入れると、2、で、エー1、と一致する", "h": "8a115c7348"}, {"id": "k3", "label": "練習問題 13 (3)", "text": "練習問題13の3番。\nエー1、イコール、1、エー、添え字、エヌたす1、イコール、エーエヌたす、かっこ、2エヌひく1、かっこ、2エヌたす1、分の、1\nステップ1。\n階差を部分分数に分けます。\n階差、ビーケーは、かっこ、2ケーひく1、かっこ、2ケーたす1、分の、1。\nこれを計算して、2分の1かっこ、2ケーひく1、分の、1、ひく、2ケーたす1、分の、1、と分ける\nステップ2。\n書き並べて消す。\nエヌが、2以上、で、エーエヌは、1たす2分の1、シグマ、ケー、イコール、1からエヌひく1まで、かっこ、2ケーひく1、分の、1、ひく、2ケーたす1、分の、1。\nこれを計算して、1たす2分の1かっこ、1ひく、2エヌひく1、分の、1、になります\nステップ3。\nエヌ、イコール、1、の確認。\nエーエヌは、2分の3ひく、2かっこ、2エヌひく1、分の、1になります。\nエヌは、1、を入れると、1、で、エー1、と一致する", "h": "6ae1569666"}]}</script><!--/voice--><script src="voice.js" defer></script><script src="sfx.js" defer></script><script src="stars.js"></script>
 </body>
 </html>

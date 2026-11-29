@@ -1,41 +1,40 @@
 <!DOCTYPE html>
+
 <html lang="ja">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" type="image/svg+xml" href="icon/icon-light.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="icon/favicon-32.png">
-<link rel="apple-touch-icon" href="icon/apple-touch-icon.png">
-<link rel="manifest" href="icon/manifest.webmanifest">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<link href="icon/icon-light.svg" rel="icon" type="image/svg+xml"/>
+<link href="icon/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="icon/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon/manifest.webmanifest" rel="manifest"/>
 <title>例題12の練習問題の解答 階差数列（階差が等差数列） | 数ラボ</title>
-<meta name="description" content="数列 階差数列（階差が等差数列） の練習問題の解答。手順と答案つき。">
-<link rel="stylesheet" href="katex/katex.min.css">
-<link rel="stylesheet" href="style.css">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259" crossorigin="anonymous"></script>
-<link rel="stylesheet" href="keiryo.css">
-</head>
+<meta content="数列 階差数列（階差が等差数列） の練習問題の解答。手順と答案つき。" name="description"/>
+<link href="katex/katex.min.css" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259"></script>
+<link href="keiryo.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&amp;display=swap" rel="stylesheet"/></head>
 <body>
 <header class="site-h"><div class="wrap">
-<a class="logo" href="index.html"><img src="logo.png" alt="数ラボ（SUU LAB）" width="291" height="108"></a>
+<a class="logo" href="index.html"><img alt="数ラボ（SUU LAB）" height="108" src="logo.png" width="291"/></a>
 <nav><a href="index.html">ホーム</a><a href="about.html">このサイトについて</a><a href="contact.html">お問い合わせ</a></nav>
 </div></header>
 <main class="wrap">
-
 <p class="crumb"><a href="index.html">ホーム</a> ＞ <a href="subject-B.html">数学B</a> ＞ <a href="unit-sigma.html">和の記号Σ</a> ＞ <a href="sr32.html">例題12</a> ＞ 解答（別冊）</p>
 <!-- 広告枠（上）：AdSense承認後、ここに広告コードを貼る -->
-<h1 class="lh"><span class="lbadge">別冊</span><span class="lsub">練習問題 12 の解答　階差数列（階差が等差数列）</span></h1><section class="bar navy"><h2>練習問題 12 (1)</h2>
+<h1 class="lh"><span class="lbadge">別冊</span><span class="lsub">練習問題 12 の解答　階差数列（階差が等差数列）</span></h1><section class="bar navy" data-v="k1"><h2>練習問題 12 (1)</h2>
 <div class="srow"><div class="stx"><p class="pq">\(2\), \(3\), \(6\), \(11\), \(18\), \(\cdots\)</p>
-<p><b>手順</b>　階差 \(1,3,5,7\)：\(b_n=2n-1\)。\(a_n=2+(n-1)^2\)。</p></div></div>
-<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ a_n=n^2-2n+3 \]<p class="ans-mark">答</p></div></section><section class="bar navy"><h2>練習問題 12 (2)</h2>
+<div class="step"><div class="step-h"><span class="badge">STEP 1</span> 階差数列を調べる</div><div class="step-b"><p>階差は \(1,\ 3,\ 5,\ 7,\ \cdots\) なので \(b_n=2n-1\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> 公式に入れる</div><div class="step-b"><p>\(n\geqq2\) で \(a_n=2+\displaystyle\sum_{k=1}^{n-1}(2k-1)=2+(n-1)^2=n^2-2n+3\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> \(n=1\) の確認</div><div class="step-b"><p>\(n=1\) を入れると \(2\) で \(a_1=2\) と一致する。\(a_n=n^2-2n+3\)</p></div></div></div></div>
+<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ a_n=n^2-2n+3 \]<p class="ans-mark">答</p></div></section><section class="bar navy" data-v="k2"><h2>練習問題 12 (2)</h2>
 <div class="srow"><div class="stx"><p class="pq">\(1\), \(3\), \(7\), \(13\), \(21\), \(\cdots\)</p>
-<p><b>手順</b>　階差 \(2,4,6,8\)：\(b_n=2n\)。\(a_n=1+n(n-1)\)。</p></div></div>
-<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ a_n=n^2-n+1 \]<p class="ans-mark">答</p></div></section><section class="bar navy"><h2>練習問題 12 (3)</h2>
+<div class="step"><div class="step-h"><span class="badge">STEP 1</span> 階差数列を調べる</div><div class="step-b"><p>階差は \(2,\ 4,\ 6,\ 8,\ \cdots\) なので \(b_n=2n\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> 公式に入れる</div><div class="step-b"><p>\(n\geqq2\) で \(a_n=1+\displaystyle\sum_{k=1}^{n-1}2k=1+(n-1)n=n^2-n+1\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> \(n=1\) の確認</div><div class="step-b"><p>\(n=1\) を入れると \(1\) で \(a_1=1\) と一致する。\(a_n=n^2-n+1\)</p></div></div></div></div>
+<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ a_n=n^2-n+1 \]<p class="ans-mark">答</p></div></section><section class="bar navy" data-v="k3"><h2>練習問題 12 (3)</h2>
 <div class="srow"><div class="stx"><p class="pq">\(5\), \(6\), \(8\), \(11\), \(15\), \(\cdots\)</p>
-<p><b>手順</b>　階差 \(1,2,3,4\)：\(b_n=n\)。\(a_n=5+\frac{n(n-1)}2\)。</p></div></div>
+<div class="step"><div class="step-h"><span class="badge">STEP 1</span> 階差数列を調べる</div><div class="step-b"><p>階差は \(1,\ 2,\ 3,\ 4,\ \cdots\) なので \(b_n=n\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> 公式に入れる</div><div class="step-b"><p>\(n\geqq2\) で \(a_n=5+\displaystyle\sum_{k=1}^{n-1}k=5+\dfrac{(n-1)n}{2}=\dfrac{n^2-n+10}{2}\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> \(n=1\) の確認</div><div class="step-b"><p>\(n=1\) を入れると \(5\) で \(a_1=5\) と一致する。\(a_n=\dfrac{n^2-n+10}{2}\)</p></div></div></div></div>
 <div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ a_n=\dfrac{n^2-n+10}2 \]<p class="ans-mark">答</p></div></section>
 <!-- 広告枠（下）：AdSense承認後、ここに広告コードを貼る -->
 <p><a class="btn" href="sr32.html">← 例題12にもどる</a></p>
-
 </main>
 <footer class="site-f"><div class="wrap">
 <p><a href="about.html">このサイトについて</a>｜<a href="contact.html">お問い合わせ</a>｜<a href="privacy.html">プライバシーポリシー</a></p>
@@ -46,5 +45,6 @@
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],throwOnError:false});
 </script>
+<link rel="stylesheet" href="voice.css"><!--voice--><script type="application/json" id="voice-data">{"parts": [{"id": "k1", "label": "練習問題 12 (1)", "text": "練習問題12の1番。\n2、3、6、11、18、以下くり返し\nステップ1。\n階差数列を調べます。\n階差は、1、3、5、7、以下くり返し、なので、ビーエヌは、2エヌひく1になります\nステップ2。\n公式に入れます。\nエヌが、2以上、で、エーエヌは、2たす、シグマ、ケー、イコール、1からエヌひく1まで、かっこ、2ケーひく1。\n2たすかっこ、エヌひく1、の、にじょう。\nこれを計算して、エヌの、にじょうひく2エヌたす3になります\nステップ3。\nエヌ、イコール、1、の確認。\nエヌは、1、を入れると、2、で、エー1は、2、と一致する。\nエーエヌは、エヌの、にじょうひく2エヌたす3になります", "h": "8f08d2d832"}, {"id": "k2", "label": "練習問題 12 (2)", "text": "練習問題12の2番。\n1、3、7、13、21、以下くり返し\nステップ1。\n階差数列を調べます。\n階差は、2、4、6、8、以下くり返し、なので、ビーエヌは、2エヌ\nステップ2。\n公式に入れます。\nエヌが、2以上、で、エーエヌは、1たす、シグマ、ケー、イコール、1からエヌひく1まで、2ケー。\n1たすかっこ、エヌひく1、エヌ。\nこれを計算して、エヌの、にじょうひくエヌたす1になります\nステップ3。\nエヌ、イコール、1、の確認。\nエヌは、1、を入れると、1、で、エー1は、1、と一致する。\nエーエヌは、エヌの、にじょうひくエヌたす1になります", "h": "ee9b1f9295"}, {"id": "k3", "label": "練習問題 12 (3)", "text": "練習問題12の3番。\n5、6、8、11、15、以下くり返し\nステップ1。\n階差数列を調べます。\n階差は、1、2、3、4、以下くり返し、なので、ビーエヌは、エヌ\nステップ2。\n公式に入れます。\nエヌが、2以上、で、エーエヌは、5たす、シグマ、ケー、イコール、1からエヌひく1まで、ケー。\n5たす、2、分の、かっこ、エヌひく1、エヌ。\nこれを計算して、2、分の、エヌの、にじょうひくエヌたす10になります\nステップ3。\nエヌ、イコール、1、の確認。\nエヌは、1、を入れると、5、で、エー1は、5、と一致する。\nエーエヌは、2、分の、エヌの、にじょうひくエヌたす10になります", "h": "928cc0b9cc"}]}</script><!--/voice--><script src="voice.js" defer></script><script src="sfx.js" defer></script><script src="stars.js"></script>
 </body>
 </html>

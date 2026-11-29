@@ -1,41 +1,40 @@
 <!DOCTYPE html>
+
 <html lang="ja">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" type="image/svg+xml" href="icon/icon-light.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="icon/favicon-32.png">
-<link rel="apple-touch-icon" href="icon/apple-touch-icon.png">
-<link rel="manifest" href="icon/manifest.webmanifest">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<link href="icon/icon-light.svg" rel="icon" type="image/svg+xml"/>
+<link href="icon/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="icon/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon/manifest.webmanifest" rel="manifest"/>
 <title>例題3の練習問題の解答 正規分布の標準化 | 数ラボ</title>
-<meta name="description" content="統計的な推測 正規分布の標準化 の練習問題の解答。手順と答案つき。">
-<link rel="stylesheet" href="katex/katex.min.css">
-<link rel="stylesheet" href="style.css">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259" crossorigin="anonymous"></script>
-<link rel="stylesheet" href="keiryo.css">
-</head>
+<meta content="統計的な推測 正規分布の標準化 の練習問題の解答。手順と答案つき。" name="description"/>
+<link href="katex/katex.min.css" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259"></script>
+<link href="keiryo.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&amp;display=swap" rel="stylesheet"/></head>
 <body>
 <header class="site-h"><div class="wrap">
-<a class="logo" href="index.html"><img src="logo.png" alt="数ラボ（SUU LAB）" width="291" height="108"></a>
+<a class="logo" href="index.html"><img alt="数ラボ（SUU LAB）" height="108" src="logo.png" width="291"/></a>
 <nav><a href="index.html">ホーム</a><a href="about.html">このサイトについて</a><a href="contact.html">お問い合わせ</a></nav>
 </div></header>
 <main class="wrap">
-
 <p class="crumb"><a href="index.html">ホーム</a> ＞ <a href="subject-B.html">数学B</a> ＞ <a href="unit-nikou.html">二項分布・正規分布</a> ＞ <a href="t06.html">例題3</a> ＞ 解答（別冊）</p>
 <!-- 広告枠（上）：AdSense承認後、ここに広告コードを貼る -->
-<h1 class="lh"><span class="lbadge">別冊</span><span class="lsub">練習問題 3 の解答　正規分布の標準化</span></h1><section class="bar navy"><h2>練習問題 3 (1)</h2>
+<h1 class="lh"><span class="lbadge">別冊</span><span class="lsub">練習問題 3 の解答　正規分布の標準化</span></h1><section class="bar navy" data-v="k1"><h2>練習問題 3 (1)</h2>
 <div class="srow"><div class="stx"><p class="pq">\(X\sim N(60\), \(5^2)\) のとき、\(P(55\leqq X\leqq72.5)\) を求めよ。ただし \(p(1)=0.3413\), \(p(2.5)=0.4938\)</p>
-<p><b>手順</b>　\(Z=\frac{X-60}5\)。\(X=55\to Z=-1\)、\(X=72.5\to Z=2.5\)。\(P(-1\leqq Z\leqq2.5)=p(1)+p(2.5)=0.3413+0.4938=0.8351\)。</p></div></div>
-<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ 0.8351 \]<p class="ans-mark">答</p></div></section><section class="bar navy"><h2>練習問題 3 (2)</h2>
+<div class="step"><div class="step-h"><span class="badge">STEP 1</span> 範囲を標準化する</div><div class="step-b"><p>\(Z=\dfrac{X-60}{5}\)。\(X=55\) のとき \(Z=-1\)、\(X=72.5\) のとき \(Z=2.5\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> \(0\) で分けて \(p(u)\) にする</div><div class="step-b"><p>\(P(55\leqq X\leqq72.5)=P(-1\leqq Z\leqq2.5)=p(1)+p(2.5)\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> 表の値を入れる</div><div class="step-b"><p>\(=0.3413+0.4938=0.8351\)</p></div></div></div></div>
+<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ 0.8351 \]<p class="ans-mark">答</p></div></section><section class="bar navy" data-v="k2"><h2>練習問題 3 (2)</h2>
 <div class="srow"><div class="stx"><p class="pq">\(X\sim N(100\), \(15^2)\) のとき、\(P(X\geqq115)\) を求めよ。ただし \(p(1)=0.3413\)</p>
-<p><b>手順</b>　\(Z=\frac{X-100}{15}\)。\(X=115\to Z=1\)。\(P(Z\geqq1)=0.5-p(1)=0.5-0.3413=0.1587\)。</p></div></div>
-<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ 0.1587 \]<p class="ans-mark">答</p></div></section><section class="bar navy"><h2>練習問題 3 (3)</h2>
+<div class="step"><div class="step-h"><span class="badge">STEP 1</span> 範囲を標準化する</div><div class="step-b"><p>\(Z=\dfrac{X-100}{15}\)。\(X=115\) のとき \(Z=1\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> \(0\) で分けて \(p(u)\) にする</div><div class="step-b"><p>\(P(X\geqq115)=P(Z\geqq1)=0.5-p(1)\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> 表の値を入れる</div><div class="step-b"><p>\(=0.5-0.3413=0.1587\)</p></div></div></div></div>
+<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ 0.1587 \]<p class="ans-mark">答</p></div></section><section class="bar navy" data-v="k3"><h2>練習問題 3 (3)</h2>
 <div class="srow"><div class="stx"><p class="pq">\(X\sim N(20\), \(4^2)\) のとき、\(P(X\leqq14)\) を求めよ。ただし \(p(1.5)=0.4332\)</p>
-<p><b>手順</b>　\(Z=\frac{X-20}4\)。\(X=14\to Z=-1.5\)。\(P(Z\leqq-1.5)=P(Z\geqq1.5)=0.5-p(1.5)=0.5-0.4332=0.0668\)。</p></div></div>
+<div class="step"><div class="step-h"><span class="badge">STEP 1</span> 範囲を標準化する</div><div class="step-b"><p>\(Z=\dfrac{X-20}{4}\)。\(X=14\) のとき \(Z=-1.5\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> \(0\) で分けて \(p(u)\) にする</div><div class="step-b"><p>左右対称なので \(P(X\leqq14)=P(Z\leqq-1.5)=P(Z\geqq1.5)=0.5-p(1.5)\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> 表の値を入れる</div><div class="step-b"><p>\(=0.5-0.4332=0.0668\)</p></div></div></div></div>
 <div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ 0.0668 \]<p class="ans-mark">答</p></div></section>
 <!-- 広告枠（下）：AdSense承認後、ここに広告コードを貼る -->
 <p><a class="btn" href="t06.html">← 例題3にもどる</a></p>
-
 </main>
 <footer class="site-f"><div class="wrap">
 <p><a href="about.html">このサイトについて</a>｜<a href="contact.html">お問い合わせ</a>｜<a href="privacy.html">プライバシーポリシー</a></p>
@@ -46,5 +45,6 @@
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],throwOnError:false});
 </script>
+<link rel="stylesheet" href="voice.css"><!--voice--><script type="application/json" id="voice-data">{"parts": [{"id": "k1", "label": "練習問題 3 (1)", "text": "練習問題3の1番。\nエックス相似エヌかっこ、60、5の、にじょう、のとき、エックスが、ピーかっこ、55以上72点ご、以下、を求めよ。\nただし、ピーかっこ、1、イコール、ゼロ点さんよんいちさん、ピーかっこ、2点ご、イコール、ゼロ点よんきゅうさんはち\nステップ1。\n範囲を標準化します。\nゼットは、5、分の、エックスひく60になります。\nエックスは、55、のとき、ゼットは、マイナス1、エックスは、72点ご、のとき、ゼットは、2点ご\nステップ2。\nゼロ、で分けて、ピーかっこ、ユー、にします。\nエックスが、ピーかっこ、55以上72点ご、以下は、ゼットが、ピーかっこ、マイナス1以上2点ご、以下。\nこれを計算して、ピーかっこ、1、たすピーかっこ、2点ご、になります\nステップ3。\n表のあたいを入れます。\nは、ゼロ点さんよんいちさんたすゼロ点よんきゅうさんはち。\nこれを計算して、ゼロ点はちさんごいち", "h": "469e6a4b2b"}, {"id": "k2", "label": "練習問題 3 (2)", "text": "練習問題3の2番。\nエックス相似エヌかっこ、100、15の、にじょう、のとき、ピーかっこ、エックスが、115、以上、を求めよ。\nただし、ピーかっこ、1、イコール、ゼロ点さんよんいちさん\nステップ1。\n範囲を標準化します。\nゼットは、15、分の、エックスひく100になります。\nエックスは、115、のとき、ゼットは、1\nステップ2。\nゼロ、で分けて、ピーかっこ、ユー、にします。\nピーかっこ、エックスが、115、以上は、ピーかっこ、ゼットが、1、以上。\nこれを計算して、ゼロ点ごひくピーかっこ、1、になります\nステップ3。\n表のあたいを入れます。\nは、ゼロ点ごひくゼロ点さんよんいちさん。\nこれを計算して、ゼロ点いちごはちなな", "h": "fd0efde9c2"}, {"id": "k3", "label": "練習問題 3 (3)", "text": "練習問題3の3番。\nエックス相似エヌかっこ、20、4の、にじょう、のとき、ピーかっこ、エックスが、14、以下、を求めよ。\nただし、ピーかっこ、1点ご、イコール、ゼロ点よんさんさんに\nステップ1。\n範囲を標準化します。\nゼットは、4、分の、エックスひく20になります。\nエックスは、14、のとき、ゼットは、マイナス1点ご\nステップ2。\nゼロ、で分けて、ピーかっこ、ユー、にします。\n左右対称なので、ピーかっこ、エックスが、14、以下は、ピーかっこ、ゼットが、マイナス1点ご、以下。\nピーかっこ、ゼットが、1点ご、以上。\nこれを計算して、ゼロ点ごひくピーかっこ、1点ご、になります\nステップ3。\n表のあたいを入れます。\nは、ゼロ点ごひくゼロ点よんさんさんに。\nこれを計算して、ゼロ点ゼロろくろくはち", "h": "68f0e7b29e"}]}</script><!--/voice--><script src="voice.js" defer></script><script src="sfx.js" defer></script><script src="stars.js"></script>
 </body>
 </html>

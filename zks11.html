@@ -1,42 +1,38 @@
 <!DOCTYPE html>
+
 <html lang="ja">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" type="image/svg+xml" href="icon/icon-light.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="icon/favicon-32.png">
-<link rel="apple-touch-icon" href="icon/apple-touch-icon.png">
-<link rel="manifest" href="icon/manifest.webmanifest">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<link href="icon/icon-light.svg" rel="icon" type="image/svg+xml"/>
+<link href="icon/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="icon/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon/manifest.webmanifest" rel="manifest"/>
 <title>例題4 内接円の半径と接線の長さ | 数ラボ</title>
-<meta name="description" content="内接円の半径と接線の長さの解き方を、例題・STEP解答・答案の形で解説。練習問題と解答つき。">
-<link rel="stylesheet" href="katex/katex.min.css">
-<link rel="stylesheet" href="style.css">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259" crossorigin="anonymous"></script>
-<link rel="stylesheet" href="keiryo.css">
-</head>
+<meta content="内接円の半径と接線の長さの解き方を、例題・STEP解答・答案の形で解説。練習問題と解答つき。" name="description"/>
+<link href="katex/katex.min.css" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259"></script>
+<link href="keiryo.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&amp;display=swap" rel="stylesheet"/></head>
 <body>
 <header class="site-h"><div class="wrap">
-<a class="logo" href="index.html"><img src="logo.png" alt="数ラボ（SUU LAB）" width="291" height="108"></a>
+<a class="logo" href="index.html"><img alt="数ラボ（SUU LAB）" height="108" src="logo.png" width="291"/></a>
 <nav><a href="index.html">ホーム</a><a href="about.html">このサイトについて</a><a href="contact.html">お問い合わせ</a></nav>
 </div></header>
 <main class="wrap">
-
 <p class="crumb"><a href="index.html">ホーム</a> ＞ <a href="subject-A.html">数学A</a> ＞ <a href="unit-sankaku-sei.html">三角形の性質</a> ＞ 例題4</p>
 <!-- 広告枠（上）：AdSense承認後、ここに広告コードを貼る -->
-
 <h1 class="lh"><span class="lbadge">例題 4</span><span class="lsub">図形の性質　内接円の半径と接線の長さ</span></h1>
-<div class="qbox qflex"><div class="qt"><p>次を求めよ。</p><p>(1) \(\angle B=90^\circ\) の直角三角形 \(ABC\)（\(AB=3,\ BC=4,\ CA=5\)）の内接円の半径　(2) \(BC=13,\ CA=14,\ AB=15\) の \(\triangle ABC\)（面積 \(84\)）の内接円の半径　(3) \(AB=6,\ BC=7,\ CA=5\) の \(\triangle ABC\) で、内接円が辺 \(AB\) に接する点を \(P\) とするときの \(AP\)</p></div><div class="fig"><svg viewBox="0 0 290 210" role="img" aria-label="三角形の内接円" xmlns="http://www.w3.org/2000/svg"><circle cx="161.4" cy="120.3" r="53.7" fill="none" stroke="#1F4E9A" stroke-width="1.6"/><line x1="170.8" y1="36.0" x2="30.0" y2="174.0" stroke="#222" stroke-width="1.8" stroke-linecap="round"/><line x1="30.0" y1="174.0" x2="260.0" y2="174.0" stroke="#222" stroke-width="1.8" stroke-linecap="round"/><line x1="260.0" y1="174.0" x2="170.8" y2="36.0" stroke="#222" stroke-width="1.8" stroke-linecap="round"/><circle cx="170.8" cy="36.0" r="2.6" fill="#222"/><text x="172.8" y="30.0" font-size="19.52" text-anchor="middle" font-family="'Times New Roman','Liberation Serif','DejaVu Serif','Noto Serif CJK JP',serif" font-style="italic" font-weight="400" fill="#222">A</text><circle cx="30.0" cy="174.0" r="2.6" fill="#222"/><text x="20.0" y="192.8" font-size="19.52" text-anchor="middle" font-family="'Times New Roman','Liberation Serif','DejaVu Serif','Noto Serif CJK JP',serif" font-style="italic" font-weight="400" fill="#222">B</text><circle cx="260.0" cy="174.0" r="2.6" fill="#222"/><text x="270.0" y="192.8" font-size="19.52" text-anchor="middle" font-family="'Times New Roman','Liberation Serif','DejaVu Serif','Noto Serif CJK JP',serif" font-style="italic" font-weight="400" fill="#222">C</text><circle cx="161.4" cy="120.3" r="2.6" fill="#222"/></svg></div></div>
-<section class="bar navy"><h2>解き方（まず考え方）</h2><ul><li>内接円の半径 \(r\)：面積 \(S=\dfrac12r(a+b+c)\) より \(r=\dfrac{2S}{a+b+c}\)。直角三角形では \(r=\dfrac{a+b-c}2\)（\(c\) が斜辺）。</li><li>内接円の接点までの長さ：頂点 \(A\) から接点までは <b>\(s-a\)</b>（\(s=\dfrac{a+b+c}2\)、\(a=BC\)）。</li></ul><div class="tip"><span class="tip-h">コツ</span><p>頂点 \(A\) から接点までは、「半周 \(s\) \(-\) 向かい合う辺 \(a\)」。\(AP=AR\)（同じ点から引いた接線は等しい）を使って確かめられる。</p></div></section>
-<section class="bar navy"><h2>解答</h2><div class="step"><div class="step-h"><span class="badge">STEP 1</span> (1) 直角三角形</div><div class="step-b"><p>\(r=\dfrac{3+4-5}2=1\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> (2) 周の長さ</div><div class="step-b"><p>\(a+b+c=13+14+15=42\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> (2) 半径</div><div class="step-b"><p>\(r=\dfrac{2\cdot84}{42}=4\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 4</span> (3) \(s\) を求める</div><div class="step-b"><p>\(s=\dfrac{7+5+6}2=9\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 5</span> (3) \(AP\)</div><div class="step-b"><p>\(AP=s-BC=9-7=2\)</p></div></div></section>
-<div class="abox"><p class="ah">【答案（テストに書く形）】 </p>\[ (1)\ 1\qquad(2)\ 4\qquad(3)\ AP=2 \]<p class="ans-mark">答</p></div>
-<section class="bar navy"><h2>練習問題 4</h2><p class="pask-h">次を求めよ。</p><ol class="prac"><li>\(AB=5\), \(BC=12\), \(CA=13\)（\(\angle B=90^\circ\)）の内接円の半径</li><li>\(BC=6\), \(CA=5\), \(AB=5\)（面積 \(12\)）の内接円の半径</li><li>\(AB=6\), \(BC=7\), \(CA=5\) の \(\triangle ABC\) で、内接円が辺 \(BC\) に接する点を \(Q\) とするときの \(BQ\)</li></ol></section>
-
+<div class="qbox qflex" data-v="q"><div class="qt"><p>次を求めよ。</p><p>(1) \(\angle B=90^\circ\) の直角三角形 \(ABC\)（\(AB=3,\ BC=4,\ CA=5\)）の内接円の半径　(2) \(BC=13,\ CA=14,\ AB=15\) の \(\triangle ABC\)（面積 \(84\)）の内接円の半径　(3) \(AB=6,\ BC=7,\ CA=5\) の \(\triangle ABC\) で、内接円が辺 \(AB\) に接する点を \(P\) とするときの \(AP\)</p></div><div class="fig"><svg aria-label="三角形の内接円" role="img" viewbox="0 0 290 210" xmlns="http://www.w3.org/2000/svg"><circle cx="161.4" cy="120.3" fill="none" r="53.7" stroke="#1F4E9A" stroke-width="1.6"></circle><line stroke="#222" stroke-linecap="round" stroke-width="1.8" x1="170.8" x2="30.0" y1="36.0" y2="174.0"></line><line stroke="#222" stroke-linecap="round" stroke-width="1.8" x1="30.0" x2="260.0" y1="174.0" y2="174.0"></line><line stroke="#222" stroke-linecap="round" stroke-width="1.8" x1="260.0" x2="170.8" y1="174.0" y2="36.0"></line><circle cx="170.8" cy="36.0" fill="#222" r="2.6"></circle><text fill="#222" font-family="'Times New Roman','Liberation Serif','DejaVu Serif','Noto Serif CJK JP',serif" font-size="19.52" font-style="italic" font-weight="400" text-anchor="middle" x="172.8" y="30.0">A</text><circle cx="30.0" cy="174.0" fill="#222" r="2.6"></circle><text fill="#222" font-family="'Times New Roman','Liberation Serif','DejaVu Serif','Noto Serif CJK JP',serif" font-size="19.52" font-style="italic" font-weight="400" text-anchor="middle" x="20.0" y="192.8">B</text><circle cx="260.0" cy="174.0" fill="#222" r="2.6"></circle><text fill="#222" font-family="'Times New Roman','Liberation Serif','DejaVu Serif','Noto Serif CJK JP',serif" font-size="19.52" font-style="italic" font-weight="400" text-anchor="middle" x="270.0" y="192.8">C</text><circle cx="161.4" cy="120.3" fill="#222" r="2.6"></circle></svg></div></div>
+<section class="bar navy" data-v="h"><h2>使う公式とコツ</h2><div class="tip"><span class="tip-h">公式</span><ul><li>内接円の半径 \(r\)：面積 \(S=\dfrac12r(a+b+c)\) より \(r=\dfrac{2S}{a+b+c}\)。直角三角形では \(r=\dfrac{a+b-c}2\)（\(c\) が斜辺）。</li><li>内接円の接点までの長さ：頂点 \(A\) から接点までは <b>\(s-a\)</b>（\(s=\dfrac{a+b+c}2\)、\(a=BC\)）。</li></ul></div><div class="tip"><span class="tip-h">コツ</span><p>頂点 \(A\) から接点までは、「半周 \(s\) \(-\) 向かい合う辺 \(a\)」。\(AP=AR\)（同じ点から引いた接線は等しい）を使って確かめられる。</p></div></section>
+<section class="bar navy"><h2>解答</h2><div class="step" data-v="s1"><div class="step-h"><span class="badge">STEP 1</span> (1) 直角三角形</div><div class="step-b"><p>\(r=\dfrac{3+4-5}2=1\)</p></div></div><div class="step" data-v="s2"><div class="step-h"><span class="badge">STEP 2</span> (2) 周の長さ</div><div class="step-b"><p>\(a+b+c=13+14+15=42\)</p></div></div><div class="step" data-v="s3"><div class="step-h"><span class="badge">STEP 3</span> (2) 半径</div><div class="step-b"><p>\(r=\dfrac{2\cdot84}{42}=4\)</p></div></div><div class="step" data-v="s4"><div class="step-h"><span class="badge">STEP 4</span> (3) \(s\) を求める</div><div class="step-b"><p>\(s=\dfrac{7+5+6}2=9\)</p></div></div><div class="step" data-v="s5"><div class="step-h"><span class="badge">STEP 5</span> (3) \(AP\)</div><div class="step-b"><p>\(AP=s-BC=9-7=2\)</p></div></div></section>
+<div class="abox" data-v="a"><p class="ah">【答案（テストに書く形）】 </p>\[ (1)\ 1\qquad(2)\ 4\qquad(3)\ AP=2 \]<p class="ans-mark">答</p></div>
+<section class="bar navy"><h2>練習問題 4</h2><p class="pask-h">次を求めよ。</p><ol class="prac"><li data-v="p1">\(AB=5\), \(BC=12\), \(CA=13\)（\(\angle B=90^\circ\)）の内接円の半径</li><li data-v="p2">\(BC=6\), \(CA=5\), \(AB=5\)（面積 \(12\)）の内接円の半径</li><li data-v="p3">\(AB=6\), \(BC=7\), \(CA=5\) の \(\triangle ABC\) で、内接円が辺 \(BC\) に接する点を \(Q\) とするときの \(BQ\)</li></ol></section>
 <p><a class="btn" href="kaito-zks11.html">解答を見る（別冊）</a></p>
 <!-- 広告枠（中）：AdSense承認後、ここに広告コードを貼る -->
 <nav class="pn"><a href="zks02.html">← 前の例題</a><a href="zks03.html">次の例題 →</a></nav>
 <!-- 広告枠（下）：AdSense承認後、ここに広告コードを貼る -->
-<p class="dl">PDF：<a href="pdf/zks-mondai.pdf">問題編（図形の性質・全ページ）</a>　<a href="pdf/zks-bessatsu.pdf">別冊 練習問題の解答</a></p>
-
 </main>
 <footer class="site-f"><div class="wrap">
 <p><a href="about.html">このサイトについて</a>｜<a href="contact.html">お問い合わせ</a>｜<a href="privacy.html">プライバシーポリシー</a></p>
@@ -47,5 +43,6 @@
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],throwOnError:false});
 </script>
+<link rel="stylesheet" href="voice.css"><!--voice--><script type="application/json" id="voice-data">{"parts": [{"id": "q", "label": "問題", "text": "例題4。\nないせつえんの半径と接線の長さ\n次を求めます。\n(1)、角ビー、イコール、90度、の直角三角形、エービーシー、（、エービー、イコール、3、ビーシー、イコール、4、シーエー、イコール、5、）のないせつえんの半径(2)、ビーシー、イコール、13、シーエー、イコール、14、エービー、イコール、15、の、三角形エービーシー、（面積、84、）のないせつえんの半径(3)、エービー、イコール、6、ビーシー、イコール、7、シーエー、イコール、5、の、三角形エービーシー、で、ないせつえんが辺、エービー、に接する点を、ピー、とするときの、エーピー。", "h": "9894069ca4"}, {"id": "h", "label": "考え方", "text": "使う公式とコツです。\n公式。\nないせつえんの半径、アール、：面積、エスは、2分の1アールかっこ、エーたすビーたすシー、より、アールは、エーたすビーたすシー、分の、2エスになります。\n直角三角形では、アールは、2、分の、エーたすビーひくシー、（、シー、が斜辺）。\nないせつえんの接点までの長さ：頂点、エー、から接点までは、エスひくエー、（、エスは、2、分の、エーたすビーたすシーになります、エーは、ビーシー、）。\nコツ。\n頂点、エー、から接点までは、「半周、エス、マイナス、向かい合う辺、エー、」。\nエーピーは、エーアール、（同じ点から引いた接線は等しい）を使って確かめられる。", "h": "c26e2d15f7"}, {"id": "s1", "label": "STEP 1", "text": "ステップ1。\n(1)直角三角形。\nアールは、2、分の、3たす4ひく5。\nこれを計算して、1", "h": "dacf9f95cb"}, {"id": "s2", "label": "STEP 2", "text": "ステップ2。\n(2)周の長さ。\nエーたすビーたすシーは、13たす14たす15。\nこれを計算して、42", "h": "b974dd1e8b"}, {"id": "s3", "label": "STEP 3", "text": "ステップ3。\n(2)半径。\nアールは、42、分の、2かける84。\nこれを計算して、4", "h": "01db3007c9"}, {"id": "s4", "label": "STEP 4", "text": "ステップ4。\n(3)、エス、を求めます。\nエスは、2、分の、7たす5たす6。\nこれを計算して、9", "h": "c4690b4158"}, {"id": "s5", "label": "STEP 5", "text": "ステップ5。\n(3)、エーピー。\nエーピーは、エスひくビーシー。\n9ひく7。\nこれを計算して、2になります", "h": "9fe54dcd6f"}, {"id": "a", "label": "答案", "text": "答案は、1番、1、2番、4、3番、エーピーは、2", "h": "6958753640"}, {"id": "p1", "label": "練習1", "text": "練習問題、1。\nエービー、イコール、5、ビーシー、イコール、12、シーエー、イコール、13、（、角ビー、イコール、90度、）のないせつえんの半径", "h": "ae0e474e6d"}, {"id": "p2", "label": "練習2", "text": "練習問題、2。\nビーシー、イコール、6、シーエー、イコール、5、エービー、イコール、5、（面積、12、）のないせつえんの半径", "h": "1ef94e5485"}, {"id": "p3", "label": "練習3", "text": "練習問題、3。\nエービー、イコール、6、ビーシー、イコール、7、シーエー、イコール、5、の、三角形エービーシー、で、ないせつえんが辺、ビーシー、に接する点を、キュー、とするときの、ビーキュー", "h": "0d7ace61e7"}]}</script><!--/voice--><script src="voice.js" defer></script><script src="sfx.js" defer></script><script src="stars.js"></script>
 </body>
 </html>

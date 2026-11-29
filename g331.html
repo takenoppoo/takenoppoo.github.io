@@ -1,42 +1,38 @@
 <!DOCTYPE html>
+
 <html lang="ja">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" type="image/svg+xml" href="icon/icon-light.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="icon/favicon-32.png">
-<link rel="apple-touch-icon" href="icon/apple-touch-icon.png">
-<link rel="manifest" href="icon/manifest.webmanifest">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<link href="icon/icon-light.svg" rel="icon" type="image/svg+xml"/>
+<link href="icon/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="icon/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon/manifest.webmanifest" rel="manifest"/>
 <title>例題12 図形の面積・周の長さの和（無限等比級数） | 数ラボ</title>
-<meta name="description" content="図形の面積・周の長さの和（無限等比級数）の解き方を、例題・STEP解答・答案の形で解説。練習問題と解答つき。">
-<link rel="stylesheet" href="katex/katex.min.css">
-<link rel="stylesheet" href="style.css">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259" crossorigin="anonymous"></script>
-<link rel="stylesheet" href="keiryo.css">
-</head>
+<meta content="図形の面積・周の長さの和（無限等比級数）の解き方を、例題・STEP解答・答案の形で解説。練習問題と解答つき。" name="description"/>
+<link href="katex/katex.min.css" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259"></script>
+<link href="keiryo.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&amp;display=swap" rel="stylesheet"/></head>
 <body>
 <header class="site-h"><div class="wrap">
-<a class="logo" href="index.html"><img src="logo.png" alt="数ラボ（SUU LAB）" width="291" height="108"></a>
+<a class="logo" href="index.html"><img alt="数ラボ（SUU LAB）" height="108" src="logo.png" width="291"/></a>
 <nav><a href="index.html">ホーム</a><a href="about.html">このサイトについて</a><a href="contact.html">お問い合わせ</a></nav>
 </div></header>
 <main class="wrap">
-
 <p class="crumb"><a href="index.html">ホーム</a> ＞ <a href="subject-3.html">数学III</a> ＞ <a href="unit-mugen-kyusu.html">無限級数</a> ＞ 例題12</p>
 <!-- 広告枠（上）：AdSense承認後、ここに広告コードを貼る -->
-
 <h1 class="lh"><span class="lbadge">例題 12</span><span class="lsub">極限　図形の面積・周の長さの和（無限等比級数）</span></h1>
-<div class="qbox"><div class="qt"><p>1辺 \(1\) の正方形がある。各辺の中点を結んで正方形をつくり、さらにその正方形で同じことをくり返す。すべての正方形の面積の総和を求めよ（もとの正方形も含む）。</p></div></div>
-<section class="bar navy"><h2>解き方（まず考え方）</h2><ul><li>中点を結んだ正方形の面積は、もとの正方形の<b>半分</b>（1辺が \(\dfrac1{\sqrt2}\) 倍）。面積は公比 \(\dfrac12\) の等比数列。</li></ul><div class="tip"><span class="tip-h">コツ</span><p>辺の長さは \(\dfrac1{\sqrt2}\) 倍、面積は \(\left(\dfrac1{\sqrt2}\right)^2=\dfrac12\) 倍。何の列かを区別する。</p></div></section>
-<section class="bar navy"><h2>解答</h2><div class="step"><div class="step-h"><span class="badge">STEP 1</span> 面積の列</div><div class="step-b"><p>\(1,\ \dfrac12,\ \dfrac14,\ \dots\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> 初項と公比</div><div class="step-b"><p>初項 \(1\)、公比 \(\dfrac12\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> 総和</div><div class="step-b"><p>\(\dfrac1{1-\frac12}=2\)</p></div></div></section>
-<div class="abox"><p class="ah">【答案（テストに書く形）】 </p>\[ 2 \]<p class="ans-mark">答</p></div>
-<section class="bar navy"><h2>練習問題 12</h2><p class="pask-h">次を求めよ。</p><ol class="prac"><li>1辺 \(2\) の正方形で同じ操作をしたときの、面積の総和</li><li>1辺 \(1\) の正方形で、各正方形の周の長さの総和</li><li>1辺 \(3\) の正方形で、面積の総和</li></ol></section>
-
+<div class="qbox" data-v="q"><div class="qt"><p>1辺 \(1\) の正方形がある。各辺の中点を結んで正方形をつくり、さらにその正方形で同じことをくり返す。すべての正方形の面積の総和を求めよ（もとの正方形も含む）。</p></div></div>
+<section class="bar navy" data-v="h"><h2>使う公式とコツ</h2><div class="tip"><span class="tip-h">公式</span><ul><li>中点を結んだ正方形の面積は、もとの正方形の<b>半分</b>（1辺が \(\dfrac1{\sqrt2}\) 倍）。面積は公比 \(\dfrac12\) の等比数列。</li></ul></div><div class="tip"><span class="tip-h">コツ</span><p>辺の長さは \(\dfrac1{\sqrt2}\) 倍、面積は \(\left(\dfrac1{\sqrt2}\right)^2=\dfrac12\) 倍。何の列かを区別する。</p></div></section>
+<section class="bar navy"><h2>解答</h2><div class="step" data-v="s1"><div class="step-h"><span class="badge">STEP 1</span> 面積の列</div><div class="step-b"><p>\(1,\ \dfrac12,\ \dfrac14,\ \dots\)</p></div></div><div class="step" data-v="s2"><div class="step-h"><span class="badge">STEP 2</span> 初項と公比</div><div class="step-b"><p>初項 \(1\)、公比 \(\dfrac12\)</p></div></div><div class="step" data-v="s3"><div class="step-h"><span class="badge">STEP 3</span> 総和</div><div class="step-b"><p>\(\dfrac1{1-\frac12}=2\)</p></div></div></section>
+<div class="abox" data-v="a"><p class="ah">【答案（テストに書く形）】 </p>\[ 2 \]<p class="ans-mark">答</p></div>
+<section class="bar navy"><h2>練習問題 12</h2><p class="pask-h">次を求めよ。</p><ol class="prac"><li data-v="p1">1辺 \(2\) の正方形で同じ操作をしたときの、面積の総和</li><li data-v="p2">1辺 \(1\) の正方形で、各正方形の周の長さの総和</li><li data-v="p3">1辺 \(3\) の正方形で、面積の総和</li></ol></section>
 <p><a class="btn" href="kaito-g331.html">解答を見る（別冊）</a></p>
 <!-- 広告枠（中）：AdSense承認後、ここに広告コードを貼る -->
 <nav class="pn"><a href="g330.html">← 前の例題</a><a href="g332.html">次の例題 →</a></nav>
 <!-- 広告枠（下）：AdSense承認後、ここに広告コードを貼る -->
-<p class="dl">PDF：<a href="pdf/g3-mondai.pdf">問題編（極限・全ページ）</a>　<a href="pdf/g3-bessatsu.pdf">別冊 練習問題の解答</a></p>
-
 </main>
 <footer class="site-f"><div class="wrap">
 <p><a href="about.html">このサイトについて</a>｜<a href="contact.html">お問い合わせ</a>｜<a href="privacy.html">プライバシーポリシー</a></p>
@@ -47,5 +43,6 @@
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],throwOnError:false});
 </script>
+<link rel="stylesheet" href="voice.css"><!--voice--><script type="application/json" id="voice-data">{"parts": [{"id": "q", "label": "問題", "text": "例題12。\n図形の面積・周の長さの和（無限等比級数）\n1辺、1、の正方形がある。\n各辺の中点を結んで正方形をつくり、さらにその正方形で同じことをくり返す。\nすべての正方形の面積の総和を求めよ（もとの正方形も含む）。", "h": "562249a61f"}, {"id": "h", "label": "考え方", "text": "使う公式とコツです。\n公式。\n中点を結んだ正方形の面積は、もとの正方形の半分（1辺が、ルート2分の1、倍）。\n面積は公比、2分の1、の等比数列。\nコツ。\n辺の長さは、ルート2分の1、倍、面積は、かっこ、ルート2分の1、の、にじょうは、2分の1、倍。\n何の列かを区別する。", "h": "9da702ca6d"}, {"id": "s1", "label": "STEP 1", "text": "ステップ1。\n面積の列。\n1、2分の1、4分の1、てんてんてん", "h": "5a0550ddd9"}, {"id": "s2", "label": "STEP 2", "text": "ステップ2。\n初項と公比。\n初項、1、公比、2分の1", "h": "890991041e"}, {"id": "s3", "label": "STEP 3", "text": "ステップ3。\n総和。\n1ひく2分の1、分の、1は、2になります", "h": "48c8ff2e20"}, {"id": "a", "label": "答案", "text": "答案は、2", "h": "fdf0279031"}, {"id": "p1", "label": "練習1", "text": "練習問題、1。\n1辺、2、の正方形で同じ操作をしたときの、面積の総和", "h": "d89c0ca855"}, {"id": "p2", "label": "練習2", "text": "練習問題、2。\n1辺、1、の正方形で、各正方形の周の長さの総和", "h": "efaee86808"}, {"id": "p3", "label": "練習3", "text": "練習問題、3。\n1辺、3、の正方形で、面積の総和", "h": "7c31646afd"}]}</script><!--/voice--><script src="voice.js" defer></script><script src="sfx.js" defer></script><script src="stars.js"></script>
 </body>
 </html>

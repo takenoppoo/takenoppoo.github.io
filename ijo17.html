@@ -1,42 +1,38 @@
 <!DOCTYPE html>
+
 <html lang="ja">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" type="image/svg+xml" href="icon/icon-light.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="icon/favicon-32.png">
-<link rel="apple-touch-icon" href="icon/apple-touch-icon.png">
-<link rel="manifest" href="icon/manifest.webmanifest">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<link href="icon/icon-light.svg" rel="icon" type="image/svg+xml"/>
+<link href="icon/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="icon/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon/manifest.webmanifest" rel="manifest"/>
 <title>例題9 n! の末尾に並ぶ 0 の個数 | 数ラボ</title>
-<meta name="description" content="n! の末尾に並ぶ 0 の個数の解き方を、例題・STEP解答・答案の形で解説。練習問題と解答つき。">
-<link rel="stylesheet" href="katex/katex.min.css">
-<link rel="stylesheet" href="style.css">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259" crossorigin="anonymous"></script>
-<link rel="stylesheet" href="keiryo.css">
-</head>
+<meta content="n! の末尾に並ぶ 0 の個数の解き方を、例題・STEP解答・答案の形で解説。練習問題と解答つき。" name="description"/>
+<link href="katex/katex.min.css" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259"></script>
+<link href="keiryo.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&amp;display=swap" rel="stylesheet"/></head>
 <body>
 <header class="site-h"><div class="wrap">
-<a class="logo" href="index.html"><img src="logo.png" alt="数ラボ（SUU LAB）" width="291" height="108"></a>
+<a class="logo" href="index.html"><img alt="数ラボ（SUU LAB）" height="108" src="logo.png" width="291"/></a>
 <nav><a href="index.html">ホーム</a><a href="about.html">このサイトについて</a><a href="contact.html">お問い合わせ</a></nav>
 </div></header>
 <main class="wrap">
-
 <p class="crumb"><a href="index.html">ホーム</a> ＞ <a href="subject-A.html">数学A</a> ＞ <a href="unit-yakusu.html">約数と倍数・互除法</a> ＞ 例題9</p>
 <!-- 広告枠（上）：AdSense承認後、ここに広告コードを貼る -->
-
 <h1 class="lh"><span class="lbadge">例題 9</span><span class="lsub">数学と人間の活動　n! の末尾に並ぶ 0 の個数</span></h1>
-<div class="qbox"><div class="qt"><p>(1) \(10!\) (2) \(25!\) (3) \(100!\) を計算したとき、末尾に 0 が連続して何個並ぶか。</p></div></div>
-<section class="bar navy"><h2>解き方（まず考え方）</h2><ul><li>末尾の 0 の個数は、\(10=2\times5\) の個数。素因数 \(2\) は 5 より多いので、<b>素因数 5 の個数</b>で決まる。\(n!\) の 5 の個数 \(=\left\lfloor\dfrac n5\right\rfloor+\left\lfloor\dfrac n{25}\right\rfloor+\cdots\)。</li></ul><div class="tip"><span class="tip-h">コツ</span><p>25, 50, 75 のように、5 を2個以上含む数を数え忘れないこと。</p></div></section>
-<section class="bar navy"><h2>解答</h2><div class="step"><div class="step-h"><span class="badge">STEP 1</span> (1) \(10!\)</div><div class="step-b"><p>5 の倍数は 5, 10 の2個。5 の個数 \(2\)。0 は 2 個</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> (2) \(25!\)</div><div class="step-b"><p>5 の倍数 \(5\) 個、さらに \(25=5^2\) で 1 個追加。\(5+1=6\)。0 は 6 個</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> (3) \(100!\)</div><div class="step-b"><p>5 の倍数 \(20\) 個、25 の倍数 \(4\) 個。\(20+4=24\)。0 は 24 個</p></div></div></section>
-<div class="abox"><p class="ah">【答案（テストに書く形）】 </p>\[ (1)\ 2\text{ 個}\qquad(2)\ 6\text{ 個}\qquad(3)\ 24\text{ 個} \]<p class="ans-mark">答</p></div>
-<section class="bar navy"><h2>練習問題 9</h2><p class="pask-h">次を求めよ。</p><ol class="prac"><li>\(15!\)</li><li>\(30!\)</li><li>\(50!\)</li></ol></section>
-
+<div class="qbox" data-v="q"><div class="qt"><p>(1) \(10!\) (2) \(25!\) (3) \(100!\) を計算したとき、末尾に 0 が連続して何個並ぶか。</p></div></div>
+<section class="bar navy" data-v="h"><h2>使う公式とコツ</h2><div class="tip"><span class="tip-h">公式</span><ul><li>末尾の 0 の個数は、\(10=2\times5\) の個数。素因数 \(2\) は 5 より多いので、<b>素因数 5 の個数</b>で決まる。\(n!\) の 5 の個数 \(=\left\lfloor\dfrac n5\right\rfloor+\left\lfloor\dfrac n{25}\right\rfloor+\cdots\)。</li></ul></div><div class="tip"><span class="tip-h">コツ</span><p>25, 50, 75 のように、5 を2個以上含む数を数え忘れないこと。</p></div></section>
+<section class="bar navy"><h2>解答</h2><div class="step" data-v="s1"><div class="step-h"><span class="badge">STEP 1</span> (1) \(10!\)</div><div class="step-b"><p>5 の倍数は 5, 10 の2個。5 の個数 \(2\)。0 は 2 個</p></div></div><div class="step" data-v="s2"><div class="step-h"><span class="badge">STEP 2</span> (2) \(25!\)</div><div class="step-b"><p>5 の倍数 \(5\) 個、さらに \(25=5^2\) で 1 個追加。\(5+1=6\)。0 は 6 個</p></div></div><div class="step" data-v="s3"><div class="step-h"><span class="badge">STEP 3</span> (3) \(100!\)</div><div class="step-b"><p>5 の倍数 \(20\) 個、25 の倍数 \(4\) 個。\(20+4=24\)。0 は 24 個</p></div></div></section>
+<div class="abox" data-v="a"><p class="ah">【答案（テストに書く形）】 </p>\[ (1)\ 2\text{ 個}\qquad(2)\ 6\text{ 個}\qquad(3)\ 24\text{ 個} \]<p class="ans-mark">答</p></div>
+<section class="bar navy"><h2>練習問題 9</h2><p class="pask-h">次を求めよ。</p><ol class="prac"><li data-v="p1">\(15!\)</li><li data-v="p2">\(30!\)</li><li data-v="p3">\(50!\)</li></ol></section>
 <p><a class="btn" href="kaito-ijo17.html">解答を見る（別冊）</a></p>
 <!-- 広告枠（中）：AdSense承認後、ここに広告コードを貼る -->
 <nav class="pn"><a href="ijo16.html">← 前の例題</a><a href="ijo18.html">次の例題 →</a></nav>
 <!-- 広告枠（下）：AdSense承認後、ここに広告コードを貼る -->
-<p class="dl">PDF：<a href="pdf/ijo-mondai.pdf">問題編（数学と人間の活動・全ページ）</a>　<a href="pdf/ijo-bessatsu.pdf">別冊 練習問題の解答</a></p>
-
 </main>
 <footer class="site-f"><div class="wrap">
 <p><a href="about.html">このサイトについて</a>｜<a href="contact.html">お問い合わせ</a>｜<a href="privacy.html">プライバシーポリシー</a></p>
@@ -47,5 +43,6 @@
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],throwOnError:false});
 </script>
+<link rel="stylesheet" href="voice.css"><!--voice--><script type="application/json" id="voice-data">{"parts": [{"id": "q", "label": "問題", "text": "例題9。\nn!の末尾に並ぶゼロの個数\n(1)、10の階乗、(2)、25の階乗、(3)、100の階乗、を計算したとき、末尾にゼロが連続して何個並ぶか。", "h": "4fb8056a0b"}, {"id": "h", "label": "考え方", "text": "使う公式とコツです。\n公式。\n末尾のゼロの個数は、10は、2かける5、の個数。\n素因数、2、は5より多いので、素因数5の個数で決まる。\nエヌの階乗、の5の個数は、ガウス記号、5分のエヌ、たすガウス記号、25分のエヌ、たす、以下くり返しになります。\nコツ。\n25、50、75のように、5を2個以上含む数を数え忘れないこと。", "h": "235db010f5"}, {"id": "s1", "label": "STEP 1", "text": "ステップ1。\n(1)、10の階乗。\n5の倍数は5、10の2個。\n5の個数、2。\nゼロは2個", "h": "8b86e05888"}, {"id": "s2", "label": "STEP 2", "text": "ステップ2。\n(2)、25の階乗。\n5の倍数、5、個、さらに、25は、5の、にじょう、で1個追加。\n5たす1は、6。\nゼロは6個", "h": "a1e5d0ca51"}, {"id": "s3", "label": "STEP 3", "text": "ステップ3。\n(3)、100の階乗。\n5の倍数、20、個、25の倍数、4、個。\n20たす4は、24。\nゼロは24個", "h": "51d7d5c665"}, {"id": "a", "label": "答案", "text": "答案は、1番、2個、2番、6個、3番、24個", "h": "f3574ab3c8"}, {"id": "p1", "label": "練習1", "text": "練習問題、1。\n15の階乗", "h": "0abe16c7d6"}, {"id": "p2", "label": "練習2", "text": "練習問題、2。\n30の階乗", "h": "448906d6b5"}, {"id": "p3", "label": "練習3", "text": "練習問題、3。\n50の階乗", "h": "2b80ef4cf5"}]}</script><!--/voice--><script src="voice.js" defer></script><script src="sfx.js" defer></script><script src="stars.js"></script>
 </body>
 </html>

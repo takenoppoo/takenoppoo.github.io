@@ -1,41 +1,40 @@
 <!DOCTYPE html>
+
 <html lang="ja">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" type="image/svg+xml" href="icon/icon-light.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="icon/favicon-32.png">
-<link rel="apple-touch-icon" href="icon/apple-touch-icon.png">
-<link rel="manifest" href="icon/manifest.webmanifest">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<link href="icon/icon-light.svg" rel="icon" type="image/svg+xml"/>
+<link href="icon/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="icon/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon/manifest.webmanifest" rel="manifest"/>
 <title>例題12の練習問題の解答 隣り合う・隣り合わない並べ方 | 数ラボ</title>
-<meta name="description" content="場合の数と確率 隣り合う・隣り合わない並べ方 の練習問題の解答。手順と答案つき。">
-<link rel="stylesheet" href="katex/katex.min.css">
-<link rel="stylesheet" href="style.css">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259" crossorigin="anonymous"></script>
-<link rel="stylesheet" href="keiryo.css">
-</head>
+<meta content="場合の数と確率 隣り合う・隣り合わない並べ方 の練習問題の解答。手順と答案つき。" name="description"/>
+<link href="katex/katex.min.css" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259"></script>
+<link href="keiryo.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&amp;display=swap" rel="stylesheet"/></head>
 <body>
 <header class="site-h"><div class="wrap">
-<a class="logo" href="index.html"><img src="logo.png" alt="数ラボ（SUU LAB）" width="291" height="108"></a>
+<a class="logo" href="index.html"><img alt="数ラボ（SUU LAB）" height="108" src="logo.png" width="291"/></a>
 <nav><a href="index.html">ホーム</a><a href="about.html">このサイトについて</a><a href="contact.html">お問い合わせ</a></nav>
 </div></header>
 <main class="wrap">
-
 <p class="crumb"><a href="index.html">ホーム</a> ＞ <a href="subject-A.html">数学A</a> ＞ <a href="unit-kazu.html">場合の数（順列・組合せ）</a> ＞ <a href="bak20.html">例題12</a> ＞ 解答（別冊）</p>
 <!-- 広告枠（上）：AdSense承認後、ここに広告コードを貼る -->
-<h1 class="lh"><span class="lbadge">別冊</span><span class="lsub">練習問題 12 の解答　隣り合う・隣り合わない並べ方</span></h1><section class="bar navy"><h2>練習問題 12 (1)</h2>
+<h1 class="lh"><span class="lbadge">別冊</span><span class="lsub">練習問題 12 の解答　隣り合う・隣り合わない並べ方</span></h1><section class="bar navy" data-v="k1"><h2>練習問題 12 (1)</h2>
 <div class="srow"><div class="stx"><p class="pq">6人が1列に並ぶとき、特定の2人が隣り合う並び方</p>
-<p><b>手順</b>　5個を並べて \(5!=120\)、入れかえ \(2\)。</p></div></div>
-<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ 240\text{ 通り} \]<p class="ans-mark">答</p></div></section><section class="bar navy"><h2>練習問題 12 (2)</h2>
+<div class="step"><div class="step-h"><span class="badge">STEP 1</span> 隣り合う（隣り合わない）を考える</div><div class="step-b"><p>隣り合う \(2\) 人を1組にまとめる。他の \(4\) 人と合わせて \(5\) 個の並べ方 \(5!\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> 式を立てる</div><div class="step-b"><p>組の中の入れかえは \(2!\)。\(5!\times2!=120\times2\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> 計算して答える</div><div class="step-b"><p>\(240\) 通り</p></div></div></div></div>
+<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ 240\text{ 通り} \]<p class="ans-mark">答</p></div></section><section class="bar navy" data-v="k2"><h2>練習問題 12 (2)</h2>
 <div class="srow"><div class="stx"><p class="pq">5人が1列に並ぶとき、特定の2人が隣り合わない並び方</p>
-<p><b>手順</b>　\(5!-2\times4!=120-48\)。</p></div></div>
-<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ 72\text{ 通り} \]<p class="ans-mark">答</p></div></section><section class="bar navy"><h2>練習問題 12 (3)</h2>
+<div class="step"><div class="step-h"><span class="badge">STEP 1</span> 隣り合う（隣り合わない）を考える</div><div class="step-b"><p>隣り合わない \(=\) 全体 \(-\) 隣り合う。全体は \(5!=120\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> 式を立てる</div><div class="step-b"><p>隣り合うのは、\(2\) 人を1組にして \(4!\)、入れかえ \(2!\) で \(24\times2=48\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> 計算して答える</div><div class="step-b"><p>\(120-48=72\) 通り</p></div></div></div></div>
+<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ 72\text{ 通り} \]<p class="ans-mark">答</p></div></section><section class="bar navy" data-v="k3"><h2>練習問題 12 (3)</h2>
 <div class="srow"><div class="stx"><p class="pq">男子2人、女子3人が1列に並ぶとき、女子3人がすべて隣り合う並び方</p>
-<p><b>手順</b>　2＋1＝3個で \(3!=6\)、女子の並び \(3!=6\)。</p></div></div>
+<div class="step"><div class="step-h"><span class="badge">STEP 1</span> 隣り合う（隣り合わない）を考える</div><div class="step-b"><p>女子 \(3\) 人を1組にまとめる。男子 \(2\) 人と合わせて \(3\) 個の並べ方 \(3!\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> 式を立てる</div><div class="step-b"><p>組の中の女子の並び方も \(3!\)。\(3!\times3!=6\times6\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> 計算して答える</div><div class="step-b"><p>\(36\) 通り</p></div></div></div></div>
 <div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ 36\text{ 通り} \]<p class="ans-mark">答</p></div></section>
 <!-- 広告枠（下）：AdSense承認後、ここに広告コードを貼る -->
 <p><a class="btn" href="bak20.html">← 例題12にもどる</a></p>
-
 </main>
 <footer class="site-f"><div class="wrap">
 <p><a href="about.html">このサイトについて</a>｜<a href="contact.html">お問い合わせ</a>｜<a href="privacy.html">プライバシーポリシー</a></p>
@@ -46,5 +45,6 @@
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],throwOnError:false});
 </script>
+<link rel="stylesheet" href="voice.css"><!--voice--><script type="application/json" id="voice-data">{"parts": [{"id": "k1", "label": "練習問題 12 (1)", "text": "練習問題12の1番。\n6人が1列に並ぶとき、特定の2人が隣り合う並び方\nステップ1。\n隣り合う（隣り合わない）を考えます。\n隣り合う、2、人を1組にまとめる。\n他の、4、人と合わせて、5、個の並べ方、5の階乗\nステップ2。\n式を立てます。\n組の中の入れかえは、2の階乗。\n5の階乗かける2の階乗は、120かける2になります\nステップ3。\n計算して答える。\n240、通り", "h": "a90970c651"}, {"id": "k2", "label": "練習問題 12 (2)", "text": "練習問題12の2番。\n5人が1列に並ぶとき、特定の2人が隣り合わない並び方\nステップ1。\n隣り合う（隣り合わない）を考えます。\n隣り合わないは、全体、マイナス、隣り合う。\n全体は、5の階乗は、120\nステップ2。\n式を立てます。\n隣り合うのは、2、人を1組にして、4の階乗、入れかえ、2の階乗、で、24かける2は、48\nステップ3。\n計算して答える。\n120ひく48は、72、通り", "h": "e4143b3cbb"}, {"id": "k3", "label": "練習問題 12 (3)", "text": "練習問題12の3番。\n男子2人、女子3人が1列に並ぶとき、女子3人がすべて隣り合う並び方\nステップ1。\n隣り合う（隣り合わない）を考えます。\n女子、3、人を1組にまとめる。\n男子、2、人と合わせて、3、個の並べ方、3の階乗\nステップ2。\n式を立てます。\n組の中の女子の並び方も、3の階乗。\n3の階乗かける3の階乗は、6かける6になります\nステップ3。\n計算して答える。\n36、通り", "h": "2db4d54eba"}]}</script><!--/voice--><script src="voice.js" defer></script><script src="sfx.js" defer></script><script src="stars.js"></script>
 </body>
 </html>

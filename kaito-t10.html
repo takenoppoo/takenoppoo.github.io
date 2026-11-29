@@ -1,41 +1,40 @@
 <!DOCTYPE html>
+
 <html lang="ja">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" type="image/svg+xml" href="icon/icon-light.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="icon/favicon-32.png">
-<link rel="apple-touch-icon" href="icon/apple-touch-icon.png">
-<link rel="manifest" href="icon/manifest.webmanifest">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<link href="icon/icon-light.svg" rel="icon" type="image/svg+xml"/>
+<link href="icon/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="icon/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon/manifest.webmanifest" rel="manifest"/>
 <title>例題2の練習問題の解答 標本平均の分布 | 数ラボ</title>
-<meta name="description" content="統計的な推測 標本平均の分布 の練習問題の解答。手順と答案つき。">
-<link rel="stylesheet" href="katex/katex.min.css">
-<link rel="stylesheet" href="style.css">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259" crossorigin="anonymous"></script>
-<link rel="stylesheet" href="keiryo.css">
-</head>
+<meta content="統計的な推測 標本平均の分布 の練習問題の解答。手順と答案つき。" name="description"/>
+<link href="katex/katex.min.css" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259"></script>
+<link href="keiryo.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&amp;display=swap" rel="stylesheet"/></head>
 <body>
 <header class="site-h"><div class="wrap">
-<a class="logo" href="index.html"><img src="logo.png" alt="数ラボ（SUU LAB）" width="291" height="108"></a>
+<a class="logo" href="index.html"><img alt="数ラボ（SUU LAB）" height="108" src="logo.png" width="291"/></a>
 <nav><a href="index.html">ホーム</a><a href="about.html">このサイトについて</a><a href="contact.html">お問い合わせ</a></nav>
 </div></header>
 <main class="wrap">
-
 <p class="crumb"><a href="index.html">ホーム</a> ＞ <a href="subject-B.html">数学B</a> ＞ <a href="unit-suitei.html">推定と仮説検定</a> ＞ <a href="t10.html">例題2</a> ＞ 解答（別冊）</p>
 <!-- 広告枠（上）：AdSense承認後、ここに広告コードを貼る -->
-<h1 class="lh"><span class="lbadge">別冊</span><span class="lsub">練習問題 2 の解答　標本平均の分布</span></h1><section class="bar navy"><h2>練習問題 2 (1)</h2>
+<h1 class="lh"><span class="lbadge">別冊</span><span class="lsub">練習問題 2 の解答　標本平均の分布</span></h1><section class="bar navy" data-v="k1"><h2>練習問題 2 (1)</h2>
 <div class="srow"><div class="stx"><p class="pq">母平均 \(100\)、母標準偏差 \(20\)、標本の大きさ \(100\)。\(P(\overline X\leqq97)\) を求めよ。ただし \(p(1.5)=0.4332\)</p>
-<p><b>手順</b>　\(\sigma(\overline X)=\frac{20}{10}=2\)。\(\overline X=97\to Z=\frac{97-100}2=-1.5\)。\(P(Z\leqq-1.5)=0.5-0.4332=0.0668\)。</p></div></div>
-<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ 0.0668 \]<p class="ans-mark">答</p></div></section><section class="bar navy"><h2>練習問題 2 (2)</h2>
+<div class="step"><div class="step-h"><span class="badge">STEP 1</span> 標本平均の標準偏差を求める</div><div class="step-b"><p>\(E(\overline X)=100\)、\(\sigma(\overline X)=\dfrac{20}{\sqrt{100}}=2\)。\(\overline X\) は近似的に \(N(100,\ 2^2)\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> 標準化する</div><div class="step-b"><p>\(Z=\dfrac{\overline X-100}{2}\)。\(\overline X=97\) のとき \(Z=-1.5\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> 確率を求める</div><div class="step-b"><p>\(P(\overline X\leqq97)=P(Z\leqq-1.5)=0.5-p(1.5)=0.5-0.4332=0.0668\)</p></div></div></div></div>
+<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ 0.0668 \]<p class="ans-mark">答</p></div></section><section class="bar navy" data-v="k2"><h2>練習問題 2 (2)</h2>
 <div class="srow"><div class="stx"><p class="pq">母平均 \(60\)、母標準偏差 \(15\)、標本の大きさ \(225\)。\(P(58\leqq\overline X\leqq61)\) を求めよ。ただし \(p(1)=0.3413\), \(p(2)=0.4772\)</p>
-<p><b>手順</b>　\(\sigma(\overline X)=\frac{15}{15}=1\)。\(58\to Z=-2,\ 61\to Z=1\)。\(P(-2\leqq Z\leqq1)=0.4772+0.3413=0.8185\)。</p></div></div>
-<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ 0.8185 \]<p class="ans-mark">答</p></div></section><section class="bar navy"><h2>練習問題 2 (3)</h2>
+<div class="step"><div class="step-h"><span class="badge">STEP 1</span> 標本平均の標準偏差を求める</div><div class="step-b"><p>\(E(\overline X)=60\)、\(\sigma(\overline X)=\dfrac{15}{\sqrt{225}}=\dfrac{15}{15}=1\)。\(\overline X\) は近似的に \(N(60,\ 1^2)\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> 標準化する</div><div class="step-b"><p>\(Z=\dfrac{\overline X-60}{1}\)。\(\overline X=58\) のとき \(Z=-2\)、\(\overline X=61\) のとき \(Z=1\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> 確率を求める</div><div class="step-b"><p>\(P(58\leqq\overline X\leqq61)=P(-2\leqq Z\leqq1)=p(2)+p(1)=0.4772+0.3413=0.8185\)</p></div></div></div></div>
+<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ 0.8185 \]<p class="ans-mark">答</p></div></section><section class="bar navy" data-v="k3"><h2>練習問題 2 (3)</h2>
 <div class="srow"><div class="stx"><p class="pq">母平均 \(30\)、母標準偏差 \(8\)、標本の大きさ \(64\)。\(P(28\leqq\overline X\leqq32)\) を求めよ。ただし \(p(2)=0.4772\)</p>
-<p><b>手順</b>　\(\sigma(\overline X)=\frac8{8}=1\)。\(28\to Z=-2,\ 32\to Z=2\)。\(P(-2\leqq Z\leqq2)=2\times0.4772=0.9544\)。</p></div></div>
+<div class="step"><div class="step-h"><span class="badge">STEP 1</span> 標本平均の標準偏差を求める</div><div class="step-b"><p>\(E(\overline X)=30\)、\(\sigma(\overline X)=\dfrac{8}{\sqrt{64}}=\dfrac88=1\)。\(\overline X\) は近似的に \(N(30,\ 1^2)\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> 標準化する</div><div class="step-b"><p>\(Z=\dfrac{\overline X-30}{1}\)。\(\overline X=28\) のとき \(Z=-2\)、\(\overline X=32\) のとき \(Z=2\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> 確率を求める</div><div class="step-b"><p>\(P(28\leqq\overline X\leqq32)=P(-2\leqq Z\leqq2)=2p(2)=2\times0.4772=0.9544\)</p></div></div></div></div>
 <div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ 0.9544 \]<p class="ans-mark">答</p></div></section>
 <!-- 広告枠（下）：AdSense承認後、ここに広告コードを貼る -->
 <p><a class="btn" href="t10.html">← 例題2にもどる</a></p>
-
 </main>
 <footer class="site-f"><div class="wrap">
 <p><a href="about.html">このサイトについて</a>｜<a href="contact.html">お問い合わせ</a>｜<a href="privacy.html">プライバシーポリシー</a></p>
@@ -46,5 +45,6 @@
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],throwOnError:false});
 </script>
+<link rel="stylesheet" href="voice.css"><!--voice--><script type="application/json" id="voice-data">{"parts": [{"id": "k1", "label": "練習問題 2 (1)", "text": "練習問題2の1番。\n母平均、100、母標準偏差、20、標本の大きさ、100。\nピーかっこ、エックスバーが、97、以下、を求めよ。\nただし、ピーかっこ、1点ご、イコール、ゼロ点よんさんさんに\nステップ1。\n標本平均の標準偏差を求めます。\nイーかっこ、エックスバー、は、100、シグマかっこ、エックスバー、は、ルート100、分の、20。\nこれを計算して、2。\nエックスバー、は近似的に、エヌかっこ、100、2の、にじょう\nステップ2。\n標準化します。\nゼットは、2、分の、エックスバーひく100になります。\nエックスバーは、97、のとき、ゼットは、マイナス1点ご\nステップ3。\n確率を求めます。\nピーかっこ、エックスバーが、97、以下は、ピーかっこ、ゼットが、マイナス1点ご、以下。\nゼロ点ごひくピーかっこ、1点ご。\nゼロ点ごひくゼロ点よんさんさんに。\nこれを計算して、ゼロ点ゼロろくろくはち", "h": "d2b6e4c8fb"}, {"id": "k2", "label": "練習問題 2 (2)", "text": "練習問題2の2番。\n母平均、60、母標準偏差、15、標本の大きさ、225。\nエックスバーが、ピーかっこ、58以上61、以下、を求めよ。\nただし、ピーかっこ、1、イコール、ゼロ点さんよんいちさん、ピーかっこ、2、イコール、ゼロ点よんななななに\nステップ1。\n標本平均の標準偏差を求めます。\nイーかっこ、エックスバー、は、60、シグマかっこ、エックスバー、は、ルート225、分の、15。\n15分の15。\nこれを計算して、1。\nエックスバー、は近似的に、エヌかっこ、60、1の、にじょう\nステップ2。\n標準化します。\nゼットは、1、分の、エックスバーひく60になります。\nエックスバーは、58、のとき、ゼットは、マイナス2、エックスバーは、61、のとき、ゼットは、1\nステップ3。\n確率を求めます。\nエックスバーが、ピーかっこ、58以上61、以下は、ゼットが、ピーかっこ、マイナス2以上1、以下。\nピーかっこ、2、たすピーかっこ、1。\nゼロ点よんななななにたすゼロ点さんよんいちさん。\nこれを計算して、ゼロ点はちいちはちご", "h": "6826dd48e5"}, {"id": "k3", "label": "練習問題 2 (3)", "text": "練習問題2の3番。\n母平均、30、母標準偏差、8、標本の大きさ、64。\nエックスバーが、ピーかっこ、28以上32、以下、を求めよ。\nただし、ピーかっこ、2、イコール、ゼロ点よんななななに\nステップ1。\n標本平均の標準偏差を求めます。\nイーかっこ、エックスバー、は、30、シグマかっこ、エックスバー、は、ルート64、分の、8。\n8分の8。\nこれを計算して、1。\nエックスバー、は近似的に、エヌかっこ、30、1の、にじょう\nステップ2。\n標準化します。\nゼットは、1、分の、エックスバーひく30になります。\nエックスバーは、28、のとき、ゼットは、マイナス2、エックスバーは、32、のとき、ゼットは、2\nステップ3。\n確率を求めます。\nエックスバーが、ピーかっこ、28以上32、以下は、ゼットが、ピーかっこ、マイナス2以上2、以下。\n2ピーかっこ、2。\n2かけるゼロ点よんななななに。\nこれを計算して、ゼロ点きゅうごよんよん", "h": "7b1e57b83e"}]}</script><!--/voice--><script src="voice.js" defer></script><script src="sfx.js" defer></script><script src="stars.js"></script>
 </body>
 </html>

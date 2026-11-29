@@ -1,42 +1,38 @@
 <!DOCTYPE html>
+
 <html lang="ja">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" type="image/svg+xml" href="icon/icon-light.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="icon/favicon-32.png">
-<link rel="apple-touch-icon" href="icon/apple-touch-icon.png">
-<link rel="manifest" href="icon/manifest.webmanifest">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<link href="icon/icon-light.svg" rel="icon" type="image/svg+xml"/>
+<link href="icon/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="icon/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon/manifest.webmanifest" rel="manifest"/>
 <title>例題9 原因の確率（ベイズ型） | 数ラボ</title>
-<meta name="description" content="原因の確率（ベイズ型）の解き方を、例題・STEP解答・答案の形で解説。練習問題と解答つき。">
-<link rel="stylesheet" href="katex/katex.min.css">
-<link rel="stylesheet" href="style.css">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259" crossorigin="anonymous"></script>
-<link rel="stylesheet" href="keiryo.css">
-</head>
+<meta content="原因の確率（ベイズ型）の解き方を、例題・STEP解答・答案の形で解説。練習問題と解答つき。" name="description"/>
+<link href="katex/katex.min.css" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259"></script>
+<link href="keiryo.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&amp;display=swap" rel="stylesheet"/></head>
 <body>
 <header class="site-h"><div class="wrap">
-<a class="logo" href="index.html"><img src="logo.png" alt="数ラボ（SUU LAB）" width="291" height="108"></a>
+<a class="logo" href="index.html"><img alt="数ラボ（SUU LAB）" height="108" src="logo.png" width="291"/></a>
 <nav><a href="index.html">ホーム</a><a href="about.html">このサイトについて</a><a href="contact.html">お問い合わせ</a></nav>
 </div></header>
 <main class="wrap">
-
 <p class="crumb"><a href="index.html">ホーム</a> ＞ <a href="subject-A.html">数学A</a> ＞ <a href="unit-joken.html">条件付き確率・期待値</a> ＞ 例題9</p>
 <!-- 広告枠（上）：AdSense承認後、ここに広告コードを貼る -->
-
 <h1 class="lh"><span class="lbadge">例題 9</span><span class="lsub">場合の数と確率　原因の確率（ベイズ型）</span></h1>
-<div class="qbox"><div class="qt"><p>ある製品を、工場 A が全体の60%、工場 B が40%つくっている。不良品の割合は A が2%、B が5%である。無作為に1個選んで不良品だったとき、それが工場 A でつくられたものである確率を求めよ。</p></div></div>
-<section class="bar navy"><h2>解き方（まず考え方）</h2>\[ P_{D}(A)=\dfrac{P(A\cap D)}{P(D)}\quad(D\text{：不良品}) \]<ul><li>不良品になる<b>道</b>を全部書き出し（A経由・B経由）、全体のうち A 経由の割合を求める。</li></ul><div class="tip"><span class="tip-h">コツ</span><p>結果（不良品）から原因（どの工場か）をさかのぼる確率。「原因ごとの確率」を、結果までの道の確率の比で求める。</p></div></section>
-<section class="bar navy"><h2>解答</h2><div class="step"><div class="step-h"><span class="badge">STEP 1</span> A でつくられ不良</div><div class="step-b"><p>\(0.6\times0.02=0.012\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> B でつくられ不良</div><div class="step-b"><p>\(0.4\times0.05=0.020\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> 不良品全体</div><div class="step-b"><p>\(0.012+0.020=0.032\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 4</span> 答え</div><div class="step-b"><p>\(\dfrac{0.012}{0.032}=\dfrac38\)</p></div></div></section>
-<div class="abox"><p class="ah">【答案（テストに書く形）】 </p>\[ \dfrac38 \]<p class="ans-mark">答</p></div>
-<section class="bar navy"><h2>練習問題 9</h2><p class="pask-h">次を求めよ。</p><ol class="prac"><li>A が50%、B が50%つくる。不良率は A が2%、B が6%。不良品だったとき、A の確率</li><li>A が70%、B が30%つくる。不良率は A が1%、B が3%。不良品だったとき、B の確率</li><li>A が40%、B が60%つくる。不良率は A が5%、B が5%。不良品だったとき、A の確率</li></ol></section>
-
+<div class="qbox" data-v="q"><div class="qt"><p>ある製品を、工場 A が全体の60%、工場 B が40%つくっている。不良品の割合は A が2%、B が5%である。無作為に1個選んで不良品だったとき、それが工場 A でつくられたものである確率を求めよ。</p></div></div>
+<section class="bar navy" data-v="h"><h2>使う公式とコツ</h2><div class="tip"><span class="tip-h">公式</span>\[ P_{D}(A)=\dfrac{P(A\cap D)}{P(D)}\quad(D\text{：不良品}) \]<ul><li>不良品になる<b>道</b>を全部書き出し（A経由・B経由）、全体のうち A 経由の割合を求める。</li></ul></div><div class="tip"><span class="tip-h">コツ</span><p>結果（不良品）から原因（どの工場か）をさかのぼる確率。「原因ごとの確率」を、結果までの道の確率の比で求める。</p></div></section>
+<section class="bar navy"><h2>解答</h2><div class="step" data-v="s1"><div class="step-h"><span class="badge">STEP 1</span> A でつくられ不良</div><div class="step-b"><p>\(0.6\times0.02=0.012\)</p></div></div><div class="step" data-v="s2"><div class="step-h"><span class="badge">STEP 2</span> B でつくられ不良</div><div class="step-b"><p>\(0.4\times0.05=0.020\)</p></div></div><div class="step" data-v="s3"><div class="step-h"><span class="badge">STEP 3</span> 不良品全体</div><div class="step-b"><p>\(0.012+0.020=0.032\)</p></div></div><div class="step" data-v="s4"><div class="step-h"><span class="badge">STEP 4</span> 答え</div><div class="step-b"><p>\(\dfrac{0.012}{0.032}=\dfrac38\)</p></div></div></section>
+<div class="abox" data-v="a"><p class="ah">【答案（テストに書く形）】 </p>\[ \dfrac38 \]<p class="ans-mark">答</p></div>
+<section class="bar navy"><h2>練習問題 9</h2><p class="pask-h">次を求めよ。</p><ol class="prac"><li data-v="p1">A が50%、B が50%つくる。不良率は A が2%、B が6%。不良品だったとき、A の確率</li><li data-v="p2">A が70%、B が30%つくる。不良率は A が1%、B が3%。不良品だったとき、B の確率</li><li data-v="p3">A が40%、B が60%つくる。不良率は A が5%、B が5%。不良品だったとき、A の確率</li></ol></section>
 <p><a class="btn" href="kaito-bak37.html">解答を見る（別冊）</a></p>
 <!-- 広告枠（中）：AdSense承認後、ここに広告コードを貼る -->
 <nav class="pn"><a href="bak36.html">← 前の例題</a><a href="bak38.html">次の例題 →</a></nav>
 <!-- 広告枠（下）：AdSense承認後、ここに広告コードを貼る -->
-<p class="dl">PDF：<a href="pdf/bak-mondai.pdf">問題編（場合の数と確率・全ページ）</a>　<a href="pdf/bak-bessatsu.pdf">別冊 練習問題の解答</a></p>
-
 </main>
 <footer class="site-f"><div class="wrap">
 <p><a href="about.html">このサイトについて</a>｜<a href="contact.html">お問い合わせ</a>｜<a href="privacy.html">プライバシーポリシー</a></p>
@@ -47,5 +43,6 @@
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],throwOnError:false});
 </script>
+<link rel="stylesheet" href="voice.css"><!--voice--><script type="application/json" id="voice-data">{"parts": [{"id": "q", "label": "問題", "text": "例題9。\n原因の確率（ベイズ型）\nある製品を、工場エーが全体の60%、工場ビーが40%つくっている。\n不良品の割合はエーが2%、ビーが5%である。\n無作為に1個選んで不良品だったとき、それが工場エーでつくられたものである確率を求めます。", "h": "e016cf0dcd"}, {"id": "h", "label": "考え方", "text": "使う公式とコツです。\n公式。\nピーディーかっこ、エー、は、ピーかっこ、ディー、分の、ピーかっこ、エー、共通部分、ディー、かっこ、ディー：不良品、不良品になる道を全部書き出し（エー経由、ビー経由）、全体のうちエー経由の割合を求める。\nコツ。\n結果（不良品）から原因（どの工場か）をさかのぼる確率。\n「原因ごとの確率」を、結果までの道の確率の比で求める。", "h": "52f96a2d7a"}, {"id": "s1", "label": "STEP 1", "text": "ステップ1。\nエーでつくられ不良。\nゼロ点ろくかけるゼロ点ゼロには、ゼロ点ゼロいちに", "h": "b38820e8d3"}, {"id": "s2", "label": "STEP 2", "text": "ステップ2。\nビーでつくられ不良。\nゼロ点よんかけるゼロ点ゼロごは、ゼロ点ゼロにゼロ", "h": "ef239aab0f"}, {"id": "s3", "label": "STEP 3", "text": "ステップ3。\n不良品全体。\nゼロ点ゼロいちにたすゼロ点ゼロにゼロは、ゼロ点ゼロさんに", "h": "9cf17df3ca"}, {"id": "s4", "label": "STEP 4", "text": "ステップ4。\n答え。\nゼロ点ゼロさんに、分の、ゼロ点ゼロいちには、8分の3になります", "h": "72f1f24fb3"}, {"id": "a", "label": "答案", "text": "答案は、8分の3", "h": "7de494e048"}, {"id": "p1", "label": "練習1", "text": "練習問題、1。\nエーが50%、ビーが50%つくる。\n不良率はエーが2%、ビーが6%。\n不良品だったとき、エーの確率", "h": "04cf5fe012"}, {"id": "p2", "label": "練習2", "text": "練習問題、2。\nエーが70%、ビーが30%つくる。\n不良率はエーが1%、ビーが3%。\n不良品だったとき、ビーの確率", "h": "ec8804daab"}, {"id": "p3", "label": "練習3", "text": "練習問題、3。\nエーが40%、ビーが60%つくる。\n不良率はエーが5%、ビーが5%。\n不良品だったとき、エーの確率", "h": "797d437195"}]}</script><!--/voice--><script src="voice.js" defer></script><script src="sfx.js" defer></script><script src="stars.js"></script>
 </body>
 </html>

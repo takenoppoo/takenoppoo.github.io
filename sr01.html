@@ -1,43 +1,38 @@
 <!DOCTYPE html>
+
 <html lang="ja">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" type="image/svg+xml" href="icon/icon-light.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="icon/favicon-32.png">
-<link rel="apple-touch-icon" href="icon/apple-touch-icon.png">
-<link rel="manifest" href="icon/manifest.webmanifest">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<link href="icon/icon-light.svg" rel="icon" type="image/svg+xml"/>
+<link href="icon/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="icon/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon/manifest.webmanifest" rel="manifest"/>
 <title>例題1 等差数列 | 数ラボ</title>
-<meta name="description" content="等差数列の解き方を、例題・STEP解答・答案の形で解説。練習問題と解答つき。">
-<link rel="stylesheet" href="katex/katex.min.css">
-<link rel="stylesheet" href="style.css">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259" crossorigin="anonymous"></script>
-<link rel="stylesheet" href="keiryo.css">
-</head>
+<meta content="等差数列の解き方を、例題・STEP解答・答案の形で解説。練習問題と解答つき。" name="description"/>
+<link href="katex/katex.min.css" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259"></script>
+<link href="keiryo.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&amp;display=swap" rel="stylesheet"/></head>
 <body>
 <header class="site-h"><div class="wrap">
-<a class="logo" href="index.html"><img src="logo.png" alt="数ラボ（SUU LAB）" width="291" height="108"></a>
+<a class="logo" href="index.html"><img alt="数ラボ（SUU LAB）" height="108" src="logo.png" width="291"/></a>
 <nav><a href="index.html">ホーム</a><a href="about.html">このサイトについて</a><a href="contact.html">お問い合わせ</a></nav>
 </div></header>
 <main class="wrap">
-
 <p class="crumb"><a href="index.html">ホーム</a> ＞ <a href="subject-B.html">数学B</a> ＞ <a href="unit-tobi-nitto.html">等差数列・等比数列</a> ＞ 例題1</p>
 <!-- 広告枠（上）：AdSense承認後、ここに広告コードを貼る -->
-
 <h1 class="lh"><span class="lbadge">例題 1</span><span class="lsub">数列　等差数列</span></h1>
-<div class="qbox"><div class="qt"><p>次を求めよ。</p><p>(1) 初項 \(3\)、公差 \(4\) の等差数列の一般項 \(a_n\) と第10項　(2) 初項から第10項までの和 \(S_{10}\)　(3) 和 \(3+7+11+\cdots+63\)　(4) 第5項が \(17\)、第12項が \(45\) の等差数列の一般項</p></div></div>
-<section class="bar navy"><h2>解き方（まず考え方）</h2><p>初項 \(a\)、公差 \(d\) の等差数列：</p>
-\[ a_n=a+(n-1)d,\qquad S_n=\frac{n(a+l)}2=\frac{n\{2a+(n-1)d\}}2\quad(l\text{は末項}) \]<div class="tip"><span class="tip-h">コツ</span><p>項数 \(n\) は「末項 \(=a_n\)」を解いて求める。\(n\) は自然数になる。和の公式は \(\frac{n(a+l)}2\) が速い。</p></div></section>
-<section class="bar navy"><h2>解答</h2><div class="step"><div class="step-h"><span class="badge">STEP 1</span> (1) 一般項</div><div class="step-b"><p>\(a_n=3+(n-1)\cdot4=4n-1\)。第10項 \(a_{10}=39\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> (2) 和</div><div class="step-b"><p>\(S_{10}=\dfrac{10(3+39)}2=210\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> (3) 項数を求める</div><div class="step-b"><p>末項 \(63=4n-1\) より \(n=16\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 4</span> (3) 和</div><div class="step-b"><p>\(S=\dfrac{16(3+63)}2=528\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 5</span> (4) 連立</div><div class="step-b"><p>\(a+4d=17,\ a+11d=45\)。引いて \(7d=28\)、\(d=4\)、\(a=1\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 6</span> (4) 一般項</div><div class="step-b"><p>\(a_n=1+(n-1)\cdot4=4n-3\)</p></div></div></section>
-<div class="abox"><p class="ah">【答案（テストに書く形）】 </p>\[ (1)\ a_n=4n-1,\ a_{10}=39\quad(2)\ 210\quad(3)\ 528\quad(4)\ a_n=4n-3 \]<p class="ans-mark">答</p></div>
-<section class="bar navy"><h2>練習問題 1</h2><p class="pask-h">次を求めよ。</p><ol class="prac"><li>初項 \(5\)、公差 \(-2\) の等差数列の一般項と第8項までの和 \(S_8\)</li><li>和 \(2+5+8+\cdots+50\)</li><li>第4項が \(11\)、第9項が \(31\) の等差数列の一般項</li></ol></section>
-
+<div class="qbox" data-v="q"><div class="qt"><p>次を求めよ。</p><p>(1) 初項 \(3\)、公差 \(4\) の等差数列の一般項 \(a_n\) と第10項　(2) 初項から第10項までの和 \(S_{10}\)　(3) 和 \(3+7+11+\cdots+63\)　(4) 第5項が \(17\)、第12項が \(45\) の等差数列の一般項</p></div></div>
+<section class="bar navy" data-v="h"><h2>使う公式とコツ</h2><div class="tip"><span class="tip-h">公式</span><p>初項 \(a\)、公差 \(d\) の等差数列：</p>\[ a_n=a+(n-1)d,\qquad S_n=\frac{n(a+l)}2=\frac{n\{2a+(n-1)d\}}2\quad(l\text{は末項}) \]</div><div class="tip"><span class="tip-h">コツ</span><p>項数 \(n\) は「末項 \(=a_n\)」を解いて求める。\(n\) は自然数になる。和の公式は \(\frac{n(a+l)}2\) が速い。</p></div></section>
+<section class="bar navy"><h2>解答</h2><div class="step" data-v="s1"><div class="step-h"><span class="badge">STEP 1</span> (1) 一般項</div><div class="step-b"><p>\(a_n=3+(n-1)\cdot4=4n-1\)。第10項 \(a_{10}=39\)</p></div></div><div class="step" data-v="s2"><div class="step-h"><span class="badge">STEP 2</span> (2) 和</div><div class="step-b"><p>\(S_{10}=\dfrac{10(3+39)}2=210\)</p></div></div><div class="step" data-v="s3"><div class="step-h"><span class="badge">STEP 3</span> (3) 項数を求める</div><div class="step-b"><p>末項 \(63=4n-1\) より \(n=16\)</p></div></div><div class="step" data-v="s4"><div class="step-h"><span class="badge">STEP 4</span> (3) 和</div><div class="step-b"><p>\(S=\dfrac{16(3+63)}2=528\)</p></div></div><div class="step" data-v="s5"><div class="step-h"><span class="badge">STEP 5</span> (4) 連立</div><div class="step-b"><p>\(a+4d=17,\ a+11d=45\)。引いて \(7d=28\)、\(d=4\)、\(a=1\)</p></div></div><div class="step" data-v="s6"><div class="step-h"><span class="badge">STEP 6</span> (4) 一般項</div><div class="step-b"><p>\(a_n=1+(n-1)\cdot4=4n-3\)</p></div></div></section>
+<div class="abox" data-v="a"><p class="ah">【答案（テストに書く形）】 </p>\[ (1)\ a_n=4n-1,\ a_{10}=39\quad(2)\ 210\quad(3)\ 528\quad(4)\ a_n=4n-3 \]<p class="ans-mark">答</p></div>
+<section class="bar navy"><h2>練習問題 1</h2><p class="pask-h">次を求めよ。</p><ol class="prac"><li data-v="p1">初項 \(5\)、公差 \(-2\) の等差数列の一般項と第8項までの和 \(S_8\)</li><li data-v="p2">和 \(2+5+8+\cdots+50\)</li><li data-v="p3">第4項が \(11\)、第9項が \(31\) の等差数列の一般項</li></ol></section>
 <p><a class="btn" href="kaito-sr01.html">解答を見る（別冊）</a></p>
 <!-- 広告枠（中）：AdSense承認後、ここに広告コードを貼る -->
 <nav class="pn"><a href="unit-tobi-nitto.html">← 目次</a><a href="sr09.html">次の例題 →</a></nav>
 <!-- 広告枠（下）：AdSense承認後、ここに広告コードを貼る -->
-<p class="dl">PDF：<a href="pdf/sr-mondai.pdf">問題編（数列・全ページ）</a>　<a href="pdf/sr-bessatsu.pdf">別冊 練習問題の解答</a></p>
-
 </main>
 <footer class="site-f"><div class="wrap">
 <p><a href="about.html">このサイトについて</a>｜<a href="contact.html">お問い合わせ</a>｜<a href="privacy.html">プライバシーポリシー</a></p>
@@ -48,5 +43,6 @@
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],throwOnError:false});
 </script>
+<link rel="stylesheet" href="voice.css"><!--voice--><script type="application/json" id="voice-data">{"parts": [{"id": "q", "label": "問題", "text": "例題1。\n等差数列\n次を求めます。\n(1)初項、3、公差、4、の等差数列の一般項、エーエヌ、と第10項(2)初項から第10項までの和、エス10、(3)和、3たす7たす11たす、以下くり返したす63、(4)第5項が、17、第12項が、45、の等差数列の一般項。", "h": "67e7b7169e"}, {"id": "h", "label": "考え方", "text": "使う公式とコツです。\n公式。\n初項、エー、公差、ディー、の等差数列：\nエーエヌは、エーたすかっこ、エヌひく1、ディー、エスエヌは、2、分の、エヌかっこ、エーたすエル。\nこれを計算して、2、分の、エヌかっこ、2エーたすかっこ、エヌひく1、ディー、かっこ、エルは末項\nコツ。\n項数、エヌ、は「末項は、エーエヌ、」を解いて求める。\nエヌ、は自然数になる。\n和の公式は、2、分の、エヌかっこ、エーたすエル、が速い。", "h": "0ecc65fd6a"}, {"id": "s1", "label": "STEP 1", "text": "ステップ1。\n(1)一般項。\nエーエヌは、3たすかっこ、エヌひく1、かける4。\nこれを計算して、4エヌひく1になります。\n第10項、エー10は、39", "h": "99cd0add11"}, {"id": "s2", "label": "STEP 2", "text": "ステップ2。\n(2)和。\nエス10は、2、分の、10かっこ、3たす39。\nこれを計算して、210", "h": "0e8f8e4dc6"}, {"id": "s3", "label": "STEP 3", "text": "ステップ3。\n(3)項数を求めます。\n末項、63は、4エヌひく1、より、エヌは、16", "h": "75b86d435b"}, {"id": "s4", "label": "STEP 4", "text": "ステップ4。\n(3)和。\nエスは、2、分の、16かっこ、3たす63。\nこれを計算して、528", "h": "d7dec3ccba"}, {"id": "s5", "label": "STEP 5", "text": "ステップ5。\n(4)連立。\nエーたす4ディーは、17、エーたす11ディーは、45。\n引いて、7ディーは、28、ディーは、4、エーは、1", "h": "a739591b1f"}, {"id": "s6", "label": "STEP 6", "text": "ステップ6。\n(4)一般項。\nエーエヌは、1たすかっこ、エヌひく1、かける4。\nこれを計算して、4エヌひく3になります", "h": "624cd87655"}, {"id": "a", "label": "答案", "text": "答案は、1番、エーエヌは、4エヌひく1、エー10は、39、2番、210、3番、528、4番、エーエヌは、4エヌひく3になります", "h": "932cc294cf"}, {"id": "p1", "label": "練習1", "text": "練習問題、1。\n初項、5、公差、マイナス2、の等差数列の一般項と第8項までの和、エス8", "h": "d13b828d6b"}, {"id": "p2", "label": "練習2", "text": "練習問題、2。\n和、2たす5たす8たす、以下くり返したす50", "h": "c1619bb63e"}, {"id": "p3", "label": "練習3", "text": "練習問題、3。\n第4項が、11、第9項が、31、の等差数列の一般項", "h": "7bd8cb046c"}]}</script><!--/voice--><script src="voice.js" defer></script><script src="sfx.js" defer></script><script src="stars.js"></script>
 </body>
 </html>

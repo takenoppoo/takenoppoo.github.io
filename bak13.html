@@ -1,42 +1,38 @@
 <!DOCTYPE html>
+
 <html lang="ja">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" type="image/svg+xml" href="icon/icon-light.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="icon/favicon-32.png">
-<link rel="apple-touch-icon" href="icon/apple-touch-icon.png">
-<link rel="manifest" href="icon/manifest.webmanifest">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<link href="icon/icon-light.svg" rel="icon" type="image/svg+xml"/>
+<link href="icon/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="icon/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon/manifest.webmanifest" rel="manifest"/>
 <title>例題3 確率（3個の取り出し・続けて取り出す） | 数ラボ</title>
-<meta name="description" content="確率（3個の取り出し・続けて取り出す）の解き方を、例題・STEP解答・答案の形で解説。練習問題と解答つき。">
-<link rel="stylesheet" href="katex/katex.min.css">
-<link rel="stylesheet" href="style.css">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259" crossorigin="anonymous"></script>
-<link rel="stylesheet" href="keiryo.css">
-</head>
+<meta content="確率（3個の取り出し・続けて取り出す）の解き方を、例題・STEP解答・答案の形で解説。練習問題と解答つき。" name="description"/>
+<link href="katex/katex.min.css" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259"></script>
+<link href="keiryo.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&amp;display=swap" rel="stylesheet"/></head>
 <body>
 <header class="site-h"><div class="wrap">
-<a class="logo" href="index.html"><img src="logo.png" alt="数ラボ（SUU LAB）" width="291" height="108"></a>
+<a class="logo" href="index.html"><img alt="数ラボ（SUU LAB）" height="108" src="logo.png" width="291"/></a>
 <nav><a href="index.html">ホーム</a><a href="about.html">このサイトについて</a><a href="contact.html">お問い合わせ</a></nav>
 </div></header>
 <main class="wrap">
-
 <p class="crumb"><a href="index.html">ホーム</a> ＞ <a href="subject-A.html">数学A</a> ＞ <a href="unit-kakuritsu-a.html">確率</a> ＞ 例題3</p>
 <!-- 広告枠（上）：AdSense承認後、ここに広告コードを貼る -->
-
 <h1 class="lh"><span class="lbadge">例題 3</span><span class="lsub">場合の数と確率　確率（3個の取り出し・続けて取り出す）</span></h1>
-<div class="qbox"><div class="qt"><p>赤玉3個、白玉4個が入った袋から、(1) 同時に3個取り出すとき、赤玉2個、白玉1個である確率　(2) 同時に3個取り出すとき、少なくとも1個は赤玉である確率　(3) 1個ずつ続けて2個取り出す（取り出した玉はもどさない）とき、2個とも赤玉である確率 を求めよ。</p></div></div>
-<section class="bar navy"><h2>解き方（まず考え方）</h2><ul><li>同時に取り出す：<b>組合せ</b>で \(\dfrac{\text{(求める取り出し方)}}{{}_7\mathrm C_3}\)。</li><li>「少なくとも1個」は余事象（1個も取らない）を使う。</li><li>続けて取り出す：確率の<b>積</b>（2回目は個数が減る）。</li></ul><div class="tip"><span class="tip-h">コツ</span><p>「同時に」と「続けて（もどさない）」は同じ確率になることも多いが、計算の道具がちがう（組合せ／積）。どちらで解くか、はじめに決める。</p></div></section>
-<section class="bar navy"><h2>解答</h2><div class="step"><div class="step-h"><span class="badge">STEP 1</span> (1) 全体</div><div class="step-b"><p>\({}_7\mathrm C_3=35\)（通り）</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> (1) 赤2個・白1個</div><div class="step-b"><p>\({}_3\mathrm C_2\times{}_4\mathrm C_1=3\times4=12\)。確率 \(\dfrac{12}{35}\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> (2) 余事象（赤なし）</div><div class="step-b"><p>白3個だけ：\({}_4\mathrm C_3=4\)。\(1-\dfrac4{35}=\dfrac{31}{35}\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 4</span> (3) 続けて2回</div><div class="step-b"><p>1回目赤 \(\dfrac37\)、2回目赤 \(\dfrac26\)。\(\dfrac37\times\dfrac26=\dfrac17\)</p></div></div></section>
-<div class="abox"><p class="ah">【答案（テストに書く形）】 </p>\[ (1)\ \dfrac{12}{35}\qquad(2)\ \dfrac{31}{35}\qquad(3)\ \dfrac17 \]<p class="ans-mark">答</p></div>
-<section class="bar navy"><h2>練習問題 3</h2><p class="pask-h">次を求めよ。</p><ol class="prac"><li>赤玉4個、白玉2個が入った袋から、同時に3個取り出すとき、赤玉2個、白玉1個である確率</li><li>同じ袋から同時に3個取り出すとき、少なくとも1個は白玉である確率</li><li>同じ袋から1個ずつ続けて2個取り出す（もどさない）とき、2個とも白玉である確率</li></ol></section>
-
+<div class="qbox" data-v="q"><div class="qt"><p>赤玉3個、白玉4個が入った袋から、(1) 同時に3個取り出すとき、赤玉2個、白玉1個である確率　(2) 同時に3個取り出すとき、少なくとも1個は赤玉である確率　(3) 1個ずつ続けて2個取り出す（取り出した玉はもどさない）とき、2個とも赤玉である確率 を求めよ。</p></div></div>
+<section class="bar navy" data-v="h"><h2>使う公式とコツ</h2><div class="tip"><span class="tip-h">公式</span><ul><li>同時に取り出す：<b>組合せ</b>で \(\dfrac{\text{(求める取り出し方)}}{{}_7\mathrm C_3}\)。</li><li>「少なくとも1個」は余事象（1個も取らない）を使う。</li><li>続けて取り出す：確率の<b>積</b>（2回目は個数が減る）。</li></ul></div><div class="tip"><span class="tip-h">コツ</span><p>「同時に」と「続けて（もどさない）」は同じ確率になることも多いが、計算の道具がちがう（組合せ／積）。どちらで解くか、はじめに決める。</p></div></section>
+<section class="bar navy"><h2>解答</h2><div class="step" data-v="s1"><div class="step-h"><span class="badge">STEP 1</span> (1) 全体</div><div class="step-b"><p>\({}_7\mathrm C_3=35\)（通り）</p></div></div><div class="step" data-v="s2"><div class="step-h"><span class="badge">STEP 2</span> (1) 赤2個・白1個</div><div class="step-b"><p>\({}_3\mathrm C_2\times{}_4\mathrm C_1=3\times4=12\)。確率 \(\dfrac{12}{35}\)</p></div></div><div class="step" data-v="s3"><div class="step-h"><span class="badge">STEP 3</span> (2) 余事象（赤なし）</div><div class="step-b"><p>白3個だけ：\({}_4\mathrm C_3=4\)。\(1-\dfrac4{35}=\dfrac{31}{35}\)</p></div></div><div class="step" data-v="s4"><div class="step-h"><span class="badge">STEP 4</span> (3) 続けて2回</div><div class="step-b"><p>1回目赤 \(\dfrac37\)、2回目赤 \(\dfrac26\)。\(\dfrac37\times\dfrac26=\dfrac17\)</p></div></div></section>
+<div class="abox" data-v="a"><p class="ah">【答案（テストに書く形）】 </p>\[ (1)\ \dfrac{12}{35}\qquad(2)\ \dfrac{31}{35}\qquad(3)\ \dfrac17 \]<p class="ans-mark">答</p></div>
+<section class="bar navy"><h2>練習問題 3</h2><p class="pask-h">次を求めよ。</p><ol class="prac"><li data-v="p1">赤玉4個、白玉2個が入った袋から、同時に3個取り出すとき、赤玉2個、白玉1個である確率</li><li data-v="p2">同じ袋から同時に3個取り出すとき、少なくとも1個は白玉である確率</li><li data-v="p3">同じ袋から1個ずつ続けて2個取り出す（もどさない）とき、2個とも白玉である確率</li></ol></section>
 <p><a class="btn" href="kaito-bak13.html">解答を見る（別冊）</a></p>
 <!-- 広告枠（中）：AdSense承認後、ここに広告コードを貼る -->
 <nav class="pn"><a href="bak05.html">← 前の例題</a><a href="bak06.html">次の例題 →</a></nav>
 <!-- 広告枠（下）：AdSense承認後、ここに広告コードを貼る -->
-<p class="dl">PDF：<a href="pdf/bak-mondai.pdf">問題編（場合の数と確率・全ページ）</a>　<a href="pdf/bak-bessatsu.pdf">別冊 練習問題の解答</a></p>
-
 </main>
 <footer class="site-f"><div class="wrap">
 <p><a href="about.html">このサイトについて</a>｜<a href="contact.html">お問い合わせ</a>｜<a href="privacy.html">プライバシーポリシー</a></p>
@@ -47,5 +43,6 @@
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],throwOnError:false});
 </script>
+<link rel="stylesheet" href="voice.css"><!--voice--><script type="application/json" id="voice-data">{"parts": [{"id": "q", "label": "問題", "text": "例題3。\n確率（3個の取り出し・続けて取り出す）\n赤玉3個、白玉4個が入った袋から、(1)同時に3個取り出すとき、赤玉2個、白玉1個である確率(2)同時に3個取り出すとき、少なくとも1個は赤玉である確率(3)1個ずつ続けて2個取り出す（取り出した玉はもどさない）とき、2個とも赤玉である確率を求めます。", "h": "200382a1d2"}, {"id": "h", "label": "考え方", "text": "使う公式とコツです。\n公式。\n同時に取り出す：組合せで、7シー3、分の、(求める取り出し方)。\n「少なくとも1個」は余事象（1個も取らない）を使う。\n続けて取り出す：確率の積（2回目は個数が減る）。\nコツ。\n「同時に」と「続けて（もどさない）」は同じ確率になることも多いが、計算の道具がちがう（組合せ／積）。\nどちらで解くか、はじめに決める。", "h": "d38e6eb49b"}, {"id": "s1", "label": "STEP 1", "text": "ステップ1。\n(1)全体。\n7シー3は、35、（通り）", "h": "d22c560c53"}, {"id": "s2", "label": "STEP 2", "text": "ステップ2。\n(1)赤2個、白1個。\n3シー2かける4シー1は、3かける4。\nこれを計算して、12。\n確率、35分の12", "h": "d278f12f1d"}, {"id": "s3", "label": "STEP 3", "text": "ステップ3。\n(2)余事象（赤なし）。\n白3個だけ：、4シー3は、4。\n1ひく35分の4は、35分の31になります", "h": "2aedcc8a7f"}, {"id": "s4", "label": "STEP 4", "text": "ステップ4。\n(3)続けて2回。\n1回目赤、7分の3、2回目赤、6分の2。\n7分の3かける6分の2は、7分の1になります", "h": "be76f57f63"}, {"id": "a", "label": "答案", "text": "答案は、1番、35分の12、2番、35分の31、3番、7分の1", "h": "51844b89ba"}, {"id": "p1", "label": "練習1", "text": "練習問題、1。\n赤玉4個、白玉2個が入った袋から、同時に3個取り出すとき、赤玉2個、白玉1個である確率", "h": "ba0c4605c0"}, {"id": "p2", "label": "練習2", "text": "練習問題、2。\n同じ袋から同時に3個取り出すとき、少なくとも1個は白玉である確率", "h": "be8f36d553"}, {"id": "p3", "label": "練習3", "text": "練習問題、3。\n同じ袋から1個ずつ続けて2個取り出す（もどさない）とき、2個とも白玉である確率", "h": "7681f0113f"}]}</script><!--/voice--><script src="voice.js" defer></script><script src="sfx.js" defer></script><script src="stars.js"></script>
 </body>
 </html>

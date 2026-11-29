@@ -1,42 +1,38 @@
 <!DOCTYPE html>
+
 <html lang="ja">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" type="image/svg+xml" href="icon/icon-light.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="icon/favicon-32.png">
-<link rel="apple-touch-icon" href="icon/apple-touch-icon.png">
-<link rel="manifest" href="icon/manifest.webmanifest">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<link href="icon/icon-light.svg" rel="icon" type="image/svg+xml"/>
+<link href="icon/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="icon/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon/manifest.webmanifest" rel="manifest"/>
 <title>例題14 第 k 項が k の式で表される数列の和 | 数ラボ</title>
-<meta name="description" content="第 k 項が k の式で表される数列の和の解き方を、例題・STEP解答・答案の形で解説。練習問題と解答つき。">
-<link rel="stylesheet" href="katex/katex.min.css">
-<link rel="stylesheet" href="style.css">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259" crossorigin="anonymous"></script>
-<link rel="stylesheet" href="keiryo.css">
-</head>
+<meta content="第 k 項が k の式で表される数列の和の解き方を、例題・STEP解答・答案の形で解説。練習問題と解答つき。" name="description"/>
+<link href="katex/katex.min.css" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259"></script>
+<link href="keiryo.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&amp;display=swap" rel="stylesheet"/></head>
 <body>
 <header class="site-h"><div class="wrap">
-<a class="logo" href="index.html"><img src="logo.png" alt="数ラボ（SUU LAB）" width="291" height="108"></a>
+<a class="logo" href="index.html"><img alt="数ラボ（SUU LAB）" height="108" src="logo.png" width="291"/></a>
 <nav><a href="index.html">ホーム</a><a href="about.html">このサイトについて</a><a href="contact.html">お問い合わせ</a></nav>
 </div></header>
 <main class="wrap">
-
 <p class="crumb"><a href="index.html">ホーム</a> ＞ <a href="subject-B.html">数学B</a> ＞ <a href="unit-sigma.html">和の記号Σ</a> ＞ 例題14</p>
 <!-- 広告枠（上）：AdSense承認後、ここに広告コードを貼る -->
-
 <h1 class="lh"><span class="lbadge">例題 14</span><span class="lsub">数列　第 k 項が k の式で表される数列の和</span></h1>
-<div class="qbox"><div class="qt"><p>次の和を求めよ。</p><p>(1) \(1\cdot3+2\cdot5+3\cdot7+\cdots+n(2n+1)\)　(2) \(1\cdot2+2\cdot4+3\cdot6+\cdots+n\cdot2n\)</p></div></div>
-<section class="bar navy"><h2>解き方（まず考え方）</h2><ul><li>和の項の形を見つけて、<b>第 \(k\) 項を \(k\) の式</b>で表す（(1) は \(k(2k+1)\)）。\(\sum_{k=1}^{n}\) の式にして計算する。</li></ul><div class="tip"><span class="tip-h">コツ</span><p>数列のパターンを見つけるには、前の因数 \(1,2,3,\cdots\)（\(k\)）と、後ろの因数 \(3,5,7,\cdots\)（\(2k+1\)）を別々に調べる。</p></div></section>
-<section class="bar navy"><h2>解答</h2><div class="step"><div class="step-h"><span class="badge">STEP 1</span> (1) 第 \(k\) 項</div><div class="step-b"><p>\(k(2k+1)=2k^2+k\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> (1) 和</div><div class="step-b"><p>\(\dfrac{n(n+1)(2n+1)}3+\dfrac{n(n+1)}2=\dfrac{n(n+1)(4n+5)}6\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> (2) 第 \(k\) 項</div><div class="step-b"><p>\(k\cdot2k=2k^2\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 4</span> (2) 和</div><div class="step-b"><p>\(2\cdot\dfrac{n(n+1)(2n+1)}6=\dfrac{n(n+1)(2n+1)}3\)</p></div></div></section>
-<div class="abox"><p class="ah">【答案（テストに書く形）】 </p>\[ (1)\ \dfrac{n(n+1)(4n+5)}6\qquad(2)\ \dfrac{n(n+1)(2n+1)}3 \]<p class="ans-mark">答</p></div>
-<section class="bar navy"><h2>練習問題 14</h2><p class="pask-h">次を求めよ。</p><ol class="prac"><li>\(1\cdot1+2\cdot3+3\cdot5+\cdots+n(2n-1)\)</li><li>\(2\cdot1+3\cdot2+4\cdot3+\cdots+(n+1)n\)</li><li>\(1\cdot2+2\cdot5+3\cdot8+\cdots+n(3n-1)\)</li></ol></section>
-
+<div class="qbox" data-v="q"><div class="qt"><p>次の和を求めよ。</p><p>(1) \(1\cdot3+2\cdot5+3\cdot7+\cdots+n(2n+1)\)　(2) \(1\cdot2+2\cdot4+3\cdot6+\cdots+n\cdot2n\)</p></div></div>
+<section class="bar navy" data-v="h"><h2>使う公式とコツ</h2><div class="tip"><span class="tip-h">公式</span><ul><li>和の項の形を見つけて、<b>第 \(k\) 項を \(k\) の式</b>で表す（(1) は \(k(2k+1)\)）。\(\sum_{k=1}^{n}\) の式にして計算する。</li></ul></div><div class="tip"><span class="tip-h">コツ</span><p>数列のパターンを見つけるには、前の因数 \(1,2,3,\cdots\)（\(k\)）と、後ろの因数 \(3,5,7,\cdots\)（\(2k+1\)）を別々に調べる。</p></div></section>
+<section class="bar navy"><h2>解答</h2><div class="step" data-v="s1"><div class="step-h"><span class="badge">STEP 1</span> (1) 第 \(k\) 項</div><div class="step-b"><p>\(k(2k+1)=2k^2+k\)</p></div></div><div class="step" data-v="s2"><div class="step-h"><span class="badge">STEP 2</span> (1) 和</div><div class="step-b"><p>\(\dfrac{n(n+1)(2n+1)}3+\dfrac{n(n+1)}2=\dfrac{n(n+1)(4n+5)}6\)</p></div></div><div class="step" data-v="s3"><div class="step-h"><span class="badge">STEP 3</span> (2) 第 \(k\) 項</div><div class="step-b"><p>\(k\cdot2k=2k^2\)</p></div></div><div class="step" data-v="s4"><div class="step-h"><span class="badge">STEP 4</span> (2) 和</div><div class="step-b"><p>\(2\cdot\dfrac{n(n+1)(2n+1)}6=\dfrac{n(n+1)(2n+1)}3\)</p></div></div></section>
+<div class="abox" data-v="a"><p class="ah">【答案（テストに書く形）】 </p>\[ (1)\ \dfrac{n(n+1)(4n+5)}6\qquad(2)\ \dfrac{n(n+1)(2n+1)}3 \]<p class="ans-mark">答</p></div>
+<section class="bar navy"><h2>練習問題 14</h2><p class="pask-h">次を求めよ。</p><ol class="prac"><li data-v="p1">\(1\cdot1+2\cdot3+3\cdot5+\cdots+n(2n-1)\)</li><li data-v="p2">\(2\cdot1+3\cdot2+4\cdot3+\cdots+(n+1)n\)</li><li data-v="p3">\(1\cdot2+2\cdot5+3\cdot8+\cdots+n(3n-1)\)</li></ol></section>
 <p><a class="btn" href="kaito-sr34.html">解答を見る（別冊）</a></p>
 <!-- 広告枠（中）：AdSense承認後、ここに広告コードを貼る -->
 <nav class="pn"><a href="sr33.html">← 前の例題</a><a href="sr05.html">次の例題 →</a></nav>
 <!-- 広告枠（下）：AdSense承認後、ここに広告コードを貼る -->
-<p class="dl">PDF：<a href="pdf/sr-mondai.pdf">問題編（数列・全ページ）</a>　<a href="pdf/sr-bessatsu.pdf">別冊 練習問題の解答</a></p>
-
 </main>
 <footer class="site-f"><div class="wrap">
 <p><a href="about.html">このサイトについて</a>｜<a href="contact.html">お問い合わせ</a>｜<a href="privacy.html">プライバシーポリシー</a></p>
@@ -47,5 +43,6 @@
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],throwOnError:false});
 </script>
+<link rel="stylesheet" href="voice.css"><!--voice--><script type="application/json" id="voice-data">{"parts": [{"id": "q", "label": "問題", "text": "例題14。\n第k項がkの式で表される数列の和\n次の和を求めます。\n(1)、1かける3たす2かける5たす3かける7たす、以下くり返したすエヌかっこ、2エヌたす1、(2)、1かける2たす2かける4たす3かける6たす、以下くり返したすエヌかける2エヌ。", "h": "ba312d1675"}, {"id": "h", "label": "考え方", "text": "使う公式とコツです。\n公式。\n和の項の形を見つけて、第、ケー、項を、ケー、の式で表す（(1)は、ケーかっこ、2ケーたす1、）。\nシグマ、ケー、イコール、1からエヌまで、の式にして計算する。\nコツ。\n数列のパターンを見つけるには、前の因数、1、2、3、以下くり返し、（、ケー、）と、後ろの因数、3、5、7、以下くり返し、（、2ケーたす1、）を別々に調べる。", "h": "6b04c038bf"}, {"id": "s1", "label": "STEP 1", "text": "ステップ1。\n(1)第、ケー、項。\nケーかっこ、2ケーたす1、は、2ケーの、にじょうたすケーになります", "h": "9e377ccb90"}, {"id": "s2", "label": "STEP 2", "text": "ステップ2。\n(1)和。\n3、分の、エヌかっこ、エヌたす1、かっこ、2エヌたす1、たす、2、分の、エヌかっこ、エヌたす1、は、6、分の、エヌかっこ、エヌたす1、かっこ、4エヌたす5、になります", "h": "1dbf304a56"}, {"id": "s3", "label": "STEP 3", "text": "ステップ3。\n(2)第、ケー、項。\nケーかける2ケーは、2ケーの、にじょう", "h": "286878b4ee"}, {"id": "s4", "label": "STEP 4", "text": "ステップ4。\n(2)和。\n2かける、6、分の、エヌかっこ、エヌたす1、かっこ、2エヌたす1、は、3、分の、エヌかっこ、エヌたす1、かっこ、2エヌたす1、になります", "h": "66e63634d6"}, {"id": "a", "label": "答案", "text": "答案は、1番、6、分の、エヌかっこ、エヌたす1、かっこ、4エヌたす5、2番、3、分の、エヌかっこ、エヌたす1、かっこ、2エヌたす1", "h": "f8fbda6d35"}, {"id": "p1", "label": "練習1", "text": "練習問題、1。\n1かける1たす2かける3たす3かける5たす、以下くり返したすエヌかっこ、2エヌひく1", "h": "8dbbb4137d"}, {"id": "p2", "label": "練習2", "text": "練習問題、2。\n2かける1たす3かける2たす4かける3たす、以下くり返したすかっこ、エヌたす1、エヌ", "h": "5159649578"}, {"id": "p3", "label": "練習3", "text": "練習問題、3。\n1かける2たす2かける5たす3かける8たす、以下くり返したすエヌかっこ、3エヌひく1", "h": "87e3c62f83"}]}</script><!--/voice--><script src="voice.js" defer></script><script src="sfx.js" defer></script><script src="stars.js"></script>
 </body>
 </html>

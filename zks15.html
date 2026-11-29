@@ -1,42 +1,38 @@
 <!DOCTYPE html>
+
 <html lang="ja">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" type="image/svg+xml" href="icon/icon-light.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="icon/favicon-32.png">
-<link rel="apple-touch-icon" href="icon/apple-touch-icon.png">
-<link rel="manifest" href="icon/manifest.webmanifest">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<link href="icon/icon-light.svg" rel="icon" type="image/svg+xml"/>
+<link href="icon/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="icon/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon/manifest.webmanifest" rel="manifest"/>
 <title>例題6 中点連結定理 | 数ラボ</title>
-<meta name="description" content="中点連結定理の解き方を、例題・STEP解答・答案の形で解説。練習問題と解答つき。">
-<link rel="stylesheet" href="katex/katex.min.css">
-<link rel="stylesheet" href="style.css">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259" crossorigin="anonymous"></script>
-<link rel="stylesheet" href="keiryo.css">
-</head>
+<meta content="中点連結定理の解き方を、例題・STEP解答・答案の形で解説。練習問題と解答つき。" name="description"/>
+<link href="katex/katex.min.css" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259"></script>
+<link href="keiryo.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&amp;display=swap" rel="stylesheet"/></head>
 <body>
 <header class="site-h"><div class="wrap">
-<a class="logo" href="index.html"><img src="logo.png" alt="数ラボ（SUU LAB）" width="291" height="108"></a>
+<a class="logo" href="index.html"><img alt="数ラボ（SUU LAB）" height="108" src="logo.png" width="291"/></a>
 <nav><a href="index.html">ホーム</a><a href="about.html">このサイトについて</a><a href="contact.html">お問い合わせ</a></nav>
 </div></header>
 <main class="wrap">
-
 <p class="crumb"><a href="index.html">ホーム</a> ＞ <a href="subject-A.html">数学A</a> ＞ <a href="unit-sankaku-sei.html">三角形の性質</a> ＞ 例題6</p>
 <!-- 広告枠（上）：AdSense承認後、ここに広告コードを貼る -->
-
 <h1 class="lh"><span class="lbadge">例題 6</span><span class="lsub">図形の性質　中点連結定理</span></h1>
-<div class="qbox qflex"><div class="qt"><p>△ABC で、辺 AB, AC の中点をそれぞれ M, N とする。(1) \(BC=10\) のとき \(MN\) (2) \(MN=4\) のとき \(BC\) (3) \(AB=8\), \(BC=10\), \(CA=6\) のとき、各辺の中点を結んでできる三角形の周の長さ を求めよ。</p></div><div class="fig"><svg viewBox="0 0 290 210" role="img" aria-label="中点連結定理" xmlns="http://www.w3.org/2000/svg"><line x1="109.3" y1="30.0" x2="37.9" y2="180.0" stroke="#222" stroke-width="1.8" stroke-linecap="round"/><line x1="37.9" y1="180.0" x2="252.1" y2="180.0" stroke="#222" stroke-width="1.8" stroke-linecap="round"/><line x1="252.1" y1="180.0" x2="109.3" y2="30.0" stroke="#222" stroke-width="1.8" stroke-linecap="round"/><line x1="73.6" y1="105.0" x2="180.7" y2="105.0" stroke="#c0283c" stroke-width="1.8" stroke-linecap="round"/><circle cx="109.3" cy="30.0" r="2.6" fill="#222"/><text x="106.3" y="24.2" font-size="19.52" text-anchor="middle" font-family="'Times New Roman','Liberation Serif','DejaVu Serif','Noto Serif CJK JP',serif" font-style="italic" font-weight="400" fill="#222">A</text><circle cx="37.9" cy="180.0" r="2.6" fill="#222"/><text x="29.9" y="200.8" font-size="19.52" text-anchor="middle" font-family="'Times New Roman','Liberation Serif','DejaVu Serif','Noto Serif CJK JP',serif" font-style="italic" font-weight="400" fill="#222">B</text><circle cx="252.1" cy="180.0" r="2.6" fill="#222"/><text x="260.1" y="200.8" font-size="19.52" text-anchor="middle" font-family="'Times New Roman','Liberation Serif','DejaVu Serif','Noto Serif CJK JP',serif" font-style="italic" font-weight="400" fill="#222">C</text><circle cx="73.6" cy="105.0" r="2.6" fill="#222"/><text x="59.6" y="111.8" font-size="19.52" text-anchor="middle" font-family="'Times New Roman','Liberation Serif','DejaVu Serif','Noto Serif CJK JP',serif" font-style="italic" font-weight="400" fill="#222">M</text><circle cx="180.7" cy="105.0" r="2.6" fill="#222"/><text x="194.7" y="111.8" font-size="19.52" text-anchor="middle" font-family="'Times New Roman','Liberation Serif','DejaVu Serif','Noto Serif CJK JP',serif" font-style="italic" font-weight="400" fill="#222">N</text></svg></div></div>
-<section class="bar navy"><h2>解き方（まず考え方）</h2>\[ MN\ /\!/\ BC,\qquad MN=\dfrac12BC \]<ul><li>三角形の2辺の中点を結ぶ線分は、<b>残りの辺に平行</b>で、<b>長さはその半分</b>。</li></ul><div class="tip"><span class="tip-h">コツ</span><p>中点連結定理の逆も使える：「1辺に平行で、他の2辺の中点を通る」。平行線と比の特別な場合（比が \(1:1\)）。</p></div></section>
-<section class="bar navy"><h2>解答</h2><div class="step"><div class="step-h"><span class="badge">STEP 1</span> (1)</div><div class="step-b"><p>\(MN=\dfrac12\times10=5\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> (2)</div><div class="step-b"><p>\(BC=2MN=8\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> (3) 3辺とも半分</div><div class="step-b"><p>中点を結ぶと、3辺の長さは \(4,\ 5,\ 3\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 4</span> (3) 周の長さ</div><div class="step-b"><p>\(4+5+3=12\)（もとの周 \(24\) の半分）</p></div></div></section>
-<div class="abox"><p class="ah">【答案（テストに書く形）】 </p>\[ (1)\ 5\qquad(2)\ 8\qquad(3)\ 12 \]<p class="ans-mark">答</p></div>
-<section class="bar navy"><h2>練習問題 6</h2><p class="pask-h">次を求めよ。</p><ol class="prac"><li>\(BC=14\) のとき \(MN\)</li><li>\(MN=3.5\) のとき \(BC\)</li><li>\(AB=7\), \(BC=9\), \(CA=12\) の三角形の各辺の中点を結んでできる三角形の周の長さ</li></ol></section>
-
+<div class="qbox qflex" data-v="q"><div class="qt"><p>△ABC で、辺 AB, AC の中点をそれぞれ M, N とする。(1) \(BC=10\) のとき \(MN\) (2) \(MN=4\) のとき \(BC\) (3) \(AB=8\), \(BC=10\), \(CA=6\) のとき、各辺の中点を結んでできる三角形の周の長さ を求めよ。</p></div><div class="fig"><svg aria-label="中点連結定理" role="img" viewbox="0 0 290 210" xmlns="http://www.w3.org/2000/svg"><line stroke="#222" stroke-linecap="round" stroke-width="1.8" x1="109.3" x2="37.9" y1="30.0" y2="180.0"></line><line stroke="#222" stroke-linecap="round" stroke-width="1.8" x1="37.9" x2="252.1" y1="180.0" y2="180.0"></line><line stroke="#222" stroke-linecap="round" stroke-width="1.8" x1="252.1" x2="109.3" y1="180.0" y2="30.0"></line><line stroke="#c0283c" stroke-linecap="round" stroke-width="1.8" x1="73.6" x2="180.7" y1="105.0" y2="105.0"></line><circle cx="109.3" cy="30.0" fill="#222" r="2.6"></circle><text fill="#222" font-family="'Times New Roman','Liberation Serif','DejaVu Serif','Noto Serif CJK JP',serif" font-size="19.52" font-style="italic" font-weight="400" text-anchor="middle" x="106.3" y="24.2">A</text><circle cx="37.9" cy="180.0" fill="#222" r="2.6"></circle><text fill="#222" font-family="'Times New Roman','Liberation Serif','DejaVu Serif','Noto Serif CJK JP',serif" font-size="19.52" font-style="italic" font-weight="400" text-anchor="middle" x="29.9" y="200.8">B</text><circle cx="252.1" cy="180.0" fill="#222" r="2.6"></circle><text fill="#222" font-family="'Times New Roman','Liberation Serif','DejaVu Serif','Noto Serif CJK JP',serif" font-size="19.52" font-style="italic" font-weight="400" text-anchor="middle" x="260.1" y="200.8">C</text><circle cx="73.6" cy="105.0" fill="#222" r="2.6"></circle><text fill="#222" font-family="'Times New Roman','Liberation Serif','DejaVu Serif','Noto Serif CJK JP',serif" font-size="19.52" font-style="italic" font-weight="400" text-anchor="middle" x="59.6" y="111.8">M</text><circle cx="180.7" cy="105.0" fill="#222" r="2.6"></circle><text fill="#222" font-family="'Times New Roman','Liberation Serif','DejaVu Serif','Noto Serif CJK JP',serif" font-size="19.52" font-style="italic" font-weight="400" text-anchor="middle" x="194.7" y="111.8">N</text></svg></div></div>
+<section class="bar navy" data-v="h"><h2>使う公式とコツ</h2><div class="tip"><span class="tip-h">公式</span>\[ MN\ /\!/\ BC,\qquad MN=\dfrac12BC \]<ul><li>三角形の2辺の中点を結ぶ線分は、<b>残りの辺に平行</b>で、<b>長さはその半分</b>。</li></ul></div><div class="tip"><span class="tip-h">コツ</span><p>中点連結定理の逆も使える：「1辺に平行で、他の2辺の中点を通る」。平行線と比の特別な場合（比が \(1:1\)）。</p></div></section>
+<section class="bar navy"><h2>解答</h2><div class="step" data-v="s1"><div class="step-h"><span class="badge">STEP 1</span> (1)</div><div class="step-b"><p>\(MN=\dfrac12\times10=5\)</p></div></div><div class="step" data-v="s2"><div class="step-h"><span class="badge">STEP 2</span> (2)</div><div class="step-b"><p>\(BC=2MN=8\)</p></div></div><div class="step" data-v="s3"><div class="step-h"><span class="badge">STEP 3</span> (3) 3辺とも半分</div><div class="step-b"><p>中点を結ぶと、3辺の長さは \(4,\ 5,\ 3\)</p></div></div><div class="step" data-v="s4"><div class="step-h"><span class="badge">STEP 4</span> (3) 周の長さ</div><div class="step-b"><p>\(4+5+3=12\)（もとの周 \(24\) の半分）</p></div></div></section>
+<div class="abox" data-v="a"><p class="ah">【答案（テストに書く形）】 </p>\[ (1)\ 5\qquad(2)\ 8\qquad(3)\ 12 \]<p class="ans-mark">答</p></div>
+<section class="bar navy"><h2>練習問題 6</h2><p class="pask-h">次を求めよ。</p><ol class="prac"><li data-v="p1">\(BC=14\) のとき \(MN\)</li><li data-v="p2">\(MN=3.5\) のとき \(BC\)</li><li data-v="p3">\(AB=7\), \(BC=9\), \(CA=12\) の三角形の各辺の中点を結んでできる三角形の周の長さ</li></ol></section>
 <p><a class="btn" href="kaito-zks15.html">解答を見る（別冊）</a></p>
 <!-- 広告枠（中）：AdSense承認後、ここに広告コードを貼る -->
 <nav class="pn"><a href="zks03.html">← 前の例題</a><a href="zks16.html">次の例題 →</a></nav>
 <!-- 広告枠（下）：AdSense承認後、ここに広告コードを貼る -->
-<p class="dl">PDF：<a href="pdf/zks-mondai.pdf">問題編（図形の性質・全ページ）</a>　<a href="pdf/zks-bessatsu.pdf">別冊 練習問題の解答</a></p>
-
 </main>
 <footer class="site-f"><div class="wrap">
 <p><a href="about.html">このサイトについて</a>｜<a href="contact.html">お問い合わせ</a>｜<a href="privacy.html">プライバシーポリシー</a></p>
@@ -47,5 +43,6 @@
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],throwOnError:false});
 </script>
+<link rel="stylesheet" href="voice.css"><!--voice--><script type="application/json" id="voice-data">{"parts": [{"id": "q", "label": "問題", "text": "例題6。\n中点連結定理\n三角形エービーシーで、辺エービー、エーシーの中点をそれぞれエム、エヌとするよ。\n(1)、ビーシー、イコール、10、のとき、エムエヌ、(2)、エムエヌ、イコール、4、のとき、ビーシー、(3)、エービー、イコール、8、ビーシー、イコール、10、シーエー、イコール、6、のとき、各辺の中点を結んでできる三角形の周の長さを求めます。", "h": "a730c2e4ea"}, {"id": "h", "label": "考え方", "text": "使う公式とコツです。\n公式。\nエムエヌ分の分のビーシー、エムエヌは、2分の1ビーシー、三角形の2辺の中点を結ぶ線分は、残りの辺に平行で、長さはその半分。\nコツ。\n中点連結定理の逆も使える：「1辺に平行で、他の2辺の中点を通る」。\n平行線と比の特別な場合（比が、1対1、）。", "h": "7899c6b659"}, {"id": "s1", "label": "STEP 1", "text": "ステップ1。\n(1)。\nエムエヌは、2分の1かける10。\nこれを計算して、5", "h": "1efc0ca52b"}, {"id": "s2", "label": "STEP 2", "text": "ステップ2。\n(2)。\nビーシーは、2エムエヌ。\nこれを計算して、8", "h": "4937adc621"}, {"id": "s3", "label": "STEP 3", "text": "ステップ3。\n(3)3辺とも半分。\n中点を結ぶと、3辺の長さは、4、5、3", "h": "c9fbfa0809"}, {"id": "s4", "label": "STEP 4", "text": "ステップ4。\n(3)周の長さ。\n4たす5たす3は、12、（もとの周、24、の半分）", "h": "c6e45b4abe"}, {"id": "a", "label": "答案", "text": "答案は、1番、5、2番、8、3番、12", "h": "396727e664"}, {"id": "p1", "label": "練習1", "text": "練習問題、1。\nビーシー、イコール、14、のとき、エムエヌ", "h": "2a25185ea5"}, {"id": "p2", "label": "練習2", "text": "練習問題、2。\nエムエヌ、イコール、3点ご、のとき、ビーシー", "h": "982c161599"}, {"id": "p3", "label": "練習3", "text": "練習問題、3。\nエービー、イコール、7、ビーシー、イコール、9、シーエー、イコール、12、の三角形の各辺の中点を結んでできる三角形の周の長さ", "h": "2130743663"}]}</script><!--/voice--><script src="voice.js" defer></script><script src="sfx.js" defer></script><script src="stars.js"></script>
 </body>
 </html>

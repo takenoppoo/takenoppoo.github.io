@@ -1,41 +1,40 @@
 <!DOCTYPE html>
+
 <html lang="ja">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" type="image/svg+xml" href="icon/icon-light.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="icon/favicon-32.png">
-<link rel="apple-touch-icon" href="icon/apple-touch-icon.png">
-<link rel="manifest" href="icon/manifest.webmanifest">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<link href="icon/icon-light.svg" rel="icon" type="image/svg+xml"/>
+<link href="icon/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="icon/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon/manifest.webmanifest" rel="manifest"/>
 <title>例題2の練習問題の解答 定積分の置換積分・部分積分 | 数ラボ</title>
-<meta name="description" content="積分法 定積分の置換積分・部分積分 の練習問題の解答。手順と答案つき。">
-<link rel="stylesheet" href="katex/katex.min.css">
-<link rel="stylesheet" href="style.css">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259" crossorigin="anonymous"></script>
-<link rel="stylesheet" href="keiryo.css">
-</head>
+<meta content="積分法 定積分の置換積分・部分積分 の練習問題の解答。手順と答案つき。" name="description"/>
+<link href="katex/katex.min.css" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259"></script>
+<link href="keiryo.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&amp;display=swap" rel="stylesheet"/></head>
 <body>
 <header class="site-h"><div class="wrap">
-<a class="logo" href="index.html"><img src="logo.png" alt="数ラボ（SUU LAB）" width="291" height="108"></a>
+<a class="logo" href="index.html"><img alt="数ラボ（SUU LAB）" height="108" src="logo.png" width="291"/></a>
 <nav><a href="index.html">ホーム</a><a href="about.html">このサイトについて</a><a href="contact.html">お問い合わせ</a></nav>
 </div></header>
 <main class="wrap">
-
 <p class="crumb"><a href="index.html">ホーム</a> ＞ <a href="subject-3.html">数学III</a> ＞ <a href="unit-teisekibun-oyo.html">定積分と面積・体積</a> ＞ <a href="i305.html">例題2</a> ＞ 解答（別冊）</p>
 <!-- 広告枠（上）：AdSense承認後、ここに広告コードを貼る -->
-<h1 class="lh"><span class="lbadge">別冊</span><span class="lsub">練習問題 2 の解答　定積分の置換積分・部分積分</span></h1><section class="bar navy"><h2>練習問題 2 (1)</h2>
+<h1 class="lh"><span class="lbadge">別冊</span><span class="lsub">練習問題 2 の解答　定積分の置換積分・部分積分</span></h1><section class="bar navy" data-v="k1"><h2>練習問題 2 (1)</h2>
 <div class="srow"><div class="stx"><p class="pq">\(\displaystyle\int_0^1xe^{2x}\,dx\)</p>
-<p><b>手順</b>　\(\left[\frac x2e^{2x}-\frac14e^{2x}\right]_0^1=\frac{e^2}2-\frac{e^2}4+\frac14=\frac{e^2+1}4\)。</p></div></div>
-<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ \frac{e^2+1}4 \]<p class="ans-mark">答</p></div></section><section class="bar navy"><h2>練習問題 2 (2)</h2>
+<div class="step"><div class="step-h"><span class="badge">STEP 1</span> 不定積分の方法を選ぶ</div><div class="step-b"><p>\(\displaystyle\int xe^{2x}dx\) は部分積分。\(f=x\)、\(g\'=e^{2x}\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> 不定積分を求める</div><div class="step-b"><p>\(\dfrac x2e^{2x}-\dfrac14e^{2x}\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> 上端・下端を代入する</div><div class="step-b"><p>\(\left[\dfrac x2e^{2x}-\dfrac14e^{2x}\right]_0^1=\dfrac{e^2}2-\dfrac{e^2}4+\dfrac14=\dfrac{e^2+1}4\)</p></div></div></div></div>
+<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ \frac{e^2+1}4 \]<p class="ans-mark">答</p></div></section><section class="bar navy" data-v="k2"><h2>練習問題 2 (2)</h2>
 <div class="srow"><div class="stx"><p class="pq">\(\displaystyle\int_0^1x(x^2+2)^2\,dx\)</p>
-<p><b>手順</b>　\(t=x^2+2\)：\(t:2\to3\)。\(\int_2^3\frac{t^2}2dt=\left[\frac{t^3}6\right]_2^3=\frac{27-8}6=\frac{19}6\)。</p></div></div>
-<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ \frac{19}6 \]<p class="ans-mark">答</p></div></section><section class="bar navy"><h2>練習問題 2 (3)</h2>
+<div class="step"><div class="step-h"><span class="badge">STEP 1</span> 不定積分の方法を選ぶ</div><div class="step-b"><p>置換積分。\(t=x^2+2\) とおくと \(x\,dx=\dfrac12dt\)。\(x:0\to1\) のとき \(t:2\to3\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> 不定積分を求める</div><div class="step-b"><p>\(\displaystyle\int_2^3t^2\cdot\dfrac12dt=\left[\dfrac{t^3}6\right]_2^3\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> 上端・下端を代入する</div><div class="step-b"><p>\(\dfrac{27-8}6=\dfrac{19}6\)</p></div></div></div></div>
+<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ \frac{19}6 \]<p class="ans-mark">答</p></div></section><section class="bar navy" data-v="k3"><h2>練習問題 2 (3)</h2>
 <div class="srow"><div class="stx"><p class="pq">\(\displaystyle\int_0^\pi x\sin x\,dx\)</p>
-<p><b>手順</b>　\(\left[-x\cos x+\sin x\right]_0^\pi=(\pi+0)-0=\pi\)。</p></div></div>
+<div class="step"><div class="step-h"><span class="badge">STEP 1</span> 不定積分の方法を選ぶ</div><div class="step-b"><p>\(\displaystyle\int x\sin x\,dx\) は部分積分。\(f=x\)、\(g\'=\sin x\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> 不定積分を求める</div><div class="step-b"><p>\(-x\cos x+\sin x\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> 上端・下端を代入する</div><div class="step-b"><p>\(\left[-x\cos x+\sin x\right]_0^\pi=(\pi+0)-0=\pi\)</p></div></div></div></div>
 <div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ \pi \]<p class="ans-mark">答</p></div></section>
 <!-- 広告枠（下）：AdSense承認後、ここに広告コードを貼る -->
 <p><a class="btn" href="i305.html">← 例題2にもどる</a></p>
-
 </main>
 <footer class="site-f"><div class="wrap">
 <p><a href="about.html">このサイトについて</a>｜<a href="contact.html">お問い合わせ</a>｜<a href="privacy.html">プライバシーポリシー</a></p>
@@ -46,5 +45,6 @@
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],throwOnError:false});
 </script>
+<link rel="stylesheet" href="voice.css"><!--voice--><script type="application/json" id="voice-data">{"parts": [{"id": "k1", "label": "練習問題 2 (1)", "text": "練習問題2の1番。\nインテグラル、ゼロから1、エックスイーの、2エックス、じょう、ディーエックス\nステップ1。\n不定積分の方法を選びます。\nインテグラルエックスイーの、2エックス、じょうディーエックス、は部分積分。\nエフは、エックス、ジーは、イーの、2エックス、じょう\nステップ2。\n不定積分を求めます。\n2分のエックスイーの、2エックス、じょうひく4分の1イーの、2エックス、じょう\nステップ3。\n上端、下端を代入します。\nかっこ、2分のエックスイーの、2エックス、じょうひく4分の1イーの、2エックス、じょう、ゼロから1は、2、分の、イーの、にじょう、ひく、4、分の、イーの、にじょう、たす4分の1。\nこれを計算して、4、分の、イーの、にじょうたす1になります", "h": "d02c345060"}, {"id": "k2", "label": "練習問題 2 (2)", "text": "練習問題2の2番。\nインテグラル、ゼロから1、エックスかっこ、エックスの、にじょうたす2、の、にじょう、ディーエックス\nステップ1。\n不定積分の方法を選びます。\n置換積分。\nティーは、エックスの、にじょうたす2、とおくと、エックスディーエックスは、2分の1ディーティーになります。\nエックス対ゼロから1、のとき、ティー対2から3\nステップ2。\n不定積分を求めます。\nインテグラル、2から3、ティーの、にじょうかける2分の1ディーティーは、かっこ、6、分の、ティーの、さんじょう、2から3になります\nステップ3。\n上端、下端を代入します。\n6、分の、27ひく8は、6分の19になります", "h": "43f3704e18"}, {"id": "k3", "label": "練習問題 2 (3)", "text": "練習問題2の3番。\nインテグラル、ゼロからパイ、エックスサインエックス、ディーエックス\nステップ1。\n不定積分の方法を選びます。\nインテグラルエックスサインエックスディーエックス、は部分積分。\nエフは、エックス、ジーは、サインエックス\nステップ2。\n不定積分を求めます。\nマイナスエックスコサインエックスたすサインエックス\nステップ3。\n上端、下端を代入します。\nかっこ、マイナスエックスコサインエックスたすサインエックス、ゼロの、パイじょうは、かっこ、パイたすゼロ、ひくゼロ。\nこれを計算して、パイになります", "h": "f2daf3f028"}]}</script><!--/voice--><script src="voice.js" defer></script><script src="sfx.js" defer></script><script src="stars.js"></script>
 </body>
 </html>

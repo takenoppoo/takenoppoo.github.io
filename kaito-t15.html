@@ -1,41 +1,40 @@
 <!DOCTYPE html>
+
 <html lang="ja">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" type="image/svg+xml" href="icon/icon-light.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="icon/favicon-32.png">
-<link rel="apple-touch-icon" href="icon/apple-touch-icon.png">
-<link rel="manifest" href="icon/manifest.webmanifest">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<link href="icon/icon-light.svg" rel="icon" type="image/svg+xml"/>
+<link href="icon/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="icon/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon/manifest.webmanifest" rel="manifest"/>
 <title>例題7の練習問題の解答 仮説検定（片側） | 数ラボ</title>
-<meta name="description" content="統計的な推測 仮説検定（片側） の練習問題の解答。手順と答案つき。">
-<link rel="stylesheet" href="katex/katex.min.css">
-<link rel="stylesheet" href="style.css">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259" crossorigin="anonymous"></script>
-<link rel="stylesheet" href="keiryo.css">
-</head>
+<meta content="統計的な推測 仮説検定（片側） の練習問題の解答。手順と答案つき。" name="description"/>
+<link href="katex/katex.min.css" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259"></script>
+<link href="keiryo.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&amp;display=swap" rel="stylesheet"/></head>
 <body>
 <header class="site-h"><div class="wrap">
-<a class="logo" href="index.html"><img src="logo.png" alt="数ラボ（SUU LAB）" width="291" height="108"></a>
+<a class="logo" href="index.html"><img alt="数ラボ（SUU LAB）" height="108" src="logo.png" width="291"/></a>
 <nav><a href="index.html">ホーム</a><a href="about.html">このサイトについて</a><a href="contact.html">お問い合わせ</a></nav>
 </div></header>
 <main class="wrap">
-
 <p class="crumb"><a href="index.html">ホーム</a> ＞ <a href="subject-B.html">数学B</a> ＞ <a href="unit-suitei.html">推定と仮説検定</a> ＞ <a href="t15.html">例題7</a> ＞ 解答（別冊）</p>
 <!-- 広告枠（上）：AdSense承認後、ここに広告コードを貼る -->
-<h1 class="lh"><span class="lbadge">別冊</span><span class="lsub">練習問題 7 の解答　仮説検定（片側）</span></h1><section class="bar navy"><h2>練習問題 7 (1)</h2>
+<h1 class="lh"><span class="lbadge">別冊</span><span class="lsub">練習問題 7 の解答　仮説検定（片側）</span></h1><section class="bar navy" data-v="k1"><h2>練習問題 7 (1)</h2>
 <div class="srow"><div class="stx"><p class="pq">硬貨を100回投げて、表が60回出た。表が出やすいといえるか。有意水準 \(5\%\) の片側検定（\(Z\geqq1.64\)）で検定せよ。</p>
-<p><b>手順</b>　\(H_0\)：\(p=\frac12\)。\(X\sim N(50,\ 5^2)\)。\(Z=\frac{60-50}5=2\)。\(2>1.64\) で棄却域に入る。</p></div></div>
-<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ \text{表が出やすいといえる} \]<p class="ans-mark">答</p></div></section><section class="bar navy"><h2>練習問題 7 (2)</h2>
+<div class="step"><div class="step-h"><span class="badge">STEP 1</span> 帰無仮説と片側の向きを決める</div><div class="step-b"><p>\(H_0\)：\(p=\dfrac12\)。対立仮説は \(p&gt;\dfrac12\)（表が出やすい、片側検定）</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> 分布を決めて標準化する</div><div class="step-b"><p>表の回数 \(X\) は \(B\left(100,\ \dfrac12\right)\)。\(m=50\)、\(\sigma=5\)。\(Z=\dfrac{60-50}{5}=2\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> 棄却域と比べて結論を書く</div><div class="step-b"><p>棄却域は \(Z\geqq1.64\)。\(2&gt;1.64\) で棄却域に入る。\(H_0\) を棄却し、表が出やすいといえる</p></div></div></div></div>
+<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ \text{表が出やすいといえる} \]<p class="ans-mark">答</p></div></section><section class="bar navy" data-v="k2"><h2>練習問題 7 (2)</h2>
 <div class="srow"><div class="stx"><p class="pq">硬貨を100回投げて、表が57回出た。表が出やすいといえるか。有意水準 \(5\%\) の片側検定（\(Z\geqq1.64\)）で検定せよ。</p>
-<p><b>手順</b>　\(H_0\)：\(p=\frac12\)。\(X\sim N(50,\ 5^2)\)。\(Z=\frac{57-50}5=1.4\)。\(1.4<1.64\) で棄却域に入らない。</p></div></div>
-<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ \text{表が出やすいとはいえない} \]<p class="ans-mark">答</p></div></section><section class="bar navy"><h2>練習問題 7 (3)</h2>
+<div class="step"><div class="step-h"><span class="badge">STEP 1</span> 帰無仮説と片側の向きを決める</div><div class="step-b"><p>\(H_0\)：\(p=\dfrac12\)。対立仮説は \(p&gt;\dfrac12\)（表が出やすい、片側検定）</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> 分布を決めて標準化する</div><div class="step-b"><p>表の回数 \(X\) は \(B\left(100,\ \dfrac12\right)\)。\(m=50\)、\(\sigma=5\)。\(Z=\dfrac{57-50}{5}=1.4\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> 棄却域と比べて結論を書く</div><div class="step-b"><p>棄却域は \(Z\geqq1.64\)。\(1.4&lt;1.64\) で棄却域に入らない。表が出やすいとはいえない</p></div></div></div></div>
+<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ \text{表が出やすいとはいえない} \]<p class="ans-mark">答</p></div></section><section class="bar navy" data-v="k3"><h2>練習問題 7 (3)</h2>
 <div class="srow"><div class="stx"><p class="pq">不良率が \(10\%\) の製品を、改良後に400個調べたところ、不良品が28個あった。不良率が下がったといえるか。有意水準 \(5\%\) の片側検定（\(Z\leqq-1.64\)）で検定せよ。</p>
-<p><b>手順</b>　\(H_0\)：\(p=0.1\)。\(m=400\cdot0.1=40,\ \sigma=\sqrt{400\cdot0.1\cdot0.9}=6\)。\(Z=\frac{28-40}6=-2\)。\(-2<-1.64\) で棄却域に入る。</p></div></div>
+<div class="step"><div class="step-h"><span class="badge">STEP 1</span> 帰無仮説と片側の向きを決める</div><div class="step-b"><p>\(H_0\)：\(p=0.1\)。対立仮説は \(p&lt;0.1\)（不良率が下がった、片側検定）</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> 分布を決めて標準化する</div><div class="step-b"><p>不良品の個数 \(X\) は \(B(400,\ 0.1)\)。\(m=400\cdot0.1=40\)、\(\sigma=\sqrt{400\cdot0.1\cdot0.9}=6\)。\(Z=\dfrac{28-40}{6}=-2\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> 棄却域と比べて結論を書く</div><div class="step-b"><p>棄却域は \(Z\leqq-1.64\)。\(-2&lt;-1.64\) で棄却域に入る。\(H_0\) を棄却し、不良率が下がったといえる</p></div></div></div></div>
 <div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ \text{不良率が下がったといえる} \]<p class="ans-mark">答</p></div></section>
 <!-- 広告枠（下）：AdSense承認後、ここに広告コードを貼る -->
 <p><a class="btn" href="t15.html">← 例題7にもどる</a></p>
-
 </main>
 <footer class="site-f"><div class="wrap">
 <p><a href="about.html">このサイトについて</a>｜<a href="contact.html">お問い合わせ</a>｜<a href="privacy.html">プライバシーポリシー</a></p>
@@ -46,5 +45,6 @@
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],throwOnError:false});
 </script>
+<link rel="stylesheet" href="voice.css"><!--voice--><script type="application/json" id="voice-data">{"parts": [{"id": "k1", "label": "練習問題 7 (1)", "text": "練習問題7の1番。\n硬貨を100回投げて、表が60回出た。\n表が出やすいといえるか。\n有意水準、5パーセント、の片側検定（、ゼットが、1点ろくよん以上、）で検定せよ。\nステップ1。\n帰無仮説と片側の向きを決めます。\nエイチゼロ、：、ピーは、2分の1になります。\n対立仮説は、ピーが、2分の1より大きい、（表が出やすい、片側検定）\nステップ2。\n分布を決めて標準化します。\n表の回数、エックス、は、ビーかっこ、100、2分の1。\nエムは、50、シグマは、5。\nゼットは、5、分の、60ひく50。\nこれを計算して、2\nステップ3。\n棄却域と比べて結論を書きます。\n棄却域は、ゼットが、1点ろくよん以上。\n2が、1点ろくよんより大きい、で棄却域に入る。\nエイチゼロ、を棄却し、表が出やすいといえる", "h": "50aae5f607"}, {"id": "k2", "label": "練習問題 7 (2)", "text": "練習問題7の2番。\n硬貨を100回投げて、表が57回出た。\n表が出やすいといえるか。\n有意水準、5パーセント、の片側検定（、ゼットが、1点ろくよん以上、）で検定せよ。\nステップ1。\n帰無仮説と片側の向きを決めます。\nエイチゼロ、：、ピーは、2分の1になります。\n対立仮説は、ピーが、2分の1より大きい、（表が出やすい、片側検定）\nステップ2。\n分布を決めて標準化します。\n表の回数、エックス、は、ビーかっこ、100、2分の1。\nエムは、50、シグマは、5。\nゼットは、5、分の、57ひく50。\nこれを計算して、1点よん\nステップ3。\n棄却域と比べて結論を書きます。\n棄却域は、ゼットが、1点ろくよん以上。\n1点よんが、1点ろくよんより小さい、で棄却域に入らない。\n表が出やすいとはいえない", "h": "b1d40527ee"}, {"id": "k3", "label": "練習問題 7 (3)", "text": "練習問題7の3番。\n不良率が、10パーセント、の製品を、改良後に400個調べたところ、不良品が28個あった。\n不良率が下がったといえるか。\n有意水準、5パーセント、の片側検定（、ゼットが、マイナス1点ろくよん以下、）で検定せよ。\nステップ1。\n帰無仮説と片側の向きを決めます。\nエイチゼロ、：、ピーは、ゼロ点いち。\n対立仮説は、ピーが、ゼロ点いちより小さい、（不良率が下がった、片側検定）\nステップ2。\n分布を決めて標準化します。\n不良品の個数、エックス、は、ビーかっこ、400、ゼロ点いち。\nエムは、400かけるゼロ点いち。\nこれを計算して、40、シグマは、ルート、400かけるゼロ点いちかけるゼロ点きゅう、ここまで。\nこれを計算して、6。\nゼットは、6、分の、28ひく40。\nこれを計算して、マイナス2\nステップ3。\n棄却域と比べて結論を書きます。\n棄却域は、ゼットが、マイナス1点ろくよん以下。\nマイナス2が、マイナス1点ろくよんより小さい、で棄却域に入る。\nエイチゼロ、を棄却し、不良率が下がったといえる", "h": "9676743d69"}]}</script><!--/voice--><script src="voice.js" defer></script><script src="sfx.js" defer></script><script src="stars.js"></script>
 </body>
 </html>

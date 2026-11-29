@@ -1,44 +1,38 @@
 <!DOCTYPE html>
+
 <html lang="ja">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" type="image/svg+xml" href="icon/icon-light.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="icon/favicon-32.png">
-<link rel="apple-touch-icon" href="icon/apple-touch-icon.png">
-<link rel="manifest" href="icon/manifest.webmanifest">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<link href="icon/icon-light.svg" rel="icon" type="image/svg+xml"/>
+<link href="icon/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="icon/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon/manifest.webmanifest" rel="manifest"/>
 <title>例題7 部分積分 | 数ラボ</title>
-<meta name="description" content="部分積分の解き方を、例題・STEP解答・答案の形で解説。練習問題と解答つき。">
-<link rel="stylesheet" href="katex/katex.min.css">
-<link rel="stylesheet" href="style.css">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259" crossorigin="anonymous"></script>
-<link rel="stylesheet" href="keiryo.css">
-</head>
+<meta content="部分積分の解き方を、例題・STEP解答・答案の形で解説。練習問題と解答つき。" name="description"/>
+<link href="katex/katex.min.css" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259"></script>
+<link href="keiryo.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&amp;display=swap" rel="stylesheet"/></head>
 <body>
 <header class="site-h"><div class="wrap">
-<a class="logo" href="index.html"><img src="logo.png" alt="数ラボ（SUU LAB）" width="291" height="108"></a>
+<a class="logo" href="index.html"><img alt="数ラボ（SUU LAB）" height="108" src="logo.png" width="291"/></a>
 <nav><a href="index.html">ホーム</a><a href="about.html">このサイトについて</a><a href="contact.html">お問い合わせ</a></nav>
 </div></header>
 <main class="wrap">
-
 <p class="crumb"><a href="index.html">ホーム</a> ＞ <a href="subject-3.html">数学III</a> ＞ <a href="unit-futei-sekibun.html">不定積分・置換積分・部分積分</a> ＞ 例題7</p>
 <!-- 広告枠（上）：AdSense承認後、ここに広告コードを貼る -->
-
 <h1 class="lh"><span class="lbadge">例題 7</span><span class="lsub">積分法　部分積分</span></h1>
-<div class="qbox"><div class="qt"><p>次の不定積分を求めよ。</p><p>(1) \(\displaystyle\int xe^x\,dx\)　(2) \(\displaystyle\int x\cos x\,dx\)　(3) \(\displaystyle\int\log x\,dx\)</p></div></div>
-<section class="bar navy"><h2>解き方（まず考え方）</h2><p><b>部分積分</b>：</p>
-\[ \int f(x)g'(x)\,dx=f(x)g(x)-\int f'(x)g(x)\,dx \]
-<p>積の形で、<b>微分すると簡単になる方を \(f\)</b>（\(x\) や \(\log x\)）、積分しやすい方を \(g'\)（\(e^x,\ \cos x\)）にする。\(\log x\) は \(1\cdot\log x\) と考える。</p><div class="tip"><span class="tip-h">コツ</span><p>\(f\) と \(g'\) の選び方を逆にすると、積分がかえって難しくなる。「\(x\)・\(\log x\) を \(f\)」と覚える。公式の後ろの積分の符号は \(-\)。</p></div></section>
-<section class="bar navy"><h2>解答</h2><div class="step"><div class="step-h"><span class="badge">STEP 1</span> (1) 分ける</div><div class="step-b"><p>\(f=x,\ g'=e^x\)（\(f'=1,\ g=e^x\)）</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> (1) 公式</div><div class="step-b"><p>\(xe^x-\displaystyle\int e^x\,dx=xe^x-e^x=(x-1)e^x+C\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> (2) 分ける</div><div class="step-b"><p>\(f=x,\ g'=\cos x\)（\(g=\sin x\)）</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 4</span> (2) 公式</div><div class="step-b"><p>\(x\sin x-\displaystyle\int\sin x\,dx=x\sin x+\cos x+C\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 5</span> (3) \(1\cdot\log x\)</div><div class="step-b"><p>\(f=\log x,\ g'=1\)（\(f'=\dfrac1x,\ g=x\)）</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 6</span> (3) 公式</div><div class="step-b"><p>\(x\log x-\displaystyle\int x\cdot\dfrac1x\,dx=x\log x-x+C\)</p></div></div></section>
-<div class="abox"><p class="ah">【答案（テストに書く形）】 </p>\[ (1)\ (x-1)e^x+C\quad(2)\ x\sin x+\cos x+C\quad(3)\ x\log x-x+C \]<p class="ans-mark">答</p></div>
-<section class="bar navy"><h2>練習問題 7</h2><p class="pask-h">次を求めよ。</p><ol class="prac"><li>\(\displaystyle\int xe^{2x}\,dx\)</li><li>\(\displaystyle\int x\sin x\,dx\)</li><li>\(\displaystyle\int x\log x\,dx\)</li></ol></section>
-
+<div class="qbox" data-v="q"><div class="qt"><p>次の不定積分を求めよ。</p><p>(1) \(\displaystyle\int xe^x\,dx\)　(2) \(\displaystyle\int x\cos x\,dx\)　(3) \(\displaystyle\int\log x\,dx\)</p></div></div>
+<section class="bar navy" data-v="h"><h2>使う公式とコツ</h2><div class="tip"><span class="tip-h">公式</span><p><b>部分積分</b>：</p>\[ \int f(x)g'(x)\,dx=f(x)g(x)-\int f'(x)g(x)\,dx \]<p>積の形で、<b>微分すると簡単になる方を \(f\)</b>（\(x\) や \(\log x\)）、積分しやすい方を \(g'\)（\(e^x,\ \cos x\)）にする。\(\log x\) は \(1\cdot\log x\) と考える。</p></div><div class="tip"><span class="tip-h">コツ</span><p>\(f\) と \(g'\) の選び方を逆にすると、積分がかえって難しくなる。「\(x\)・\(\log x\) を \(f\)」と覚える。公式の後ろの積分の符号は \(-\)。</p></div></section>
+<section class="bar navy"><h2>解答</h2><div class="step" data-v="s1"><div class="step-h"><span class="badge">STEP 1</span> (1) 分ける</div><div class="step-b"><p>\(f=x,\ g'=e^x\)（\(f'=1,\ g=e^x\)）</p></div></div><div class="step" data-v="s2"><div class="step-h"><span class="badge">STEP 2</span> (1) 公式</div><div class="step-b"><p>\(xe^x-\displaystyle\int e^x\,dx=xe^x-e^x=(x-1)e^x+C\)</p></div></div><div class="step" data-v="s3"><div class="step-h"><span class="badge">STEP 3</span> (2) 分ける</div><div class="step-b"><p>\(f=x,\ g'=\cos x\)（\(g=\sin x\)）</p></div></div><div class="step" data-v="s4"><div class="step-h"><span class="badge">STEP 4</span> (2) 公式</div><div class="step-b"><p>\(x\sin x-\displaystyle\int\sin x\,dx=x\sin x+\cos x+C\)</p></div></div><div class="step" data-v="s5"><div class="step-h"><span class="badge">STEP 5</span> (3) \(1\cdot\log x\)</div><div class="step-b"><p>\(f=\log x,\ g'=1\)（\(f'=\dfrac1x,\ g=x\)）</p></div></div><div class="step" data-v="s6"><div class="step-h"><span class="badge">STEP 6</span> (3) 公式</div><div class="step-b"><p>\(x\log x-\displaystyle\int x\cdot\dfrac1x\,dx=x\log x-x+C\)</p></div></div></section>
+<div class="abox" data-v="a"><p class="ah">【答案（テストに書く形）】 </p>\[ (1)\ (x-1)e^x+C\quad(2)\ x\sin x+\cos x+C\quad(3)\ x\log x-x+C \]<p class="ans-mark">答</p></div>
+<section class="bar navy"><h2>練習問題 7</h2><p class="pask-h">次を求めよ。</p><ol class="prac"><li data-v="p1">\(\displaystyle\int xe^{2x}\,dx\)</li><li data-v="p2">\(\displaystyle\int x\sin x\,dx\)</li><li data-v="p3">\(\displaystyle\int x\log x\,dx\)</li></ol></section>
 <p><a class="btn" href="kaito-i303.html">解答を見る（別冊）</a></p>
 <!-- 広告枠（中）：AdSense承認後、ここに広告コードを貼る -->
 <nav class="pn"><a href="i310.html">← 前の例題</a><a href="i312.html">次の例題 →</a></nav>
 <!-- 広告枠（下）：AdSense承認後、ここに広告コードを貼る -->
-<p class="dl">PDF：<a href="pdf/i3-mondai.pdf">問題編（積分法・全ページ）</a>　<a href="pdf/i3-bessatsu.pdf">別冊 練習問題の解答</a></p>
-
 </main>
 <footer class="site-f"><div class="wrap">
 <p><a href="about.html">このサイトについて</a>｜<a href="contact.html">お問い合わせ</a>｜<a href="privacy.html">プライバシーポリシー</a></p>
@@ -49,5 +43,6 @@
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],throwOnError:false});
 </script>
+<link rel="stylesheet" href="voice.css"><!--voice--><script type="application/json" id="voice-data">{"parts": [{"id": "q", "label": "問題", "text": "例題7。\n部分積分\n次の不定積分を求めます。\n(1)、インテグラルエックスイーの、エックスじょう、ディーエックス、(2)、インテグラルエックスコサインエックス、ディーエックス、(3)、インテグラルログエックス、ディーエックス。", "h": "e5a2812534"}, {"id": "h", "label": "考え方", "text": "使う公式とコツです。\n公式。\n部分積分：\nインテグラルエフかっこ、エックス、ジーダッシュかっこ、エックス、ディーエックスは、エフかっこ、エックス、ジーかっこ、エックス、ひくインテグラルエフダッシュかっこ、エックス、ジーかっこ、エックス、ディーエックス、積の形で、微分すると簡単になる方を、エフ、（、エックス、や、ログエックス、）、積分しやすい方を、ジーダッシュ、（、イーの、エックスじょう、コサインエックス、）にする。\nログエックス、は、1かけるログエックス、と考える。\nコツ。\nエフ、と、ジーダッシュ、の選び方を逆にすると、積分がかえって難しくなる。\n「、エックス、ログエックス、を、エフ、」と覚える。\n公式の後ろの積分の符号は、マイナス。", "h": "0ae1b009c6"}, {"id": "s1", "label": "STEP 1", "text": "ステップ1。\n(1)分けます。\nエフは、エックス、ジーダッシュは、イーの、エックスじょう、（、エフダッシュは、1、ジーは、イーの、エックスじょうになります、）", "h": "7fa354ab09"}, {"id": "s2", "label": "STEP 2", "text": "ステップ2。\n(1)公式。\nエックスイーの、エックスじょうひくインテグラルイーの、エックスじょうディーエックスは、エックスイーの、エックスじょうひくイーの、エックスじょう。\nこれを計算して、かっこ、エックスひく1、イーの、エックスじょうたすシーになります", "h": "0ea671e51d"}, {"id": "s3", "label": "STEP 3", "text": "ステップ3。\n(2)分けます。\nエフは、エックス、ジーダッシュは、コサインエックス、（、ジーは、サインエックス、）", "h": "44cec9dd45"}, {"id": "s4", "label": "STEP 4", "text": "ステップ4。\n(2)公式。\nエックスサインエックスひくインテグラルサインエックスディーエックスは、エックスサインエックスたすコサインエックスたすシーになります", "h": "33c4c18a60"}, {"id": "s5", "label": "STEP 5", "text": "ステップ5。\n(3)、1かけるログエックス。\nエフは、ログエックス、ジーダッシュは、1、（、エフダッシュは、エックス分の1、ジーは、エックスになります、）", "h": "1068de96d1"}, {"id": "s6", "label": "STEP 6", "text": "ステップ6。\n(3)公式。\nエックスログエックスひくインテグラルエックスかけるエックス分の1ディーエックスは、エックスログエックスひくエックスたすシーになります", "h": "9fdd56da55"}, {"id": "a", "label": "答案", "text": "答案は、1番、かっこ、エックスひく1、イーの、エックスじょうたすシー、2番、エックスサインエックスたすコサインエックスたすシー、3番、エックスログエックスひくエックスたすシー", "h": "1ca38a22b3"}, {"id": "p1", "label": "練習1", "text": "練習問題、1。\nインテグラルエックスイーの、2エックス、じょう、ディーエックス", "h": "8751d75e82"}, {"id": "p2", "label": "練習2", "text": "練習問題、2。\nインテグラルエックスサインエックス、ディーエックス", "h": "b03749c8a4"}, {"id": "p3", "label": "練習3", "text": "練習問題、3。\nインテグラルエックスログエックス、ディーエックス", "h": "ab637f1529"}]}</script><!--/voice--><script src="voice.js" defer></script><script src="sfx.js" defer></script><script src="stars.js"></script>
 </body>
 </html>

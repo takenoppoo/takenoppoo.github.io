@@ -1,41 +1,40 @@
 <!DOCTYPE html>
+
 <html lang="ja">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" type="image/svg+xml" href="icon/icon-light.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="icon/favicon-32.png">
-<link rel="apple-touch-icon" href="icon/apple-touch-icon.png">
-<link rel="manifest" href="icon/manifest.webmanifest">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<link href="icon/icon-light.svg" rel="icon" type="image/svg+xml"/>
+<link href="icon/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="icon/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon/manifest.webmanifest" rel="manifest"/>
 <title>例題3の練習問題の解答 順列（並べ方） | 数ラボ</title>
-<meta name="description" content="場合の数と確率 順列（並べ方） の練習問題の解答。手順と答案つき。">
-<link rel="stylesheet" href="katex/katex.min.css">
-<link rel="stylesheet" href="style.css">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259" crossorigin="anonymous"></script>
-<link rel="stylesheet" href="keiryo.css">
-</head>
+<meta content="場合の数と確率 順列（並べ方） の練習問題の解答。手順と答案つき。" name="description"/>
+<link href="katex/katex.min.css" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259"></script>
+<link href="keiryo.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&amp;display=swap" rel="stylesheet"/></head>
 <body>
 <header class="site-h"><div class="wrap">
-<a class="logo" href="index.html"><img src="logo.png" alt="数ラボ（SUU LAB）" width="291" height="108"></a>
+<a class="logo" href="index.html"><img alt="数ラボ（SUU LAB）" height="108" src="logo.png" width="291"/></a>
 <nav><a href="index.html">ホーム</a><a href="about.html">このサイトについて</a><a href="contact.html">お問い合わせ</a></nav>
 </div></header>
 <main class="wrap">
-
 <p class="crumb"><a href="index.html">ホーム</a> ＞ <a href="subject-A.html">数学A</a> ＞ <a href="unit-kazu.html">場合の数（順列・組合せ）</a> ＞ <a href="bak02.html">例題3</a> ＞ 解答（別冊）</p>
 <!-- 広告枠（上）：AdSense承認後、ここに広告コードを貼る -->
-<h1 class="lh"><span class="lbadge">別冊</span><span class="lsub">練習問題 3 の解答　順列（並べ方）</span></h1><section class="bar navy"><h2>練習問題 3 (1)</h2>
+<h1 class="lh"><span class="lbadge">別冊</span><span class="lsub">練習問題 3 の解答　順列（並べ方）</span></h1><section class="bar navy" data-v="k1"><h2>練習問題 3 (1)</h2>
 <div class="srow"><div class="stx"><p class="pq">6人から4人を選んで1列に並べる並べ方は何通りか。</p>
-<p><b>手順</b>　\({}_6\mathrm P_4=6\cdot5\cdot4\cdot3=360\)。</p></div></div>
-<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ 360 \]<p class="ans-mark">答</p></div></section><section class="bar navy"><h2>練習問題 3 (2)</h2>
+<div class="step"><div class="step-h"><span class="badge">STEP 1</span> 何を並べるか決める</div><div class="step-b"><p>\(6\) 人から \(4\) 人を選んで並べるので順列 \({}_6\mathrm P_4\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> 公式に入れる</div><div class="step-b"><p>\({}_6\mathrm P_4=6\times5\times4\times3\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> 計算して答える</div><div class="step-b"><p>\(360\) 通り</p></div></div></div></div>
+<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ 360 \]<p class="ans-mark">答</p></div></section><section class="bar navy" data-v="k2"><h2>練習問題 3 (2)</h2>
 <div class="srow"><div class="stx"><p class="pq">男子4人、女子2人が1列に並ぶとき、女子2人が隣り合う並べ方は何通りか。</p>
-<p><b>手順</b>　女子2人を1組にして5つの並べ方 \(5!=120\)、中の並べ方 \(2!=2\)。\(120\times2=240\)。</p></div></div>
-<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ 240 \]<p class="ans-mark">答</p></div></section><section class="bar navy"><h2>練習問題 3 (3)</h2>
+<div class="step"><div class="step-h"><span class="badge">STEP 1</span> 何を並べるか決める</div><div class="step-b"><p>女子 \(2\) 人を1組にまとめて考える。男子 \(4\) 人と合わせて \(5\) 個の並べ方 \(5!\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> 公式に入れる</div><div class="step-b"><p>組の中の女子 \(2\) 人の並び方は \(2!\)。\(5!\times2!=120\times2\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> 計算して答える</div><div class="step-b"><p>\(240\) 通り</p></div></div></div></div>
+<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ 240 \]<p class="ans-mark">答</p></div></section><section class="bar navy" data-v="k3"><h2>練習問題 3 (3)</h2>
 <div class="srow"><div class="stx"><p class="pq">7人が円形のテーブルに座る座り方は何通りか。</p>
-<p><b>手順</b>　\((7-1)!=720\)。</p></div></div>
+<div class="step"><div class="step-h"><span class="badge">STEP 1</span> 何を並べるか決める</div><div class="step-b"><p>円順列は、1人を固定して残りを並べる。\(n\) 人で \((n-1)!\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> 公式に入れる</div><div class="step-b"><p>\((7-1)!=6!\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> 計算して答える</div><div class="step-b"><p>\(720\) 通り</p></div></div></div></div>
 <div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ 720 \]<p class="ans-mark">答</p></div></section>
 <!-- 広告枠（下）：AdSense承認後、ここに広告コードを貼る -->
 <p><a class="btn" href="bak02.html">← 例題3にもどる</a></p>
-
 </main>
 <footer class="site-f"><div class="wrap">
 <p><a href="about.html">このサイトについて</a>｜<a href="contact.html">お問い合わせ</a>｜<a href="privacy.html">プライバシーポリシー</a></p>
@@ -46,5 +45,6 @@
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],throwOnError:false});
 </script>
+<link rel="stylesheet" href="voice.css"><!--voice--><script type="application/json" id="voice-data">{"parts": [{"id": "k1", "label": "練習問題 3 (1)", "text": "練習問題3の1番。\n6人から4人を選んで1列に並べる並べ方は何通りか。\nステップ1。\n何を並べるか決めます。\n6、人から、4、人を選んで並べるので順列、6ピー4\nステップ2。\n公式に入れます。\n6ピー4は、6かける5かける4かける3になります\nステップ3。\n計算して答える。\n360、通り", "h": "78ae713e08"}, {"id": "k2", "label": "練習問題 3 (2)", "text": "練習問題3の2番。\n男子4人、女子2人が1列に並ぶとき、女子2人が隣り合う並べ方は何通りか。\nステップ1。\n何を並べるか決めます。\n女子、2、人を1組にまとめて考える。\n男子、4、人と合わせて、5、個の並べ方、5の階乗\nステップ2。\n公式に入れます。\n組の中の女子、2、人の並び方は、2の階乗。\n5の階乗かける2の階乗は、120かける2になります\nステップ3。\n計算して答える。\n240、通り", "h": "98b42e8e49"}, {"id": "k3", "label": "練習問題 3 (3)", "text": "練習問題3の3番。\n7人が円形のテーブルに座る座り方は何通りか。\nステップ1。\n何を並べるか決めます。\n円順列は、1人を固定して残りを並べる。\nエヌ、人で、かっこ、エヌひく1、の階乗\nステップ2。\n公式に入れます。\nかっこ、7ひく1、の階乗は、6の階乗\nステップ3。\n計算して答える。\n720、通り", "h": "c3d18e6851"}]}</script><!--/voice--><script src="voice.js" defer></script><script src="sfx.js" defer></script><script src="stars.js"></script>
 </body>
 </html>

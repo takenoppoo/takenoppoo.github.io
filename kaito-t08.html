@@ -1,41 +1,40 @@
 <!DOCTYPE html>
+
 <html lang="ja">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" type="image/svg+xml" href="icon/icon-light.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="icon/favicon-32.png">
-<link rel="apple-touch-icon" href="icon/apple-touch-icon.png">
-<link rel="manifest" href="icon/manifest.webmanifest">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<link href="icon/icon-light.svg" rel="icon" type="image/svg+xml"/>
+<link href="icon/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="icon/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon/manifest.webmanifest" rel="manifest"/>
 <title>例題5の練習問題の解答 二項分布の正規近似 | 数ラボ</title>
-<meta name="description" content="統計的な推測 二項分布の正規近似 の練習問題の解答。手順と答案つき。">
-<link rel="stylesheet" href="katex/katex.min.css">
-<link rel="stylesheet" href="style.css">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259" crossorigin="anonymous"></script>
-<link rel="stylesheet" href="keiryo.css">
-</head>
+<meta content="統計的な推測 二項分布の正規近似 の練習問題の解答。手順と答案つき。" name="description"/>
+<link href="katex/katex.min.css" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259"></script>
+<link href="keiryo.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&amp;display=swap" rel="stylesheet"/></head>
 <body>
 <header class="site-h"><div class="wrap">
-<a class="logo" href="index.html"><img src="logo.png" alt="数ラボ（SUU LAB）" width="291" height="108"></a>
+<a class="logo" href="index.html"><img alt="数ラボ（SUU LAB）" height="108" src="logo.png" width="291"/></a>
 <nav><a href="index.html">ホーム</a><a href="about.html">このサイトについて</a><a href="contact.html">お問い合わせ</a></nav>
 </div></header>
 <main class="wrap">
-
 <p class="crumb"><a href="index.html">ホーム</a> ＞ <a href="subject-B.html">数学B</a> ＞ <a href="unit-nikou.html">二項分布・正規分布</a> ＞ <a href="t08.html">例題5</a> ＞ 解答（別冊）</p>
 <!-- 広告枠（上）：AdSense承認後、ここに広告コードを貼る -->
-<h1 class="lh"><span class="lbadge">別冊</span><span class="lsub">練習問題 5 の解答　二項分布の正規近似</span></h1><section class="bar navy"><h2>練習問題 5 (1)</h2>
+<h1 class="lh"><span class="lbadge">別冊</span><span class="lsub">練習問題 5 の解答　二項分布の正規近似</span></h1><section class="bar navy" data-v="k1"><h2>練習問題 5 (1)</h2>
 <div class="srow"><div class="stx"><p class="pq">1枚の硬貨を400回投げて、表が出る回数を \(X\) とする。\(P(X\geqq215)\) を正規分布で近似して求めよ。ただし \(p(1.5)=0.4332\)</p>
-<p><b>手順</b>　\(X\sim B\left(400,\ \frac12\right)\)：\(m=200,\ \sigma^2=400\cdot\frac12\cdot\frac12=100,\ \sigma=10\)。\(X=215\to Z=1.5\)。\(P(Z\geqq1.5)=0.5-0.4332=0.0668\)。</p></div></div>
-<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ 0.0668 \]<p class="ans-mark">答</p></div></section><section class="bar navy"><h2>練習問題 5 (2)</h2>
+<div class="step"><div class="step-h"><span class="badge">STEP 1</span> 平均と標準偏差を求める</div><div class="step-b"><p>\(X\sim B\left(400,\ \dfrac12\right)\)。\(m=400\cdot\dfrac12=200\)、\(\sigma^2=400\cdot\dfrac12\cdot\dfrac12=100\)、\(\sigma=10\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> 正規分布で近似して標準化する</div><div class="step-b"><p>\(N(200,\ 10^2)\) で近似し、\(Z=\dfrac{X-200}{10}\)。\(X=215\) のとき \(Z=1.5\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> 裾の確率を求める</div><div class="step-b"><p>\(P(X\geqq215)\fallingdotseq P(Z\geqq1.5)=0.5-p(1.5)=0.5-0.4332=0.0668\)</p></div></div></div></div>
+<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ 0.0668 \]<p class="ans-mark">答</p></div></section><section class="bar navy" data-v="k2"><h2>練習問題 5 (2)</h2>
 <div class="srow"><div class="stx"><p class="pq">1枚の硬貨を100回投げて、表が出る回数を \(X\) とする。\(P(40\leqq X\leqq55)\) を正規分布で近似して求めよ。ただし \(p(1)=0.3413\), \(p(2)=0.4772\)</p>
-<p><b>手順</b>　\(X\sim B\left(100,\ \frac12\right)\)：\(m=50,\ \sigma^2=25,\ \sigma=5\)。\(X=40\to Z=-2\)、\(X=55\to Z=1\)。\(P(-2\leqq Z\leqq1)=p(2)+p(1)=0.4772+0.3413=0.8185\)。</p></div></div>
-<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ 0.8185 \]<p class="ans-mark">答</p></div></section><section class="bar navy"><h2>練習問題 5 (3)</h2>
+<div class="step"><div class="step-h"><span class="badge">STEP 1</span> 平均と標準偏差を求める</div><div class="step-b"><p>\(X\sim B\left(100,\ \dfrac12\right)\)。\(m=50\)、\(\sigma^2=100\cdot\dfrac12\cdot\dfrac12=25\)、\(\sigma=5\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> 正規分布で近似して標準化する</div><div class="step-b"><p>\(Z=\dfrac{X-50}{5}\)。\(X=40\) のとき \(Z=-2\)、\(X=55\) のとき \(Z=1\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> 裾の確率を求める</div><div class="step-b"><p>\(P(40\leqq X\leqq55)\fallingdotseq P(-2\leqq Z\leqq1)=p(2)+p(1)=0.4772+0.3413=0.8185\)</p></div></div></div></div>
+<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ 0.8185 \]<p class="ans-mark">答</p></div></section><section class="bar navy" data-v="k3"><h2>練習問題 5 (3)</h2>
 <div class="srow"><div class="stx"><p class="pq">不良品率 \(20\%\) の製品を400個調べ、不良品の個数を \(X\) とする。\(P(X\leqq72)\) を正規分布で近似して求めよ。ただし \(p(1)=0.3413\)</p>
-<p><b>手順</b>　\(X\sim B(400,\ 0.2)\)：\(m=80,\ \sigma^2=400\cdot0.2\cdot0.8=64,\ \sigma=8\)。\(X=72\to Z=-1\)。\(P(Z\leqq-1)=0.5-p(1)=0.5-0.3413=0.1587\)。</p></div></div>
+<div class="step"><div class="step-h"><span class="badge">STEP 1</span> 平均と標準偏差を求める</div><div class="step-b"><p>\(X\sim B(400,\ 0.2)\)。\(m=400\times0.2=80\)、\(\sigma^2=400\times0.2\times0.8=64\)、\(\sigma=8\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> 正規分布で近似して標準化する</div><div class="step-b"><p>\(Z=\dfrac{X-80}{8}\)。\(X=72\) のとき \(Z=-1\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> 裾の確率を求める</div><div class="step-b"><p>\(P(X\leqq72)\fallingdotseq P(Z\leqq-1)=P(Z\geqq1)=0.5-p(1)=0.5-0.3413=0.1587\)</p></div></div></div></div>
 <div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ 0.1587 \]<p class="ans-mark">答</p></div></section>
 <!-- 広告枠（下）：AdSense承認後、ここに広告コードを貼る -->
 <p><a class="btn" href="t08.html">← 例題5にもどる</a></p>
-
 </main>
 <footer class="site-f"><div class="wrap">
 <p><a href="about.html">このサイトについて</a>｜<a href="contact.html">お問い合わせ</a>｜<a href="privacy.html">プライバシーポリシー</a></p>
@@ -46,5 +45,6 @@
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],throwOnError:false});
 </script>
+<link rel="stylesheet" href="voice.css"><!--voice--><script type="application/json" id="voice-data">{"parts": [{"id": "k1", "label": "練習問題 5 (1)", "text": "練習問題5の1番。\n1枚の硬貨を400回投げて、表が出る回数を、エックス、とする。\nピーかっこ、エックスが、215、以上、を正規分布で近似して求めよ。\nただし、ピーかっこ、1点ご、イコール、ゼロ点よんさんさんに\nステップ1。\n平均と標準偏差を求めます。\nエックス相似ビーかっこ、400、2分の1。\nエムは、400かける2分の1。\nこれを計算して、200、シグマの、にじょうは、400かける2分の1かける2分の1。\nこれを計算して、100、シグマは、10\nステップ2。\n正規分布で近似して標準化します。\nエヌかっこ、200、10の、にじょう、で近似し、ゼットは、10、分の、エックスひく200になります。\nエックスは、215、のとき、ゼットは、1点ご\nステップ3。\n裾の確率を求めます。\n215、ほぼ、ピーかっこ、ゼットが、1点ご、以上、ピーかっこ、エックス以下は、ゼロ点ごひくピーかっこ、1点ご。\nゼロ点ごひくゼロ点よんさんさんに。\nこれを計算して、ゼロ点ゼロろくろくはち", "h": "7ff5512c63"}, {"id": "k2", "label": "練習問題 5 (2)", "text": "練習問題5の2番。\n1枚の硬貨を100回投げて、表が出る回数を、エックス、とする。\nエックスが、ピーかっこ、40以上55、以下、を正規分布で近似して求めよ。\nただし、ピーかっこ、1、イコール、ゼロ点さんよんいちさん、ピーかっこ、2、イコール、ゼロ点よんななななに\nステップ1。\n平均と標準偏差を求めます。\nエックス相似ビーかっこ、100、2分の1。\nエムは、50、シグマの、にじょうは、100かける2分の1かける2分の1。\nこれを計算して、25、シグマは、5\nステップ2。\n正規分布で近似して標準化します。\nゼットは、5、分の、エックスひく50になります。\nエックスは、40、のとき、ゼットは、マイナス2、エックスは、55、のとき、ゼットは、1\nステップ3。\n裾の確率を求めます。\nピーかっこ、40、小なりイコール、エックス、小なりイコール、55、ほぼ、ピーかっこ、マイナス2、小なりイコール、ゼット、小なりイコール、1、は、ピーかっこ、2、たすピーかっこ、1。\nゼロ点よんななななにたすゼロ点さんよんいちさん。\nこれを計算して、ゼロ点はちいちはちご", "h": "39a1a7aedf"}, {"id": "k3", "label": "練習問題 5 (3)", "text": "練習問題5の3番。\n不良品率、20パーセント、の製品を400個調べ、不良品の個数を、エックス、とする。\nピーかっこ、エックスが、72、以下、を正規分布で近似して求めよ。\nただし、ピーかっこ、1、イコール、ゼロ点さんよんいちさん\nステップ1。\n平均と標準偏差を求めます。\nエックス相似ビーかっこ、400、ゼロ点に。\nエムは、400かけるゼロ点に。\nこれを計算して、80、シグマの、にじょうは、400かけるゼロ点にかけるゼロ点はち。\nこれを計算して、64、シグマは、8\nステップ2。\n正規分布で近似して標準化します。\nゼットは、8、分の、エックスひく80になります。\nエックスは、72、のとき、ゼットは、マイナス1\nステップ3。\n裾の確率を求めます。\n72、ほぼ、ピーかっこ、ゼットが、ピーかっこ、エックス以上マイナス1、以下は、ピーかっこ、ゼットが、1、以上。\nゼロ点ごひくピーかっこ、1。\nゼロ点ごひくゼロ点さんよんいちさん。\nこれを計算して、ゼロ点いちごはちなな", "h": "d500ea48d9"}]}</script><!--/voice--><script src="voice.js" defer></script><script src="sfx.js" defer></script><script src="stars.js"></script>
 </body>
 </html>

@@ -1,42 +1,38 @@
 <!DOCTYPE html>
+
 <html lang="ja">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" type="image/svg+xml" href="icon/icon-light.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="icon/favicon-32.png">
-<link rel="apple-touch-icon" href="icon/apple-touch-icon.png">
-<link rel="manifest" href="icon/manifest.webmanifest">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<link href="icon/icon-light.svg" rel="icon" type="image/svg+xml"/>
+<link href="icon/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="icon/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon/manifest.webmanifest" rel="manifest"/>
 <title>例題4 独立な試行・反復試行 | 数ラボ</title>
-<meta name="description" content="独立な試行・反復試行の解き方を、例題・STEP解答・答案の形で解説。練習問題と解答つき。">
-<link rel="stylesheet" href="katex/katex.min.css">
-<link rel="stylesheet" href="style.css">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259" crossorigin="anonymous"></script>
-<link rel="stylesheet" href="keiryo.css">
-</head>
+<meta content="独立な試行・反復試行の解き方を、例題・STEP解答・答案の形で解説。練習問題と解答つき。" name="description"/>
+<link href="katex/katex.min.css" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259"></script>
+<link href="keiryo.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&amp;display=swap" rel="stylesheet"/></head>
 <body>
 <header class="site-h"><div class="wrap">
-<a class="logo" href="index.html"><img src="logo.png" alt="数ラボ（SUU LAB）" width="291" height="108"></a>
+<a class="logo" href="index.html"><img alt="数ラボ（SUU LAB）" height="108" src="logo.png" width="291"/></a>
 <nav><a href="index.html">ホーム</a><a href="about.html">このサイトについて</a><a href="contact.html">お問い合わせ</a></nav>
 </div></header>
 <main class="wrap">
-
 <p class="crumb"><a href="index.html">ホーム</a> ＞ <a href="subject-A.html">数学A</a> ＞ <a href="unit-kakuritsu-a.html">確率</a> ＞ 例題4</p>
 <!-- 広告枠（上）：AdSense承認後、ここに広告コードを貼る -->
-
 <h1 class="lh"><span class="lbadge">例題 4</span><span class="lsub">場合の数と確率　独立な試行・反復試行</span></h1>
-<div class="qbox"><div class="qt"><p>(1) さいころ1個と硬貨1枚を同時に投げるとき、さいころが6の目で、硬貨が表になる確率を求めよ。<br>(2) さいころを4回投げるとき、1の目がちょうど2回出る確率を求めよ。</p></div></div>
-<section class="bar navy"><h2>解き方（まず考え方）</h2><ul><li><b>独立な試行</b>：互いの結果が影響しない試行。それぞれの事象が起こる確率の<b>積</b>。</li><li><b>反復試行</b>：1回の確率が \(p\) の試行を \(n\) 回くり返して、ちょうど \(r\) 回起こる確率は \({}_n\mathrm C_r\,p^r(1-p)^{n-r}\)</li></ul><div class="tip"><span class="tip-h">コツ</span><p>反復試行の公式の \({}_n\mathrm C_r\) は「どの回に起こるか」の選び方。\(p^r(1-p)^{n-r}\) の指数の合計が \(n\) になっているか確認する。</p></div></section>
-<section class="bar navy"><h2>解答</h2><div class="step"><div class="step-h"><span class="badge">STEP 1</span> (1) 積</div><div class="step-b"><p>\(\dfrac16\times\dfrac12=\dfrac1{12}\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> (2) \(n,\ p,\ r\) を決める</div><div class="step-b"><p>\(n=4\)、1の目が出る確率 \(p=\dfrac16\)、\(r=2\)。</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> (2) 公式にあてはめる</div><div class="step-b"><p>\({}_4\mathrm C_2\left(\dfrac16\right)^2\left(\dfrac56\right)^2=6\cdot\dfrac{25}{1296}=\dfrac{25}{216}\)</p></div></div></section>
-<div class="abox"><p class="ah">【答案（テストに書く形）】 </p>\[ (1)\ \frac16\cdot\frac12=\frac1{12}\qquad(2)\ {}_4\mathrm C_2\left(\frac16\right)^2\left(\frac56\right)^2=\frac{25}{216} \]<p class="ans-mark">答</p></div>
-<section class="bar navy"><h2>練習問題 4</h2><ol class="prac"><li>さいころを2回投げるとき、2回とも偶数の目が出る確率を求めよ。</li><li>硬貨を5回投げるとき、表がちょうど3回出る確率を求めよ。</li><li>当たる確率が \(\dfrac13\) のくじを、引いては元にもどして4回引くとき、ちょうど2回当たる確率を求めよ。</li></ol></section>
-
+<div class="qbox" data-v="q"><div class="qt"><p>(1) さいころ1個と硬貨1枚を同時に投げるとき、さいころが6の目で、硬貨が表になる確率を求めよ。<br/>(2) さいころを4回投げるとき、1の目がちょうど2回出る確率を求めよ。</p></div></div>
+<section class="bar navy" data-v="h"><h2>使う公式とコツ</h2><div class="tip"><span class="tip-h">公式</span><ul><li><b>独立な試行</b>：互いの結果が影響しない試行。それぞれの事象が起こる確率の<b>積</b>。</li><li><b>反復試行</b>：1回の確率が \(p\) の試行を \(n\) 回くり返して、ちょうど \(r\) 回起こる確率は \({}_n\mathrm C_r\,p^r(1-p)^{n-r}\)</li></ul></div><div class="tip"><span class="tip-h">コツ</span><p>反復試行の公式の \({}_n\mathrm C_r\) は「どの回に起こるか」の選び方。\(p^r(1-p)^{n-r}\) の指数の合計が \(n\) になっているか確認する。</p></div></section>
+<section class="bar navy"><h2>解答</h2><div class="step" data-v="s1"><div class="step-h"><span class="badge">STEP 1</span> (1) 積</div><div class="step-b"><p>\(\dfrac16\times\dfrac12=\dfrac1{12}\)</p></div></div><div class="step" data-v="s2"><div class="step-h"><span class="badge">STEP 2</span> (2) \(n,\ p,\ r\) を決める</div><div class="step-b"><p>\(n=4\)、1の目が出る確率 \(p=\dfrac16\)、\(r=2\)。</p></div></div><div class="step" data-v="s3"><div class="step-h"><span class="badge">STEP 3</span> (2) 公式にあてはめる</div><div class="step-b"><p>\({}_4\mathrm C_2\left(\dfrac16\right)^2\left(\dfrac56\right)^2=6\cdot\dfrac{25}{1296}=\dfrac{25}{216}\)</p></div></div></section>
+<div class="abox" data-v="a"><p class="ah">【答案（テストに書く形）】 </p>\[ (1)\ \frac16\cdot\frac12=\frac1{12}\qquad(2)\ {}_4\mathrm C_2\left(\frac16\right)^2\left(\frac56\right)^2=\frac{25}{216} \]<p class="ans-mark">答</p></div>
+<section class="bar navy"><h2>練習問題 4</h2><ol class="prac"><li data-v="p1">さいころを2回投げるとき、2回とも偶数の目が出る確率を求めよ。</li><li data-v="p2">硬貨を5回投げるとき、表がちょうど3回出る確率を求めよ。</li><li data-v="p3">当たる確率が \(\dfrac13\) のくじを、引いては元にもどして4回引くとき、ちょうど2回当たる確率を求めよ。</li></ol></section>
 <p><a class="btn" href="kaito-bak06.html">解答を見る（別冊）</a></p>
 <!-- 広告枠（中）：AdSense承認後、ここに広告コードを貼る -->
 <nav class="pn"><a href="bak13.html">← 前の例題</a><a href="bak23.html">次の例題 →</a></nav>
 <!-- 広告枠（下）：AdSense承認後、ここに広告コードを貼る -->
-<p class="dl">PDF：<a href="pdf/bak-mondai.pdf">問題編（場合の数と確率・全ページ）</a>　<a href="pdf/bak-bessatsu.pdf">別冊 練習問題の解答</a></p>
-
 </main>
 <footer class="site-f"><div class="wrap">
 <p><a href="about.html">このサイトについて</a>｜<a href="contact.html">お問い合わせ</a>｜<a href="privacy.html">プライバシーポリシー</a></p>
@@ -47,5 +43,6 @@
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],throwOnError:false});
 </script>
+<link rel="stylesheet" href="voice.css"><!--voice--><script type="application/json" id="voice-data">{"parts": [{"id": "q", "label": "問題", "text": "例題4。\n独立な試行・反復試行\n(1)さいころ1個と硬貨1枚を同時に投げるとき、さいころが6の目で、硬貨が表になる確率を求めます。\n(2)さいころを4回投げるとき、1の目がちょうど2回出る確率を求めます。", "h": "0b6abc9f39"}, {"id": "h", "label": "考え方", "text": "使う公式とコツです。\n公式。\n独立な試行：互いの結果が影響しない試行。\nそれぞれの事象が起こる確率の積。\n反復試行：1回の確率が、ピー、の試行を、エヌ、回くり返して、ちょうど、アール、回起こる確率は、エヌシーアールピーの、アールじょうかっこ、1ひくピー、の、エヌひくアール、じょう\nコツ。\n反復試行の公式の、エヌシーアール、は「どの回に起こるか」の選び方。\nピーの、アールじょうかっこ、1ひくピー、の、エヌひくアール、じょう、の指数の合計が、エヌ、になっているか確認する。", "h": "21ae2c0b4d"}, {"id": "s1", "label": "STEP 1", "text": "ステップ1。\n(1)積。\n6分の1かける2分の1は、12分の1になります", "h": "08acea9bc4"}, {"id": "s2", "label": "STEP 2", "text": "ステップ2。\n(2)、エヌ、ピー、アール、を決めます。\nエヌは、4、1の目が出る確率、ピーは、6分の1になります、アールは、2。", "h": "79b69525a5"}, {"id": "s3", "label": "STEP 3", "text": "ステップ3。\n(2)公式にあてはめる。\n4シー2かっこ、6分の1、の、にじょうかっこ、6分の5、の、にじょうは、6かける1296分の25。\nこれを計算して、216分の25になります", "h": "524274ef6b"}, {"id": "a", "label": "答案", "text": "答案は、1番、6分の1かける2分の1は、12分の1、2番、4シー2かっこ、6分の1、の、にじょうかっこ、6分の5、の、にじょうは、216分の25になります", "h": "9f80d40990"}, {"id": "p1", "label": "練習1", "text": "練習問題、1。\nさいころを2回投げるとき、2回とも偶数の目が出る確率を求めよ。", "h": "871ab51564"}, {"id": "p2", "label": "練習2", "text": "練習問題、2。\n硬貨を5回投げるとき、表がちょうど3回出る確率を求めよ。", "h": "bebe030ca0"}, {"id": "p3", "label": "練習3", "text": "練習問題、3。\n当たる確率が、3分の1、のくじを、引いては元にもどして4回引くとき、ちょうど2回当たる確率を求めよ。", "h": "371032a8e9"}]}</script><!--/voice--><script src="voice.js" defer></script><script src="sfx.js" defer></script><script src="stars.js"></script>
 </body>
 </html>

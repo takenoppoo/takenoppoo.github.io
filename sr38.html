@@ -1,42 +1,38 @@
 <!DOCTYPE html>
+
 <html lang="ja">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" type="image/svg+xml" href="icon/icon-light.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="icon/favicon-32.png">
-<link rel="apple-touch-icon" href="icon/apple-touch-icon.png">
-<link rel="manifest" href="icon/manifest.webmanifest">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<link href="icon/icon-light.svg" rel="icon" type="image/svg+xml"/>
+<link href="icon/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="icon/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon/manifest.webmanifest" rel="manifest"/>
 <title>例題7 漸化式 a(n+1)＝p·a(n)＋q（0＜p＜1） | 数ラボ</title>
-<meta name="description" content="漸化式 a(n+1)＝p·a(n)＋q（0＜p＜1）の解き方を、例題・STEP解答・答案の形で解説。練習問題と解答つき。">
-<link rel="stylesheet" href="katex/katex.min.css">
-<link rel="stylesheet" href="style.css">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259" crossorigin="anonymous"></script>
-<link rel="stylesheet" href="keiryo.css">
-</head>
+<meta content="漸化式 a(n+1)＝p·a(n)＋q（0＜p＜1）の解き方を、例題・STEP解答・答案の形で解説。練習問題と解答つき。" name="description"/>
+<link href="katex/katex.min.css" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259"></script>
+<link href="keiryo.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&amp;display=swap" rel="stylesheet"/></head>
 <body>
 <header class="site-h"><div class="wrap">
-<a class="logo" href="index.html"><img src="logo.png" alt="数ラボ（SUU LAB）" width="291" height="108"></a>
+<a class="logo" href="index.html"><img alt="数ラボ（SUU LAB）" height="108" src="logo.png" width="291"/></a>
 <nav><a href="index.html">ホーム</a><a href="about.html">このサイトについて</a><a href="contact.html">お問い合わせ</a></nav>
 </div></header>
 <main class="wrap">
-
 <p class="crumb"><a href="index.html">ホーム</a> ＞ <a href="subject-B.html">数学B</a> ＞ <a href="unit-zenkashiki.html">漸化式</a> ＞ 例題7</p>
 <!-- 広告枠（上）：AdSense承認後、ここに広告コードを貼る -->
-
 <h1 class="lh"><span class="lbadge">例題 7</span><span class="lsub">数列　漸化式 a(n+1)＝p·a(n)＋q（0＜p＜1）</span></h1>
-<div class="qbox"><div class="qt"><p>\(a_1=4\), \(\ a_{n+1}=\dfrac12a_n+1\) で定まる数列の一般項を求めよ。</p></div></div>
-<section class="bar navy"><h2>解き方（まず考え方）</h2><ul><li>公比が分数でも同じ。\(\alpha=\dfrac12\alpha+1\) より \(\alpha=2\)。\(a_n-2\) は公比 \(\dfrac12\) の等比数列。</li></ul><div class="tip"><span class="tip-h">コツ</span><p>\(n\to\infty\) のとき \(\left(\frac12\right)^{n-1}\to0\) だから、\(a_n\to\alpha\)。極限値が特性方程式の解になる。</p></div></section>
-<section class="bar navy"><h2>解答</h2><div class="step"><div class="step-h"><span class="badge">STEP 1</span> 特性方程式</div><div class="step-b"><p>\(\alpha=\dfrac12\alpha+1\) より \(\alpha=2\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> 変形</div><div class="step-b"><p>\(a_{n+1}-2=\dfrac12(a_n-2)\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> 等比数列</div><div class="step-b"><p>初項 \(a_1-2=2\)、公比 \(\dfrac12\)。\(a_n-2=2\left(\dfrac12\right)^{n-1}\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 4</span> 一般項</div><div class="step-b"><p>\(a_n=2+2\left(\dfrac12\right)^{n-1}\)</p></div></div></section>
-<div class="abox"><p class="ah">【答案（テストに書く形）】 </p>\[ a_n=2+2\left(\dfrac12\right)^{n-1} \]<p class="ans-mark">答</p></div>
-<section class="bar navy"><h2>練習問題 7</h2><p class="pask-h">次を求めよ。</p><ol class="prac"><li>\(a_1=3\), \(\ a_{n+1}=\dfrac12a_n+2\)</li><li>\(a_1=1\), \(\ a_{n+1}=\dfrac13a_n+2\)</li><li>\(a_1=6\), \(\ a_{n+1}=\dfrac12a_n+1\)</li></ol></section>
-
+<div class="qbox" data-v="q"><div class="qt"><p>\(a_1=4\), \(\ a_{n+1}=\dfrac12a_n+1\) で定まる数列の一般項を求めよ。</p></div></div>
+<section class="bar navy" data-v="h"><h2>使う公式とコツ</h2><div class="tip"><span class="tip-h">公式</span><ul><li>公比が分数でも同じ。\(\alpha=\dfrac12\alpha+1\) より \(\alpha=2\)。\(a_n-2\) は公比 \(\dfrac12\) の等比数列。</li></ul></div><div class="tip"><span class="tip-h">コツ</span><p>\(n\to\infty\) のとき \(\left(\frac12\right)^{n-1}\to0\) だから、\(a_n\to\alpha\)。極限値が特性方程式の解になる。</p></div></section>
+<section class="bar navy"><h2>解答</h2><div class="step" data-v="s1"><div class="step-h"><span class="badge">STEP 1</span> 特性方程式</div><div class="step-b"><p>\(\alpha=\dfrac12\alpha+1\) より \(\alpha=2\)</p></div></div><div class="step" data-v="s2"><div class="step-h"><span class="badge">STEP 2</span> 変形</div><div class="step-b"><p>\(a_{n+1}-2=\dfrac12(a_n-2)\)</p></div></div><div class="step" data-v="s3"><div class="step-h"><span class="badge">STEP 3</span> 等比数列</div><div class="step-b"><p>初項 \(a_1-2=2\)、公比 \(\dfrac12\)。\(a_n-2=2\left(\dfrac12\right)^{n-1}\)</p></div></div><div class="step" data-v="s4"><div class="step-h"><span class="badge">STEP 4</span> 一般項</div><div class="step-b"><p>\(a_n=2+2\left(\dfrac12\right)^{n-1}\)</p></div></div></section>
+<div class="abox" data-v="a"><p class="ah">【答案（テストに書く形）】 </p>\[ a_n=2+2\left(\dfrac12\right)^{n-1} \]<p class="ans-mark">答</p></div>
+<section class="bar navy"><h2>練習問題 7</h2><p class="pask-h">次を求めよ。</p><ol class="prac"><li data-v="p1">\(a_1=3\), \(\ a_{n+1}=\dfrac12a_n+2\)</li><li data-v="p2">\(a_1=1\), \(\ a_{n+1}=\dfrac13a_n+2\)</li><li data-v="p3">\(a_1=6\), \(\ a_{n+1}=\dfrac12a_n+1\)</li></ol></section>
 <p><a class="btn" href="kaito-sr38.html">解答を見る（別冊）</a></p>
 <!-- 広告枠（中）：AdSense承認後、ここに広告コードを貼る -->
 <nav class="pn"><a href="sr37.html">← 前の例題</a><a href="sr39.html">次の例題 →</a></nav>
 <!-- 広告枠（下）：AdSense承認後、ここに広告コードを貼る -->
-<p class="dl">PDF：<a href="pdf/sr-mondai.pdf">問題編（数列・全ページ）</a>　<a href="pdf/sr-bessatsu.pdf">別冊 練習問題の解答</a></p>
-
 </main>
 <footer class="site-f"><div class="wrap">
 <p><a href="about.html">このサイトについて</a>｜<a href="contact.html">お問い合わせ</a>｜<a href="privacy.html">プライバシーポリシー</a></p>
@@ -47,5 +43,6 @@
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],throwOnError:false});
 </script>
+<link rel="stylesheet" href="voice.css"><!--voice--><script type="application/json" id="voice-data">{"parts": [{"id": "q", "label": "問題", "text": "例題7。\n漸化式a(n+1)＝p·a(n)＋q（ゼロ＜p＜1）\nエー1、イコール、4、エー、添え字、エヌたす1、イコール、2分の1エーエヌたす1、で定まる数列の一般項を求めます。", "h": "95ecf52630"}, {"id": "h", "label": "考え方", "text": "使う公式とコツです。\n公式。\n公比が分数でも同じ。\nアルファは、2分の1アルファたす1、より、アルファは、2。\nエーエヌひく2、は公比、2分の1、の等比数列。\nコツ。\nエヌから無限大、のとき、かっこ、2分の1、の、エヌひく1、じょうからゼロ、だから、エーエヌからアルファ。\n極限ちが特性方程式の解になる。", "h": "adf004e32b"}, {"id": "s1", "label": "STEP 1", "text": "ステップ1。\n特性方程式。\nアルファは、2分の1アルファたす1、より、アルファは、2", "h": "d09cc23454"}, {"id": "s2", "label": "STEP 2", "text": "ステップ2。\n変形。\nエー、添え字、エヌたす1、ひく2は、2分の1かっこ、エーエヌひく2、になります", "h": "476c4f4f00"}, {"id": "s3", "label": "STEP 3", "text": "ステップ3。\n等比数列。\n初項、エー1ひく2は、2、公比、2分の1。\nエーエヌひく2は、2かっこ、2分の1、の、エヌひく1、じょうになります", "h": "5d167af1bc"}, {"id": "s4", "label": "STEP 4", "text": "ステップ4。\n一般項。\nエーエヌは、2たす2かっこ、2分の1、の、エヌひく1、じょうになります", "h": "a29591bc50"}, {"id": "a", "label": "答案", "text": "答案は、エーエヌは、2たす2かっこ、2分の1、の、エヌひく1、じょうになります", "h": "c878334adc"}, {"id": "p1", "label": "練習1", "text": "練習問題、1。\nエー1、イコール、3、エー、添え字、エヌたす1、イコール、2分の1エーエヌたす2", "h": "04e0c4404c"}, {"id": "p2", "label": "練習2", "text": "練習問題、2。\nエー1、イコール、1、エー、添え字、エヌたす1、イコール、3分の1エーエヌたす2", "h": "e31ffa63dc"}, {"id": "p3", "label": "練習3", "text": "練習問題、3。\nエー1、イコール、6、エー、添え字、エヌたす1、イコール、2分の1エーエヌたす1", "h": "9d183715eb"}]}</script><!--/voice--><script src="voice.js" defer></script><script src="sfx.js" defer></script><script src="stars.js"></script>
 </body>
 </html>

@@ -1,41 +1,40 @@
 <!DOCTYPE html>
+
 <html lang="ja">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" type="image/svg+xml" href="icon/icon-light.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="icon/favicon-32.png">
-<link rel="apple-touch-icon" href="icon/apple-touch-icon.png">
-<link rel="manifest" href="icon/manifest.webmanifest">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<link href="icon/icon-light.svg" rel="icon" type="image/svg+xml"/>
+<link href="icon/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="icon/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon/manifest.webmanifest" rel="manifest"/>
 <title>例題3の練習問題の解答 定積分の絶対値・偶関数と奇関数 | 数ラボ</title>
-<meta name="description" content="積分法 定積分の絶対値・偶関数と奇関数 の練習問題の解答。手順と答案つき。">
-<link rel="stylesheet" href="katex/katex.min.css">
-<link rel="stylesheet" href="style.css">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259" crossorigin="anonymous"></script>
-<link rel="stylesheet" href="keiryo.css">
-</head>
+<meta content="積分法 定積分の絶対値・偶関数と奇関数 の練習問題の解答。手順と答案つき。" name="description"/>
+<link href="katex/katex.min.css" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259"></script>
+<link href="keiryo.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&amp;display=swap" rel="stylesheet"/></head>
 <body>
 <header class="site-h"><div class="wrap">
-<a class="logo" href="index.html"><img src="logo.png" alt="数ラボ（SUU LAB）" width="291" height="108"></a>
+<a class="logo" href="index.html"><img alt="数ラボ（SUU LAB）" height="108" src="logo.png" width="291"/></a>
 <nav><a href="index.html">ホーム</a><a href="about.html">このサイトについて</a><a href="contact.html">お問い合わせ</a></nav>
 </div></header>
 <main class="wrap">
-
 <p class="crumb"><a href="index.html">ホーム</a> ＞ <a href="subject-3.html">数学III</a> ＞ <a href="unit-teisekibun-oyo.html">定積分と面積・体積</a> ＞ <a href="i313.html">例題3</a> ＞ 解答（別冊）</p>
 <!-- 広告枠（上）：AdSense承認後、ここに広告コードを貼る -->
-<h1 class="lh"><span class="lbadge">別冊</span><span class="lsub">練習問題 3 の解答　定積分の絶対値・偶関数と奇関数</span></h1><section class="bar navy"><h2>練習問題 3 (1)</h2>
+<h1 class="lh"><span class="lbadge">別冊</span><span class="lsub">練習問題 3 の解答　定積分の絶対値・偶関数と奇関数</span></h1><section class="bar navy" data-v="k1"><h2>練習問題 3 (1)</h2>
 <div class="srow"><div class="stx"><p class="pq">\(\displaystyle\int_0^4|x-2|\,dx\)</p>
-<p><b>手順</b>　\(x=2\) で分ける：\(\int_0^2(2-x)dx+\int_2^4(x-2)dx=2+2\)。</p></div></div>
-<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ 4 \]<p class="ans-mark">答</p></div></section><section class="bar navy"><h2>練習問題 3 (2)</h2>
+<div class="step"><div class="step-h"><span class="badge">STEP 1</span> 絶対値や対称性を調べる</div><div class="step-b"><p>\(|x-2|\) は \(x=2\) で符号が変わる。\(0\leqq x\leqq2\) で \(2-x\)、\(2\leqq x\leqq4\) で \(x-2\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> 区間を分けるか対称性を使う</div><div class="step-b"><p>\(\displaystyle\int_0^2(2-x)dx+\int_2^4(x-2)dx\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> 計算する</div><div class="step-b"><p>\(2+2=4\)</p></div></div></div></div>
+<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ 4 \]<p class="ans-mark">答</p></div></section><section class="bar navy" data-v="k2"><h2>練習問題 3 (2)</h2>
 <div class="srow"><div class="stx"><p class="pq">\(\displaystyle\int_{-2}^2(x^3-x^2)\,dx\)</p>
-<p><b>手順</b>　\(x^3\) は奇関数で \(0\)。\(-x^2\) は \(-2\int_0^2x^2dx=-2\cdot\frac83\)。</p></div></div>
-<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ -\dfrac{16}3 \]<p class="ans-mark">答</p></div></section><section class="bar navy"><h2>練習問題 3 (3)</h2>
+<div class="step"><div class="step-h"><span class="badge">STEP 1</span> 絶対値や対称性を調べる</div><div class="step-b"><p>\(x^3\) は奇関数、\(x^2\) は偶関数。奇関数の \(-2\) から \(2\) の積分は \(0\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> 区間を分けるか対称性を使う</div><div class="step-b"><p>\(\displaystyle\int_{-2}^2(x^3-x^2)dx=-2\int_0^2x^2dx\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> 計算する</div><div class="step-b"><p>\(-2\cdot\dfrac83=-\dfrac{16}3\)</p></div></div></div></div>
+<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ -\dfrac{16}3 \]<p class="ans-mark">答</p></div></section><section class="bar navy" data-v="k3"><h2>練習問題 3 (3)</h2>
 <div class="srow"><div class="stx"><p class="pq">\(\displaystyle\int_0^{2\pi}|\sin x|\,dx\)</p>
-<p><b>手順</b>　\(x=\pi\) で分ける：\(\int_0^\pi\sin x\,dx-\int_\pi^{2\pi}\sin x\,dx=2-(-2)\)。</p></div></div>
+<div class="step"><div class="step-h"><span class="badge">STEP 1</span> 絶対値や対称性を調べる</div><div class="step-b"><p>\(|\sin x|\) は \(x=\pi\) で符号が変わる。\(0\leqq x\leqq\pi\) で \(\sin x\)、\(\pi\leqq x\leqq2\pi\) で \(-\sin x\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> 区間を分けるか対称性を使う</div><div class="step-b"><p>\(\displaystyle\int_0^\pi\sin x\,dx-\int_\pi^{2\pi}\sin x\,dx=2-(-2)\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> 計算する</div><div class="step-b"><p>\(=4\)</p></div></div></div></div>
 <div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ 4 \]<p class="ans-mark">答</p></div></section>
 <!-- 広告枠（下）：AdSense承認後、ここに広告コードを貼る -->
 <p><a class="btn" href="i313.html">← 例題3にもどる</a></p>
-
 </main>
 <footer class="site-f"><div class="wrap">
 <p><a href="about.html">このサイトについて</a>｜<a href="contact.html">お問い合わせ</a>｜<a href="privacy.html">プライバシーポリシー</a></p>
@@ -46,5 +45,6 @@
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],throwOnError:false});
 </script>
+<link rel="stylesheet" href="voice.css"><!--voice--><script type="application/json" id="voice-data">{"parts": [{"id": "k1", "label": "練習問題 3 (1)", "text": "練習問題3の1番。\nインテグラル、ゼロから4、ぜったいちエックスひく2ぜったいち、ディーエックス\nステップ1。\nぜったいちや対称性を調べます。\nぜったいちエックスひく2ぜったいち、は、エックスは、2、で符号が変わる。\nエックスが、ゼロ以上2以下、で、2ひくエックス、エックスが、2以上4以下、で、エックスひく2\nステップ2。\n区間を分けるか対称性を使います。\nインテグラル、ゼロから2、かっこ、2ひくエックス、ディーエックスたす、インテグラル、2から4、かっこ、エックスひく2、ディーエックス\nステップ3。\n計算します。\n2たす2は、4になります", "h": "500906c977"}, {"id": "k2", "label": "練習問題 3 (2)", "text": "練習問題3の2番。\nインテグラル、マイナス2から2、かっこ、エックスの、さんじょうひくエックスの、にじょう、ディーエックス\nステップ1。\nぜったいちや対称性を調べます。\nエックスの、さんじょう、は奇関数、エックスの、にじょう、は偶関数。\n奇関数の、マイナス2、から、2、の積分は、ゼロ\nステップ2。\n区間を分けるか対称性を使います。\nインテグラル、マイナス2から2、かっこ、エックスの、さんじょうひくエックスの、にじょう、ディーエックスは、マイナス2、インテグラル、ゼロから2、エックスの、にじょうディーエックスになります\nステップ3。\n計算します。\nマイナス2かける3分の8は、マイナス3分の16になります", "h": "572d367a40"}, {"id": "k3", "label": "練習問題 3 (3)", "text": "練習問題3の3番。\nインテグラル、ゼロから2パイ、ぜったいちサインエックスぜったいち、ディーエックス\nステップ1。\nぜったいちや対称性を調べます。\nぜったいちサインエックスぜったいち、は、エックスは、パイ、で符号が変わる。\nエックスが、ゼロ以上パイ以下、で、サインエックス、エックスが、パイ以上2パイ以下、で、マイナスサインエックス\nステップ2。\n区間を分けるか対称性を使います。\nインテグラル、ゼロからパイ、サインエックスディーエックスひく、インテグラル、パイから2パイ、サインエックスディーエックスは、2ひくかっこ、マイナス2、になります\nステップ3。\n計算します。\nは、4になります", "h": "112f31637c"}]}</script><!--/voice--><script src="voice.js" defer></script><script src="sfx.js" defer></script><script src="stars.js"></script>
 </body>
 </html>

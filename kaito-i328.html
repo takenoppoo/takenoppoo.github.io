@@ -1,41 +1,40 @@
 <!DOCTYPE html>
+
 <html lang="ja">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" type="image/svg+xml" href="icon/icon-light.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="icon/favicon-32.png">
-<link rel="apple-touch-icon" href="icon/apple-touch-icon.png">
-<link rel="manifest" href="icon/manifest.webmanifest">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<link href="icon/icon-light.svg" rel="icon" type="image/svg+xml"/>
+<link href="icon/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="icon/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon/manifest.webmanifest" rel="manifest"/>
 <title>例題14の練習問題の解答 速度と道のり・位置 | 数ラボ</title>
-<meta name="description" content="積分法 速度と道のり・位置 の練習問題の解答。手順と答案つき。">
-<link rel="stylesheet" href="katex/katex.min.css">
-<link rel="stylesheet" href="style.css">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259" crossorigin="anonymous"></script>
-<link rel="stylesheet" href="keiryo.css">
-</head>
+<meta content="積分法 速度と道のり・位置 の練習問題の解答。手順と答案つき。" name="description"/>
+<link href="katex/katex.min.css" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259"></script>
+<link href="keiryo.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&amp;display=swap" rel="stylesheet"/></head>
 <body>
 <header class="site-h"><div class="wrap">
-<a class="logo" href="index.html"><img src="logo.png" alt="数ラボ（SUU LAB）" width="291" height="108"></a>
+<a class="logo" href="index.html"><img alt="数ラボ（SUU LAB）" height="108" src="logo.png" width="291"/></a>
 <nav><a href="index.html">ホーム</a><a href="about.html">このサイトについて</a><a href="contact.html">お問い合わせ</a></nav>
 </div></header>
 <main class="wrap">
-
 <p class="crumb"><a href="index.html">ホーム</a> ＞ <a href="subject-3.html">数学III</a> ＞ <a href="unit-teisekibun-oyo.html">定積分と面積・体積</a> ＞ <a href="i328.html">例題14</a> ＞ 解答（別冊）</p>
 <!-- 広告枠（上）：AdSense承認後、ここに広告コードを貼る -->
-<h1 class="lh"><span class="lbadge">別冊</span><span class="lsub">練習問題 14 の解答　速度と道のり・位置</span></h1><section class="bar navy"><h2>練習問題 14 (1)</h2>
+<h1 class="lh"><span class="lbadge">別冊</span><span class="lsub">練習問題 14 の解答　速度と道のり・位置</span></h1><section class="bar navy" data-v="k1"><h2>練習問題 14 (1)</h2>
 <div class="srow"><div class="stx"><p class="pq">\(v=2t-4\)（\(0\leqq t\leqq5\)）で、\(t=5\) の位置（\(t=0\) で原点）</p>
-<p><b>手順</b>　\([t^2-4t]_0^5=5\)。</p></div></div>
-<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ 5 \]<p class="ans-mark">答</p></div></section><section class="bar navy"><h2>練習問題 14 (2)</h2>
+<div class="step"><div class="step-h"><span class="badge">STEP 1</span> 位置か道のりかを見分ける</div><div class="step-b"><p>位置は \(v\) をそのまま積分する。\(v=2t-4\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> 速度を積分する</div><div class="step-b"><p>\(x(5)=\displaystyle\int_0^5(2t-4)dt=\left[t^2-4t\right]_0^5\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> 答える</div><div class="step-b"><p>\(25-20=5\)</p></div></div></div></div>
+<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ 5 \]<p class="ans-mark">答</p></div></section><section class="bar navy" data-v="k2"><h2>練習問題 14 (2)</h2>
 <div class="srow"><div class="stx"><p class="pq">同じ運動で \(0\leqq t\leqq5\) の道のり</p>
-<p><b>手順</b>　\(\int_0^2(4-2t)dt+\int_2^5(2t-4)dt=4+9\)。</p></div></div>
-<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ 13 \]<p class="ans-mark">答</p></div></section><section class="bar navy"><h2>練習問題 14 (3)</h2>
+<div class="step"><div class="step-h"><span class="badge">STEP 1</span> 位置か道のりかを見分ける</div><div class="step-b"><p>道のりは \(|v|\) の積分。\(v=2(t-2)\) なので、\(0\leqq t\leqq2\) で \(v\leqq0\)、\(2\leqq t\leqq5\) で \(v\geqq0\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> 速度を積分する</div><div class="step-b"><p>\(\displaystyle\int_0^2(4-2t)dt+\int_2^5(2t-4)dt\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> 答える</div><div class="step-b"><p>\(4+9=13\)</p></div></div></div></div>
+<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ 13 \]<p class="ans-mark">答</p></div></section><section class="bar navy" data-v="k3"><h2>練習問題 14 (3)</h2>
 <div class="srow"><div class="stx"><p class="pq">\(v=t^2-4t\)（\(0\leqq t\leqq6\)）で \(t=6\) の位置（\(t=0\) で原点）</p>
-<p><b>手順</b>　\([\frac{t^3}3-2t^2]_0^6=72-72\)。</p></div></div>
+<div class="step"><div class="step-h"><span class="badge">STEP 1</span> 位置か道のりかを見分ける</div><div class="step-b"><p>位置は \(v\) をそのまま積分する。\(v=t^2-4t\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> 速度を積分する</div><div class="step-b"><p>\(x(6)=\displaystyle\int_0^6(t^2-4t)dt=\left[\dfrac{t^3}3-2t^2\right]_0^6\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> 答える</div><div class="step-b"><p>\(72-72=0\)</p></div></div></div></div>
 <div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ 0 \]<p class="ans-mark">答</p></div></section>
 <!-- 広告枠（下）：AdSense承認後、ここに広告コードを貼る -->
 <p><a class="btn" href="i328.html">← 例題14にもどる</a></p>
-
 </main>
 <footer class="site-f"><div class="wrap">
 <p><a href="about.html">このサイトについて</a>｜<a href="contact.html">お問い合わせ</a>｜<a href="privacy.html">プライバシーポリシー</a></p>
@@ -46,5 +45,6 @@
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],throwOnError:false});
 </script>
+<link rel="stylesheet" href="voice.css"><!--voice--><script type="application/json" id="voice-data">{"parts": [{"id": "k1", "label": "練習問題 14 (1)", "text": "練習問題14の1番。\nブイ、イコール、2ティーひく4、（、ティーが、ゼロ以上5以下、）で、ティー、イコール、5、の位置（、ティー、イコール、ゼロ、で原点）\nステップ1。\n位置か道のりかを見分けます。\n位置は、ブイ、をそのまま積分する。\nブイは、2ティーひく4になります\nステップ2。\n速度を積分します。\nエックスかっこ、5、は、インテグラル、ゼロから5、かっこ、2ティーひく4、ディーティー。\nこれを計算して、かっこ、ティーの、にじょうひく4ティー、ゼロから5になります\nステップ3。\n答える。\n25ひく20は、5になります", "h": "56713ec3d2"}, {"id": "k2", "label": "練習問題 14 (2)", "text": "練習問題14の2番。\n同じ運動で、ティーが、ゼロ以上5以下、の道のり\nステップ1。\n位置か道のりかを見分けます。\n道のりは、ぜったいちブイぜったいち、の積分。\nブイは、2かっこ、ティーひく2、なので、ティーが、ゼロ以上2以下、で、ブイが、ゼロ以下、ティーが、2以上5以下、で、ブイが、ゼロ以上\nステップ2。\n速度を積分します。\nインテグラル、ゼロから2、かっこ、4ひく2ティー、ディーティーたす、インテグラル、2から5、かっこ、2ティーひく4、ディーティー\nステップ3。\n答える。\n4たす9は、13になります", "h": "7b4555bcae"}, {"id": "k3", "label": "練習問題 14 (3)", "text": "練習問題14の3番。\nブイ、イコール、ティーの、にじょうひく4ティー、（、ティーが、ゼロ以上6以下、）で、ティー、イコール、6、の位置（、ティー、イコール、ゼロ、で原点）\nステップ1。\n位置か道のりかを見分けます。\n位置は、ブイ、をそのまま積分する。\nブイは、ティーの、にじょうひく4ティーになります\nステップ2。\n速度を積分します。\nエックスかっこ、6、は、インテグラル、ゼロから6、かっこ、ティーの、にじょうひく4ティー、ディーティー。\nこれを計算して、かっこ、3、分の、ティーの、さんじょう、ひく2ティーの、にじょう、ゼロから6になります\nステップ3。\n答える。\n72ひく72は、ゼロ", "h": "c1713f5cb0"}]}</script><!--/voice--><script src="voice.js" defer></script><script src="sfx.js" defer></script><script src="stars.js"></script>
 </body>
 </html>

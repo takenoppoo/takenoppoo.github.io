@@ -1,41 +1,40 @@
 <!DOCTYPE html>
+
 <html lang="ja">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" type="image/svg+xml" href="icon/icon-light.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="icon/favicon-32.png">
-<link rel="apple-touch-icon" href="icon/apple-touch-icon.png">
-<link rel="manifest" href="icon/manifest.webmanifest">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<link href="icon/icon-light.svg" rel="icon" type="image/svg+xml"/>
+<link href="icon/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="icon/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon/manifest.webmanifest" rel="manifest"/>
 <title>例題14の練習問題の解答 第 k 項が k の式で表される数列の和 | 数ラボ</title>
-<meta name="description" content="数列 第 k 項が k の式で表される数列の和 の練習問題の解答。手順と答案つき。">
-<link rel="stylesheet" href="katex/katex.min.css">
-<link rel="stylesheet" href="style.css">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259" crossorigin="anonymous"></script>
-<link rel="stylesheet" href="keiryo.css">
-</head>
+<meta content="数列 第 k 項が k の式で表される数列の和 の練習問題の解答。手順と答案つき。" name="description"/>
+<link href="katex/katex.min.css" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259"></script>
+<link href="keiryo.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&amp;display=swap" rel="stylesheet"/></head>
 <body>
 <header class="site-h"><div class="wrap">
-<a class="logo" href="index.html"><img src="logo.png" alt="数ラボ（SUU LAB）" width="291" height="108"></a>
+<a class="logo" href="index.html"><img alt="数ラボ（SUU LAB）" height="108" src="logo.png" width="291"/></a>
 <nav><a href="index.html">ホーム</a><a href="about.html">このサイトについて</a><a href="contact.html">お問い合わせ</a></nav>
 </div></header>
 <main class="wrap">
-
 <p class="crumb"><a href="index.html">ホーム</a> ＞ <a href="subject-B.html">数学B</a> ＞ <a href="unit-sigma.html">和の記号Σ</a> ＞ <a href="sr34.html">例題14</a> ＞ 解答（別冊）</p>
 <!-- 広告枠（上）：AdSense承認後、ここに広告コードを貼る -->
-<h1 class="lh"><span class="lbadge">別冊</span><span class="lsub">練習問題 14 の解答　第 k 項が k の式で表される数列の和</span></h1><section class="bar navy"><h2>練習問題 14 (1)</h2>
+<h1 class="lh"><span class="lbadge">別冊</span><span class="lsub">練習問題 14 の解答　第 k 項が k の式で表される数列の和</span></h1><section class="bar navy" data-v="k1"><h2>練習問題 14 (1)</h2>
 <div class="srow"><div class="stx"><p class="pq">\(1\cdot1+2\cdot3+3\cdot5+\cdots+n(2n-1)\)</p>
-<p><b>手順</b>　\(\sum k(2k-1)=2\sum k^2-\sum k\)。</p></div></div>
-<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ \dfrac{n(n+1)(4n-1)}6 \]<p class="ans-mark">答</p></div></section><section class="bar navy"><h2>練習問題 14 (2)</h2>
+<div class="step"><div class="step-h"><span class="badge">STEP 1</span> 第 \(k\) 項を式にする</div><div class="step-b"><p>第 \(k\) 項は \(k(2k-1)=2k^2-k\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> 展開して公式を入れる</div><div class="step-b"><p>\(\displaystyle\sum_{k=1}^{n}(2k^2-k)=\dfrac{n(n+1)(2n+1)}{3}-\dfrac{n(n+1)}{2}\)。\(n(n+1)\) でくくる</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> 整理する</div><div class="step-b"><p>\(=\dfrac{n(n+1)\{2(2n+1)-3\}}{6}=\dfrac{n(n+1)(4n-1)}{6}\)</p></div></div></div></div>
+<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ \dfrac{n(n+1)(4n-1)}6 \]<p class="ans-mark">答</p></div></section><section class="bar navy" data-v="k2"><h2>練習問題 14 (2)</h2>
 <div class="srow"><div class="stx"><p class="pq">\(2\cdot1+3\cdot2+4\cdot3+\cdots+(n+1)n\)</p>
-<p><b>手順</b>　\(\sum k(k+1)\)。</p></div></div>
-<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ \dfrac{n(n+1)(n+2)}3 \]<p class="ans-mark">答</p></div></section><section class="bar navy"><h2>練習問題 14 (3)</h2>
+<div class="step"><div class="step-h"><span class="badge">STEP 1</span> 第 \(k\) 項を式にする</div><div class="step-b"><p>第 \(k\) 項は \((k+1)k=k^2+k\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> 展開して公式を入れる</div><div class="step-b"><p>\(\displaystyle\sum_{k=1}^{n}(k^2+k)=\dfrac{n(n+1)(2n+1)}{6}+\dfrac{n(n+1)}{2}\)。\(n(n+1)\) でくくる</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> 整理する</div><div class="step-b"><p>\(=\dfrac{n(n+1)\{(2n+1)+3\}}{6}=\dfrac{n(n+1)(n+2)}{3}\)</p></div></div></div></div>
+<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ \dfrac{n(n+1)(n+2)}3 \]<p class="ans-mark">答</p></div></section><section class="bar navy" data-v="k3"><h2>練習問題 14 (3)</h2>
 <div class="srow"><div class="stx"><p class="pq">\(1\cdot2+2\cdot5+3\cdot8+\cdots+n(3n-1)\)</p>
-<p><b>手順</b>　\(\sum(3k^2-k)=\frac{n(n+1)(2n+1)}2-\frac{n(n+1)}2\)。</p></div></div>
+<div class="step"><div class="step-h"><span class="badge">STEP 1</span> 第 \(k\) 項を式にする</div><div class="step-b"><p>第 \(k\) 項は \(k(3k-1)=3k^2-k\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> 展開して公式を入れる</div><div class="step-b"><p>\(\displaystyle\sum_{k=1}^{n}(3k^2-k)=\dfrac{n(n+1)(2n+1)}{2}-\dfrac{n(n+1)}{2}\)。\(n(n+1)\) でくくる</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> 整理する</div><div class="step-b"><p>\(=\dfrac{n(n+1)\{(2n+1)-1\}}{2}=n^2(n+1)\)</p></div></div></div></div>
 <div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ n^2(n+1) \]<p class="ans-mark">答</p></div></section>
 <!-- 広告枠（下）：AdSense承認後、ここに広告コードを貼る -->
 <p><a class="btn" href="sr34.html">← 例題14にもどる</a></p>
-
 </main>
 <footer class="site-f"><div class="wrap">
 <p><a href="about.html">このサイトについて</a>｜<a href="contact.html">お問い合わせ</a>｜<a href="privacy.html">プライバシーポリシー</a></p>
@@ -46,5 +45,6 @@
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],throwOnError:false});
 </script>
+<link rel="stylesheet" href="voice.css"><!--voice--><script type="application/json" id="voice-data">{"parts": [{"id": "k1", "label": "練習問題 14 (1)", "text": "練習問題14の1番。\n1かける1たす2かける3たす3かける5たす、以下くり返したすエヌかっこ、2エヌひく1\nステップ1。\n第、ケー、項を式にします。\n第、ケー、項は、ケーかっこ、2ケーひく1、は、2ケーの、にじょうひくケーになります\nステップ2。\n展開して公式を入れます。\nシグマ、ケー、イコール、1からエヌまで、かっこ、2ケーの、にじょうひくケー、は、3、分の、エヌかっこ、エヌたす1、かっこ、2エヌたす1、ひく、2、分の、エヌかっこ、エヌたす1、になります。\nエヌかっこ、エヌたす1、でくくる\nステップ3。\n整理します。\nは、6、分の、エヌかっこ、エヌたす1、かっこ、2かっこ、2エヌたす1、ひく3。\nこれを計算して、6、分の、エヌかっこ、エヌたす1、かっこ、4エヌひく1", "h": "5f89435240"}, {"id": "k2", "label": "練習問題 14 (2)", "text": "練習問題14の2番。\n2かける1たす3かける2たす4かける3たす、以下くり返したすかっこ、エヌたす1、エヌ\nステップ1。\n第、ケー、項を式にします。\n第、ケー、項は、かっこ、ケーたす1、ケーは、ケーの、にじょうたすケーになります\nステップ2。\n展開して公式を入れます。\nシグマ、ケー、イコール、1からエヌまで、かっこ、ケーの、にじょうたすケー、は、6、分の、エヌかっこ、エヌたす1、かっこ、2エヌたす1、たす、2、分の、エヌかっこ、エヌたす1、になります。\nエヌかっこ、エヌたす1、でくくる\nステップ3。\n整理します。\nは、6、分の、エヌかっこ、エヌたす1、かっこ、かっこ、2エヌたす1、たす3。\nこれを計算して、3、分の、エヌかっこ、エヌたす1、かっこ、エヌたす2", "h": "8041009823"}, {"id": "k3", "label": "練習問題 14 (3)", "text": "練習問題14の3番。\n1かける2たす2かける5たす3かける8たす、以下くり返したすエヌかっこ、3エヌひく1\nステップ1。\n第、ケー、項を式にします。\n第、ケー、項は、ケーかっこ、3ケーひく1、は、3ケーの、にじょうひくケーになります\nステップ2。\n展開して公式を入れます。\nシグマ、ケー、イコール、1からエヌまで、かっこ、3ケーの、にじょうひくケー、は、2、分の、エヌかっこ、エヌたす1、かっこ、2エヌたす1、ひく、2、分の、エヌかっこ、エヌたす1、になります。\nエヌかっこ、エヌたす1、でくくる\nステップ3。\n整理します。\nは、2、分の、エヌかっこ、エヌたす1、かっこ、かっこ、2エヌたす1、ひく1。\nこれを計算して、エヌの、にじょうかっこ、エヌたす1", "h": "85d959f08a"}]}</script><!--/voice--><script src="voice.js" defer></script><script src="sfx.js" defer></script><script src="stars.js"></script>
 </body>
 </html>

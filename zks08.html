@@ -1,43 +1,38 @@
 <!DOCTYPE html>
+
 <html lang="ja">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" type="image/svg+xml" href="icon/icon-light.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="icon/favicon-32.png">
-<link rel="apple-touch-icon" href="icon/apple-touch-icon.png">
-<link rel="manifest" href="icon/manifest.webmanifest">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<link href="icon/icon-light.svg" rel="icon" type="image/svg+xml"/>
+<link href="icon/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="icon/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon/manifest.webmanifest" rel="manifest"/>
 <title>例題2 オイラーの多面体定理 | 数ラボ</title>
-<meta name="description" content="オイラーの多面体定理の解き方を、例題・STEP解答・答案の形で解説。練習問題と解答つき。">
-<link rel="stylesheet" href="katex/katex.min.css">
-<link rel="stylesheet" href="style.css">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259" crossorigin="anonymous"></script>
-<link rel="stylesheet" href="keiryo.css">
-</head>
+<meta content="オイラーの多面体定理の解き方を、例題・STEP解答・答案の形で解説。練習問題と解答つき。" name="description"/>
+<link href="katex/katex.min.css" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259"></script>
+<link href="keiryo.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&amp;display=swap" rel="stylesheet"/></head>
 <body>
 <header class="site-h"><div class="wrap">
-<a class="logo" href="index.html"><img src="logo.png" alt="数ラボ（SUU LAB）" width="291" height="108"></a>
+<a class="logo" href="index.html"><img alt="数ラボ（SUU LAB）" height="108" src="logo.png" width="291"/></a>
 <nav><a href="index.html">ホーム</a><a href="about.html">このサイトについて</a><a href="contact.html">お問い合わせ</a></nav>
 </div></header>
 <main class="wrap">
-
 <p class="crumb"><a href="index.html">ホーム</a> ＞ <a href="subject-A.html">数学A</a> ＞ <a href="unit-sakuzu.html">作図・空間図形</a> ＞ 例題2</p>
 <!-- 広告枠（上）：AdSense承認後、ここに広告コードを貼る -->
-
 <h1 class="lh"><span class="lbadge">例題 2</span><span class="lsub">図形の性質　オイラーの多面体定理</span></h1>
-<div class="qbox"><div class="qt"><p>面がすべて正五角形で、各頂点に3つの面が集まる正十二面体（面の数 \(F=12\)）の、辺の数 \(E\) と頂点の数 \(V\) を求めよ。また、オイラーの多面体定理で確かめよ。</p></div></div>
-<section class="bar navy"><h2>解き方（まず考え方）</h2><p>凸多面体の頂点・辺・面の数を \(V,\ E,\ F\) とすると</p>\[ V-E+F=2 \]
-<p>各面が \(m\) 角形で \(F\) 個あれば、辺は2つの面に共有されるので \(E=\dfrac{mF}{2}\)。各頂点に \(k\) 個の面が集まれば \(V=\dfrac{mF}{k}\)。</p><div class="tip"><span class="tip-h">コツ</span><p>数えるときは「面の辺の数の合計」を先に出して、2でわる（辺）、頂点に集まる面の数でわる（頂点）。</p></div></section>
-<section class="bar navy"><h2>解答</h2><div class="step"><div class="step-h"><span class="badge">STEP 1</span> 辺の数</div><div class="step-b"><p>面の辺の数の合計は \(5\times12=60\)。1辺は2つの面で共有されるので \(E=\dfrac{60}2=30\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> 頂点の数</div><div class="step-b"><p>面の頂点の数の合計は \(5\times12=60\)。1頂点は3つの面で共有されるので \(V=\dfrac{60}3=20\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> 確かめ</div><div class="step-b"><p>\(V-E+F=20-30+12=2\)</p></div></div></section>
-<div class="abox"><p class="ah">【答案（テストに書く形）】 </p>\[ E=30,\ V=20,\ \ V-E+F=20-30+12=2 \]<p class="ans-mark">答</p></div>
-<section class="bar navy"><h2>練習問題 2</h2><p class="pask-h">次を求めよ。</p><ol class="prac"><li>正八面体（面は正三角形で \(F=8\)、各頂点に4つの面が集まる）の \(E\), \(V\)</li><li>正二十面体（面は正三角形で \(F=20\)、各頂点に5つの面が集まる）の \(E\), \(V\)</li><li>立方体（面は正方形で \(F=6\)、各頂点に3つの面が集まる）の \(E\), \(V\)</li></ol></section>
-
+<div class="qbox" data-v="q"><div class="qt"><p>面がすべて正五角形で、各頂点に3つの面が集まる正十二面体（面の数 \(F=12\)）の、辺の数 \(E\) と頂点の数 \(V\) を求めよ。また、オイラーの多面体定理で確かめよ。</p></div></div>
+<section class="bar navy" data-v="h"><h2>使う公式とコツ</h2><div class="tip"><span class="tip-h">公式</span><p>凸多面体の頂点・辺・面の数を \(V,\ E,\ F\) とすると</p>\[ V-E+F=2 \]<p>各面が \(m\) 角形で \(F\) 個あれば、辺は2つの面に共有されるので \(E=\dfrac{mF}{2}\)。各頂点に \(k\) 個の面が集まれば \(V=\dfrac{mF}{k}\)。</p></div><div class="tip"><span class="tip-h">コツ</span><p>数えるときは「面の辺の数の合計」を先に出して、2でわる（辺）、頂点に集まる面の数でわる（頂点）。</p></div></section>
+<section class="bar navy"><h2>解答</h2><div class="step" data-v="s1"><div class="step-h"><span class="badge">STEP 1</span> 辺の数</div><div class="step-b"><p>面の辺の数の合計は \(5\times12=60\)。1辺は2つの面で共有されるので \(E=\dfrac{60}2=30\)</p></div></div><div class="step" data-v="s2"><div class="step-h"><span class="badge">STEP 2</span> 頂点の数</div><div class="step-b"><p>面の頂点の数の合計は \(5\times12=60\)。1頂点は3つの面で共有されるので \(V=\dfrac{60}3=20\)</p></div></div><div class="step" data-v="s3"><div class="step-h"><span class="badge">STEP 3</span> 確かめ</div><div class="step-b"><p>\(V-E+F=20-30+12=2\)</p></div></div></section>
+<div class="abox" data-v="a"><p class="ah">【答案（テストに書く形）】 </p>\[ E=30,\ V=20,\ \ V-E+F=20-30+12=2 \]<p class="ans-mark">答</p></div>
+<section class="bar navy"><h2>練習問題 2</h2><p class="pask-h">次を求めよ。</p><ol class="prac"><li data-v="p1">正八面体（面は正三角形で \(F=8\)、各頂点に4つの面が集まる）の \(E\), \(V\)</li><li data-v="p2">正二十面体（面は正三角形で \(F=20\)、各頂点に5つの面が集まる）の \(E\), \(V\)</li><li data-v="p3">立方体（面は正方形で \(F=6\)、各頂点に3つの面が集まる）の \(E\), \(V\)</li></ol></section>
 <p><a class="btn" href="kaito-zks08.html">解答を見る（別冊）</a></p>
 <!-- 広告枠（中）：AdSense承認後、ここに広告コードを貼る -->
 <nav class="pn"><a href="zks07.html">← 前の例題</a><a href="zks09.html">次の例題 →</a></nav>
 <!-- 広告枠（下）：AdSense承認後、ここに広告コードを貼る -->
-<p class="dl">PDF：<a href="pdf/zks-mondai.pdf">問題編（図形の性質・全ページ）</a>　<a href="pdf/zks-bessatsu.pdf">別冊 練習問題の解答</a></p>
-
 </main>
 <footer class="site-f"><div class="wrap">
 <p><a href="about.html">このサイトについて</a>｜<a href="contact.html">お問い合わせ</a>｜<a href="privacy.html">プライバシーポリシー</a></p>
@@ -48,5 +43,6 @@
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],throwOnError:false});
 </script>
+<link rel="stylesheet" href="voice.css"><!--voice--><script type="application/json" id="voice-data">{"parts": [{"id": "q", "label": "問題", "text": "例題2。\nオイラーの多面体定理\n面がすべてせいごかっけいで、各頂点に3つの面が集まるせいじゅうにめんたい（面の数、エフ、イコール、12、）の、辺の数、イー、と頂点の数、ブイ、を求めます。\nまた、オイラーの多面体定理で確かめよ。", "h": "01c843b5ad"}, {"id": "h", "label": "考え方", "text": "使う公式とコツです。\n公式。\n凸多面体の頂点、辺、面の数を、ブイ、イー、エフ、とすると\nブイひくイーたすエフは、2、各面が、エム、角形で、エフ、個あれば、辺は2つの面に共有されるので、イーは、2、分の、エムエフになります。\n各頂点に、ケー、個の面が集まれば、ブイは、ケー、分の、エムエフになります。\nコツ。\n数えるときは「面の辺の数の合計」を先に出して、2でわる（辺）、頂点に集まる面の数でわる（頂点）。", "h": "41620f7b42"}, {"id": "s1", "label": "STEP 1", "text": "ステップ1。\n辺の数。\n面の辺の数の合計は、5かける12は、60。\n1辺は2つの面で共有されるので、イーは、2分の60。\nこれを計算して、30", "h": "62e3c8d709"}, {"id": "s2", "label": "STEP 2", "text": "ステップ2。\n頂点の数。\n面の頂点の数の合計は、5かける12は、60。\n1頂点は3つの面で共有されるので、ブイは、3分の60。\nこれを計算して、20", "h": "1ca740e14f"}, {"id": "s3", "label": "STEP 3", "text": "ステップ3。\n確かめ。\nブイひくイーたすエフは、20ひく30たす12。\nこれを計算して、2になります", "h": "72004e94c5"}, {"id": "a", "label": "答案", "text": "答案は、イーは、30、ブイは、20、ブイひくイーたすエフは、20ひく30たす12。\nこれを計算して、2", "h": "a293ed2334"}, {"id": "p1", "label": "練習1", "text": "練習問題、1。\nせいはちめんたい（面はせいさんかっけいで、エフ、イコール、8、各頂点に4つの面が集まる）の、イー、ブイ", "h": "87fd404af9"}, {"id": "p2", "label": "練習2", "text": "練習問題、2。\nせいにじゅうめんたい（面はせいさんかっけいで、エフ、イコール、20、各頂点に5つの面が集まる）の、イー、ブイ", "h": "872e5aaee8"}, {"id": "p3", "label": "練習3", "text": "練習問題、3。\n立方体（面は正方形で、エフ、イコール、6、各頂点に3つの面が集まる）の、イー、ブイ", "h": "0675ac2f6e"}]}</script><!--/voice--><script src="voice.js" defer></script><script src="sfx.js" defer></script><script src="stars.js"></script>
 </body>
 </html>

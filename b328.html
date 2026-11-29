@@ -1,42 +1,38 @@
 <!DOCTYPE html>
+
 <html lang="ja">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" type="image/svg+xml" href="icon/icon-light.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="icon/favicon-32.png">
-<link rel="apple-touch-icon" href="icon/apple-touch-icon.png">
-<link rel="manifest" href="icon/manifest.webmanifest">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<link href="icon/icon-light.svg" rel="icon" type="image/svg+xml"/>
+<link href="icon/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="icon/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon/manifest.webmanifest" rel="manifest"/>
 <title>例題14 文章題の最大・最小（体積） | 数ラボ</title>
-<meta name="description" content="文章題の最大・最小（体積）の解き方を、例題・STEP解答・答案の形で解説。練習問題と解答つき。">
-<link rel="stylesheet" href="katex/katex.min.css">
-<link rel="stylesheet" href="style.css">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259" crossorigin="anonymous"></script>
-<link rel="stylesheet" href="keiryo.css">
-</head>
+<meta content="文章題の最大・最小（体積）の解き方を、例題・STEP解答・答案の形で解説。練習問題と解答つき。" name="description"/>
+<link href="katex/katex.min.css" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259"></script>
+<link href="keiryo.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&amp;display=swap" rel="stylesheet"/></head>
 <body>
 <header class="site-h"><div class="wrap">
-<a class="logo" href="index.html"><img src="logo.png" alt="数ラボ（SUU LAB）" width="291" height="108"></a>
+<a class="logo" href="index.html"><img alt="数ラボ（SUU LAB）" height="108" src="logo.png" width="291"/></a>
 <nav><a href="index.html">ホーム</a><a href="about.html">このサイトについて</a><a href="contact.html">お問い合わせ</a></nav>
 </div></header>
 <main class="wrap">
-
 <p class="crumb"><a href="index.html">ホーム</a> ＞ <a href="subject-3.html">数学III</a> ＞ <a href="unit-bibun-oyo.html">微分法の応用</a> ＞ 例題14</p>
 <!-- 広告枠（上）：AdSense承認後、ここに広告コードを貼る -->
-
 <h1 class="lh"><span class="lbadge">例題 14</span><span class="lsub">微分法　文章題の最大・最小（体積）</span></h1>
-<div class="qbox"><div class="qt"><p>1辺 \(12\) の正方形の厚紙の四隅から、1辺 \(x\) の正方形を切り取って折り、ふたのない箱をつくる。体積 \(V\) が最大になる \(x\) と、そのときの体積を求めよ。</p></div></div>
-<section class="bar navy"><h2>解き方（まず考え方）</h2><ul><li>① 変数 \(x\) の<b>範囲</b>を決める。② 体積を \(x\) の式で表す。③ 微分して増減表。</li></ul><div class="tip"><span class="tip-h">コツ</span><p>文章題は、最初に変数の範囲を書く。範囲外の解は、答えにならない。</p></div></section>
-<section class="bar navy"><h2>解答</h2><div class="step"><div class="step-h"><span class="badge">STEP 1</span> 範囲</div><div class="step-b"><p>底の1辺は \(12-2x>0\) なので \(0&lt;x<6\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> 体積</div><div class="step-b"><p>\(V=x(12-2x)^2=4x^3-48x^2+144x\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> 微分</div><div class="step-b"><p>\(V'=12x^2-96x+144=12(x-2)(x-6)\)。範囲内で \(x=2\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 4</span> 最大値</div><div class="step-b"><p>\(0&lt;x<2\) で増加、\(2&lt;x<6\) で減少。\(x=2\) で最大 \(V=2\cdot8^2=128\)</p></div></div></section>
-<div class="abox"><p class="ah">【答案（テストに書く形）】 </p>\[ x=2,\ \ V_{\max}=128 \]<p class="ans-mark">答</p></div>
-<section class="bar navy"><h2>練習問題 14</h2><p class="pask-h">次を求めよ。</p><ol class="prac"><li>1辺 \(18\) の正方形で同じ箱をつくるときの、\(V\) が最大になる \(x\)</li><li>その最大体積</li><li>1辺 \(6\) の正方形で同じ箱をつくるときの、\(V\) が最大になる \(x\)</li></ol></section>
-
+<div class="qbox" data-v="q"><div class="qt"><p>1辺 \(12\) の正方形の厚紙の四隅から、1辺 \(x\) の正方形を切り取って折り、ふたのない箱をつくる。体積 \(V\) が最大になる \(x\) と、そのときの体積を求めよ。</p></div></div>
+<section class="bar navy" data-v="h"><h2>使う公式とコツ</h2><div class="tip"><span class="tip-h">公式</span><ul><li>① 変数 \(x\) の<b>範囲</b>を決める。② 体積を \(x\) の式で表す。③ 微分して増減表。</li></ul></div><div class="tip"><span class="tip-h">コツ</span><p>文章題は、最初に変数の範囲を書く。範囲外の解は、答えにならない。</p></div></section>
+<section class="bar navy"><h2>解答</h2><div class="step" data-v="s1"><div class="step-h"><span class="badge">STEP 1</span> 範囲</div><div class="step-b"><p>底の1辺は \(12-2x&gt;0\) なので \(0&lt;x&lt;6\)</p></div></div><div class="step" data-v="s2"><div class="step-h"><span class="badge">STEP 2</span> 体積</div><div class="step-b"><p>\(V=x(12-2x)^2=4x^3-48x^2+144x\)</p></div></div><div class="step" data-v="s3"><div class="step-h"><span class="badge">STEP 3</span> 微分</div><div class="step-b"><p>\(V'=12x^2-96x+144=12(x-2)(x-6)\)。範囲内で \(x=2\)</p></div></div><div class="step" data-v="s4"><div class="step-h"><span class="badge">STEP 4</span> 最大値</div><div class="step-b"><p>\(0&lt;x&lt;2\) で増加、\(2&lt;x&lt;6\) で減少。\(x=2\) で最大 \(V=2\cdot8^2=128\)</p></div></div></section>
+<div class="abox" data-v="a"><p class="ah">【答案（テストに書く形）】 </p>\[ x=2,\ \ V_{\max}=128 \]<p class="ans-mark">答</p></div>
+<section class="bar navy"><h2>練習問題 14</h2><p class="pask-h">次を求めよ。</p><ol class="prac"><li data-v="p1">1辺 \(18\) の正方形で同じ箱をつくるときの、\(V\) が最大になる \(x\)</li><li data-v="p2">その最大体積</li><li data-v="p3">1辺 \(6\) の正方形で同じ箱をつくるときの、\(V\) が最大になる \(x\)</li></ol></section>
 <p><a class="btn" href="kaito-b328.html">解答を見る（別冊）</a></p>
 <!-- 広告枠（中）：AdSense承認後、ここに広告コードを貼る -->
 <nav class="pn"><a href="b327.html">← 前の例題</a><a href="b3-shomatsu.html">章末問題へ →</a></nav>
 <!-- 広告枠（下）：AdSense承認後、ここに広告コードを貼る -->
-<p class="dl">PDF：<a href="pdf/b3-mondai.pdf">問題編（微分法・全ページ）</a>　<a href="pdf/b3-bessatsu.pdf">別冊 練習問題の解答</a></p>
-
 </main>
 <footer class="site-f"><div class="wrap">
 <p><a href="about.html">このサイトについて</a>｜<a href="contact.html">お問い合わせ</a>｜<a href="privacy.html">プライバシーポリシー</a></p>
@@ -47,5 +43,6 @@
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],throwOnError:false});
 </script>
+<link rel="stylesheet" href="voice.css"><!--voice--><script type="application/json" id="voice-data">{"parts": [{"id": "q", "label": "問題", "text": "例題14。\n文章題の最大・最小（体積）\n1辺、12、の正方形の厚紙の四隅から、1辺、エックス、の正方形を切り取って折り、ふたのない箱をつくる。\n体積、ブイ、が最大になる、エックス、と、そのときの体積を求めます。", "h": "9251c137b6"}, {"id": "h", "label": "考え方", "text": "使う公式とコツです。\n公式。\n①変数、エックス、の範囲を決める。\n②体積を、エックス、の式で表す。\n③微分して増減表。\nコツ。\n文章題は、最初に変数の範囲を書く。\n範囲外の解は、答えにならない。", "h": "34328fe196"}, {"id": "s1", "label": "STEP 1", "text": "ステップ1。\n範囲。\nていの1辺は、12ひく2エックスが、ゼロより大きい、なので、エックスが、ゼロより大きく、6より小さい", "h": "dd787b0607"}, {"id": "s2", "label": "STEP 2", "text": "ステップ2。\n体積。\nブイは、エックスかっこ、12ひく2エックス、の、にじょう。\nこれを計算して、4エックスの、さんじょうひく48エックスの、にじょうたす144エックスになります", "h": "e2395913f1"}, {"id": "s3", "label": "STEP 3", "text": "ステップ3。\n微分。\nブイダッシュは、12エックスの、にじょうひく96エックスたす144。\nこれを計算して、12かっこ、エックスひく2、かっこ、エックスひく6、になります。\n範囲内で、エックスは、2", "h": "aeee299af4"}, {"id": "s4", "label": "STEP 4", "text": "ステップ4。\nさいだいち。\nエックスが、ゼロより大きく、2より小さい、で増加、エックスが、2より大きく、6より小さい、で減少。\nエックスは、2、で最大、ブイは、2かける8の、にじょう。\nこれを計算して、128になります", "h": "1a4a228cb8"}, {"id": "a", "label": "答案", "text": "答案は、エックスは、2、ブイマックスは、128", "h": "5f29f26554"}, {"id": "p1", "label": "練習1", "text": "練習問題、1。\n1辺、18、の正方形で同じ箱をつくるときの、ブイ、が最大になる、エックス", "h": "ed188549a8"}, {"id": "p2", "label": "練習2", "text": "練習問題、2。\nその最大体積", "h": "56b15a189f"}, {"id": "p3", "label": "練習3", "text": "練習問題、3。\n1辺、6、の正方形で同じ箱をつくるときの、ブイ、が最大になる、エックス", "h": "fd6d639ea4"}]}</script><!--/voice--><script src="voice.js" defer></script><script src="sfx.js" defer></script><script src="stars.js"></script>
 </body>
 </html>

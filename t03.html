@@ -1,44 +1,38 @@
 <!DOCTYPE html>
+
 <html lang="ja">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" type="image/svg+xml" href="icon/icon-light.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="icon/favicon-32.png">
-<link rel="apple-touch-icon" href="icon/apple-touch-icon.png">
-<link rel="manifest" href="icon/manifest.webmanifest">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<link href="icon/icon-light.svg" rel="icon" type="image/svg+xml"/>
+<link href="icon/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="icon/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon/manifest.webmanifest" rel="manifest"/>
 <title>例題3 和の期待値・独立な確率変数の分散 | 数ラボ</title>
-<meta name="description" content="2つの確率変数の和・1次結合の期待値と、独立のときの分散を求める手順。練習問題と解答つき。">
-<link rel="stylesheet" href="katex/katex.min.css">
-<link rel="stylesheet" href="style.css">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259" crossorigin="anonymous"></script>
-<link rel="stylesheet" href="keiryo.css">
-</head>
+<meta content="2つの確率変数の和・1次結合の期待値と、独立のときの分散を求める手順。練習問題と解答つき。" name="description"/>
+<link href="katex/katex.min.css" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259"></script>
+<link href="keiryo.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&amp;display=swap" rel="stylesheet"/></head>
 <body>
 <header class="site-h"><div class="wrap">
-<a class="logo" href="index.html"><img src="logo.png" alt="数ラボ（SUU LAB）" width="291" height="108"></a>
+<a class="logo" href="index.html"><img alt="数ラボ（SUU LAB）" height="108" src="logo.png" width="291"/></a>
 <nav><a href="index.html">ホーム</a><a href="about.html">このサイトについて</a><a href="contact.html">お問い合わせ</a></nav>
 </div></header>
 <main class="wrap">
-
 <p class="crumb"><a href="index.html">ホーム</a> ＞ <a href="subject-B.html">数学B</a> ＞ <a href="unit-kakuritsu.html">確率分布</a> ＞ 例題3</p>
 <!-- 広告枠（上）：AdSense承認後、ここに広告コードを貼る -->
-
 <h1 class="lh"><span class="lbadge">例題 3</span><span class="lsub">統計的な推測　和の期待値と独立な確率変数の分散</span></h1>
-<div class="qbox"><div class="qt"><p>確率変数 \(X\), \(Y\) は独立で、\(E(X)=3\), \(V(X)=2\), \(E(Y)=4\), \(V(Y)=5\) とする。\(Z=2X+3Y\) について、\(E(Z)\), \(V(Z)\), \(\sigma(Z)\) を求めよ。</p></div></div>
-<section class="bar navy"><h2>解き方（まず考え方）</h2><p>期待値は、独立でなくても成り立つ。分散は、<b>\(X,\ Y\) が独立のときだけ</b>足してよい。</p>
-\[ E(aX+bY)=aE(X)+bE(Y),\qquad V(aX+bY)=a^2V(X)+b^2V(Y)\ \ (X,\ Y\ \text{が独立}) \]
-<p>引き算 \(X-Y\) のときも、分散は<b>足す</b>（\(b^2=(-1)^2=1\)）。</p><div class="tip"><span class="tip-h">コツ</span><p>「期待値は \(a,\ b\) をそのまま、分散は \(a^2,\ b^2\)」とそろえて覚える。\(V(X-Y)=V(X)+V(Y)\) で、引き算にならないことに注意。</p></div></section>
-<section class="bar navy"><h2>解答</h2><div class="step"><div class="step-h"><span class="badge">STEP 1</span> 期待値を求める</div><div class="step-b"><p>\(E(Z)=2E(X)+3E(Y)=2\cdot3+3\cdot4=18\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> 独立なので、分散を求める</div><div class="step-b"><p>\(V(Z)=2^2V(X)+3^2V(Y)=4\cdot2+9\cdot5=8+45=53\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> 標準偏差を求める</div><div class="step-b"><p>\(\sigma(Z)=\sqrt{53}\)</p></div></div></section>
-<div class="abox"><p class="ah">【答案（テストに書く形）】 </p>\[ E(Z)=18,\qquad V(Z)=53,\qquad \sigma(Z)=\sqrt{53} \]<p class="ans-mark">答</p></div>
-<section class="bar navy"><h2>練習問題 3</h2><ol class="prac pf dec"><li><div class="pw"><div class="pt">\(X\), \(Y\) は独立で、\(E(X)=2\), \(V(X)=3\), \(E(Y)=-1\), \(V(Y)=1\) のとき、\(Z=X+2Y\) の \(E(Z)\), \(V(Z)\) を求めよ。</div></div></li><li><div class="pw"><div class="pt">\(X\), \(Y\) は独立で、\(E(X)=2\), \(V(X)=3\), \(E(Y)=-1\), \(V(Y)=1\) のとき、\(Z=3X-Y\) の \(E(Z)\), \(V(Z)\) を求めよ。</div></div></li><li><div class="pw"><div class="pt">大小2個のさいころを投げ、出る目を \(X\), \(Y\) とする。1個のさいころの目は \(E=\dfrac72\), \(V=\dfrac{35}{12}\)。和 \(S=X+Y\) の \(E(S)\), \(V(S)\) を求めよ。</div></div></li></ol></section>
-
+<div class="qbox" data-v="q"><div class="qt"><p>確率変数 \(X\), \(Y\) は独立で、\(E(X)=3\), \(V(X)=2\), \(E(Y)=4\), \(V(Y)=5\) とする。\(Z=2X+3Y\) について、\(E(Z)\), \(V(Z)\), \(\sigma(Z)\) を求めよ。</p></div></div>
+<section class="bar navy" data-v="h"><h2>使う公式とコツ</h2><div class="tip"><span class="tip-h">公式</span><p>期待値は、独立でなくても成り立つ。分散は、<b>\(X,\ Y\) が独立のときだけ</b>足してよい。</p>\[ E(aX+bY)=aE(X)+bE(Y),\qquad V(aX+bY)=a^2V(X)+b^2V(Y)\ \ (X,\ Y\ \text{が独立}) \]<p>引き算 \(X-Y\) のときも、分散は<b>足す</b>（\(b^2=(-1)^2=1\)）。</p></div><div class="tip"><span class="tip-h">コツ</span><p>「期待値は \(a,\ b\) をそのまま、分散は \(a^2,\ b^2\)」とそろえて覚える。\(V(X-Y)=V(X)+V(Y)\) で、引き算にならないことに注意。</p></div></section>
+<section class="bar navy"><h2>解答</h2><div class="step" data-v="s1"><div class="step-h"><span class="badge">STEP 1</span> 期待値を求める</div><div class="step-b"><p>\(E(Z)=2E(X)+3E(Y)=2\cdot3+3\cdot4=18\)</p></div></div><div class="step" data-v="s2"><div class="step-h"><span class="badge">STEP 2</span> 独立なので、分散を求める</div><div class="step-b"><p>\(V(Z)=2^2V(X)+3^2V(Y)=4\cdot2+9\cdot5=8+45=53\)</p></div></div><div class="step" data-v="s3"><div class="step-h"><span class="badge">STEP 3</span> 標準偏差を求める</div><div class="step-b"><p>\(\sigma(Z)=\sqrt{53}\)</p></div></div></section>
+<div class="abox" data-v="a"><p class="ah">【答案（テストに書く形）】 </p>\[ E(Z)=18,\qquad V(Z)=53,\qquad \sigma(Z)=\sqrt{53} \]<p class="ans-mark">答</p></div>
+<section class="bar navy"><h2>練習問題 3</h2><ol class="prac pf dec"><li data-v="p1"><div class="pw"><div class="pt">\(X\), \(Y\) は独立で、\(E(X)=2\), \(V(X)=3\), \(E(Y)=-1\), \(V(Y)=1\) のとき、\(Z=X+2Y\) の \(E(Z)\), \(V(Z)\) を求めよ。</div></div></li><li data-v="p2"><div class="pw"><div class="pt">\(X\), \(Y\) は独立で、\(E(X)=2\), \(V(X)=3\), \(E(Y)=-1\), \(V(Y)=1\) のとき、\(Z=3X-Y\) の \(E(Z)\), \(V(Z)\) を求めよ。</div></div></li><li data-v="p3"><div class="pw"><div class="pt">大小2個のさいころを投げ、出る目を \(X\), \(Y\) とする。1個のさいころの目は \(E=\dfrac72\), \(V=\dfrac{35}{12}\)。和 \(S=X+Y\) の \(E(S)\), \(V(S)\) を求めよ。</div></div></li></ol></section>
 <p><a class="btn" href="kaito-t03.html">解答を見る（別冊）</a></p>
 <!-- 広告枠（中）：AdSense承認後、ここに広告コードを貼る -->
 <nav class="pn"><a href="t02.html">← 前の例題</a><a href="t04.html">次の例題 →</a></nav>
 <!-- 広告枠（下）：AdSense承認後、ここに広告コードを貼る -->
-<p class="dl">PDF：<a href="pdf/tokei-mondai.pdf">問題編（統計的な推測・全ページ）</a>　<a href="pdf/tokei-bessatsu.pdf">別冊 練習問題の解答</a></p>
-
 </main>
 <footer class="site-f"><div class="wrap">
 <p><a href="about.html">このサイトについて</a>｜<a href="contact.html">お問い合わせ</a>｜<a href="privacy.html">プライバシーポリシー</a></p>
@@ -49,5 +43,6 @@
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],throwOnError:false});
 </script>
+<link rel="stylesheet" href="voice.css"><!--voice--><script type="application/json" id="voice-data">{"parts": [{"id": "q", "label": "問題", "text": "例題3。\n和の期待ちと独立な確率変数の分散\n確率変数、エックス、ワイ、は独立で、イーかっこ、エックス、イコール、3、ブイかっこ、エックス、イコール、2、イーかっこ、ワイ、イコール、4、ブイかっこ、ワイ、イコール、5、とするよ。\nゼット、イコール、2エックスたす3ワイ、について、イーかっこ、ゼット、ブイかっこ、ゼット、シグマかっこ、ゼット、を求めます。", "h": "d9e1845ba7"}, {"id": "h", "label": "考え方", "text": "使う公式とコツです。\n公式。\n期待ちは、独立でなくても成り立つ。\n分散は、エックス、ワイ、が独立のときだけ足してよい。\nイーかっこ、エーエックスたすビーワイ、は、エーイーかっこ、エックス、たすビーイーかっこ、ワイ、ブイかっこ、エーエックスたすビーワイ、は、エーの、にじょうブイかっこ、エックス、たすビーの、にじょうブイかっこ、ワイ、かっこ、エックス、ワイが独立、引き算、エックスひくワイ、のときも、分散は足す（、ビーの、にじょうは、かっこ、マイナス1、の、にじょう。\nこれを計算して、1、）。\nコツ。\n「期待ちは、エー、ビー、をそのまま、分散は、エーの、にじょう、ビーの、にじょう、」とそろえて覚える。\nブイかっこ、エックスひくワイ、は、ブイかっこ、エックス、たすブイかっこ、ワイ、で、引き算にならないことに注意。", "h": "ba6fa66acc"}, {"id": "s1", "label": "STEP 1", "text": "ステップ1。\n期待ちを求めます。\nイーかっこ、ゼット、は、2イーかっこ、エックス、たす3イーかっこ、ワイ。\n2かける3たす3かける4。\nこれを計算して、18", "h": "8197c324fb"}, {"id": "s2", "label": "STEP 2", "text": "ステップ2。\n独立なので、分散を求めます。\nブイかっこ、ゼット、は、2の、にじょうブイかっこ、エックス、たす3の、にじょうブイかっこ、ワイ。\n4かける2たす9かける5。\n8たす45。\nこれを計算して、53", "h": "ba4105dcbc"}, {"id": "s3", "label": "STEP 3", "text": "ステップ3。\n標準偏差を求めます。\nシグマかっこ、ゼット、は、ルート53になります", "h": "a1ef074440"}, {"id": "a", "label": "答案", "text": "答案は、イーかっこ、ゼット、は、18、ブイかっこ、ゼット、は、53、シグマかっこ、ゼット、は、ルート53になります", "h": "af7f23e586"}, {"id": "p1", "label": "練習1", "text": "練習問題、1。\nエックス、ワイ、は独立で、イーかっこ、エックス、イコール、2、ブイかっこ、エックス、イコール、3、イーかっこ、ワイ、イコール、マイナス1、ブイかっこ、ワイ、イコール、1、のとき、ゼット、イコール、エックスたす2ワイ、の、イーかっこ、ゼット、ブイかっこ、ゼット、を求めよ。", "h": "3ed4ebc4fe"}, {"id": "p2", "label": "練習2", "text": "練習問題、2。\nエックス、ワイ、は独立で、イーかっこ、エックス、イコール、2、ブイかっこ、エックス、イコール、3、イーかっこ、ワイ、イコール、マイナス1、ブイかっこ、ワイ、イコール、1、のとき、ゼット、イコール、3エックスひくワイ、の、イーかっこ、ゼット、ブイかっこ、ゼット、を求めよ。", "h": "03638f07b1"}, {"id": "p3", "label": "練習3", "text": "練習問題、3。\n大小2個のさいころを投げ、出る目を、エックス、ワイ、とする。\n1個のさいころの目は、イー、イコール、2分の7、ブイ、イコール、12分の35。\n和、エス、イコール、エックスたすワイ、の、イーかっこ、エス、ブイかっこ、エス、を求めよ。", "h": "d32f8ee761"}]}</script><!--/voice--><script src="voice.js" defer></script><script src="sfx.js" defer></script><script src="stars.js"></script>
 </body>
 </html>

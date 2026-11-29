@@ -1,42 +1,38 @@
 <!DOCTYPE html>
+
 <html lang="ja">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" type="image/svg+xml" href="icon/icon-light.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="icon/favicon-32.png">
-<link rel="apple-touch-icon" href="icon/apple-touch-icon.png">
-<link rel="manifest" href="icon/manifest.webmanifest">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<link href="icon/icon-light.svg" rel="icon" type="image/svg+xml"/>
+<link href="icon/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="icon/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon/manifest.webmanifest" rel="manifest"/>
 <title>例題13 期待値の性質（E(aX＋b) と和） | 数ラボ</title>
-<meta name="description" content="期待値の性質（E(aX＋b) と和）の解き方を、例題・STEP解答・答案の形で解説。練習問題と解答つき。">
-<link rel="stylesheet" href="katex/katex.min.css">
-<link rel="stylesheet" href="style.css">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259" crossorigin="anonymous"></script>
-<link rel="stylesheet" href="keiryo.css">
-</head>
+<meta content="期待値の性質（E(aX＋b) と和）の解き方を、例題・STEP解答・答案の形で解説。練習問題と解答つき。" name="description"/>
+<link href="katex/katex.min.css" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259"></script>
+<link href="keiryo.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&amp;display=swap" rel="stylesheet"/></head>
 <body>
 <header class="site-h"><div class="wrap">
-<a class="logo" href="index.html"><img src="logo.png" alt="数ラボ（SUU LAB）" width="291" height="108"></a>
+<a class="logo" href="index.html"><img alt="数ラボ（SUU LAB）" height="108" src="logo.png" width="291"/></a>
 <nav><a href="index.html">ホーム</a><a href="about.html">このサイトについて</a><a href="contact.html">お問い合わせ</a></nav>
 </div></header>
 <main class="wrap">
-
 <p class="crumb"><a href="index.html">ホーム</a> ＞ <a href="subject-A.html">数学A</a> ＞ <a href="unit-joken.html">条件付き確率・期待値</a> ＞ 例題13</p>
 <!-- 広告枠（上）：AdSense承認後、ここに広告コードを貼る -->
-
 <h1 class="lh"><span class="lbadge">例題 13</span><span class="lsub">場合の数と確率　期待値の性質（E(aX＋b) と和）</span></h1>
-<div class="qbox"><div class="qt"><p>さいころを1個投げて出る目 \(X\) の期待値は \(\dfrac72\) である。(1) \(E(2X+3)\) を求めよ。(2) さいころを2個投げるとき、目の和の期待値を求めよ。</p></div></div>
-<section class="bar navy"><h2>解き方（まず考え方）</h2>\[ E(aX+b)=aE(X)+b,\qquad E(X+Y)=E(X)+E(Y) \]<ul><li>期待値は<b>1次式・和にそのまま分配できる</b>。分布を作り直さなくてよい。</li></ul><div class="tip"><span class="tip-h">コツ</span><p>「2個の和の期待値」を、いちいち36通りで求めなくても、1個の期待値を足せば出る。</p></div></section>
-<section class="bar navy"><h2>解答</h2><div class="step"><div class="step-h"><span class="badge">STEP 1</span> (1) 公式</div><div class="step-b"><p>\(E(2X+3)=2\cdot\dfrac72+3=10\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> (2) 各さいころ</div><div class="step-b"><p>どちらの目の期待値も \(\dfrac72\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> (2) 和</div><div class="step-b"><p>\(\dfrac72+\dfrac72=7\)</p></div></div></section>
-<div class="abox"><p class="ah">【答案（テストに書く形）】 </p>\[ (1)\ 10\qquad(2)\ 7 \]<p class="ans-mark">答</p></div>
-<section class="bar navy"><h2>練習問題 13</h2><p class="pask-h">次を求めよ。</p><ol class="prac"><li>\(E(X)=\dfrac72\) のとき \(E(3X-1)\)</li><li>さいころを3個投げるとき、目の和の期待値</li><li>\(E(X)=2\)、\(E(Y)=5\) のとき \(E(2X+Y)\)</li></ol></section>
-
+<div class="qbox" data-v="q"><div class="qt"><p>さいころを1個投げて出る目 \(X\) の期待値は \(\dfrac72\) である。(1) \(E(2X+3)\) を求めよ。(2) さいころを2個投げるとき、目の和の期待値を求めよ。</p></div></div>
+<section class="bar navy" data-v="h"><h2>使う公式とコツ</h2><div class="tip"><span class="tip-h">公式</span>\[ E(aX+b)=aE(X)+b,\qquad E(X+Y)=E(X)+E(Y) \]<ul><li>期待値は<b>1次式・和にそのまま分配できる</b>。分布を作り直さなくてよい。</li></ul></div><div class="tip"><span class="tip-h">コツ</span><p>「2個の和の期待値」を、いちいち36通りで求めなくても、1個の期待値を足せば出る。</p></div></section>
+<section class="bar navy"><h2>解答</h2><div class="step" data-v="s1"><div class="step-h"><span class="badge">STEP 1</span> (1) 公式</div><div class="step-b"><p>\(E(2X+3)=2\cdot\dfrac72+3=10\)</p></div></div><div class="step" data-v="s2"><div class="step-h"><span class="badge">STEP 2</span> (2) 各さいころ</div><div class="step-b"><p>どちらの目の期待値も \(\dfrac72\)</p></div></div><div class="step" data-v="s3"><div class="step-h"><span class="badge">STEP 3</span> (2) 和</div><div class="step-b"><p>\(\dfrac72+\dfrac72=7\)</p></div></div></section>
+<div class="abox" data-v="a"><p class="ah">【答案（テストに書く形）】 </p>\[ (1)\ 10\qquad(2)\ 7 \]<p class="ans-mark">答</p></div>
+<section class="bar navy"><h2>練習問題 13</h2><p class="pask-h">次を求めよ。</p><ol class="prac"><li data-v="p1">\(E(X)=\dfrac72\) のとき \(E(3X-1)\)</li><li data-v="p2">さいころを3個投げるとき、目の和の期待値</li><li data-v="p3">\(E(X)=2\)、\(E(Y)=5\) のとき \(E(2X+Y)\)</li></ol></section>
 <p><a class="btn" href="kaito-bak41.html">解答を見る（別冊）</a></p>
 <!-- 広告枠（中）：AdSense承認後、ここに広告コードを貼る -->
 <nav class="pn"><a href="bak40.html">← 前の例題</a><a href="bak42.html">次の例題 →</a></nav>
 <!-- 広告枠（下）：AdSense承認後、ここに広告コードを貼る -->
-<p class="dl">PDF：<a href="pdf/bak-mondai.pdf">問題編（場合の数と確率・全ページ）</a>　<a href="pdf/bak-bessatsu.pdf">別冊 練習問題の解答</a></p>
-
 </main>
 <footer class="site-f"><div class="wrap">
 <p><a href="about.html">このサイトについて</a>｜<a href="contact.html">お問い合わせ</a>｜<a href="privacy.html">プライバシーポリシー</a></p>
@@ -47,5 +43,6 @@
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],throwOnError:false});
 </script>
+<link rel="stylesheet" href="voice.css"><!--voice--><script type="application/json" id="voice-data">{"parts": [{"id": "q", "label": "問題", "text": "例題13。\n期待ちの性質（E(aX＋b)と和）\nさいころを1個投げて出る目、エックス、の期待ちは、2分の7、である。\n(1)、イーかっこ、2エックスたす3、を求めます。\n(2)さいころを2個投げるとき、目の和の期待ちを求めます。", "h": "fe2df115b7"}, {"id": "h", "label": "考え方", "text": "使う公式とコツです。\n公式。\nイーかっこ、エーエックスたすビー、は、エーイーかっこ、エックス、たすビー、イーかっこ、エックスたすワイ、は、イーかっこ、エックス、たすイーかっこ、ワイ、期待ちは1次式、和にそのまま分配できる。\n分布を作り直さなくてよい。\nコツ。\n「2個の和の期待ち」を、いちいち36通りで求めなくても、1個の期待ちを足せば出る。", "h": "c5fbb19b0c"}, {"id": "s1", "label": "STEP 1", "text": "ステップ1。\n(1)公式。\nイーかっこ、2エックスたす3、は、2かける2分の7たす3。\nこれを計算して、10", "h": "99f170bbf7"}, {"id": "s2", "label": "STEP 2", "text": "ステップ2。\n(2)各さいころ。\nどちらの目の期待ちも、2分の7", "h": "0ef9e4a52c"}, {"id": "s3", "label": "STEP 3", "text": "ステップ3。\n(2)和。\n2分の7たす2分の7は、7になります", "h": "ffafc1c5ce"}, {"id": "a", "label": "答案", "text": "答案は、1番、10、2番、7", "h": "973714d4f3"}, {"id": "p1", "label": "練習1", "text": "練習問題、1。\nイーかっこ、エックス、イコール、2分の7、のとき、イーかっこ、3エックスひく1", "h": "ed28aba1a3"}, {"id": "p2", "label": "練習2", "text": "練習問題、2。\nさいころを3個投げるとき、目の和の期待ち", "h": "299f4523ef"}, {"id": "p3", "label": "練習3", "text": "練習問題、3。\nイーかっこ、エックス、イコール、2、イーかっこ、ワイ、イコール、5、のとき、イーかっこ、2エックスたすワイ", "h": "ca15fe4617"}]}</script><!--/voice--><script src="voice.js" defer></script><script src="sfx.js" defer></script><script src="stars.js"></script>
 </body>
 </html>

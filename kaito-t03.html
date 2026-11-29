@@ -1,41 +1,40 @@
 <!DOCTYPE html>
+
 <html lang="ja">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" type="image/svg+xml" href="icon/icon-light.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="icon/favicon-32.png">
-<link rel="apple-touch-icon" href="icon/apple-touch-icon.png">
-<link rel="manifest" href="icon/manifest.webmanifest">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<link href="icon/icon-light.svg" rel="icon" type="image/svg+xml"/>
+<link href="icon/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="icon/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon/manifest.webmanifest" rel="manifest"/>
 <title>例題3の練習問題の解答 和の期待値と独立な確率変数の分散 | 数ラボ</title>
-<meta name="description" content="統計的な推測 和の期待値と独立な確率変数の分散 の練習問題の解答。手順と答案つき。">
-<link rel="stylesheet" href="katex/katex.min.css">
-<link rel="stylesheet" href="style.css">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259" crossorigin="anonymous"></script>
-<link rel="stylesheet" href="keiryo.css">
-</head>
+<meta content="統計的な推測 和の期待値と独立な確率変数の分散 の練習問題の解答。手順と答案つき。" name="description"/>
+<link href="katex/katex.min.css" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259"></script>
+<link href="keiryo.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&amp;display=swap" rel="stylesheet"/></head>
 <body>
 <header class="site-h"><div class="wrap">
-<a class="logo" href="index.html"><img src="logo.png" alt="数ラボ（SUU LAB）" width="291" height="108"></a>
+<a class="logo" href="index.html"><img alt="数ラボ（SUU LAB）" height="108" src="logo.png" width="291"/></a>
 <nav><a href="index.html">ホーム</a><a href="about.html">このサイトについて</a><a href="contact.html">お問い合わせ</a></nav>
 </div></header>
 <main class="wrap">
-
 <p class="crumb"><a href="index.html">ホーム</a> ＞ <a href="subject-B.html">数学B</a> ＞ <a href="unit-kakuritsu.html">確率分布</a> ＞ <a href="t03.html">例題3</a> ＞ 解答（別冊）</p>
 <!-- 広告枠（上）：AdSense承認後、ここに広告コードを貼る -->
-<h1 class="lh"><span class="lbadge">別冊</span><span class="lsub">練習問題 3 の解答　和の期待値と独立な確率変数の分散</span></h1><section class="bar navy"><h2>練習問題 3 (1)</h2>
+<h1 class="lh"><span class="lbadge">別冊</span><span class="lsub">練習問題 3 の解答　和の期待値と独立な確率変数の分散</span></h1><section class="bar navy" data-v="k1"><h2>練習問題 3 (1)</h2>
 <div class="srow"><div class="stx"><p class="pq">\(X\), \(Y\) は独立で、\(E(X)=2\), \(V(X)=3\), \(E(Y)=-1\), \(V(Y)=1\) のとき、\(Z=X+2Y\) の \(E(Z)\), \(V(Z)\) を求めよ。</p>
-<p><b>手順</b>　\(E(Z)=2+2\cdot(-1)=0\)。独立なので \(V(Z)=1^2\cdot3+2^2\cdot1=7\)。</p></div></div>
-<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ E(Z)=0,\ V(Z)=7 \]<p class="ans-mark">答</p></div></section><section class="bar navy"><h2>練習問題 3 (2)</h2>
+<div class="step"><div class="step-h"><span class="badge">STEP 1</span> 係数と条件を確認する</div><div class="step-b"><p>\(Z=X+2Y\) なので係数は \(1\) と \(2\)。\(X,\ Y\) は独立</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> 期待値を求める</div><div class="step-b"><p>\(E(Z)=E(X)+2E(Y)=2+2\cdot(-1)=0\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> 分散を求める</div><div class="step-b"><p>独立なので \(V(Z)=1^2V(X)+2^2V(Y)=3+4=7\)</p></div></div></div></div>
+<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ E(Z)=0,\ V(Z)=7 \]<p class="ans-mark">答</p></div></section><section class="bar navy" data-v="k2"><h2>練習問題 3 (2)</h2>
 <div class="srow"><div class="stx"><p class="pq">\(X\), \(Y\) は独立で、\(E(X)=2\), \(V(X)=3\), \(E(Y)=-1\), \(V(Y)=1\) のとき、\(Z=3X-Y\) の \(E(Z)\), \(V(Z)\) を求めよ。</p>
-<p><b>手順</b>　\(E(Z)=3\cdot2-(-1)=7\)。独立なので \(V(Z)=3^2\cdot3+(-1)^2\cdot1=28\)。</p></div></div>
-<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ E(Z)=7,\ V(Z)=28 \]<p class="ans-mark">答</p></div></section><section class="bar navy"><h2>練習問題 3 (3)</h2>
+<div class="step"><div class="step-h"><span class="badge">STEP 1</span> 係数と条件を確認する</div><div class="step-b"><p>\(Z=3X-Y\) なので係数は \(3\) と \(-1\)。\(X,\ Y\) は独立</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> 期待値を求める</div><div class="step-b"><p>\(E(Z)=3E(X)-E(Y)=3\cdot2-(-1)=7\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> 分散を求める</div><div class="step-b"><p>独立なので \(V(Z)=3^2V(X)+(-1)^2V(Y)=27+1=28\)</p></div></div></div></div>
+<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ E(Z)=7,\ V(Z)=28 \]<p class="ans-mark">答</p></div></section><section class="bar navy" data-v="k3"><h2>練習問題 3 (3)</h2>
 <div class="srow"><div class="stx"><p class="pq">大小2個のさいころを投げ、出る目を \(X\), \(Y\) とする。1個のさいころの目は \(E=\dfrac72\), \(V=\dfrac{35}{12}\)。和 \(S=X+Y\) の \(E(S)\), \(V(S)\) を求めよ。</p>
-<p><b>手順</b>　\(E(S)=\frac72+\frac72=7\)。2個の目は独立なので \(V(S)=\frac{35}{12}+\frac{35}{12}=\frac{35}6\)。</p></div></div>
+<div class="step"><div class="step-h"><span class="badge">STEP 1</span> 係数と条件を確認する</div><div class="step-b"><p>\(S=X+Y\) で、2個の目は独立。1個の目は \(E=\dfrac72\)、\(V=\dfrac{35}{12}\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> 期待値を求める</div><div class="step-b"><p>\(E(S)=\dfrac72+\dfrac72=7\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> 分散を求める</div><div class="step-b"><p>独立なので \(V(S)=\dfrac{35}{12}+\dfrac{35}{12}=\dfrac{35}{6}\)</p></div></div></div></div>
 <div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ E(S)=7,\ V(S)=\frac{35}{6} \]<p class="ans-mark">答</p></div></section>
 <!-- 広告枠（下）：AdSense承認後、ここに広告コードを貼る -->
 <p><a class="btn" href="t03.html">← 例題3にもどる</a></p>
-
 </main>
 <footer class="site-f"><div class="wrap">
 <p><a href="about.html">このサイトについて</a>｜<a href="contact.html">お問い合わせ</a>｜<a href="privacy.html">プライバシーポリシー</a></p>
@@ -46,5 +45,6 @@
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],throwOnError:false});
 </script>
+<link rel="stylesheet" href="voice.css"><!--voice--><script type="application/json" id="voice-data">{"parts": [{"id": "k1", "label": "練習問題 3 (1)", "text": "練習問題3の1番。\nエックス、ワイ、は独立で、イーかっこ、エックス、イコール、2、ブイかっこ、エックス、イコール、3、イーかっこ、ワイ、イコール、マイナス1、ブイかっこ、ワイ、イコール、1、のとき、ゼット、イコール、エックスたす2ワイ、の、イーかっこ、ゼット、ブイかっこ、ゼット、を求めよ。\nステップ1。\n係数と条件を確認します。\nゼットは、エックスたす2ワイ、なので係数は、1、と、2。\nエックス、ワイ、は独立\nステップ2。\n期待ちを求めます。\nイーかっこ、ゼット、は、イーかっこ、エックス、たす2イーかっこ、ワイ。\n2たす2かけるかっこ、マイナス1。\nこれを計算して、ゼロ\nステップ3。\n分散を求めます。\n独立なので、ブイかっこ、ゼット、は、1の、にじょうブイかっこ、エックス、たす2の、にじょうブイかっこ、ワイ。\n3たす4。\nこれを計算して、7になります", "h": "3ddee59213"}, {"id": "k2", "label": "練習問題 3 (2)", "text": "練習問題3の2番。\nエックス、ワイ、は独立で、イーかっこ、エックス、イコール、2、ブイかっこ、エックス、イコール、3、イーかっこ、ワイ、イコール、マイナス1、ブイかっこ、ワイ、イコール、1、のとき、ゼット、イコール、3エックスひくワイ、の、イーかっこ、ゼット、ブイかっこ、ゼット、を求めよ。\nステップ1。\n係数と条件を確認します。\nゼットは、3エックスひくワイ、なので係数は、3、と、マイナス1。\nエックス、ワイ、は独立\nステップ2。\n期待ちを求めます。\nイーかっこ、ゼット、は、3イーかっこ、エックス、ひくイーかっこ、ワイ。\n3かける2ひくかっこ、マイナス1。\nこれを計算して、7\nステップ3。\n分散を求めます。\n独立なので、ブイかっこ、ゼット、は、3の、にじょうブイかっこ、エックス、たすかっこ、マイナス1、の、にじょうブイかっこ、ワイ。\n27たす1。\nこれを計算して、28になります", "h": "515992dbc0"}, {"id": "k3", "label": "練習問題 3 (3)", "text": "練習問題3の3番。\n大小2個のさいころを投げ、出る目を、エックス、ワイ、とする。\n1個のさいころの目は、イー、イコール、2分の7、ブイ、イコール、12分の35。\n和、エス、イコール、エックスたすワイ、の、イーかっこ、エス、ブイかっこ、エス、を求めよ。\nステップ1。\n係数と条件を確認します。\nエスは、エックスたすワイ、で、2個の目は独立。\n1個の目は、イーは、2分の7になります、ブイは、12分の35になります\nステップ2。\n期待ちを求めます。\nイーかっこ、エス、は、2分の7たす2分の7。\nこれを計算して、7\nステップ3。\n分散を求めます。\n独立なので、ブイかっこ、エス、は、12分の35たす12分の35。\nこれを計算して、6分の35になります", "h": "eb294dc6a3"}]}</script><!--/voice--><script src="voice.js" defer></script><script src="sfx.js" defer></script><script src="stars.js"></script>
 </body>
 </html>

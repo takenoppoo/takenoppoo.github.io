@@ -1,42 +1,38 @@
 <!DOCTYPE html>
+
 <html lang="ja">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" type="image/svg+xml" href="icon/icon-light.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="icon/favicon-32.png">
-<link rel="apple-touch-icon" href="icon/apple-touch-icon.png">
-<link rel="manifest" href="icon/manifest.webmanifest">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<link href="icon/icon-light.svg" rel="icon" type="image/svg+xml"/>
+<link href="icon/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="icon/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon/manifest.webmanifest" rel="manifest"/>
 <title>例題9 法線と、原点から引いた接線 | 数ラボ</title>
-<meta name="description" content="法線と、原点から引いた接線の解き方を、例題・STEP解答・答案の形で解説。練習問題と解答つき。">
-<link rel="stylesheet" href="katex/katex.min.css">
-<link rel="stylesheet" href="style.css">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259" crossorigin="anonymous"></script>
-<link rel="stylesheet" href="keiryo.css">
-</head>
+<meta content="法線と、原点から引いた接線の解き方を、例題・STEP解答・答案の形で解説。練習問題と解答つき。" name="description"/>
+<link href="katex/katex.min.css" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259"></script>
+<link href="keiryo.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&amp;display=swap" rel="stylesheet"/></head>
 <body>
 <header class="site-h"><div class="wrap">
-<a class="logo" href="index.html"><img src="logo.png" alt="数ラボ（SUU LAB）" width="291" height="108"></a>
+<a class="logo" href="index.html"><img alt="数ラボ（SUU LAB）" height="108" src="logo.png" width="291"/></a>
 <nav><a href="index.html">ホーム</a><a href="about.html">このサイトについて</a><a href="contact.html">お問い合わせ</a></nav>
 </div></header>
 <main class="wrap">
-
 <p class="crumb"><a href="index.html">ホーム</a> ＞ <a href="subject-3.html">数学III</a> ＞ <a href="unit-doukansu.html">導関数の計算</a> ＞ 例題9</p>
 <!-- 広告枠（上）：AdSense承認後、ここに広告コードを貼る -->
-
 <h1 class="lh"><span class="lbadge">例題 9</span><span class="lsub">微分法　法線と、原点から引いた接線</span></h1>
-<div class="qbox"><div class="qt"><p>次を求めよ。</p><p>(1) 曲線 \(y=x^2\) 上の点 \((1,\,1)\) における<b>法線</b>の方程式　(2) 原点から曲線 \(y=e^x\) に引いた接線の方程式</p></div></div>
-<section class="bar navy"><h2>解き方（まず考え方）</h2><ul><li>法線は、接線に<b>垂直</b>な直線。接線の傾きが \(m\) なら、法線の傾きは \(-\dfrac1m\)。</li><li>外の点から引く接線は、<b>接点を \((t,\,f(t))\) とおいて</b>、接線の式が通る点を代入する。</li></ul><div class="tip"><span class="tip-h">コツ</span><p>接線の傾きが \(0\) のとき、法線は \(x=\)（定数）の形（傾きが定まらない）になる。</p></div></section>
-<section class="bar navy"><h2>解答</h2><div class="step"><div class="step-h"><span class="badge">STEP 1</span> (1) 接線の傾き</div><div class="step-b"><p>\(y'=2x\)、\(x=1\) で \(2\)。法線の傾きは \(-\dfrac12\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> (1) 法線の式</div><div class="step-b"><p>\(y-1=-\dfrac12(x-1)\) より \(y=-\dfrac12x+\dfrac32\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> (2) 接点を \((t,\,e^t)\)</div><div class="step-b"><p>接線：\(y-e^t=e^t(x-t)\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 4</span> (2) 原点を通る条件</div><div class="step-b"><p>\(-e^t=-te^t\)、\(e^t>0\) より \(t=1\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 5</span> (2) 接線</div><div class="step-b"><p>\(y-e=e(x-1)\) より \(y=ex\)</p></div></div></section>
-<div class="abox"><p class="ah">【答案（テストに書く形）】 </p>\[ (1)\ y=-\dfrac12x+\dfrac32\qquad(2)\ y=ex \]<p class="ans-mark">答</p></div>
-<section class="bar navy"><h2>練習問題 9</h2><p class="pask-h">次を求めよ。</p><ol class="prac"><li>曲線 \(y=x^3\) 上の点 \((1,\,1)\) における法線の方程式</li><li>曲線 \(y=\sin x\) 上の原点における法線の方程式</li><li>原点から曲線 \(y=\log x\) に引いた接線の方程式</li></ol></section>
-
+<div class="qbox" data-v="q"><div class="qt"><p>次を求めよ。</p><p>(1) 曲線 \(y=x^2\) 上の点 \((1,\,1)\) における<b>法線</b>の方程式　(2) 原点から曲線 \(y=e^x\) に引いた接線の方程式</p></div></div>
+<section class="bar navy" data-v="h"><h2>使う公式とコツ</h2><div class="tip"><span class="tip-h">公式</span><ul><li>法線は、接線に<b>垂直</b>な直線。接線の傾きが \(m\) なら、法線の傾きは \(-\dfrac1m\)。</li><li>外の点から引く接線は、<b>接点を \((t,\,f(t))\) とおいて</b>、接線の式が通る点を代入する。</li></ul></div><div class="tip"><span class="tip-h">コツ</span><p>接線の傾きが \(0\) のとき、法線は \(x=\)（定数）の形（傾きが定まらない）になる。</p></div></section>
+<section class="bar navy"><h2>解答</h2><div class="step" data-v="s1"><div class="step-h"><span class="badge">STEP 1</span> (1) 接線の傾き</div><div class="step-b"><p>\(y'=2x\)、\(x=1\) で \(2\)。法線の傾きは \(-\dfrac12\)</p></div></div><div class="step" data-v="s2"><div class="step-h"><span class="badge">STEP 2</span> (1) 法線の式</div><div class="step-b"><p>\(y-1=-\dfrac12(x-1)\) より \(y=-\dfrac12x+\dfrac32\)</p></div></div><div class="step" data-v="s3"><div class="step-h"><span class="badge">STEP 3</span> (2) 接点を \((t,\,e^t)\)</div><div class="step-b"><p>接線：\(y-e^t=e^t(x-t)\)</p></div></div><div class="step" data-v="s4"><div class="step-h"><span class="badge">STEP 4</span> (2) 原点を通る条件</div><div class="step-b"><p>\(-e^t=-te^t\)、\(e^t&gt;0\) より \(t=1\)</p></div></div><div class="step" data-v="s5"><div class="step-h"><span class="badge">STEP 5</span> (2) 接線</div><div class="step-b"><p>\(y-e=e(x-1)\) より \(y=ex\)</p></div></div></section>
+<div class="abox" data-v="a"><p class="ah">【答案（テストに書く形）】 </p>\[ (1)\ y=-\dfrac12x+\dfrac32\qquad(2)\ y=ex \]<p class="ans-mark">答</p></div>
+<section class="bar navy"><h2>練習問題 9</h2><p class="pask-h">次を求めよ。</p><ol class="prac"><li data-v="p1">曲線 \(y=x^3\) 上の点 \((1,\,1)\) における法線の方程式</li><li data-v="p2">曲線 \(y=\sin x\) 上の原点における法線の方程式</li><li data-v="p3">原点から曲線 \(y=\log x\) に引いた接線の方程式</li></ol></section>
 <p><a class="btn" href="kaito-b312.html">解答を見る（別冊）</a></p>
 <!-- 広告枠（中）：AdSense承認後、ここに広告コードを貼る -->
 <nav class="pn"><a href="b304.html">← 前の例題</a><a href="b315.html">次の例題 →</a></nav>
 <!-- 広告枠（下）：AdSense承認後、ここに広告コードを貼る -->
-<p class="dl">PDF：<a href="pdf/b3-mondai.pdf">問題編（微分法・全ページ）</a>　<a href="pdf/b3-bessatsu.pdf">別冊 練習問題の解答</a></p>
-
 </main>
 <footer class="site-f"><div class="wrap">
 <p><a href="about.html">このサイトについて</a>｜<a href="contact.html">お問い合わせ</a>｜<a href="privacy.html">プライバシーポリシー</a></p>
@@ -47,5 +43,6 @@
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],throwOnError:false});
 </script>
+<link rel="stylesheet" href="voice.css"><!--voice--><script type="application/json" id="voice-data">{"parts": [{"id": "q", "label": "問題", "text": "例題9。\n法線と、原点から引いた接線\n次を求めます。\n(1)曲線、ワイ、イコール、エックスの、にじょう、上の点、かっこ、1、1、における法線の方程式(2)原点から曲線、ワイ、イコール、イーの、エックスじょう、に引いた接線の方程式。", "h": "4205276200"}, {"id": "h", "label": "考え方", "text": "使う公式とコツです。\n公式。\n法線は、接線に垂直な直線。\n接線の傾きが、エム、なら、法線の傾きは、マイナスエム分の1。\n外の点から引く接線は、接点を、かっこ、ティー、エフかっこ、ティー、とおいて、接線の式が通る点を代入する。\nコツ。\n接線の傾きが、ゼロ、のとき、法線は、エックスは、（定数）の形（傾きが定まらない）になる。", "h": "ab743ccdbe"}, {"id": "s1", "label": "STEP 1", "text": "ステップ1。\n(1)接線の傾き。\nワイダッシュは、2エックス、エックスは、1、で、2。\n法線の傾きは、マイナス2分の1", "h": "a74c4d4f77"}, {"id": "s2", "label": "STEP 2", "text": "ステップ2。\n(1)法線の式。\nワイひく1は、マイナス2分の1かっこ、エックスひく1、より、ワイは、マイナス2分の1エックスたす2分の3になります", "h": "ec6dddd50f"}, {"id": "s3", "label": "STEP 3", "text": "ステップ3。\n(2)接点を、かっこ、ティー、イーの、ティーじょう。\n接線：、ワイひくイーの、ティーじょうは、イーの、ティーじょうかっこ、エックスひくティー、になります", "h": "e23c1675e9"}, {"id": "s4", "label": "STEP 4", "text": "ステップ4。\n(2)原点を通る条件。\nマイナスイーの、ティーじょうは、マイナスティーイーの、ティーじょうになります、イーの、ティーじょうが、ゼロより大きい、より、ティーは、1", "h": "bf76bfdf10"}, {"id": "s5", "label": "STEP 5", "text": "ステップ5。\n(2)接線。\nワイひくイーは、イーかっこ、エックスひく1、より、ワイは、イーエックスになります", "h": "ba74f045e3"}, {"id": "a", "label": "答案", "text": "答案は、1番、ワイは、マイナス2分の1エックスたす2分の3、2番、ワイは、イーエックスになります", "h": "255c5bc6f9"}, {"id": "p1", "label": "練習1", "text": "練習問題、1。\n曲線、ワイ、イコール、エックスの、さんじょう、上の点、かっこ、1、1、における法線の方程式", "h": "692ad68812"}, {"id": "p2", "label": "練習2", "text": "練習問題、2。\n曲線、ワイ、イコール、サインエックス、上の原点における法線の方程式", "h": "9f15212717"}, {"id": "p3", "label": "練習3", "text": "練習問題、3。\n原点から曲線、ワイ、イコール、ログエックス、に引いた接線の方程式", "h": "29eed984d4"}]}</script><!--/voice--><script src="voice.js" defer></script><script src="sfx.js" defer></script><script src="stars.js"></script>
 </body>
 </html>

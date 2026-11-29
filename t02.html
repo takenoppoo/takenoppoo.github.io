@@ -1,44 +1,38 @@
 <!DOCTYPE html>
+
 <html lang="ja">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" type="image/svg+xml" href="icon/icon-light.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="icon/favicon-32.png">
-<link rel="apple-touch-icon" href="icon/apple-touch-icon.png">
-<link rel="manifest" href="icon/manifest.webmanifest">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<link href="icon/icon-light.svg" rel="icon" type="image/svg+xml"/>
+<link href="icon/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="icon/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon/manifest.webmanifest" rel="manifest"/>
 <title>例題2 aX＋b の期待値・分散 | 数ラボ</title>
-<meta name="description" content="確率変数 X を1次式 aX+b に変えたときの期待値・分散・標準偏差の公式を使う手順。練習問題と解答つき。">
-<link rel="stylesheet" href="katex/katex.min.css">
-<link rel="stylesheet" href="style.css">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259" crossorigin="anonymous"></script>
-<link rel="stylesheet" href="keiryo.css">
-</head>
+<meta content="確率変数 X を1次式 aX+b に変えたときの期待値・分散・標準偏差の公式を使う手順。練習問題と解答つき。" name="description"/>
+<link href="katex/katex.min.css" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259"></script>
+<link href="keiryo.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&amp;display=swap" rel="stylesheet"/></head>
 <body>
 <header class="site-h"><div class="wrap">
-<a class="logo" href="index.html"><img src="logo.png" alt="数ラボ（SUU LAB）" width="291" height="108"></a>
+<a class="logo" href="index.html"><img alt="数ラボ（SUU LAB）" height="108" src="logo.png" width="291"/></a>
 <nav><a href="index.html">ホーム</a><a href="about.html">このサイトについて</a><a href="contact.html">お問い合わせ</a></nav>
 </div></header>
 <main class="wrap">
-
 <p class="crumb"><a href="index.html">ホーム</a> ＞ <a href="subject-B.html">数学B</a> ＞ <a href="unit-kakuritsu.html">確率分布</a> ＞ 例題2</p>
 <!-- 広告枠（上）：AdSense承認後、ここに広告コードを貼る -->
-
 <h1 class="lh"><span class="lbadge">例題 2</span><span class="lsub">統計的な推測　aX+b の期待値・分散</span></h1>
-<div class="qbox"><div class="qt"><p>\(E(X)=5\), \(V(X)=4\) のとき、\(Y=3X-2\) について \(E(Y)\), \(V(Y)\), \(\sigma(Y)\) を求めよ。</p></div></div>
-<section class="bar navy"><h2>解き方（まず考え方）</h2><p>\(a,\ b\) を定数とするとき、</p>
-\[ E(aX+b)=aE(X)+b,\qquad V(aX+b)=a^2V(X),\qquad \sigma(aX+b)=|a|\,\sigma(X) \]
-<p><b>期待値は \(a\) 倍して \(b\) を足す。分散は \(a^2\) 倍で、\(b\) は関係しない。</b>標準偏差は、分散の平方根なので \(|a|\) 倍。</p><div class="tip"><span class="tip-h">コツ</span><p>\(b\) を足しても、グラフ全体が横に動くだけで、ばらつきは変わらない。だから分散に \(b\) は出てこない。\(a\) が負でも、分散は \(a^2\) で必ず正。</p></div></section>
-<section class="bar navy"><h2>解答</h2><div class="step"><div class="step-h"><span class="badge">STEP 1</span> 公式にあてはめる準備をする</div><div class="step-b"><p>\(a=3,\ b=-2\)。\(E(X)=5,\ V(X)=4\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> 期待値を求める</div><div class="step-b"><p>\(E(Y)=3\cdot5-2=13\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> 分散を求める</div><div class="step-b"><p>\(V(Y)=3^2\cdot4=36\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 4</span> 標準偏差を求める</div><div class="step-b"><p>\(\sigma(Y)=\sqrt{36}=6\)（または \(|3|\cdot\sigma(X)=3\cdot2\)）</p></div></div></section>
-<div class="abox"><p class="ah">【答案（テストに書く形）】 </p>\[ E(Y)=13,\qquad V(Y)=36,\qquad \sigma(Y)=6 \]<p class="ans-mark">答</p></div>
-<section class="bar navy"><h2>練習問題 2</h2><ol class="prac pf dec"><li><div class="pw"><div class="pt">\(E(X)=10\), \(V(X)=9\) のとき、\(Y=2X+1\) の \(E(Y)\), \(V(Y)\), \(\sigma(Y)\) を求めよ。</div></div></li><li><div class="pw"><div class="pt">\(E(X)=-2\), \(V(X)=\dfrac14\) のとき、\(Y=4X-3\) の \(E(Y)\), \(V(Y)\), \(\sigma(Y)\) を求めよ。</div></div></li><li><div class="pw"><div class="pt">\(E(X)=6\), \(V(X)=16\) のとき、\(Y=\dfrac{X-6}4\) の \(E(Y)\), \(V(Y)\), \(\sigma(Y)\) を求めよ。</div></div></li></ol></section>
-
+<div class="qbox" data-v="q"><div class="qt"><p>\(E(X)=5\), \(V(X)=4\) のとき、\(Y=3X-2\) について \(E(Y)\), \(V(Y)\), \(\sigma(Y)\) を求めよ。</p></div></div>
+<section class="bar navy" data-v="h"><h2>使う公式とコツ</h2><div class="tip"><span class="tip-h">公式</span><p>\(a,\ b\) を定数とするとき、</p>\[ E(aX+b)=aE(X)+b,\qquad V(aX+b)=a^2V(X),\qquad \sigma(aX+b)=|a|\,\sigma(X) \]<p><b>期待値は \(a\) 倍して \(b\) を足す。分散は \(a^2\) 倍で、\(b\) は関係しない。</b>標準偏差は、分散の平方根なので \(|a|\) 倍。</p></div><div class="tip"><span class="tip-h">コツ</span><p>\(b\) を足しても、グラフ全体が横に動くだけで、ばらつきは変わらない。だから分散に \(b\) は出てこない。\(a\) が負でも、分散は \(a^2\) で必ず正。</p></div></section>
+<section class="bar navy"><h2>解答</h2><div class="step" data-v="s1"><div class="step-h"><span class="badge">STEP 1</span> 公式にあてはめる準備をする</div><div class="step-b"><p>\(a=3,\ b=-2\)。\(E(X)=5,\ V(X)=4\)</p></div></div><div class="step" data-v="s2"><div class="step-h"><span class="badge">STEP 2</span> 期待値を求める</div><div class="step-b"><p>\(E(Y)=3\cdot5-2=13\)</p></div></div><div class="step" data-v="s3"><div class="step-h"><span class="badge">STEP 3</span> 分散を求める</div><div class="step-b"><p>\(V(Y)=3^2\cdot4=36\)</p></div></div><div class="step" data-v="s4"><div class="step-h"><span class="badge">STEP 4</span> 標準偏差を求める</div><div class="step-b"><p>\(\sigma(Y)=\sqrt{36}=6\)（または \(|3|\cdot\sigma(X)=3\cdot2\)）</p></div></div></section>
+<div class="abox" data-v="a"><p class="ah">【答案（テストに書く形）】 </p>\[ E(Y)=13,\qquad V(Y)=36,\qquad \sigma(Y)=6 \]<p class="ans-mark">答</p></div>
+<section class="bar navy"><h2>練習問題 2</h2><ol class="prac pf dec"><li data-v="p1"><div class="pw"><div class="pt">\(E(X)=10\), \(V(X)=9\) のとき、\(Y=2X+1\) の \(E(Y)\), \(V(Y)\), \(\sigma(Y)\) を求めよ。</div></div></li><li data-v="p2"><div class="pw"><div class="pt">\(E(X)=-2\), \(V(X)=\dfrac14\) のとき、\(Y=4X-3\) の \(E(Y)\), \(V(Y)\), \(\sigma(Y)\) を求めよ。</div></div></li><li data-v="p3"><div class="pw"><div class="pt">\(E(X)=6\), \(V(X)=16\) のとき、\(Y=\dfrac{X-6}4\) の \(E(Y)\), \(V(Y)\), \(\sigma(Y)\) を求めよ。</div></div></li></ol></section>
 <p><a class="btn" href="kaito-t02.html">解答を見る（別冊）</a></p>
 <!-- 広告枠（中）：AdSense承認後、ここに広告コードを貼る -->
 <nav class="pn"><a href="t01.html">← 前の例題</a><a href="t03.html">次の例題 →</a></nav>
 <!-- 広告枠（下）：AdSense承認後、ここに広告コードを貼る -->
-<p class="dl">PDF：<a href="pdf/tokei-mondai.pdf">問題編（統計的な推測・全ページ）</a>　<a href="pdf/tokei-bessatsu.pdf">別冊 練習問題の解答</a></p>
-
 </main>
 <footer class="site-f"><div class="wrap">
 <p><a href="about.html">このサイトについて</a>｜<a href="contact.html">お問い合わせ</a>｜<a href="privacy.html">プライバシーポリシー</a></p>
@@ -49,5 +43,6 @@
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],throwOnError:false});
 </script>
+<link rel="stylesheet" href="voice.css"><!--voice--><script type="application/json" id="voice-data">{"parts": [{"id": "q", "label": "問題", "text": "例題2。\naX+bの期待ち・分散\nイーかっこ、エックス、イコール、5、ブイかっこ、エックス、イコール、4、のとき、ワイ、イコール、3エックスひく2、について、イーかっこ、ワイ、ブイかっこ、ワイ、シグマかっこ、ワイ、を求めます。", "h": "3f4aeb75a3"}, {"id": "h", "label": "考え方", "text": "使う公式とコツです。\n公式。\nエー、ビー、を定数とするとき\nイーかっこ、エーエックスたすビー、は、エーイーかっこ、エックス、たすビー、ブイかっこ、エーエックスたすビー、は、エーの、にじょうブイかっこ、エックス、シグマかっこ、エーエックスたすビー、は、ぜったいちエーぜったいちシグマかっこ、エックス、期待ちは、エー、倍して、ビー、を足す。\n分散は、エーの、にじょう、倍で、ビー、は関係しない。\n標準偏差は、分散の平方根なので、ぜったいちエーぜったいち、倍。\nコツ。\nビー、を足しても、グラフ全体が横に動くだけで、ばらつきは変わらない。\nだから分散に、ビー、は出てこない。\nエー、が負でも、分散は、エーの、にじょう、で必ず正。", "h": "e4f20874f1"}, {"id": "s1", "label": "STEP 1", "text": "ステップ1。\n公式にあてはめる準備をします。\nエーは、3、ビーは、マイナス2。\nイーかっこ、エックス、は、5、ブイかっこ、エックス、は、4", "h": "eea5aa134d"}, {"id": "s2", "label": "STEP 2", "text": "ステップ2。\n期待ちを求めます。\nイーかっこ、ワイ、は、3かける5ひく2。\nこれを計算して、13", "h": "cc8538c988"}, {"id": "s3", "label": "STEP 3", "text": "ステップ3。\n分散を求めます。\nブイかっこ、ワイ、は、3の、にじょうかける4。\nこれを計算して、36", "h": "09218645af"}, {"id": "s4", "label": "STEP 4", "text": "ステップ4。\n標準偏差を求めます。\nシグマかっこ、ワイ、は、ルート36。\nこれを計算して、6、（または、ぜったいち3ぜったいちかけるシグマかっこ、エックス、は、3かける2になります、）", "h": "7d5f0d3ad1"}, {"id": "a", "label": "答案", "text": "答案は、イーかっこ、ワイ、は、13、ブイかっこ、ワイ、は、36、シグマかっこ、ワイ、は、6", "h": "26da6a0c2c"}, {"id": "p1", "label": "練習1", "text": "練習問題、1。\nイーかっこ、エックス、イコール、10、ブイかっこ、エックス、イコール、9、のとき、ワイ、イコール、2エックスたす1、の、イーかっこ、ワイ、ブイかっこ、ワイ、シグマかっこ、ワイ、を求めよ。", "h": "3325181b84"}, {"id": "p2", "label": "練習2", "text": "練習問題、2。\nイーかっこ、エックス、イコール、マイナス2、ブイかっこ、エックス、イコール、4分の1、のとき、ワイ、イコール、4エックスひく3、の、イーかっこ、ワイ、ブイかっこ、ワイ、シグマかっこ、ワイ、を求めよ。", "h": "3b8fa52af4"}, {"id": "p3", "label": "練習3", "text": "練習問題、3。\nイーかっこ、エックス、イコール、6、ブイかっこ、エックス、イコール、16、のとき、ワイ、イコール、4、分の、エックスひく6、の、イーかっこ、ワイ、ブイかっこ、ワイ、シグマかっこ、ワイ、を求めよ。", "h": "4e266f0adc"}]}</script><!--/voice--><script src="voice.js" defer></script><script src="sfx.js" defer></script><script src="stars.js"></script>
 </body>
 </html>

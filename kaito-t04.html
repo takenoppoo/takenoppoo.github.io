@@ -1,41 +1,40 @@
 <!DOCTYPE html>
+
 <html lang="ja">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" type="image/svg+xml" href="icon/icon-light.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="icon/favicon-32.png">
-<link rel="apple-touch-icon" href="icon/apple-touch-icon.png">
-<link rel="manifest" href="icon/manifest.webmanifest">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<link href="icon/icon-light.svg" rel="icon" type="image/svg+xml"/>
+<link href="icon/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="icon/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon/manifest.webmanifest" rel="manifest"/>
 <title>例題1の練習問題の解答 二項分布 | 数ラボ</title>
-<meta name="description" content="統計的な推測 二項分布 の練習問題の解答。手順と答案つき。">
-<link rel="stylesheet" href="katex/katex.min.css">
-<link rel="stylesheet" href="style.css">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259" crossorigin="anonymous"></script>
-<link rel="stylesheet" href="keiryo.css">
-</head>
+<meta content="統計的な推測 二項分布 の練習問題の解答。手順と答案つき。" name="description"/>
+<link href="katex/katex.min.css" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259"></script>
+<link href="keiryo.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&amp;display=swap" rel="stylesheet"/></head>
 <body>
 <header class="site-h"><div class="wrap">
-<a class="logo" href="index.html"><img src="logo.png" alt="数ラボ（SUU LAB）" width="291" height="108"></a>
+<a class="logo" href="index.html"><img alt="数ラボ（SUU LAB）" height="108" src="logo.png" width="291"/></a>
 <nav><a href="index.html">ホーム</a><a href="about.html">このサイトについて</a><a href="contact.html">お問い合わせ</a></nav>
 </div></header>
 <main class="wrap">
-
 <p class="crumb"><a href="index.html">ホーム</a> ＞ <a href="subject-B.html">数学B</a> ＞ <a href="unit-nikou.html">二項分布・正規分布</a> ＞ <a href="t04.html">例題1</a> ＞ 解答（別冊）</p>
 <!-- 広告枠（上）：AdSense承認後、ここに広告コードを貼る -->
-<h1 class="lh"><span class="lbadge">別冊</span><span class="lsub">練習問題 1 の解答　二項分布</span></h1><section class="bar navy"><h2>練習問題 1 (1)</h2>
+<h1 class="lh"><span class="lbadge">別冊</span><span class="lsub">練習問題 1 の解答　二項分布</span></h1><section class="bar navy" data-v="k1"><h2>練習問題 1 (1)</h2>
 <div class="srow"><div class="stx"><p class="pq">1枚の硬貨を6回投げて、表が出る回数を \(X\) とする。次を求めよ。(1) \(P(X=4)\)　(2) \(E(X)\), \(V(X)\)</p>
-<p><b>手順</b>　\(X\sim B\left(6,\ \frac12\right)\)。(1) \(P(X=4)={}_6\mathrm{C}_4\left(\frac12\right)^6=\frac{15}{64}\)。(2) \(E(X)=6\cdot\frac12=3\)、\(V(X)=6\cdot\frac12\cdot\frac12=\frac32\)。</p></div></div>
-<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ (1)\ \frac{15}{64}\quad(2)\ E=3,\ V=\frac32 \]<p class="ans-mark">答</p></div></section><section class="bar navy"><h2>練習問題 1 (2)</h2>
+<div class="step"><div class="step-h"><span class="badge">STEP 1</span> \(n\) と \(p\) を読み取る</div><div class="step-b"><p>硬貨を \(6\) 回投げるので \(n=6\)。表が出る確率は \(p=\dfrac12\)、\(q=\dfrac12\)。\(X\sim B\left(6,\ \dfrac12\right)\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> \(P(X=k)\) を求める</div><div class="step-b"><p>\(P(X=4)={}_6\mathrm{C}_4\left(\dfrac12\right)^4\left(\dfrac12\right)^2=15\cdot\dfrac1{64}=\dfrac{15}{64}\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> \(E(X),\ V(X)\) を求める</div><div class="step-b"><p>\(E(X)=6\cdot\dfrac12=3\)、\(V(X)=6\cdot\dfrac12\cdot\dfrac12=\dfrac32\)</p></div></div></div></div>
+<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ (1)\ \frac{15}{64}\quad(2)\ E=3,\ V=\frac32 \]<p class="ans-mark">答</p></div></section><section class="bar navy" data-v="k2"><h2>練習問題 1 (2)</h2>
 <div class="srow"><div class="stx"><p class="pq">当たる確率が \(\dfrac14\) のくじを、元にもどしながら4回引く。当たる回数を \(X\) とする。次を求めよ。(1) \(P(X=2)\)　(2) \(E(X)\), \(V(X)\)</p>
-<p><b>手順</b>　\(X\sim B\left(4,\ \frac14\right)\)。(1) \(P(X=2)={}_4\mathrm{C}_2\left(\frac14\right)^2\left(\frac34\right)^2=6\cdot\frac9{256}=\frac{27}{128}\)。(2) \(E(X)=4\cdot\frac14=1\)、\(V(X)=4\cdot\frac14\cdot\frac34=\frac34\)。</p></div></div>
-<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ (1)\ \frac{27}{128}\quad(2)\ E=1,\ V=\frac34 \]<p class="ans-mark">答</p></div></section><section class="bar navy"><h2>練習問題 1 (3)</h2>
+<div class="step"><div class="step-h"><span class="badge">STEP 1</span> \(n\) と \(p\) を読み取る</div><div class="step-b"><p>くじを \(4\) 回引くので \(n=4\)。当たる確率は \(p=\dfrac14\)、\(q=\dfrac34\)。\(X\sim B\left(4,\ \dfrac14\right)\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> \(P(X=k)\) を求める</div><div class="step-b"><p>\(P(X=2)={}_4\mathrm{C}_2\left(\dfrac14\right)^2\left(\dfrac34\right)^2=6\cdot\dfrac1{16}\cdot\dfrac9{16}=\dfrac{27}{128}\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> \(E(X),\ V(X)\) を求める</div><div class="step-b"><p>\(E(X)=4\cdot\dfrac14=1\)、\(V(X)=4\cdot\dfrac14\cdot\dfrac34=\dfrac34\)</p></div></div></div></div>
+<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ (1)\ \frac{27}{128}\quad(2)\ E=1,\ V=\frac34 \]<p class="ans-mark">答</p></div></section><section class="bar navy" data-v="k3"><h2>練習問題 1 (3)</h2>
 <div class="srow"><div class="stx"><p class="pq">不良品の割合が \(10\%\) の製品から5個を取り出す（元の数は非常に多い）。不良品の個数を \(X\) とする。次を求めよ。(1) \(P(X=1)\)　(2) \(E(X)\), \(V(X)\)</p>
-<p><b>手順</b>　\(X\sim B(5,\ 0.1)\)。(1) \(P(X=1)={}_5\mathrm{C}_1(0.1)(0.9)^4=5\times0.1\times0.6561=0.32805\)。(2) \(E(X)=5\times0.1=0.5\)、\(V(X)=5\times0.1\times0.9=0.45\)。</p></div></div>
+<div class="step"><div class="step-h"><span class="badge">STEP 1</span> \(n\) と \(p\) を読み取る</div><div class="step-b"><p>\(5\) 個取り出すので \(n=5\)。不良品の確率は \(p=0.1\)、\(q=0.9\)。\(X\sim B(5,\ 0.1)\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> \(P(X=k)\) を求める</div><div class="step-b"><p>\(P(X=1)={}_5\mathrm{C}_1(0.1)^1(0.9)^4=5\times0.1\times0.6561=0.32805\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> \(E(X),\ V(X)\) を求める</div><div class="step-b"><p>\(E(X)=5\times0.1=0.5\)、\(V(X)=5\times0.1\times0.9=0.45\)</p></div></div></div></div>
 <div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ (1)\ 0.32805\quad(2)\ E=0.5,\ V=0.45 \]<p class="ans-mark">答</p></div></section>
 <!-- 広告枠（下）：AdSense承認後、ここに広告コードを貼る -->
 <p><a class="btn" href="t04.html">← 例題1にもどる</a></p>
-
 </main>
 <footer class="site-f"><div class="wrap">
 <p><a href="about.html">このサイトについて</a>｜<a href="contact.html">お問い合わせ</a>｜<a href="privacy.html">プライバシーポリシー</a></p>
@@ -46,5 +45,6 @@
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],throwOnError:false});
 </script>
+<link rel="stylesheet" href="voice.css"><!--voice--><script type="application/json" id="voice-data">{"parts": [{"id": "k1", "label": "練習問題 1 (1)", "text": "練習問題1の1番。\n1枚の硬貨を6回投げて、表が出る回数を、エックス、とする。\n次を求めよ。\n(1)、ピーかっこ、エックス、イコール、4、(2)、イーかっこ、エックス、ブイかっこ、エックス\nステップ1。\nエヌ、と、ピー、を読み取る。\n硬貨を、6、回投げるので、エヌは、6。\n表が出る確率は、ピーは、2分の1になります、キューは、2分の1になります。\nエックス相似ビーかっこ、6、2分の1\nステップ2。\nピーかっこ、エックス、イコール、ケー、を求めます。\nピーかっこ、エックスは、4。\n6シー4かっこ、2分の1、の、よんじょうかっこ、2分の1、の、にじょう。\n15かける64分の1。\nこれを計算して、64分の15になります\nステップ3。\nイーかっこ、エックス、ブイかっこ、エックス、を求めます。\nイーかっこ、エックス、は、6かける2分の1。\nこれを計算して、3、ブイかっこ、エックス、は、6かける2分の1かける2分の1。\nこれを計算して、2分の3になります", "h": "9ed0d52e7c"}, {"id": "k2", "label": "練習問題 1 (2)", "text": "練習問題1の2番。\n当たる確率が、4分の1、のくじを、元にもどしながら4回引く。\n当たる回数を、エックス、とする。\n次を求めよ。\n(1)、ピーかっこ、エックス、イコール、2、(2)、イーかっこ、エックス、ブイかっこ、エックス\nステップ1。\nエヌ、と、ピー、を読み取る。\nくじを、4、回引くので、エヌは、4。\n当たる確率は、ピーは、4分の1になります、キューは、4分の3になります。\nエックス相似ビーかっこ、4、4分の1\nステップ2。\nピーかっこ、エックス、イコール、ケー、を求めます。\nピーかっこ、エックスは、2。\n4シー2かっこ、4分の1、の、にじょうかっこ、4分の3、の、にじょう。\n6かける16分の1かける16分の9。\nこれを計算して、128分の27になります\nステップ3。\nイーかっこ、エックス、ブイかっこ、エックス、を求めます。\nイーかっこ、エックス、は、4かける4分の1。\nこれを計算して、1、ブイかっこ、エックス、は、4かける4分の1かける4分の3。\nこれを計算して、4分の3になります", "h": "2d2568848e"}, {"id": "k3", "label": "練習問題 1 (3)", "text": "練習問題1の3番。\n不良品の割合が、10パーセント、の製品から5個を取り出す（元の数は非常に多い）。\n不良品の個数を、エックス、とする。\n次を求めよ。\n(1)、ピーかっこ、エックス、イコール、1、(2)、イーかっこ、エックス、ブイかっこ、エックス\nステップ1。\nエヌ、と、ピー、を読み取る。\n5、個取り出すので、エヌは、5。\n不良品の確率は、ピーは、ゼロ点いち、キューは、ゼロ点きゅう。\nエックス相似ビーかっこ、5、ゼロ点いち\nステップ2。\nピーかっこ、エックス、イコール、ケー、を求めます。\nピーかっこ、エックスは、1。\n5シー1かっこ、ゼロ点いち、の、1じょうかっこ、ゼロ点きゅう、の、よんじょう。\n5かけるゼロ点いちかけるゼロ点ろくごろくいち。\nこれを計算して、ゼロ点さんにはちゼロご\nステップ3。\nイーかっこ、エックス、ブイかっこ、エックス、を求めます。\nイーかっこ、エックス、は、5かけるゼロ点いち。\nこれを計算して、ゼロ点ご、ブイかっこ、エックス、は、5かけるゼロ点いちかけるゼロ点きゅう。\nこれを計算して、ゼロ点よんご", "h": "55aa9e2a46"}]}</script><!--/voice--><script src="voice.js" defer></script><script src="sfx.js" defer></script><script src="stars.js"></script>
 </body>
 </html>

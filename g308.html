@@ -1,42 +1,38 @@
 <!DOCTYPE html>
+
 <html lang="ja">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" type="image/svg+xml" href="icon/icon-light.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="icon/favicon-32.png">
-<link rel="apple-touch-icon" href="icon/apple-touch-icon.png">
-<link rel="manifest" href="icon/manifest.webmanifest">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<link href="icon/icon-light.svg" rel="icon" type="image/svg+xml"/>
+<link href="icon/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="icon/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon/manifest.webmanifest" rel="manifest"/>
 <title>例題5 関数の連続と中間値の定理 | 数ラボ</title>
-<meta name="description" content="関数の連続と中間値の定理の解き方を、例題・STEP解答・答案の形で解説。練習問題と解答つき。">
-<link rel="stylesheet" href="katex/katex.min.css">
-<link rel="stylesheet" href="style.css">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259" crossorigin="anonymous"></script>
-<link rel="stylesheet" href="keiryo.css">
-</head>
+<meta content="関数の連続と中間値の定理の解き方を、例題・STEP解答・答案の形で解説。練習問題と解答つき。" name="description"/>
+<link href="katex/katex.min.css" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259"></script>
+<link href="keiryo.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&amp;display=swap" rel="stylesheet"/></head>
 <body>
 <header class="site-h"><div class="wrap">
-<a class="logo" href="index.html"><img src="logo.png" alt="数ラボ（SUU LAB）" width="291" height="108"></a>
+<a class="logo" href="index.html"><img alt="数ラボ（SUU LAB）" height="108" src="logo.png" width="291"/></a>
 <nav><a href="index.html">ホーム</a><a href="about.html">このサイトについて</a><a href="contact.html">お問い合わせ</a></nav>
 </div></header>
 <main class="wrap">
-
 <p class="crumb"><a href="index.html">ホーム</a> ＞ <a href="subject-3.html">数学III</a> ＞ <a href="unit-kansu-kyokugen.html">関数の極限・連続</a> ＞ 例題5</p>
 <!-- 広告枠（上）：AdSense承認後、ここに広告コードを貼る -->
-
 <h1 class="lh"><span class="lbadge">例題 5</span><span class="lsub">極限　関数の連続と中間値の定理</span></h1>
-<div class="qbox"><div class="qt"><p>次を示せ。</p><p>(1) 関数 \(f(x)=\dfrac{x^2-1}{x-1}\ (x\ne1),\ f(1)=a\) が \(x=1\) で連続となるように、定数 \(a\) の値を定めよ。　(2) 方程式 \(x^3+x-1=0\) は、\(0&lt;x<1\) の範囲に実数解をもつこと</p></div></div>
-<section class="bar navy"><h2>解き方（まず考え方）</h2><ul><li>\(x=a\) で連続 \(\iff\ \displaystyle\lim_{x\to a}f(x)=f(a)\)。</li><li><b>中間値の定理</b>：\(f(x)\) が閉区間 \([a,b]\) で連続で、\(f(a)\) と \(f(b)\) が異符号なら、\(f(c)=0\) となる \(c\) が \(a&lt;c&lt;b\) に存在する。</li></ul><div class="tip"><span class="tip-h">コツ</span><p>中間値の定理は「解が存在する」ことしか言えない（個数や値は求まらない）。「連続である」ことを答案に必ず書く。</p></div></section>
-<section class="bar navy"><h2>解答</h2><div class="step"><div class="step-h"><span class="badge">STEP 1</span> (1) 極限を求める</div><div class="step-b"><p>\(x\ne1\) で \(f(x)=x+1\)。\(\displaystyle\lim_{x\to1}f(x)=2\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> (1) 連続の条件</div><div class="step-b"><p>\(f(1)=a\) と一致するので \(a=2\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> (2) 連続を確認</div><div class="step-b"><p>\(f(x)=x^3+x-1\) は多項式なので、すべての \(x\) で連続</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 4</span> (2) 端点の値</div><div class="step-b"><p>\(f(0)=-1<0,\ f(1)=1>0\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 5</span> (2) 結論</div><div class="step-b"><p>中間値の定理より、\(0&lt;x<1\) に \(f(x)=0\) となる \(x\) が存在する。（証明終わり）</p></div></div></section>
-<div class="abox"><p class="ah">【答案（テストに書く形）】 </p>\[ (1)\ a=2\qquad(2)\ f(0)=-1<0,\ f(1)=1>0\ \Rightarrow\ \text{中間値の定理より解が存在} \]<p class="ans-mark">答</p></div>
-<section class="bar navy"><h2>練習問題 5</h2><ol class="prac"><li>\(f(x)=\dfrac{x^2-9}{x-3}\ (x\ne3)\), \(f(3)=a\) が \(x=3\) で連続となる \(a\) の値</li><li>方程式 \(x^3-3x+1=0\) は \(0&lt;x<1\) の範囲に実数解をもつことを示せ。</li><li>方程式 \(x^3+2x-4=0\) は \(1&lt;x<2\) の範囲に実数解をもつことを示せ。</li></ol></section>
-
+<div class="qbox" data-v="q"><div class="qt"><p>次を示せ。</p><p>(1) 関数 \(f(x)=\dfrac{x^2-1}{x-1}\ (x\ne1),\ f(1)=a\) が \(x=1\) で連続となるように、定数 \(a\) の値を定めよ。　(2) 方程式 \(x^3+x-1=0\) は、\(0&lt;x&lt;1\) の範囲に実数解をもつこと</p></div></div>
+<section class="bar navy" data-v="h"><h2>使う公式とコツ</h2><div class="tip"><span class="tip-h">公式</span><ul><li>\(x=a\) で連続 \(\iff\ \displaystyle\lim_{x\to a}f(x)=f(a)\)。</li><li><b>中間値の定理</b>：\(f(x)\) が閉区間 \([a,b]\) で連続で、\(f(a)\) と \(f(b)\) が異符号なら、\(f(c)=0\) となる \(c\) が \(a&lt;c&lt;b\) に存在する。</li></ul></div><div class="tip"><span class="tip-h">コツ</span><p>中間値の定理は「解が存在する」ことしか言えない（個数や値は求まらない）。「連続である」ことを答案に必ず書く。</p></div></section>
+<section class="bar navy"><h2>解答</h2><div class="step" data-v="s1"><div class="step-h"><span class="badge">STEP 1</span> (1) 極限を求める</div><div class="step-b"><p>\(x\ne1\) で \(f(x)=x+1\)。\(\displaystyle\lim_{x\to1}f(x)=2\)</p></div></div><div class="step" data-v="s2"><div class="step-h"><span class="badge">STEP 2</span> (1) 連続の条件</div><div class="step-b"><p>\(f(1)=a\) と一致するので \(a=2\)</p></div></div><div class="step" data-v="s3"><div class="step-h"><span class="badge">STEP 3</span> (2) 連続を確認</div><div class="step-b"><p>\(f(x)=x^3+x-1\) は多項式なので、すべての \(x\) で連続</p></div></div><div class="step" data-v="s4"><div class="step-h"><span class="badge">STEP 4</span> (2) 端点の値</div><div class="step-b"><p>\(f(0)=-1&lt;0,\ f(1)=1&gt;0\)</p></div></div><div class="step" data-v="s5"><div class="step-h"><span class="badge">STEP 5</span> (2) 結論</div><div class="step-b"><p>中間値の定理より、\(0&lt;x&lt;1\) に \(f(x)=0\) となる \(x\) が存在する。（証明終わり）</p></div></div></section>
+<div class="abox" data-v="a"><p class="ah">【答案（テストに書く形）】 </p>\[ (1)\ a=2\qquad(2)\ f(0)=-1&lt;0,\ f(1)=1&gt;0\ \Rightarrow\ \text{中間値の定理より解が存在} \]<p class="ans-mark">答</p></div>
+<section class="bar navy"><h2>練習問題 5</h2><ol class="prac"><li data-v="p1">\(f(x)=\dfrac{x^2-9}{x-3}\ (x\ne3)\), \(f(3)=a\) が \(x=3\) で連続となる \(a\) の値</li><li data-v="p2">方程式 \(x^3-3x+1=0\) は \(0&lt;x&lt;1\) の範囲に実数解をもつことを示せ。</li><li data-v="p3">方程式 \(x^3+2x-4=0\) は \(1&lt;x&lt;2\) の範囲に実数解をもつことを示せ。</li></ol></section>
 <p><a class="btn" href="kaito-g308.html">解答を見る（別冊）</a></p>
 <!-- 広告枠（中）：AdSense承認後、ここに広告コードを貼る -->
 <nav class="pn"><a href="g314.html">← 前の例題</a><a href="g334.html">次の例題 →</a></nav>
 <!-- 広告枠（下）：AdSense承認後、ここに広告コードを貼る -->
-<p class="dl">PDF：<a href="pdf/g3-mondai.pdf">問題編（極限・全ページ）</a>　<a href="pdf/g3-bessatsu.pdf">別冊 練習問題の解答</a></p>
-
 </main>
 <footer class="site-f"><div class="wrap">
 <p><a href="about.html">このサイトについて</a>｜<a href="contact.html">お問い合わせ</a>｜<a href="privacy.html">プライバシーポリシー</a></p>
@@ -47,5 +43,6 @@
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],throwOnError:false});
 </script>
+<link rel="stylesheet" href="voice.css"><!--voice--><script type="application/json" id="voice-data">{"parts": [{"id": "q", "label": "問題", "text": "例題5。\n関数の連続と中間ちの定理\n次を示します。\n(1)関数、エフかっこ、エックス、イコール、エックスひく1、分の、エックスの、にじょうひく1、かっこ、エックス、イコールではない、1、エフかっこ、1、イコール、エー、が、エックス、イコール、1、で連続となるように、定数、エー、のあたいを定めよ。\n(2)方程式、エックスの、さんじょうたすエックスひく1、イコール、ゼロ、は、エックスが、ゼロより大きく、1より小さい、の範囲に実数解をもつこと。", "h": "c3e2d1a320"}, {"id": "h", "label": "考え方", "text": "使う公式とコツです。\n公式。\nエックスは、エー、で連続、どうちリミット、エックスが、エーに近づくとき、エフかっこ、エックス、は、エフかっこ、エー。\n中間ちの定理：、エフかっこ、エックス、が閉区間、かっこ、エー、ビー、で連続で、エフかっこ、エー、と、エフかっこ、ビー、が異符号なら、エフかっこ、シー、は、ゼロ、となる、シー、が、シーが、エーより大きく、ビーより小さい、に存在する。\nコツ。\n中間ちの定理は「解が存在する」ことしか言えない（個数やあたいは求まらない）。\n「連続である」ことを答案に必ず書く。", "h": "593f9b1621"}, {"id": "s1", "label": "STEP 1", "text": "ステップ1。\n(1)極限を求めます。\nエックス、イコールではない、1、で、エフかっこ、エックス、は、エックスたす1になります。\nリミット、エックスが、1に近づくとき、エフかっこ、エックス、は、2", "h": "1b0f62fbf7"}, {"id": "s2", "label": "STEP 2", "text": "ステップ2。\n(1)連続の条件。\nエフかっこ、1、は、エー、と一致するので、エーは、2", "h": "e11f0c26c0"}, {"id": "s3", "label": "STEP 3", "text": "ステップ3。\n(2)連続を確認。\nエフかっこ、エックス、は、エックスの、さんじょうたすエックスひく1、は多項式なので、すべての、エックス、で連続", "h": "5d5736e9e5"}, {"id": "s4", "label": "STEP 4", "text": "ステップ4。\n(2)端点のあたい。\nエフかっこ、ゼロ、は、マイナス1が、ゼロより小さい、エフかっこ、1、は、1が、ゼロより大きいになります", "h": "eb6d13bff4"}, {"id": "s5", "label": "STEP 5", "text": "ステップ5。\n(2)結論。\n中間ちの定理より、エックスが、ゼロより大きく、1より小さい、に、エフかっこ、エックス、は、ゼロ、となる、エックス、が存在する。\n（証明終わり）", "h": "e989c2de25"}, {"id": "a", "label": "答案", "text": "答案は、1番、エーは、2、2番、エフかっこ、ゼロ、は、マイナス1が、ゼロより小さい、エフかっこ、1、は、1が、ゼロならば中間ちの定理より解が存在より大きいになります", "h": "a850f096e1"}, {"id": "p1", "label": "練習1", "text": "練習問題、1。\nエフかっこ、エックス、イコール、エックスひく3、分の、エックスの、にじょうひく9、かっこ、エックス、イコールではない、3、エフかっこ、3、イコール、エー、が、エックス、イコール、3、で連続となる、エー、のあたい", "h": "8cc7b2d5f2"}, {"id": "p2", "label": "練習2", "text": "練習問題、2。\n方程式、エックスの、さんじょうひく3エックスたす1、イコール、ゼロ、は、エックスが、ゼロより大きく、1より小さい、の範囲に実数解をもつことを示せ。", "h": "2383606e68"}, {"id": "p3", "label": "練習3", "text": "練習問題、3。\n方程式、エックスの、さんじょうたす2エックスひく4、イコール、ゼロ、は、エックスが、1より大きく、2より小さい、の範囲に実数解をもつことを示せ。", "h": "8d5cf80338"}]}</script><!--/voice--><script src="voice.js" defer></script><script src="sfx.js" defer></script><script src="stars.js"></script>
 </body>
 </html>

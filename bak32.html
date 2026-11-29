@@ -1,42 +1,38 @@
 <!DOCTYPE html>
+
 <html lang="ja">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" type="image/svg+xml" href="icon/icon-light.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="icon/favicon-32.png">
-<link rel="apple-touch-icon" href="icon/apple-touch-icon.png">
-<link rel="manifest" href="icon/manifest.webmanifest">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<link href="icon/icon-light.svg" rel="icon" type="image/svg+xml"/>
+<link href="icon/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="icon/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon/manifest.webmanifest" rel="manifest"/>
 <title>例題14 先に○勝したほうが勝ち | 数ラボ</title>
-<meta name="description" content="先に○勝したほうが勝ちの解き方を、例題・STEP解答・答案の形で解説。練習問題と解答つき。">
-<link rel="stylesheet" href="katex/katex.min.css">
-<link rel="stylesheet" href="style.css">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259" crossorigin="anonymous"></script>
-<link rel="stylesheet" href="keiryo.css">
-</head>
+<meta content="先に○勝したほうが勝ちの解き方を、例題・STEP解答・答案の形で解説。練習問題と解答つき。" name="description"/>
+<link href="katex/katex.min.css" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259"></script>
+<link href="keiryo.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&amp;display=swap" rel="stylesheet"/></head>
 <body>
 <header class="site-h"><div class="wrap">
-<a class="logo" href="index.html"><img src="logo.png" alt="数ラボ（SUU LAB）" width="291" height="108"></a>
+<a class="logo" href="index.html"><img alt="数ラボ（SUU LAB）" height="108" src="logo.png" width="291"/></a>
 <nav><a href="index.html">ホーム</a><a href="about.html">このサイトについて</a><a href="contact.html">お問い合わせ</a></nav>
 </div></header>
 <main class="wrap">
-
 <p class="crumb"><a href="index.html">ホーム</a> ＞ <a href="subject-A.html">数学A</a> ＞ <a href="unit-kakuritsu-a.html">確率</a> ＞ 例題14</p>
 <!-- 広告枠（上）：AdSense承認後、ここに広告コードを貼る -->
-
 <h1 class="lh"><span class="lbadge">例題 14</span><span class="lsub">場合の数と確率　先に○勝したほうが勝ち</span></h1>
-<div class="qbox"><div class="qt"><p>A と B が勝負をくり返し、先に2勝したほうを優勝とする。1回の勝負で A が勝つ確率が \(\dfrac23\)（引き分けなし）のとき、A が優勝する確率を求めよ。</p></div></div>
-<section class="bar navy"><h2>解き方（まず考え方）</h2><ul><li>優勝が決まるまでの<b>勝負の並び</b>を場合分けする。2連勝か、3回目で決まるか。最後の1戦は必ず勝ち。</li></ul><div class="tip"><span class="tip-h">コツ</span><p>3戦目で決まるときは、最初の2戦が「1勝1敗」でなければならない。\(2\) 通り（勝敗の順）を忘れずに。</p></div></section>
-<section class="bar navy"><h2>解答</h2><div class="step"><div class="step-h"><span class="badge">STEP 1</span> 2戦で決まる</div><div class="step-b"><p>A が2連勝：\(\left(\dfrac23\right)^2=\dfrac49\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> 3戦で決まる</div><div class="step-b"><p>最初の2戦で1勝1敗（\({}_2C_1\) 通り）、3戦目に A が勝つ：\(2\times\dfrac23\cdot\dfrac13\times\dfrac23=\dfrac8{27}\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> 足す</div><div class="step-b"><p>\(\dfrac49+\dfrac8{27}=\dfrac{12}{27}+\dfrac8{27}=\dfrac{20}{27}\)</p></div></div></section>
-<div class="abox"><p class="ah">【答案（テストに書く形）】 </p>\[ \dfrac{20}{27} \]<p class="ans-mark">答</p></div>
-<section class="bar navy"><h2>練習問題 14</h2><p class="pask-h">次を求めよ。</p><ol class="prac"><li>1回で A が勝つ確率 \(\dfrac12\)。先に2勝したほうが優勝のとき A が優勝する確率</li><li>1回で A が勝つ確率 \(\dfrac35\)。先に2勝したほうが優勝のとき A が優勝する確率</li><li>1回で A が勝つ確率 \(\dfrac13\)。先に2勝したほうが優勝のとき A が優勝する確率</li></ol></section>
-
+<div class="qbox" data-v="q"><div class="qt"><p>A と B が勝負をくり返し、先に2勝したほうを優勝とする。1回の勝負で A が勝つ確率が \(\dfrac23\)（引き分けなし）のとき、A が優勝する確率を求めよ。</p></div></div>
+<section class="bar navy" data-v="h"><h2>使う公式とコツ</h2><div class="tip"><span class="tip-h">公式</span><ul><li>優勝が決まるまでの<b>勝負の並び</b>を場合分けする。2連勝か、3回目で決まるか。最後の1戦は必ず勝ち。</li></ul></div><div class="tip"><span class="tip-h">コツ</span><p>3戦目で決まるときは、最初の2戦が「1勝1敗」でなければならない。\(2\) 通り（勝敗の順）を忘れずに。</p></div></section>
+<section class="bar navy"><h2>解答</h2><div class="step" data-v="s1"><div class="step-h"><span class="badge">STEP 1</span> 2戦で決まる</div><div class="step-b"><p>A が2連勝：\(\left(\dfrac23\right)^2=\dfrac49\)</p></div></div><div class="step" data-v="s2"><div class="step-h"><span class="badge">STEP 2</span> 3戦で決まる</div><div class="step-b"><p>最初の2戦で1勝1敗（\({}_2C_1\) 通り）、3戦目に A が勝つ：\(2\times\dfrac23\cdot\dfrac13\times\dfrac23=\dfrac8{27}\)</p></div></div><div class="step" data-v="s3"><div class="step-h"><span class="badge">STEP 3</span> 足す</div><div class="step-b"><p>\(\dfrac49+\dfrac8{27}=\dfrac{12}{27}+\dfrac8{27}=\dfrac{20}{27}\)</p></div></div></section>
+<div class="abox" data-v="a"><p class="ah">【答案（テストに書く形）】 </p>\[ \dfrac{20}{27} \]<p class="ans-mark">答</p></div>
+<section class="bar navy"><h2>練習問題 14</h2><p class="pask-h">次を求めよ。</p><ol class="prac"><li data-v="p1">1回で A が勝つ確率 \(\dfrac12\)。先に2勝したほうが優勝のとき A が優勝する確率</li><li data-v="p2">1回で A が勝つ確率 \(\dfrac35\)。先に2勝したほうが優勝のとき A が優勝する確率</li><li data-v="p3">1回で A が勝つ確率 \(\dfrac13\)。先に2勝したほうが優勝のとき A が優勝する確率</li></ol></section>
 <p><a class="btn" href="kaito-bak32.html">解答を見る（別冊）</a></p>
 <!-- 広告枠（中）：AdSense承認後、ここに広告コードを貼る -->
 <nav class="pn"><a href="bak31.html">← 前の例題</a><a href="bak07.html">次の例題 →</a></nav>
 <!-- 広告枠（下）：AdSense承認後、ここに広告コードを貼る -->
-<p class="dl">PDF：<a href="pdf/bak-mondai.pdf">問題編（場合の数と確率・全ページ）</a>　<a href="pdf/bak-bessatsu.pdf">別冊 練習問題の解答</a></p>
-
 </main>
 <footer class="site-f"><div class="wrap">
 <p><a href="about.html">このサイトについて</a>｜<a href="contact.html">お問い合わせ</a>｜<a href="privacy.html">プライバシーポリシー</a></p>
@@ -47,5 +43,6 @@
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],throwOnError:false});
 </script>
+<link rel="stylesheet" href="voice.css"><!--voice--><script type="application/json" id="voice-data">{"parts": [{"id": "q", "label": "問題", "text": "例題14。\n先に○勝したほうが勝ち\nエーとビーが勝負をくり返し、先に2勝したほうを優勝とするよ。\n1回の勝負でエーが勝つ確率が、3分の2、（引き分けなし）のとき、エーが優勝する確率を求めます。", "h": "4fb2e04f58"}, {"id": "h", "label": "考え方", "text": "使う公式とコツです。\n公式。\n優勝が決まるまでの勝負の並びを場合分けする。\n2連勝か、3回目で決まるか。\n最後の1戦は必ず勝ち。\nコツ。\n3戦目で決まるときは、最初の2戦が「1勝1敗」でなければならない。\n2、通り（勝敗の順）を忘れずに。", "h": "7f92f97c4a"}, {"id": "s1", "label": "STEP 1", "text": "ステップ1。\n2戦で決まる。\nエーが2連勝：、かっこ、3分の2、の、にじょうは、9分の4になります", "h": "49266594bc"}, {"id": "s2", "label": "STEP 2", "text": "ステップ2。\n3戦で決まる。\n最初の2戦で1勝1敗（、2シー1、通り）、3戦目にエーが勝つ：、2かける3分の2かける3分の1かける3分の2は、27分の8になります", "h": "04d882d228"}, {"id": "s3", "label": "STEP 3", "text": "ステップ3。\n足します。\n9分の4たす27分の8は、27分の12たす27分の8。\nこれを計算して、27分の20になります", "h": "4aa4515bc5"}, {"id": "a", "label": "答案", "text": "答案は、27分の20", "h": "12f11d27de"}, {"id": "p1", "label": "練習1", "text": "練習問題、1。\n1回でエーが勝つ確率、2分の1。\n先に2勝したほうが優勝のときエーが優勝する確率", "h": "ed09acf41a"}, {"id": "p2", "label": "練習2", "text": "練習問題、2。\n1回でエーが勝つ確率、5分の3。\n先に2勝したほうが優勝のときエーが優勝する確率", "h": "273791ae7f"}, {"id": "p3", "label": "練習3", "text": "練習問題、3。\n1回でエーが勝つ確率、3分の1。\n先に2勝したほうが優勝のときエーが優勝する確率", "h": "28f3b7ed2f"}]}</script><!--/voice--><script src="voice.js" defer></script><script src="sfx.js" defer></script><script src="stars.js"></script>
 </body>
 </html>

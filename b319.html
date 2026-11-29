@@ -1,42 +1,38 @@
 <!DOCTYPE html>
+
 <html lang="ja">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" type="image/svg+xml" href="icon/icon-light.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="icon/favicon-32.png">
-<link rel="apple-touch-icon" href="icon/apple-touch-icon.png">
-<link rel="manifest" href="icon/manifest.webmanifest">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<link href="icon/icon-light.svg" rel="icon" type="image/svg+xml"/>
+<link href="icon/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="icon/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon/manifest.webmanifest" rel="manifest"/>
 <title>例題14 2曲線の共通接線 | 数ラボ</title>
-<meta name="description" content="2曲線の共通接線の解き方を、例題・STEP解答・答案の形で解説。練習問題と解答つき。">
-<link rel="stylesheet" href="katex/katex.min.css">
-<link rel="stylesheet" href="style.css">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259" crossorigin="anonymous"></script>
-<link rel="stylesheet" href="keiryo.css">
-</head>
+<meta content="2曲線の共通接線の解き方を、例題・STEP解答・答案の形で解説。練習問題と解答つき。" name="description"/>
+<link href="katex/katex.min.css" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259"></script>
+<link href="keiryo.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&amp;display=swap" rel="stylesheet"/></head>
 <body>
 <header class="site-h"><div class="wrap">
-<a class="logo" href="index.html"><img src="logo.png" alt="数ラボ（SUU LAB）" width="291" height="108"></a>
+<a class="logo" href="index.html"><img alt="数ラボ（SUU LAB）" height="108" src="logo.png" width="291"/></a>
 <nav><a href="index.html">ホーム</a><a href="about.html">このサイトについて</a><a href="contact.html">お問い合わせ</a></nav>
 </div></header>
 <main class="wrap">
-
 <p class="crumb"><a href="index.html">ホーム</a> ＞ <a href="subject-3.html">数学III</a> ＞ <a href="unit-doukansu.html">導関数の計算</a> ＞ 例題14</p>
 <!-- 広告枠（上）：AdSense承認後、ここに広告コードを貼る -->
-
 <h1 class="lh"><span class="lbadge">例題 14</span><span class="lsub">微分法　2曲線の共通接線</span></h1>
-<div class="qbox"><div class="qt"><p>2つの放物線 \(y=x^2\) と \(y=-x^2+4x-2\) が、ある点で共通の接線をもつ。その接線の方程式を求めよ（接点の \(x\) 座標が等しい場合を考える）。</p></div></div>
-<section class="bar navy"><h2>解き方（まず考え方）</h2><ul><li>接点が同じ \(x=t\) のとき、「<b>値が等しい</b>」かつ「<b>傾きが等しい</b>」の2条件で \(t\) を決める。</li></ul><div class="tip"><span class="tip-h">コツ</span><p>「値」と「傾き」の両方が等しいときだけ、その点で共通接線になる。</p></div></section>
-<section class="bar navy"><h2>解答</h2><div class="step"><div class="step-h"><span class="badge">STEP 1</span> 傾きが等しい</div><div class="step-b"><p>\(2t=-2t+4\) より \(t=1\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> 値が等しいか確かめる</div><div class="step-b"><p>\(y=x^2\) は \(t=1\) で \(1\)、\(y=-x^2+4x-2\) は \(-1+4-2=1\)。一致する</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> 接線</div><div class="step-b"><p>点 \((1,\,1)\)、傾き \(2\)。\(y-1=2(x-1)\)</p></div></div></section>
-<div class="abox"><p class="ah">【答案（テストに書く形）】 </p>\[ y=2x-1 \]<p class="ans-mark">答</p></div>
-<section class="bar navy"><h2>練習問題 14</h2><p class="pask-h">次を求めよ。</p><ol class="prac"><li>\(y=x^2\) と \(y=-x^2+8x-8\) の共通接線（接点の \(x\) 座標が等しい）</li><li>\(y=x^2\) と \(y=-x^2+2x-\dfrac12\) の共通接線（接点の \(x\) 座標が等しい）</li><li>\(y=2x^2\) と \(y=-2x^2+8x-4\) の共通接線（接点の \(x\) 座標が等しい）</li></ol></section>
-
+<div class="qbox" data-v="q"><div class="qt"><p>2つの放物線 \(y=x^2\) と \(y=-x^2+4x-2\) が、ある点で共通の接線をもつ。その接線の方程式を求めよ（接点の \(x\) 座標が等しい場合を考える）。</p></div></div>
+<section class="bar navy" data-v="h"><h2>使う公式とコツ</h2><div class="tip"><span class="tip-h">公式</span><ul><li>接点が同じ \(x=t\) のとき、「<b>値が等しい</b>」かつ「<b>傾きが等しい</b>」の2条件で \(t\) を決める。</li></ul></div><div class="tip"><span class="tip-h">コツ</span><p>「値」と「傾き」の両方が等しいときだけ、その点で共通接線になる。</p></div></section>
+<section class="bar navy"><h2>解答</h2><div class="step" data-v="s1"><div class="step-h"><span class="badge">STEP 1</span> 傾きが等しい</div><div class="step-b"><p>\(2t=-2t+4\) より \(t=1\)</p></div></div><div class="step" data-v="s2"><div class="step-h"><span class="badge">STEP 2</span> 値が等しいか確かめる</div><div class="step-b"><p>\(y=x^2\) は \(t=1\) で \(1\)、\(y=-x^2+4x-2\) は \(-1+4-2=1\)。一致する</p></div></div><div class="step" data-v="s3"><div class="step-h"><span class="badge">STEP 3</span> 接線</div><div class="step-b"><p>点 \((1,\,1)\)、傾き \(2\)。\(y-1=2(x-1)\)</p></div></div></section>
+<div class="abox" data-v="a"><p class="ah">【答案（テストに書く形）】 </p>\[ y=2x-1 \]<p class="ans-mark">答</p></div>
+<section class="bar navy"><h2>練習問題 14</h2><p class="pask-h">次を求めよ。</p><ol class="prac"><li data-v="p1">\(y=x^2\) と \(y=-x^2+8x-8\) の共通接線（接点の \(x\) 座標が等しい）</li><li data-v="p2">\(y=x^2\) と \(y=-x^2+2x-\dfrac12\) の共通接線（接点の \(x\) 座標が等しい）</li><li data-v="p3">\(y=2x^2\) と \(y=-2x^2+8x-4\) の共通接線（接点の \(x\) 座標が等しい）</li></ol></section>
 <p><a class="btn" href="kaito-b319.html">解答を見る（別冊）</a></p>
 <!-- 広告枠（中）：AdSense承認後、ここに広告コードを貼る -->
 <nav class="pn"><a href="b318.html">← 前の例題</a><a href="b305.html">次の例題 →</a></nav>
 <!-- 広告枠（下）：AdSense承認後、ここに広告コードを貼る -->
-<p class="dl">PDF：<a href="pdf/b3-mondai.pdf">問題編（微分法・全ページ）</a>　<a href="pdf/b3-bessatsu.pdf">別冊 練習問題の解答</a></p>
-
 </main>
 <footer class="site-f"><div class="wrap">
 <p><a href="about.html">このサイトについて</a>｜<a href="contact.html">お問い合わせ</a>｜<a href="privacy.html">プライバシーポリシー</a></p>
@@ -47,5 +43,6 @@
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],throwOnError:false});
 </script>
+<link rel="stylesheet" href="voice.css"><!--voice--><script type="application/json" id="voice-data">{"parts": [{"id": "q", "label": "問題", "text": "例題14。\n2曲線の共通接線\n2つの放物線、ワイ、イコール、エックスの、にじょう、と、ワイ、イコール、マイナスエックスの、にじょうたす4エックスひく2、が、ある点で共通の接線をもつ。\nその接線の方程式を求めよ（接点の、エックス、座標が等しい場合を考える）。", "h": "85b1ee20ec"}, {"id": "h", "label": "考え方", "text": "使う公式とコツです。\n公式。\n接点が同じ、エックスは、ティー、のとき、「あたいが等しい」かつ「傾きが等しい」の2条件で、ティー、を決める。\nコツ。\n「あたい」と「傾き」の両方が等しいときだけ、その点で共通接線になる。", "h": "55b27271c1"}, {"id": "s1", "label": "STEP 1", "text": "ステップ1。\n傾きが等しい。\n2ティーは、マイナス2ティーたす4、より、ティーは、1", "h": "5697c17c99"}, {"id": "s2", "label": "STEP 2", "text": "ステップ2。\nあたいが等しいか確かめます。\nワイは、エックスの、にじょう、は、ティーは、1、で、1、ワイは、マイナスエックスの、にじょうたす4エックスひく2、は、マイナス1たす4ひく2は、1。\n一致する", "h": "5bf6946fd8"}, {"id": "s3", "label": "STEP 3", "text": "ステップ3。\n接線。\n点、かっこ、1、1、傾き、2。\nワイひく1は、2かっこ、エックスひく1、になります", "h": "fe1eb86416"}, {"id": "a", "label": "答案", "text": "答案は、ワイは、2エックスひく1になります", "h": "a6aa9424c2"}, {"id": "p1", "label": "練習1", "text": "練習問題、1。\nワイ、イコール、エックスの、にじょう、と、ワイ、イコール、マイナスエックスの、にじょうたす8エックスひく8、の共通接線（接点の、エックス、座標が等しい）", "h": "0a4c362dee"}, {"id": "p2", "label": "練習2", "text": "練習問題、2。\nワイ、イコール、エックスの、にじょう、と、ワイ、イコール、マイナスエックスの、にじょうたす2エックスひく2分の1、の共通接線（接点の、エックス、座標が等しい）", "h": "7b441f1a4a"}, {"id": "p3", "label": "練習3", "text": "練習問題、3。\nワイ、イコール、2エックスの、にじょう、と、ワイ、イコール、マイナス2エックスの、にじょうたす8エックスひく4、の共通接線（接点の、エックス、座標が等しい）", "h": "28b7f3010a"}]}</script><!--/voice--><script src="voice.js" defer></script><script src="sfx.js" defer></script><script src="stars.js"></script>
 </body>
 </html>

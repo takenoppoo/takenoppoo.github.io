@@ -1,41 +1,40 @@
 <!DOCTYPE html>
+
 <html lang="ja">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" type="image/svg+xml" href="icon/icon-light.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="icon/favicon-32.png">
-<link rel="apple-touch-icon" href="icon/apple-touch-icon.png">
-<link rel="manifest" href="icon/manifest.webmanifest">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<link href="icon/icon-light.svg" rel="icon" type="image/svg+xml"/>
+<link href="icon/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="icon/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon/manifest.webmanifest" rel="manifest"/>
 <title>例題14の練習問題の解答 期待値と有利・不利の判断 | 数ラボ</title>
-<meta name="description" content="場合の数と確率 期待値と有利・不利の判断 の練習問題の解答。手順と答案つき。">
-<link rel="stylesheet" href="katex/katex.min.css">
-<link rel="stylesheet" href="style.css">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259" crossorigin="anonymous"></script>
-<link rel="stylesheet" href="keiryo.css">
-</head>
+<meta content="場合の数と確率 期待値と有利・不利の判断 の練習問題の解答。手順と答案つき。" name="description"/>
+<link href="katex/katex.min.css" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259"></script>
+<link href="keiryo.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&amp;display=swap" rel="stylesheet"/></head>
 <body>
 <header class="site-h"><div class="wrap">
-<a class="logo" href="index.html"><img src="logo.png" alt="数ラボ（SUU LAB）" width="291" height="108"></a>
+<a class="logo" href="index.html"><img alt="数ラボ（SUU LAB）" height="108" src="logo.png" width="291"/></a>
 <nav><a href="index.html">ホーム</a><a href="about.html">このサイトについて</a><a href="contact.html">お問い合わせ</a></nav>
 </div></header>
 <main class="wrap">
-
 <p class="crumb"><a href="index.html">ホーム</a> ＞ <a href="subject-A.html">数学A</a> ＞ <a href="unit-joken.html">条件付き確率・期待値</a> ＞ <a href="bak42.html">例題14</a> ＞ 解答（別冊）</p>
 <!-- 広告枠（上）：AdSense承認後、ここに広告コードを貼る -->
-<h1 class="lh"><span class="lbadge">別冊</span><span class="lsub">練習問題 14 の解答　期待値と有利・不利の判断</span></h1><section class="bar navy"><h2>練習問題 14 (1)</h2>
+<h1 class="lh"><span class="lbadge">別冊</span><span class="lsub">練習問題 14 の解答　期待値と有利・不利の判断</span></h1><section class="bar navy" data-v="k1"><h2>練習問題 14 (1)</h2>
 <div class="srow"><div class="stx"><p class="pq">参加料200円。さいころで偶数の目が出れば目の数×100円を受け取る（奇数なら0円）。有利か不利か</p>
-<p><b>手順</b>　期待値 \(\frac{200+400+600}6=200\)。参加料と同じ。</p></div></div>
-<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ \text{公平（期待値200円）} \]<p class="ans-mark">答</p></div></section><section class="bar navy"><h2>練習問題 14 (2)</h2>
+<div class="step"><div class="step-h"><span class="badge">STEP 1</span> 期待値を求める</div><div class="step-b"><p>偶数の目 \(2,\ 4,\ 6\) で受け取る金額は \(200,\ 400,\ 600\) 円、奇数の目は \(0\) 円。期待値は \(\dfrac{200+400+600}{6}\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> 参加料と比べる</div><div class="step-b"><p>\(\dfrac{1200}{6}=200\) 円。参加料は \(200\) 円</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> 有利か不利かを答える</div><div class="step-b"><p>期待値と参加料が同じなので、公平</p></div></div></div></div>
+<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ \text{公平（期待値200円）} \]<p class="ans-mark">答</p></div></section><section class="bar navy" data-v="k2"><h2>練習問題 14 (2)</h2>
 <div class="srow"><div class="stx"><p class="pq">参加料300円。さいころで6の目が出れば1200円、それ以外は100円を受け取る。有利か不利か</p>
-<p><b>手順</b>　期待値 \(1200\cdot\frac16+100\cdot\frac56=\frac{1700}6\approx283\)。参加料300円より小さい。</p></div></div>
-<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ \text{不利（期待値約283円）} \]<p class="ans-mark">答</p></div></section><section class="bar navy"><h2>練習問題 14 (3)</h2>
+<div class="step"><div class="step-h"><span class="badge">STEP 1</span> 期待値を求める</div><div class="step-b"><p>\(6\) の目で \(1200\) 円（確率 \(\dfrac16\)）、それ以外で \(100\) 円（確率 \(\dfrac56\)）。期待値は \(1200\times\dfrac16+100\times\dfrac56\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> 参加料と比べる</div><div class="step-b"><p>\(\dfrac{1200+500}{6}=\dfrac{1700}{6}\)、約 \(283\) 円。参加料は \(300\) 円</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> 有利か不利かを答える</div><div class="step-b"><p>期待値が参加料より小さいので、不利</p></div></div></div></div>
+<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ \text{不利（期待値約283円）} \]<p class="ans-mark">答</p></div></section><section class="bar navy" data-v="k3"><h2>練習問題 14 (3)</h2>
 <div class="srow"><div class="stx"><p class="pq">参加料100円。硬貨を2枚投げ、表の枚数×100円を受け取る。有利か不利か</p>
-<p><b>手順</b>　期待値 \(100\times1=100\)。参加料と同じ。</p></div></div>
+<div class="step"><div class="step-h"><span class="badge">STEP 1</span> 期待値を求める</div><div class="step-b"><p>表の枚数 \(0,\ 1,\ 2\) の確率は \(\dfrac14,\ \dfrac24,\ \dfrac14\)。受け取る金額は \(0,\ 100,\ 200\) 円。期待値は \(0\times\dfrac14+100\times\dfrac24+200\times\dfrac14\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> 参加料と比べる</div><div class="step-b"><p>\(50+50=100\) 円。参加料は \(100\) 円</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> 有利か不利かを答える</div><div class="step-b"><p>期待値と参加料が同じなので、公平</p></div></div></div></div>
 <div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ \text{公平（期待値100円）} \]<p class="ans-mark">答</p></div></section>
 <!-- 広告枠（下）：AdSense承認後、ここに広告コードを貼る -->
 <p><a class="btn" href="bak42.html">← 例題14にもどる</a></p>
-
 </main>
 <footer class="site-f"><div class="wrap">
 <p><a href="about.html">このサイトについて</a>｜<a href="contact.html">お問い合わせ</a>｜<a href="privacy.html">プライバシーポリシー</a></p>
@@ -46,5 +45,6 @@
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],throwOnError:false});
 </script>
+<link rel="stylesheet" href="voice.css"><!--voice--><script type="application/json" id="voice-data">{"parts": [{"id": "k1", "label": "練習問題 14 (1)", "text": "練習問題14の1番。\n参加料200円。\nさいころで偶数の目が出れば目の数かける100円を受け取る（奇数ならゼロ円）。\n有利か不利か\nステップ1。\n期待ちを求めます。\n偶数の目、2、4、6、で受け取る金額は、200、400、600、円、奇数の目は、ゼロ、円。\n期待ちは、6、分の、200たす400たす600\nステップ2。\n参加料と比べます。\n6分の1200は、200、円。\n参加料は、200、円\nステップ3。\n有利か不利かを答える。\n期待ちと参加料が同じなので、公平", "h": "095fedcb3e"}, {"id": "k2", "label": "練習問題 14 (2)", "text": "練習問題14の2番。\n参加料300円。\nさいころで6の目が出れば1200円、それ以外は100円を受け取る。\n有利か不利か\nステップ1。\n期待ちを求めます。\n6、の目で、1200、円（確率、6分の1、）、それ以外で、100、円（確率、6分の5、）。\n期待ちは、1200かける6分の1たす100かける6分の5\nステップ2。\n参加料と比べます。\n6、分の、1200たす500は、6分の1700になります、約、283、円。\n参加料は、300、円\nステップ3。\n有利か不利かを答える。\n期待ちが参加料より小さいので、不利", "h": "d17e457994"}, {"id": "k3", "label": "練習問題 14 (3)", "text": "練習問題14の3番。\n参加料100円。\n硬貨を2枚投げ、表の枚数かける100円を受け取る。\n有利か不利か\nステップ1。\n期待ちを求めます。\n表の枚数、ゼロ、1、2、の確率は、4分の1、4分の2、4分の1。\n受け取る金額は、ゼロ、100、200、円。\n期待ちは、ゼロかける4分の1たす100かける4分の2たす200かける4分の1\nステップ2。\n参加料と比べます。\n50たす50は、100、円。\n参加料は、100、円\nステップ3。\n有利か不利かを答える。\n期待ちと参加料が同じなので、公平", "h": "3f4029024f"}]}</script><!--/voice--><script src="voice.js" defer></script><script src="sfx.js" defer></script><script src="stars.js"></script>
 </body>
 </html>

@@ -1,44 +1,38 @@
 <!DOCTYPE html>
+
 <html lang="ja">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" type="image/svg+xml" href="icon/icon-light.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="icon/favicon-32.png">
-<link rel="apple-touch-icon" href="icon/apple-touch-icon.png">
-<link rel="manifest" href="icon/manifest.webmanifest">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<link href="icon/icon-light.svg" rel="icon" type="image/svg+xml"/>
+<link href="icon/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="icon/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon/manifest.webmanifest" rel="manifest"/>
 <title>例題4 方べきの定理 | 数ラボ</title>
-<meta name="description" content="方べきの定理の解き方を、例題・STEP解答・答案の形で解説。練習問題と解答つき。">
-<link rel="stylesheet" href="katex/katex.min.css">
-<link rel="stylesheet" href="style.css">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259" crossorigin="anonymous"></script>
-<link rel="stylesheet" href="keiryo.css">
-</head>
+<meta content="方べきの定理の解き方を、例題・STEP解答・答案の形で解説。練習問題と解答つき。" name="description"/>
+<link href="katex/katex.min.css" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259"></script>
+<link href="keiryo.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&amp;display=swap" rel="stylesheet"/></head>
 <body>
 <header class="site-h"><div class="wrap">
-<a class="logo" href="index.html"><img src="logo.png" alt="数ラボ（SUU LAB）" width="291" height="108"></a>
+<a class="logo" href="index.html"><img alt="数ラボ（SUU LAB）" height="108" src="logo.png" width="291"/></a>
 <nav><a href="index.html">ホーム</a><a href="about.html">このサイトについて</a><a href="contact.html">お問い合わせ</a></nav>
 </div></header>
 <main class="wrap">
-
 <p class="crumb"><a href="index.html">ホーム</a> ＞ <a href="subject-A.html">数学A</a> ＞ <a href="unit-en-sei.html">円の性質</a> ＞ 例題4</p>
 <!-- 広告枠（上）：AdSense承認後、ここに広告コードを貼る -->
-
 <h1 class="lh"><span class="lbadge">例題 4</span><span class="lsub">図形の性質　方べきの定理</span></h1>
-<div class="qbox qflex"><div class="qt"><p>(1) 円の2つの弦 \(AB\), \(CD\) が円の内部の点 \(P\) で交わっている。\(PA=3\), \(PB=8\), \(PC=4\) のとき、\(PD\) を求めよ。<br>(2) 円外の点 \(P\) から、接線 \(PT\) と割線 \(PAB\)（この順に \(P,A,B\) が並ぶ）を引く。\(PA=4\), \(AB=5\) のとき、\(PT\) を求めよ。</p></div><div class="fig"><svg viewBox="0 0 270 230" role="img" aria-label="2つの弦の交点" xmlns="http://www.w3.org/2000/svg"><circle cx="135.0" cy="115.0" r="85.0" fill="none" stroke="#1F4E9A" stroke-width="1.6"/><line x1="52.9" y1="93.0" x2="220.0" y2="117.1" stroke="#222" stroke-width="1.8" stroke-linecap="round"/><line x1="164.1" y1="35.1" x2="123.3" y2="199.2" stroke="#222" stroke-width="1.8" stroke-linecap="round"/><circle cx="52.9" cy="93.0" r="2.6" fill="#222"/><text x="40.2" y="97.1" font-size="19.52" text-anchor="middle" font-family="'Times New Roman','Liberation Serif','DejaVu Serif','Noto Serif CJK JP',serif" font-style="italic" font-weight="400" fill="#222">A</text><circle cx="220.0" cy="117.1" r="2.6" fill="#222"/><text x="232.9" y="124.9" font-size="19.52" text-anchor="middle" font-family="'Times New Roman','Liberation Serif','DejaVu Serif','Noto Serif CJK JP',serif" font-style="italic" font-weight="400" fill="#222">B</text><circle cx="164.1" cy="35.1" r="2.6" fill="#222"/><text x="168.0" y="29.6" font-size="19.52" text-anchor="middle" font-family="'Times New Roman','Liberation Serif','DejaVu Serif','Noto Serif CJK JP',serif" font-style="italic" font-weight="400" fill="#222">C</text><circle cx="123.3" cy="199.2" r="2.6" fill="#222"/><text x="120.9" y="218.8" font-size="19.52" text-anchor="middle" font-family="'Times New Roman','Liberation Serif','DejaVu Serif','Noto Serif CJK JP',serif" font-style="italic" font-weight="400" fill="#222">D</text><circle cx="146.3" cy="106.5" r="2.6" fill="#222"/><text x="160.3" y="125.3" font-size="19.52" text-anchor="middle" font-family="'Times New Roman','Liberation Serif','DejaVu Serif','Noto Serif CJK JP',serif" font-style="italic" font-weight="400" fill="#222">P</text></svg></div></div>
-<section class="bar navy"><h2>解き方（まず考え方）</h2><p><b>方べきの定理</b></p>
-\[ \text{2つの弦（割線）：}\ PA\cdot PB=PC\cdot PD,\qquad \text{接線と割線：}\ PT^2=PA\cdot PB \]
-<p>\(P\) から<b>円周上の点までの距離の積</b>が等しい。</p><div class="tip"><span class="tip-h">コツ</span><p>内部で交わるときも、外部の割線のときも、<b>点 \(P\) から円までの2つの距離の積</b>。割線では、\(PB\) は「\(P\) から遠い交点まで」なので、\(PA+AB\) になる。</p></div></section>
-<section class="bar navy"><h2>解答</h2><div class="step"><div class="step-h"><span class="badge">STEP 1</span> (1) 方べきの定理</div><div class="step-b"><p>\(PA\cdot PB=PC\cdot PD\)。\(3\cdot8=4\cdot PD\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> (1) 解く</div><div class="step-b"><p>\(PD=6\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> (2) \(PB\) を求める</div><div class="step-b"><p>\(PB=PA+AB=4+5=9\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 4</span> (2) 接線と割線</div><div class="step-b"><p>\(PT^2=PA\cdot PB=4\cdot9=36\)。\(PT>0\) より \(PT=6\)</p></div></div></section>
-<div class="abox"><p class="ah">【答案（テストに書く形）】 </p>\[ (1)\ PD=6\qquad(2)\ PT^2=4\cdot9=36\ \Rightarrow\ PT=6 \]<p class="ans-mark">答</p></div>
-<section class="bar navy"><h2>練習問題 4</h2><p class="pask-h">次を求めよ。</p><ol class="prac"><li>2つの弦 \(AB,CD\) が内部の点 \(P\) で交わる。\(PA=2\), \(PB=9\), \(PC=3\) のとき、\(PD\)</li><li>円外の点 \(P\) から接線 \(PT\) と割線 \(PAB\) を引く。\(PA=2\), \(PB=8\) のとき、\(PT\)</li><li>円外の点 \(P\) から2本の割線 \(PAB\), \(PCD\) を引く（\(P,A,B\) と \(P,C,D\) の順）。\(PA=6\), \(PB=10\), \(PC=5\) のとき、\(PD\)</li></ol></section>
-
+<div class="qbox qflex" data-v="q"><div class="qt"><p>(1) 円の2つの弦 \(AB\), \(CD\) が円の内部の点 \(P\) で交わっている。\(PA=3\), \(PB=8\), \(PC=4\) のとき、\(PD\) を求めよ。<br/>(2) 円外の点 \(P\) から、接線 \(PT\) と割線 \(PAB\)（この順に \(P,A,B\) が並ぶ）を引く。\(PA=4\), \(AB=5\) のとき、\(PT\) を求めよ。</p></div><div class="fig"><svg aria-label="2つの弦の交点" role="img" viewbox="0 0 270 230" xmlns="http://www.w3.org/2000/svg"><circle cx="135.0" cy="115.0" fill="none" r="85.0" stroke="#1F4E9A" stroke-width="1.6"></circle><line stroke="#222" stroke-linecap="round" stroke-width="1.8" x1="52.9" x2="220.0" y1="93.0" y2="117.1"></line><line stroke="#222" stroke-linecap="round" stroke-width="1.8" x1="164.1" x2="123.3" y1="35.1" y2="199.2"></line><circle cx="52.9" cy="93.0" fill="#222" r="2.6"></circle><text fill="#222" font-family="'Times New Roman','Liberation Serif','DejaVu Serif','Noto Serif CJK JP',serif" font-size="19.52" font-style="italic" font-weight="400" text-anchor="middle" x="40.2" y="97.1">A</text><circle cx="220.0" cy="117.1" fill="#222" r="2.6"></circle><text fill="#222" font-family="'Times New Roman','Liberation Serif','DejaVu Serif','Noto Serif CJK JP',serif" font-size="19.52" font-style="italic" font-weight="400" text-anchor="middle" x="232.9" y="124.9">B</text><circle cx="164.1" cy="35.1" fill="#222" r="2.6"></circle><text fill="#222" font-family="'Times New Roman','Liberation Serif','DejaVu Serif','Noto Serif CJK JP',serif" font-size="19.52" font-style="italic" font-weight="400" text-anchor="middle" x="168.0" y="29.6">C</text><circle cx="123.3" cy="199.2" fill="#222" r="2.6"></circle><text fill="#222" font-family="'Times New Roman','Liberation Serif','DejaVu Serif','Noto Serif CJK JP',serif" font-size="19.52" font-style="italic" font-weight="400" text-anchor="middle" x="120.9" y="218.8">D</text><circle cx="146.3" cy="106.5" fill="#222" r="2.6"></circle><text fill="#222" font-family="'Times New Roman','Liberation Serif','DejaVu Serif','Noto Serif CJK JP',serif" font-size="19.52" font-style="italic" font-weight="400" text-anchor="middle" x="160.3" y="125.3">P</text></svg></div></div>
+<section class="bar navy" data-v="h"><h2>使う公式とコツ</h2><div class="tip"><span class="tip-h">公式</span><p><b>方べきの定理</b></p>\[ \text{2つの弦（割線）：}\ PA\cdot PB=PC\cdot PD,\qquad \text{接線と割線：}\ PT^2=PA\cdot PB \]<p>\(P\) から<b>円周上の点までの距離の積</b>が等しい。</p></div><div class="tip"><span class="tip-h">コツ</span><p>内部で交わるときも、外部の割線のときも、<b>点 \(P\) から円までの2つの距離の積</b>。割線では、\(PB\) は「\(P\) から遠い交点まで」なので、\(PA+AB\) になる。</p></div></section>
+<section class="bar navy"><h2>解答</h2><div class="step" data-v="s1"><div class="step-h"><span class="badge">STEP 1</span> (1) 方べきの定理</div><div class="step-b"><p>\(PA\cdot PB=PC\cdot PD\)。\(3\cdot8=4\cdot PD\)</p></div></div><div class="step" data-v="s2"><div class="step-h"><span class="badge">STEP 2</span> (1) 解く</div><div class="step-b"><p>\(PD=6\)</p></div></div><div class="step" data-v="s3"><div class="step-h"><span class="badge">STEP 3</span> (2) \(PB\) を求める</div><div class="step-b"><p>\(PB=PA+AB=4+5=9\)</p></div></div><div class="step" data-v="s4"><div class="step-h"><span class="badge">STEP 4</span> (2) 接線と割線</div><div class="step-b"><p>\(PT^2=PA\cdot PB=4\cdot9=36\)。\(PT&gt;0\) より \(PT=6\)</p></div></div></section>
+<div class="abox" data-v="a"><p class="ah">【答案（テストに書く形）】 </p>\[ (1)\ PD=6\qquad(2)\ PT^2=4\cdot9=36\ \Rightarrow\ PT=6 \]<p class="ans-mark">答</p></div>
+<section class="bar navy"><h2>練習問題 4</h2><p class="pask-h">次を求めよ。</p><ol class="prac"><li data-v="p1">2つの弦 \(AB,CD\) が内部の点 \(P\) で交わる。\(PA=2\), \(PB=9\), \(PC=3\) のとき、\(PD\)</li><li data-v="p2">円外の点 \(P\) から接線 \(PT\) と割線 \(PAB\) を引く。\(PA=2\), \(PB=8\) のとき、\(PT\)</li><li data-v="p3">円外の点 \(P\) から2本の割線 \(PAB\), \(PCD\) を引く（\(P,A,B\) と \(P,C,D\) の順）。\(PA=6\), \(PB=10\), \(PC=5\) のとき、\(PD\)</li></ol></section>
 <p><a class="btn" href="kaito-zks06.html">解答を見る（別冊）</a></p>
 <!-- 広告枠（中）：AdSense承認後、ここに広告コードを貼る -->
 <nav class="pn"><a href="zks05.html">← 前の例題</a><a href="zks13.html">次の例題 →</a></nav>
 <!-- 広告枠（下）：AdSense承認後、ここに広告コードを貼る -->
-<p class="dl">PDF：<a href="pdf/zks-mondai.pdf">問題編（図形の性質・全ページ）</a>　<a href="pdf/zks-bessatsu.pdf">別冊 練習問題の解答</a></p>
-
 </main>
 <footer class="site-f"><div class="wrap">
 <p><a href="about.html">このサイトについて</a>｜<a href="contact.html">お問い合わせ</a>｜<a href="privacy.html">プライバシーポリシー</a></p>
@@ -49,5 +43,6 @@
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],throwOnError:false});
 </script>
+<link rel="stylesheet" href="voice.css"><!--voice--><script type="application/json" id="voice-data">{"parts": [{"id": "q", "label": "問題", "text": "例題4。\n方べきの定理\n(1)円の2つの弦、エービー、シーディー、が円の内部の点、ピー、で交わっている。\nピーエー、イコール、3、ピービー、イコール、8、ピーシー、イコール、4、のとき、ピーディー、を求めます。\n(2)円外の点、ピー、から、接線、ピーティー、と割線、ピーエービー、（この順に、ピー、エー、ビー、が並ぶ）を引く。\nピーエー、イコール、4、エービー、イコール、5、のとき、ピーティー、を求めます。", "h": "97892069d7"}, {"id": "h", "label": "考え方", "text": "使う公式とコツです。\n公式。\n方べきの定理\n2つの弦（割線）：ピーエーかけるピービーは、ピーシーかけるピーディー、接線と割線：ピーティーの、にじょうは、ピーエーかけるピービー、ピー、から円周上の点までの距離の積が等しい。\nコツ。\n内部で交わるときも、外部の割線のときも、点、ピー、から円までの2つの距離の積。\n割線では、ピービー、は「、ピー、から遠い交点まで」なので、ピーエーたすエービー、になる。", "h": "3d3e4b7f04"}, {"id": "s1", "label": "STEP 1", "text": "ステップ1。\n(1)方べきの定理。\nピーエーかけるピービーは、ピーシーかけるピーディーになります。\n3かける8は、4かけるピーディーになります", "h": "8dcc4df53b"}, {"id": "s2", "label": "STEP 2", "text": "ステップ2。\n(1)解きます。\nピーディーは、6", "h": "2ebc22b98e"}, {"id": "s3", "label": "STEP 3", "text": "ステップ3。\n(2)、ピービー、を求めます。\nピービーは、ピーエーたすエービー。\n4たす5。\nこれを計算して、9", "h": "d47ed08836"}, {"id": "s4", "label": "STEP 4", "text": "ステップ4。\n(2)接線と割線。\nピーティーの、にじょうは、ピーエーかけるピービー。\n4かける9。\nこれを計算して、36。\nピーティーは正なので、ピーティーは、6になります", "h": "236ea9ec06"}, {"id": "a", "label": "答案", "text": "答案は、1番、ピーディーは、6、2番、ピーティーの、にじょうは、4かける9。\n36ならばピーティー。\nこれを計算して、6", "h": "ed30e2fc72"}, {"id": "p1", "label": "練習1", "text": "練習問題、1。\n2つの弦、エービー、シーディー、が内部の点、ピー、で交わる。\nピーエー、イコール、2、ピービー、イコール、9、ピーシー、イコール、3、のとき、ピーディー", "h": "a9871c53b8"}, {"id": "p2", "label": "練習2", "text": "練習問題、2。\n円外の点、ピー、から接線、ピーティー、と割線、ピーエービー、を引く。\nピーエー、イコール、2、ピービー、イコール、8、のとき、ピーティー", "h": "7df741a558"}, {"id": "p3", "label": "練習3", "text": "練習問題、3。\n円外の点、ピー、から2本の割線、ピーエービー、ピーシーディー、を引く（、ピー、エー、ビー、と、ピー、シー、ディー、の順）。\nピーエー、イコール、6、ピービー、イコール、10、ピーシー、イコール、5、のとき、ピーディー", "h": "0f1ecf5dc5"}]}</script><!--/voice--><script src="voice.js" defer></script><script src="sfx.js" defer></script><script src="stars.js"></script>
 </body>
 </html>

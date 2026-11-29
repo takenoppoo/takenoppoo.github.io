@@ -1,41 +1,40 @@
 <!DOCTYPE html>
+
 <html lang="ja">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" type="image/svg+xml" href="icon/icon-light.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="icon/favicon-32.png">
-<link rel="apple-touch-icon" href="icon/apple-touch-icon.png">
-<link rel="manifest" href="icon/manifest.webmanifest">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<link href="icon/icon-light.svg" rel="icon" type="image/svg+xml"/>
+<link href="icon/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="icon/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon/manifest.webmanifest" rel="manifest"/>
 <title>例題5の練習問題の解答 組合せ・同じものを含む順列 | 数ラボ</title>
-<meta name="description" content="場合の数と確率 組合せ・同じものを含む順列 の練習問題の解答。手順と答案つき。">
-<link rel="stylesheet" href="katex/katex.min.css">
-<link rel="stylesheet" href="style.css">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259" crossorigin="anonymous"></script>
-<link rel="stylesheet" href="keiryo.css">
-</head>
+<meta content="場合の数と確率 組合せ・同じものを含む順列 の練習問題の解答。手順と答案つき。" name="description"/>
+<link href="katex/katex.min.css" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259"></script>
+<link href="keiryo.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&amp;display=swap" rel="stylesheet"/></head>
 <body>
 <header class="site-h"><div class="wrap">
-<a class="logo" href="index.html"><img src="logo.png" alt="数ラボ（SUU LAB）" width="291" height="108"></a>
+<a class="logo" href="index.html"><img alt="数ラボ（SUU LAB）" height="108" src="logo.png" width="291"/></a>
 <nav><a href="index.html">ホーム</a><a href="about.html">このサイトについて</a><a href="contact.html">お問い合わせ</a></nav>
 </div></header>
 <main class="wrap">
-
 <p class="crumb"><a href="index.html">ホーム</a> ＞ <a href="subject-A.html">数学A</a> ＞ <a href="unit-kazu.html">場合の数（順列・組合せ）</a> ＞ <a href="bak03.html">例題5</a> ＞ 解答（別冊）</p>
 <!-- 広告枠（上）：AdSense承認後、ここに広告コードを貼る -->
-<h1 class="lh"><span class="lbadge">別冊</span><span class="lsub">練習問題 5 の解答　組合せ・同じものを含む順列</span></h1><section class="bar navy"><h2>練習問題 5 (1)</h2>
+<h1 class="lh"><span class="lbadge">別冊</span><span class="lsub">練習問題 5 の解答　組合せ・同じものを含む順列</span></h1><section class="bar navy" data-v="k1"><h2>練習問題 5 (1)</h2>
 <div class="srow"><div class="stx"><p class="pq">10人から3人を選ぶ選び方は何通りか。</p>
-<p><b>手順</b>　\({}_{10}\mathrm C_3=\frac{10\cdot9\cdot8}{3\cdot2\cdot1}=120\)。</p></div></div>
-<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ 120 \]<p class="ans-mark">答</p></div></section><section class="bar navy"><h2>練習問題 5 (2)</h2>
+<div class="step"><div class="step-h"><span class="badge">STEP 1</span> 順列か組合せかを決める</div><div class="step-b"><p>選ぶだけで並べないので組合せ \({}_{10}\mathrm C_3\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> 公式に入れる</div><div class="step-b"><p>\({}_{10}\mathrm C_3=\dfrac{10\times9\times8}{3\times2\times1}\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> 計算して答える</div><div class="step-b"><p>\(120\) 通り</p></div></div></div></div>
+<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ 120 \]<p class="ans-mark">答</p></div></section><section class="bar navy" data-v="k2"><h2>練習問題 5 (2)</h2>
 <div class="srow"><div class="stx"><p class="pq">男子5人、女子3人から、男子3人、女子2人を選ぶ選び方は何通りか。</p>
-<p><b>手順</b>　\({}_5\mathrm C_3=10\)、\({}_3\mathrm C_2=3\)。\(10\times3=30\)。</p></div></div>
-<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ 30 \]<p class="ans-mark">答</p></div></section><section class="bar navy"><h2>練習問題 5 (3)</h2>
+<div class="step"><div class="step-h"><span class="badge">STEP 1</span> 順列か組合せかを決める</div><div class="step-b"><p>男子と女子を別々に選んで、積の法則でかける。男子 \({}_5\mathrm C_3\)、女子 \({}_3\mathrm C_2\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> 公式に入れる</div><div class="step-b"><p>\({}_5\mathrm C_3=10\)、\({}_3\mathrm C_2=3\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> 計算して答える</div><div class="step-b"><p>\(10\times3=30\) 通り</p></div></div></div></div>
+<div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ 30 \]<p class="ans-mark">答</p></div></section><section class="bar navy" data-v="k3"><h2>練習問題 5 (3)</h2>
 <div class="srow"><div class="stx"><p class="pq">A, A, A, A, B, B の6文字を1列に並べる並べ方は何通りか。</p>
-<p><b>手順</b>　\(\frac{6!}{4!\,2!}=15\)。</p></div></div>
+<div class="step"><div class="step-h"><span class="badge">STEP 1</span> 順列か組合せかを決める</div><div class="step-b"><p>同じものを含む順列。全体 \(6\) 文字、\(A\) が \(4\) 個、\(B\) が \(2\) 個。\(\dfrac{6!}{4!\,2!}\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> 公式に入れる</div><div class="step-b"><p>\(\dfrac{6\times5}{2\times1}\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> 計算して答える</div><div class="step-b"><p>\(15\) 通り</p></div></div></div></div>
 <div class="abox sm"><p class="ah">【答案（テストに書く形）】</p>\[ 15 \]<p class="ans-mark">答</p></div></section>
 <!-- 広告枠（下）：AdSense承認後、ここに広告コードを貼る -->
 <p><a class="btn" href="bak03.html">← 例題5にもどる</a></p>
-
 </main>
 <footer class="site-f"><div class="wrap">
 <p><a href="about.html">このサイトについて</a>｜<a href="contact.html">お問い合わせ</a>｜<a href="privacy.html">プライバシーポリシー</a></p>
@@ -46,5 +45,6 @@
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],throwOnError:false});
 </script>
+<link rel="stylesheet" href="voice.css"><!--voice--><script type="application/json" id="voice-data">{"parts": [{"id": "k1", "label": "練習問題 5 (1)", "text": "練習問題5の1番。\n10人から3人を選ぶ選び方は何通りか。\nステップ1。\n順列か組合せかを決めます。\n選ぶだけで並べないので組合せ、10シー3\nステップ2。\n公式に入れます。\n10シー3は、3かける2かける1、分の、10かける9かける8になります\nステップ3。\n計算して答える。\n120、通り", "h": "307fb263c7"}, {"id": "k2", "label": "練習問題 5 (2)", "text": "練習問題5の2番。\n男子5人、女子3人から、男子3人、女子2人を選ぶ選び方は何通りか。\nステップ1。\n順列か組合せかを決めます。\n男子と女子を別々に選んで、積の法則でかける。\n男子、5シー3、女子、3シー2\nステップ2。\n公式に入れます。\n5シー3は、10、3シー2は、3\nステップ3。\n計算して答える。\n10かける3は、30、通り", "h": "908180bc81"}, {"id": "k3", "label": "練習問題 5 (3)", "text": "練習問題5の3番。\nエー、エー、エー、エー、ビー、ビーの6文字を1列に並べる並べ方は何通りか。\nステップ1。\n順列か組合せかを決めます。\n同じものを含む順列。\n全体、6、文字、エー、が、4、個、ビー、が、2、個。\n4の階乗2の階乗、分の、6の階乗\nステップ2。\n公式に入れます。\n2かける1、分の、6かける5\nステップ3。\n計算して答える。\n15、通り", "h": "b880655220"}]}</script><!--/voice--><script src="voice.js" defer></script><script src="sfx.js" defer></script><script src="stars.js"></script>
 </body>
 </html>

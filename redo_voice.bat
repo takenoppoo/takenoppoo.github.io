@@ -40,7 +40,7 @@ if errorlevel 1 (
 )
 
 echo.
-echo Generating voice... (about 5 minutes)
+echo Generating voice... (all running engines are used; run start_engines.bat first for more speed)
 echo.
 %PY% gen_voice.py --all --force --speaker=3 2>&1 | %PY% -c "import sys; f=open('voice_log.txt','w',encoding='utf-8'); [ (sys.stdout.write(l), f.write(l), sys.stdout.flush()) for l in sys.stdin ]"
 echo.

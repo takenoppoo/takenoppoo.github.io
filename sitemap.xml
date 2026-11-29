@@ -95,8 +95,6 @@
 <url><loc>https://takenoppoo.github.io/kaito-nk-30.html</loc></url>
 <url><loc>https://takenoppoo.github.io/shomatsu.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-shomatsu.html</loc></url>
-<url><loc>https://takenoppoo.github.io/nyushi.html</loc></url>
-<url><loc>https://takenoppoo.github.io/kaito-nyushi.html</loc></url>
 <url><loc>https://takenoppoo.github.io/nk-shomatsu.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-nk-shomatsu.html</loc></url>
 <url><loc>https://takenoppoo.github.io/about.html</loc></url>
@@ -216,9 +214,7 @@
 <url><loc>https://takenoppoo.github.io/kaito-k17.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-k18.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-k19.html</loc></url>
-<url><loc>https://takenoppoo.github.io/kaito-keiryo-nyushi.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-keiryo-shomatsu.html</loc></url>
-<url><loc>https://takenoppoo.github.io/keiryo-nyushi.html</loc></url>
 <url><loc>https://takenoppoo.github.io/keiryo-shomatsu.html</loc></url>
 <url><loc>https://takenoppoo.github.io/unit-menseki.html</loc></url>
 <url><loc>https://takenoppoo.github.io/unit-sankakuhi.html</loc></url>
@@ -335,12 +331,6 @@
 <loc>https://takenoppoo.github.io/kaito-shitai-shomatsu.html</loc>
 </url>
 <url>
-<loc>https://takenoppoo.github.io/shitai-nyushi.html</loc>
-</url>
-<url>
-<loc>https://takenoppoo.github.io/kaito-shitai-nyushi.html</loc>
-</url>
-<url>
 <loc>https://takenoppoo.github.io/unit-kakuritsu.html</loc>
 </url>
 <url>
@@ -444,12 +434,6 @@
 </url>
 <url>
 <loc>https://takenoppoo.github.io/kaito-tokei-shomatsu.html</loc>
-</url>
-<url>
-<loc>https://takenoppoo.github.io/tokei-nyushi.html</loc>
-</url>
-<url>
-<loc>https://takenoppoo.github.io/kaito-tokei-nyushi.html</loc>
 </url>
 <url>
 <loc>https://takenoppoo.github.io/unit-shugo.html</loc>
@@ -635,11 +619,8 @@
 <url><loc>https://takenoppoo.github.io/bs-matome.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-bs-matome.html</loc></url>
 <url><loc>https://takenoppoo.github.io/bs-kotsu.html</loc></url>
-<url><loc>https://takenoppoo.github.io/bs-nyushi.html</loc></url>
-<url><loc>https://takenoppoo.github.io/kaito-bs-nyushi.html</loc></url>
 <url><loc>https://takenoppoo.github.io/unit-bibun.html</loc></url>
 <url><loc>https://takenoppoo.github.io/unit-sekibun.html</loc></url>
-<url><loc>https://takenoppoo.github.io/b3-nyushi.html</loc></url>
 <url><loc>https://takenoppoo.github.io/b3-shomatsu.html</loc></url>
 <url><loc>https://takenoppoo.github.io/b301.html</loc></url>
 <url><loc>https://takenoppoo.github.io/b302.html</loc></url>
@@ -648,7 +629,6 @@
 <url><loc>https://takenoppoo.github.io/b305.html</loc></url>
 <url><loc>https://takenoppoo.github.io/b306.html</loc></url>
 <url><loc>https://takenoppoo.github.io/b307.html</loc></url>
-<url><loc>https://takenoppoo.github.io/bak-nyushi.html</loc></url>
 <url><loc>https://takenoppoo.github.io/bak-shomatsu.html</loc></url>
 <url><loc>https://takenoppoo.github.io/bak01.html</loc></url>
 <url><loc>https://takenoppoo.github.io/bak02.html</loc></url>
@@ -659,7 +639,6 @@
 <url><loc>https://takenoppoo.github.io/bak07.html</loc></url>
 <url><loc>https://takenoppoo.github.io/bak08.html</loc></url>
 <url><loc>https://takenoppoo.github.io/bak09.html</loc></url>
-<url><loc>https://takenoppoo.github.io/cx-nyushi.html</loc></url>
 <url><loc>https://takenoppoo.github.io/cx-shomatsu.html</loc></url>
 <url><loc>https://takenoppoo.github.io/cx01.html</loc></url>
 <url><loc>https://takenoppoo.github.io/cx02.html</loc></url>
@@ -678,9 +657,7 @@
 <url><loc>https://takenoppoo.github.io/dat07.html</loc></url>
 <url><loc>https://takenoppoo.github.io/dat08.html</loc></url>
 <url><loc>https://takenoppoo.github.io/dat09.html</loc></url>
-<url><loc>https://takenoppoo.github.io/data-nyushi.html</loc></url>
 <url><loc>https://takenoppoo.github.io/data-shomatsu.html</loc></url>
-<url><loc>https://takenoppoo.github.io/g3-nyushi.html</loc></url>
 <url><loc>https://takenoppoo.github.io/g3-shomatsu.html</loc></url>
 <url><loc>https://takenoppoo.github.io/g301.html</loc></url>
 <url><loc>https://takenoppoo.github.io/g302.html</loc></url>
@@ -690,7 +667,6 @@
 <url><loc>https://takenoppoo.github.io/g306.html</loc></url>
 <url><loc>https://takenoppoo.github.io/g307.html</loc></url>
 <url><loc>https://takenoppoo.github.io/g308.html</loc></url>
-<url><loc>https://takenoppoo.github.io/i3-nyushi.html</loc></url>
 <url><loc>https://takenoppoo.github.io/i3-shomatsu.html</loc></url>
 <url><loc>https://takenoppoo.github.io/i301.html</loc></url>
 <url><loc>https://takenoppoo.github.io/i302.html</loc></url>
@@ -699,7 +675,6 @@
 <url><loc>https://takenoppoo.github.io/i305.html</loc></url>
 <url><loc>https://takenoppoo.github.io/i306.html</loc></url>
 <url><loc>https://takenoppoo.github.io/i307.html</loc></url>
-<url><loc>https://takenoppoo.github.io/ijo-nyushi.html</loc></url>
 <url><loc>https://takenoppoo.github.io/ijo-shomatsu.html</loc></url>
 <url><loc>https://takenoppoo.github.io/ijo01.html</loc></url>
 <url><loc>https://takenoppoo.github.io/ijo02.html</loc></url>
@@ -707,7 +682,6 @@
 <url><loc>https://takenoppoo.github.io/ijo04.html</loc></url>
 <url><loc>https://takenoppoo.github.io/ijo05.html</loc></url>
 <url><loc>https://takenoppoo.github.io/ijo06.html</loc></url>
-<url><loc>https://takenoppoo.github.io/iro-nyushi.html</loc></url>
 <url><loc>https://takenoppoo.github.io/iro-shomatsu.html</loc></url>
 <url><loc>https://takenoppoo.github.io/iro01.html</loc></url>
 <url><loc>https://takenoppoo.github.io/iro02.html</loc></url>
@@ -723,7 +697,6 @@
 <url><loc>https://takenoppoo.github.io/iro12.html</loc></url>
 <url><loc>https://takenoppoo.github.io/iro13.html</loc></url>
 <url><loc>https://takenoppoo.github.io/iro14.html</loc></url>
-<url><loc>https://takenoppoo.github.io/kaito-b3-nyushi.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-b3-shomatsu.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-b301.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-b302.html</loc></url>
@@ -732,7 +705,6 @@
 <url><loc>https://takenoppoo.github.io/kaito-b305.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-b306.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-b307.html</loc></url>
-<url><loc>https://takenoppoo.github.io/kaito-bak-nyushi.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-bak-shomatsu.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-bak01.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-bak02.html</loc></url>
@@ -743,7 +715,6 @@
 <url><loc>https://takenoppoo.github.io/kaito-bak07.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-bak08.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-bak09.html</loc></url>
-<url><loc>https://takenoppoo.github.io/kaito-cx-nyushi.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-cx-shomatsu.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-cx01.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-cx02.html</loc></url>
@@ -762,9 +733,7 @@
 <url><loc>https://takenoppoo.github.io/kaito-dat07.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-dat08.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-dat09.html</loc></url>
-<url><loc>https://takenoppoo.github.io/kaito-data-nyushi.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-data-shomatsu.html</loc></url>
-<url><loc>https://takenoppoo.github.io/kaito-g3-nyushi.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-g3-shomatsu.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-g301.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-g302.html</loc></url>
@@ -774,7 +743,6 @@
 <url><loc>https://takenoppoo.github.io/kaito-g306.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-g307.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-g308.html</loc></url>
-<url><loc>https://takenoppoo.github.io/kaito-i3-nyushi.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-i3-shomatsu.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-i301.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-i302.html</loc></url>
@@ -783,7 +751,6 @@
 <url><loc>https://takenoppoo.github.io/kaito-i305.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-i306.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-i307.html</loc></url>
-<url><loc>https://takenoppoo.github.io/kaito-ijo-nyushi.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-ijo-shomatsu.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-ijo01.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-ijo02.html</loc></url>
@@ -791,7 +758,6 @@
 <url><loc>https://takenoppoo.github.io/kaito-ijo04.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-ijo05.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-ijo06.html</loc></url>
-<url><loc>https://takenoppoo.github.io/kaito-iro-nyushi.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-iro-shomatsu.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-iro01.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-iro02.html</loc></url>
@@ -807,7 +773,6 @@
 <url><loc>https://takenoppoo.github.io/kaito-iro12.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-iro13.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-iro14.html</loc></url>
-<url><loc>https://takenoppoo.github.io/kaito-sr-nyushi.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-sr-shomatsu.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-sr01.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-sr02.html</loc></url>
@@ -817,7 +782,6 @@
 <url><loc>https://takenoppoo.github.io/kaito-sr06.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-sr07.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-sr08.html</loc></url>
-<url><loc>https://takenoppoo.github.io/kaito-tf-nyushi.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-tf-shomatsu.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-tf01.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-tf02.html</loc></url>
@@ -828,7 +792,6 @@
 <url><loc>https://takenoppoo.github.io/kaito-tf07.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-tf08.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-tf09.html</loc></url>
-<url><loc>https://takenoppoo.github.io/kaito-vc-nyushi.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-vc-shomatsu.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-vc01.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-vc02.html</loc></url>
@@ -837,7 +800,6 @@
 <url><loc>https://takenoppoo.github.io/kaito-vc05.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-vc06.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-vc07.html</loc></url>
-<url><loc>https://takenoppoo.github.io/kaito-zh-nyushi.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-zh-shomatsu.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-zh01.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-zh02.html</loc></url>
@@ -847,7 +809,6 @@
 <url><loc>https://takenoppoo.github.io/kaito-zh06.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-zh07.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-zh08.html</loc></url>
-<url><loc>https://takenoppoo.github.io/kaito-zks-nyushi.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-zks-shomatsu.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-zks01.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-zks02.html</loc></url>
@@ -858,7 +819,6 @@
 <url><loc>https://takenoppoo.github.io/kaito-zks07.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-zks08.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-zks09.html</loc></url>
-<url><loc>https://takenoppoo.github.io/sr-nyushi.html</loc></url>
 <url><loc>https://takenoppoo.github.io/sr-shomatsu.html</loc></url>
 <url><loc>https://takenoppoo.github.io/sr01.html</loc></url>
 <url><loc>https://takenoppoo.github.io/sr02.html</loc></url>
@@ -868,7 +828,6 @@
 <url><loc>https://takenoppoo.github.io/sr06.html</loc></url>
 <url><loc>https://takenoppoo.github.io/sr07.html</loc></url>
 <url><loc>https://takenoppoo.github.io/sr08.html</loc></url>
-<url><loc>https://takenoppoo.github.io/tf-nyushi.html</loc></url>
 <url><loc>https://takenoppoo.github.io/tf-shomatsu.html</loc></url>
 <url><loc>https://takenoppoo.github.io/tf01.html</loc></url>
 <url><loc>https://takenoppoo.github.io/tf02.html</loc></url>
@@ -916,7 +875,6 @@
 <url><loc>https://takenoppoo.github.io/unit-wari.html</loc></url>
 <url><loc>https://takenoppoo.github.io/unit-yakusu.html</loc></url>
 <url><loc>https://takenoppoo.github.io/unit-zenkashiki.html</loc></url>
-<url><loc>https://takenoppoo.github.io/vc-nyushi.html</loc></url>
 <url><loc>https://takenoppoo.github.io/vc-shomatsu.html</loc></url>
 <url><loc>https://takenoppoo.github.io/vc01.html</loc></url>
 <url><loc>https://takenoppoo.github.io/vc02.html</loc></url>
@@ -925,7 +883,6 @@
 <url><loc>https://takenoppoo.github.io/vc05.html</loc></url>
 <url><loc>https://takenoppoo.github.io/vc06.html</loc></url>
 <url><loc>https://takenoppoo.github.io/vc07.html</loc></url>
-<url><loc>https://takenoppoo.github.io/zh-nyushi.html</loc></url>
 <url><loc>https://takenoppoo.github.io/zh-shomatsu.html</loc></url>
 <url><loc>https://takenoppoo.github.io/zh01.html</loc></url>
 <url><loc>https://takenoppoo.github.io/zh02.html</loc></url>
@@ -935,7 +892,6 @@
 <url><loc>https://takenoppoo.github.io/zh06.html</loc></url>
 <url><loc>https://takenoppoo.github.io/zh07.html</loc></url>
 <url><loc>https://takenoppoo.github.io/zh08.html</loc></url>
-<url><loc>https://takenoppoo.github.io/zks-nyushi.html</loc></url>
 <url><loc>https://takenoppoo.github.io/zks-shomatsu.html</loc></url>
 <url><loc>https://takenoppoo.github.io/zks01.html</loc></url>
 <url><loc>https://takenoppoo.github.io/zks02.html</loc></url>
@@ -1777,17 +1733,14 @@
 <url><loc>https://takenoppoo.github.io/ch2-26.html</loc></url>
 <url><loc>https://takenoppoo.github.io/ch2-27.html</loc></url>
 <url><loc>https://takenoppoo.github.io/ch2-28.html</loc></url>
-<url><loc>https://takenoppoo.github.io/ch2-nyushi.html</loc></url>
 <url><loc>https://takenoppoo.github.io/ch2-shomatsu.html</loc></url>
 <url><loc>https://takenoppoo.github.io/ichiji-12.html</loc></url>
 <url><loc>https://takenoppoo.github.io/ichiji-13.html</loc></url>
 <url><loc>https://takenoppoo.github.io/ichiji-14.html</loc></url>
-<url><loc>https://takenoppoo.github.io/ichiji-nyushi.html</loc></url>
 <url><loc>https://takenoppoo.github.io/ichiji-shomatsu.html</loc></url>
 <url><loc>https://takenoppoo.github.io/jissu-12.html</loc></url>
 <url><loc>https://takenoppoo.github.io/jissu-13.html</loc></url>
 <url><loc>https://takenoppoo.github.io/jissu-14.html</loc></url>
-<url><loc>https://takenoppoo.github.io/jissu-nyushi.html</loc></url>
 <url><loc>https://takenoppoo.github.io/jissu-shomatsu.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-ch2-16.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-ch2-17.html</loc></url>
@@ -1802,17 +1755,14 @@
 <url><loc>https://takenoppoo.github.io/kaito-ch2-26.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-ch2-27.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-ch2-28.html</loc></url>
-<url><loc>https://takenoppoo.github.io/kaito-ch2-nyushi.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-ch2-shomatsu.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-ichiji-12.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-ichiji-13.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-ichiji-14.html</loc></url>
-<url><loc>https://takenoppoo.github.io/kaito-ichiji-nyushi.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-ichiji-shomatsu.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-jissu-12.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-jissu-13.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-jissu-14.html</loc></url>
-<url><loc>https://takenoppoo.github.io/kaito-jissu-nyushi.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-jissu-shomatsu.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-km01.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-km02.html</loc></url>
@@ -1864,13 +1814,11 @@
 <url><loc>https://takenoppoo.github.io/kaito-nk-54.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-nk-55.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-nk-56.html</loc></url>
-<url><loc>https://takenoppoo.github.io/kaito-nk-nyushi.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-tenkai-10.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-tenkai-11.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-tenkai-12.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-tenkai-13.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-tenkai-14.html</loc></url>
-<url><loc>https://takenoppoo.github.io/kaito-tenkai-nyushi.html</loc></url>
 <url><loc>https://takenoppoo.github.io/kaito-tenkai-shomatsu.html</loc></url>
 <url><loc>https://takenoppoo.github.io/km01.html</loc></url>
 <url><loc>https://takenoppoo.github.io/km02.html</loc></url>
@@ -1922,12 +1870,10 @@
 <url><loc>https://takenoppoo.github.io/nk-54.html</loc></url>
 <url><loc>https://takenoppoo.github.io/nk-55.html</loc></url>
 <url><loc>https://takenoppoo.github.io/nk-56.html</loc></url>
-<url><loc>https://takenoppoo.github.io/nk-nyushi.html</loc></url>
 <url><loc>https://takenoppoo.github.io/tenkai-10.html</loc></url>
 <url><loc>https://takenoppoo.github.io/tenkai-11.html</loc></url>
 <url><loc>https://takenoppoo.github.io/tenkai-12.html</loc></url>
 <url><loc>https://takenoppoo.github.io/tenkai-13.html</loc></url>
 <url><loc>https://takenoppoo.github.io/tenkai-14.html</loc></url>
-<url><loc>https://takenoppoo.github.io/tenkai-nyushi.html</loc></url>
 <url><loc>https://takenoppoo.github.io/tenkai-shomatsu.html</loc></url>
 </urlset>

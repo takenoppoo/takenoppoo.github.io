@@ -1,42 +1,38 @@
 <!DOCTYPE html>
+
 <html lang="ja">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" type="image/svg+xml" href="icon/icon-light.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="icon/favicon-32.png">
-<link rel="apple-touch-icon" href="icon/apple-touch-icon.png">
-<link rel="manifest" href="icon/manifest.webmanifest">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<link href="icon/icon-light.svg" rel="icon" type="image/svg+xml"/>
+<link href="icon/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="icon/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon/manifest.webmanifest" rel="manifest"/>
 <title>例題13 \(y\) 軸方向に積分する面積 | 数ラボ</title>
-<meta name="description" content="\(y\) 軸方向に積分する面積の解き方を、例題・STEP解答・答案の形で解説。練習問題と解答つき。">
-<link rel="stylesheet" href="katex/katex.min.css">
-<link rel="stylesheet" href="style.css">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259" crossorigin="anonymous"></script>
-<link rel="stylesheet" href="keiryo.css">
-</head>
+<meta content="\(y\) 軸方向に積分する面積の解き方を、例題・STEP解答・答案の形で解説。練習問題と解答つき。" name="description"/>
+<link href="katex/katex.min.css" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259"></script>
+<link href="keiryo.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&amp;display=swap" rel="stylesheet"/></head>
 <body>
 <header class="site-h"><div class="wrap">
-<a class="logo" href="index.html"><img src="logo.png" alt="数ラボ（SUU LAB）" width="291" height="108"></a>
+<a class="logo" href="index.html"><img alt="数ラボ（SUU LAB）" height="108" src="logo.png" width="291"/></a>
 <nav><a href="index.html">ホーム</a><a href="about.html">このサイトについて</a><a href="contact.html">お問い合わせ</a></nav>
 </div></header>
 <main class="wrap">
-
 <p class="crumb"><a href="index.html">ホーム</a> ＞ <a href="subject-3.html">数学III</a> ＞ <a href="unit-teisekibun-oyo.html">定積分と面積・体積</a> ＞ 例題13</p>
 <!-- 広告枠（上）：AdSense承認後、ここに広告コードを貼る -->
-
 <h1 class="lh"><span class="lbadge">例題 13</span><span class="lsub">積分法　\(y\) 軸方向に積分する面積</span></h1>
-<div class="qbox"><div class="qt"><p>曲線 \(x=y^2\) と直線 \(y=x-2\) で囲まれた図形の面積を求めよ。</p></div></div>
-<section class="bar navy"><h2>解き方（まず考え方）</h2><ul><li>左右の関係がはっきりしているときは、<b>\(y\) で積分</b>する：\(S=\displaystyle\int_c^d(\text{右}-\text{左})\,dy\)。</li></ul><div class="tip"><span class="tip-h">コツ</span><p>\(x\) で積分すると、放物線を2つに分けないといけない。\(y\) で積分すれば1本で済む。</p></div></section>
-<section class="bar navy"><h2>解答</h2><div class="step"><div class="step-h"><span class="badge">STEP 1</span> 交点</div><div class="step-b"><p>\(y^2=y+2\) より \((y-2)(y+1)=0\)。\(y=-1,\ 2\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> 右と左</div><div class="step-b"><p>\(-1\leqq y\leqq2\) で、右が \(x=y+2\)（直線）、左が \(x=y^2\)（放物線）</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> 積分</div><div class="step-b"><p>\(S=\displaystyle\int_{-1}^2(y+2-y^2)\,dy=\left[\dfrac{y^2}2+2y-\dfrac{y^3}3\right]_{-1}^2\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 4</span> 値</div><div class="step-b"><p>\(\left(2+4-\dfrac83\right)-\left(\dfrac12-2+\dfrac13\right)=\dfrac{10}3+\dfrac76=\dfrac92\)</p></div></div></section>
-<div class="abox"><p class="ah">【答案（テストに書く形）】 </p>\[ \dfrac92 \]<p class="ans-mark">答</p></div>
-<section class="bar navy"><h2>練習問題 13</h2><p class="pask-h">次を求めよ。</p><ol class="prac"><li>\(x=y^2\) と \(y=x\) で囲まれた図形の面積</li><li>\(x=y^2\) と \(x=2y\) で囲まれた図形の面積</li><li>\(x=y^2\) と \(y=x-6\) で囲まれた図形の面積</li></ol></section>
-
+<div class="qbox" data-v="q"><div class="qt"><p>曲線 \(x=y^2\) と直線 \(y=x-2\) で囲まれた図形の面積を求めよ。</p></div></div>
+<section class="bar navy" data-v="h"><h2>使う公式とコツ</h2><div class="tip"><span class="tip-h">公式</span><ul><li>左右の関係がはっきりしているときは、<b>\(y\) で積分</b>する：\(S=\displaystyle\int_c^d(\text{右}-\text{左})\,dy\)。</li></ul></div><div class="tip"><span class="tip-h">コツ</span><p>\(x\) で積分すると、放物線を2つに分けないといけない。\(y\) で積分すれば1本で済む。</p></div></section>
+<section class="bar navy"><h2>解答</h2><div class="step" data-v="s1"><div class="step-h"><span class="badge">STEP 1</span> 交点</div><div class="step-b"><p>\(y^2=y+2\) より \((y-2)(y+1)=0\)。\(y=-1,\ 2\)</p></div></div><div class="step" data-v="s2"><div class="step-h"><span class="badge">STEP 2</span> 右と左</div><div class="step-b"><p>\(-1\leqq y\leqq2\) で、右が \(x=y+2\)（直線）、左が \(x=y^2\)（放物線）</p></div></div><div class="step" data-v="s3"><div class="step-h"><span class="badge">STEP 3</span> 積分</div><div class="step-b"><p>\(S=\displaystyle\int_{-1}^2(y+2-y^2)\,dy=\left[\dfrac{y^2}2+2y-\dfrac{y^3}3\right]_{-1}^2\)</p></div></div><div class="step" data-v="s4"><div class="step-h"><span class="badge">STEP 4</span> 値</div><div class="step-b"><p>\(\left(2+4-\dfrac83\right)-\left(\dfrac12-2+\dfrac13\right)=\dfrac{10}3+\dfrac76=\dfrac92\)</p></div></div></section>
+<div class="abox" data-v="a"><p class="ah">【答案（テストに書く形）】 </p>\[ \dfrac92 \]<p class="ans-mark">答</p></div>
+<section class="bar navy"><h2>練習問題 13</h2><p class="pask-h">次を求めよ。</p><ol class="prac"><li data-v="p1">\(x=y^2\) と \(y=x\) で囲まれた図形の面積</li><li data-v="p2">\(x=y^2\) と \(x=2y\) で囲まれた図形の面積</li><li data-v="p3">\(x=y^2\) と \(y=x-6\) で囲まれた図形の面積</li></ol></section>
 <p><a class="btn" href="kaito-i327.html">解答を見る（別冊）</a></p>
 <!-- 広告枠（中）：AdSense承認後、ここに広告コードを貼る -->
 <nav class="pn"><a href="i326.html">← 前の例題</a><a href="i328.html">次の例題 →</a></nav>
 <!-- 広告枠（下）：AdSense承認後、ここに広告コードを貼る -->
-<p class="dl">PDF：<a href="pdf/i3-mondai.pdf">問題編（積分法・全ページ）</a>　<a href="pdf/i3-bessatsu.pdf">別冊 練習問題の解答</a></p>
-
 </main>
 <footer class="site-f"><div class="wrap">
 <p><a href="about.html">このサイトについて</a>｜<a href="contact.html">お問い合わせ</a>｜<a href="privacy.html">プライバシーポリシー</a></p>
@@ -47,5 +43,6 @@
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],throwOnError:false});
 </script>
+<link rel="stylesheet" href="voice.css"><!--voice--><script type="application/json" id="voice-data">{"parts": [{"id": "q", "label": "問題", "text": "例題13。\n\\(y\\)軸方向に積分する面積\n曲線、エックス、イコール、ワイの、にじょう、と直線、ワイ、イコール、エックスひく2、で囲まれた図形の面積を求めます。", "h": "61afe93079"}, {"id": "h", "label": "考え方", "text": "使う公式とコツです。\n公式。\n左右の関係がはっきりしているときは、ワイ、で積分する：、エスは、インテグラル、シーからディー、かっこ、右ひく左、ディーワイになります。\nコツ。\nエックス、で積分すると、放物線を2つに分けないといけない。\nワイ、で積分すれば1本で済む。", "h": "b78cdbf23a"}, {"id": "s1", "label": "STEP 1", "text": "ステップ1。\n交点。\nワイの、にじょうは、ワイたす2、より、かっこ、ワイひく2、かっこ、ワイたす1、は、ゼロ。\nワイは、マイナス1、2になります", "h": "ff0109fff4"}, {"id": "s2", "label": "STEP 2", "text": "ステップ2。\n右と左。\nワイが、マイナス1以上2以下、で、右が、エックスは、ワイたす2、（直線）、左が、エックスは、ワイの、にじょう、（放物線）", "h": "d18aee4d76"}, {"id": "s3", "label": "STEP 3", "text": "ステップ3。\n積分。\nエスは、インテグラル、マイナス1から2、かっこ、ワイたす2ひくワイの、にじょう、ディーワイ。\nこれを計算して、かっこ、2、分の、ワイの、にじょう、たす2ワイひく、3、分の、ワイの、さんじょう、ひく1から2になります", "h": "5e525d9ef7"}, {"id": "s4", "label": "STEP 4", "text": "ステップ4。\nあたい。\nかっこ、2たす4ひく3分の8、ひくかっこ、2分の1ひく2たす3分の1、は、3分の10たす6分の7。\nこれを計算して、2分の9になります", "h": "986b91cccf"}, {"id": "a", "label": "答案", "text": "答案は、2分の9", "h": "785be8e793"}, {"id": "p1", "label": "練習1", "text": "練習問題、1。\nエックス、イコール、ワイの、にじょう、と、ワイ、イコール、エックス、で囲まれた図形の面積", "h": "5f284c95f9"}, {"id": "p2", "label": "練習2", "text": "練習問題、2。\nエックス、イコール、ワイの、にじょう、と、エックス、イコール、2ワイ、で囲まれた図形の面積", "h": "099cf1c8b4"}, {"id": "p3", "label": "練習3", "text": "練習問題、3。\nエックス、イコール、ワイの、にじょう、と、ワイ、イコール、エックスひく6、で囲まれた図形の面積", "h": "04b77ace97"}]}</script><!--/voice--><script src="voice.js" defer></script><script src="sfx.js" defer></script><script src="stars.js"></script>
 </body>
 </html>
