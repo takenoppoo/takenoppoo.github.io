@@ -5,7 +5,7 @@ function save(id,a){try{localStorage.setItem('suulab-star:'+id,JSON.stringify(a)
 function grid(st,big){var g=document.createElement('span');g.className='stg'+(big?' big':'');g.setAttribute('aria-label','正解した回数');
  for(var r=0;r<3;r++)for(var c=0;c<3;c++){var s=document.createElement('span');var on=c<st[r];s.textContent=on?'★':'☆';s.style.color=on?COL[r]:'#c9ced6';g.appendChild(s)}return g}
 var css=document.createElement('style');
-css.textContent='.stg{display:inline-grid;grid-template-columns:repeat(3,1fr);gap:0 1px;font-size:15px;line-height:1.15;align-self:flex-end;margin-top:4px}.stg.big{font-size:22px;align-self:center;margin-left:auto}.card{position:relative}.card .stg{position:absolute;right:12px;top:10px;margin:0}.okbtn{display:block;margin:12px 0 4px auto;padding:10px 20px;border:2px solid #1f4e99;border-radius:999px;background:#fff;color:#1f4e99;font:700 16px "Zen Maru Gothic",sans-serif;cursor:pointer}.okbtn.on{background:#1f4e99;color:#fff}';
+css.textContent='.stg{display:inline-grid;grid-template-columns:repeat(3,1fr);gap:0 1px;font-size:15px;line-height:1.15;align-self:flex-end;margin-top:4px}.stg.big{font-size:22px;align-self:center;margin-left:auto}.card{position:relative}.card .stg{position:absolute;right:12px;top:10px;margin:0}.okbtn{display:block;margin:12px 0 4px auto;padding:10px 20px;border:2px solid #1f4e99;border-radius:999px;background:#fff;color:#1f4e99;font:700 16px "Zen Maru Gothic",sans-serif;cursor:pointer}.okbtn.on{background:#1f4e99;color:#fff}@media print{.okbtn,.stg{display:none!important}}.card:has(.stg){padding-right:72px}';
 document.head.appendChild(css);
 var f=location.pathname.split('/').pop()||'index.html';
 var isK=/^kaito-/.test(f),id=f.replace(/\.html$/,'').replace(/^kaito-/,'');
