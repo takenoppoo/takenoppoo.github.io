@@ -2,7 +2,7 @@
 var API='https://empty-resonance-4281.dainamaito1028.workers.dev';
 var f=location.pathname.split('/').pop()||'index.html';
 // ログインなしで見られるページ（ここを変えれば公開範囲を変えられます）
-var OPEN=/^(index|login|about|contact|privacy|admin|subject-[^/]*)\.html$/;
+var OPEN=/^(login|about|contact|privacy|admin)\.html$/;
 function get(k){try{return localStorage.getItem(k)}catch(e){return null}}
 function set(k,v){try{localStorage.setItem(k,v)}catch(e){}}
 function del(k){try{localStorage.removeItem(k)}catch(e){}}
@@ -10,7 +10,8 @@ var tok=get('suulab_tok');
 window.suulabAPI=API;
 window.suulabToken=function(){return get('suulab_tok')};
 function toLogin(){var n=f+location.search;location.replace('login.html?next='+encodeURIComponent(n))}
-if(!OPEN.test(f)&&f!==''){
+if(f==='')f='index.html';
+if(!OPEN.test(f)){
   if(!tok){document.documentElement.style.visibility='hidden';toLogin();return}
 }
 window.suulabLog=function(kind,data){var t=get('suulab_tok');if(!t)return;
