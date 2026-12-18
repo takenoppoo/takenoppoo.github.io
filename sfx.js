@@ -4,7 +4,7 @@
 var AC=window.AudioContext||window.webkitAudioContext; if(!AC)return;
 function LS(k,v){try{if(v===undefined)return localStorage.getItem('suulab_'+k);localStorage.setItem('suulab_'+k,v)}catch(e){return null}}
 function ldv(k,d){try{var v=parseFloat(localStorage.getItem(k));return isNaN(v)?d:v}catch(e){return d}}
-var actx=null, bgmVol=ldv('suulab_bgmvol',0.5), sfxOn=LS('se')!=='0', ctx=null, sfxGain=null;
+var actx=null, bgmVol=ldv('suulab_bgmvol',0.5), sfxOn=LS('se')==='1', ctx=null, sfxGain=null;
 // 集中用のBGM（ピアノ＋弦のやさしい音）。曲のファイルは使わず、ブラウザで自動演奏します
 var bgmOn=false;try{bgmOn=localStorage.getItem('suulab_bgm')==='1'}catch(e){}
 var bgm={run:false,timer:null,master:null,bus:null,next:0,n:0,last:-1};

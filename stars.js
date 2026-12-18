@@ -24,5 +24,5 @@ var cur=grid(st,true);hd.appendChild(cur);
 function redraw(){var n=grid(st,true);hd.replaceChild(n,cur);cur=n}
 if(isK)secs.forEach(function(sec,i){var b=document.createElement('button');b.type='button';
  function lab(){b.className='okbtn'+(st[i]>0?' on':'');b.textContent=st[i]>=3?'★★★ 3回正解！（押すとリセット）':(st[i]>0?'★ '+st[i]+'回 正解。もう一度できた！':'☆ 正解できた！')}
- lab();b.onclick=function(){st[i]=st[i]>=3?0:st[i]+1;save(id,st);lab();redraw()};sec.appendChild(b)});
+ lab();b.onclick=function(){st[i]=st[i]>=3?0:st[i]+1;save(id,st);if(window.suulabLog)suulabLog('star',id+' 練習'+(i+1)+' → '+st[i]+'回');lab();redraw()};sec.appendChild(b)});
 })();

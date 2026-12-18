@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8"><script src="auth.js"></script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" type="image/svg+xml" href="icon/icon-light.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="icon/favicon-32.png">
+<link rel="apple-touch-icon" href="icon/apple-touch-icon.png">
+<link rel="manifest" href="icon/manifest.webmanifest">
+<title>ログイン | 数ラボ</title>
+<meta name="description" content="数ラボのログイン・新規登録。"><meta name="robots" content="noindex">
+<link rel="stylesheet" href="katex/katex.min.css">
+<link rel="stylesheet" href="style.css">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259" crossorigin="anonymous"></script>
+
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&amp;display=swap" rel="stylesheet"/></head>
+<body>
+<header class="site-h"><div class="wrap">
+<a class="logo" href="index.html"><img src="logo.png" alt="数ラボ（SUU LAB）" width="291" height="108"></a>
+<nav><a href="index.html">ホーム</a><a href="about.html">このサイトについて</a><a href="contact.html">お問い合わせ</a></nav>
+</div></header>
+<main class="wrap">
+<h1>ログイン</h1>
+<section class="bar navy"><h2>ログイン</h2>
+<form id="fl"><p><label>名前<br><input id="ln" autocomplete="username" maxlength="20" style="font:16px inherit;padding:8px;width:100%;max-width:320px"></label></p>
+<p><label>パスワード<br><input id="lp" type="password" autocomplete="current-password" style="font:16px inherit;padding:8px;width:100%;max-width:320px"></label></p>
+<p><button class="btn" style="border:0;cursor:pointer;font:inherit">ログイン</button></p></form></section>
+<section class="bar navy"><h2>はじめての人（新規登録）</h2>
+<form id="fr"><p><label>名前（1〜20文字・ほかの人と重ならないもの）<br><input id="rn" autocomplete="username" maxlength="20" style="font:16px inherit;padding:8px;width:100%;max-width:320px"></label></p>
+<p><label>パスワード（8文字以上）<br><input id="rp" type="password" autocomplete="new-password" style="font:16px inherit;padding:8px;width:100%;max-width:320px"></label></p>
+<p class="small">パスワードは暗号化して保存します。ほかのサービスと同じものは使わないでください。</p>
+<p><label><input type="checkbox" id="rc"> <a href="privacy.html" target="_blank">プライバシーポリシー</a>（見たページ・「正解できた」ボタンの回数・AIへの質問と返事を運営者が記録します）に同意する</label></p>
+<p><button class="btn" style="border:0;cursor:pointer;font:inherit">登録してはじめる</button></p></form></section>
+<p id="msg" style="color:#c0283c;font-weight:700;min-height:1.5em"></p>
+</main>
+<footer class="site-f"><div class="wrap">
+<p><a href="index.html">ホーム</a>｜<a href="about.html">このサイトについて</a>｜<a href="contact.html">お問い合わせ</a>｜<a href="privacy.html">プライバシーポリシー</a></p>
+<p>© 数ラボ　掲載の問題・解説はすべてオリジナルです。</p>
+</div></footer>
+<script>
+(function(){
+var API=window.suulabAPI,m=document.getElementById('msg');
+var nx=new URLSearchParams(location.search).get('next')||'index.html';
+if(!/^[A-Za-z0-9_\-]+\.html(\?[A-Za-z0-9_=&\-%]*)?$/.test(nx))nx='index.html';
+function go(path,body,btn){m.textContent='';btn.disabled=true;
+ fetch(API+path,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)}).then(function(r){return r.json().then(function(j){return [r.ok,j]})})
+ .then(function(x){if(x[0]&&x[1].token){try{localStorage.setItem('suulab_tok',x[1].token);localStorage.setItem('suulab_user',x[1].name)}catch(e){m.textContent='このブラウザでは保存できません（プライベートモードを解除してください）';btn.disabled=false;return}location.replace(nx)}
+  else{m.textContent=x[1].error||'うまくいきませんでした';btn.disabled=false}})
+ .catch(function(){m.textContent='つながりませんでした。少し待ってからもう一度お試しください';btn.disabled=false})}
+document.getElementById('fl').onsubmit=function(e){e.preventDefault();go('/login',{name:document.getElementById('ln').value,password:document.getElementById('lp').value},e.target.querySelector('button'))};
+document.getElementById('fr').onsubmit=function(e){e.preventDefault();if(!document.getElementById('rc').checked){m.textContent='プライバシーポリシーへの同意にチェックを入れてください';return}
+ go('/register',{name:document.getElementById('rn').value,password:document.getElementById('rp').value},e.target.querySelector('button'))};
+})();
+</script>
+<script src="sfx.js" defer></script><script src="ask-ai.js" defer></script></body>
+</html>

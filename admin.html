@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8"><script src="auth.js"></script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" type="image/svg+xml" href="icon/icon-light.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="icon/favicon-32.png">
+<link rel="apple-touch-icon" href="icon/apple-touch-icon.png">
+<link rel="manifest" href="icon/manifest.webmanifest">
+<title>管理 | 数ラボ</title>
+<meta name="description" content="数ラボのログイン・新規登録。"><meta name="robots" content="noindex">
+<link rel="stylesheet" href="katex/katex.min.css">
+<link rel="stylesheet" href="style.css">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259" crossorigin="anonymous"></script>
+
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&amp;display=swap" rel="stylesheet"/></head>
+<body>
+<header class="site-h"><div class="wrap">
+<a class="logo" href="index.html"><img src="logo.png" alt="数ラボ（SUU LAB）" width="291" height="108"></a>
+<nav><a href="index.html">ホーム</a><a href="about.html">このサイトについて</a><a href="contact.html">お問い合わせ</a></nav>
+</div></header>
+<main class="wrap">
+<h1>管理画面</h1>
+<section class="bar navy"><h2>管理キー</h2><p><input id="k" type="password" placeholder="管理キー" style="font:16px inherit;padding:8px;width:100%;max-width:320px"> <button class="btn" id="kb" style="border:0;cursor:pointer;font:inherit">表示</button></p><p id="e" style="color:#c0283c"></p></section>
+<section class="bar navy"><h2>ユーザー一覧</h2><div style="overflow:auto"><table class="tbl" id="ut" style="border-collapse:collapse;width:100%"></table></div></section>
+<section class="bar navy"><h2>操作ログ</h2>
+<p>名前 <input id="fu" style="font:16px inherit;padding:6px;width:9em"> 種類 <select id="fk" style="font:16px inherit;padding:6px"><option value="">すべて</option><option value="page">見たページ</option><option value="star">正解ボタン</option><option value="ai">AI質問</option></select> <button class="btn" id="fb" style="border:0;cursor:pointer;font:inherit">絞り込み</button> <button class="btn" id="cb" style="border:0;cursor:pointer;font:inherit;background:#2E7D5B">CSV保存</button></p>
+<div style="overflow:auto"><table class="tbl" id="lt" style="border-collapse:collapse;width:100%;font-size:.9rem"></table></div></section>
+</main>
+<footer class="site-f"><div class="wrap">
+<p><a href="index.html">ホーム</a>｜<a href="about.html">このサイトについて</a>｜<a href="contact.html">お問い合わせ</a>｜<a href="privacy.html">プライバシーポリシー</a></p>
+<p>© 数ラボ　掲載の問題・解説はすべてオリジナルです。</p>
+</div></footer>
+<script>
+(function(){
+var API=window.suulabAPI,rows=[];
+function T(t){return new Date(t*1000).toLocaleString('ja-JP')}
+function fill(tb,head,data){tb.textContent='';var h=tb.insertRow();head.forEach(function(x){var c=document.createElement('th');c.textContent=x;c.style.cssText='border:1px solid #ccc;padding:4px 6px;background:#eef3fc;text-align:left';h.appendChild(c)});
+ data.forEach(function(r){var tr=tb.insertRow();r.forEach(function(x){var c=tr.insertCell();c.textContent=x==null?'':x;c.style.cssText='border:1px solid #ddd;padding:4px 6px;vertical-align:top;word-break:break-all'})})}
+function get(path){var k=document.getElementById('k').value||sessionStorage.getItem('suulab_adm')||'';return fetch(API+path,{headers:{'X-Admin-Key':k}}).then(function(r){if(r.status===401)throw 'キーがちがいます';return r.json()})}
+function load(){var e=document.getElementById('e');e.textContent='';
+ get('/admin/users').then(function(u){sessionStorage.setItem('suulab_adm',document.getElementById('k').value||sessionStorage.getItem('suulab_adm'));
+  fill(document.getElementById('ut'),['名前','登録日','最終操作','閲覧数','正解ボタン','AI質問'],u.map(function(x){return [x.name,T(x.created),x.last?T(x.last):'',x.pv,x.stars,x.ai]}));logs()}).catch(function(x){e.textContent=String(x)})}
+function logs(){var q='/admin/logs?limit=500&user='+encodeURIComponent(document.getElementById('fu').value)+'&kind='+document.getElementById('fk').value;
+ get(q).then(function(l){rows=l.map(function(x){var d=x.data;if(x.kind==='ai'){try{var j=JSON.parse(d);d='Q: '+j.q+'\nA: '+j.a}catch(e){}}var kn={page:'閲覧',star:'正解ボタン',ai:'AI質問'}[x.kind]||x.kind;return [T(x.t),x.name,kn,x.page,d]});
+  fill(document.getElementById('lt'),['日時','名前','種類','ページ','内容'],rows)}).catch(function(x){document.getElementById('e').textContent=String(x)})}
+document.getElementById('kb').onclick=load;document.getElementById('fb').onclick=logs;
+document.getElementById('cb').onclick=function(){var s='\ufeff'+[['日時','名前','種類','ページ','内容']].concat(rows).map(function(r){return r.map(function(c){return '"'+String(c==null?'':c).replace(/"/g,'""')+'"'}).join(',')}).join('\r\n');
+ var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([s],{type:'text/csv'}));a.download='suulab-log.csv';a.click()};
+if(sessionStorage.getItem('suulab_adm'))load();
+})();
+</script>
+<script src="sfx.js" defer></script><script src="ask-ai.js" defer></script></body>
+</html>
