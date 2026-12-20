@@ -8,7 +8,7 @@
 <link href="icon/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
 <link href="icon/apple-touch-icon.png" rel="apple-touch-icon"/>
 <link href="icon/manifest.webmanifest" rel="manifest"/>
-<title>例題3 絶対値を含む定積分（積分） | 数ラボ</title>
+<title>例題4 絶対値を含む定積分（積分） | 数ラボ</title>
 <meta content="絶対値を含む定積分を、区間を分けて計算する方法を、例題1つで手順どおりに解説。" name="description"/>
 <link href="katex/katex.min.css" rel="stylesheet"/>
 <link href="style.css" rel="stylesheet"/>
@@ -20,17 +20,17 @@
 <nav><a href="index.html">ホーム</a><a href="about.html">このサイトについて</a><a href="contact.html">お問い合わせ</a></nav>
 </div></header>
 <main class="wrap">
-<p class="crumb"><a href="index.html">ホーム</a> ＞ <a href="subject-2.html">数学II</a> ＞ <a href="unit-sekibun.html">積分</a> ＞ 例題3</p>
+<p class="crumb"><a href="index.html">ホーム</a> ＞ <a href="subject-2.html">数学II</a> ＞ <a href="unit-sekibun.html">積分</a> ＞ 例題4</p>
 <!-- 広告枠（上）：AdSense承認後、ここに広告コードを貼る -->
-<h1 class="lh"><span class="lbadge">例題 3</span><span class="lsub">数学II　微分・積分　積分</span></h1>
+<h1 class="lh"><span class="lbadge">例題 4</span><span class="lsub">数学II　微分・積分　積分</span></h1>
 <div class="qbox" data-v="q"><p>定積分 \(\displaystyle\int_0^3|x-1|\,dx\) を求めよ。</p></div>
 <section class="bar navy" data-v="h"><h2>使う公式とコツ</h2><div class="tip"><span class="tip-h">公式</span><p>絶対値は、<b>中身が \(0\) になる点</b>で区間を分けて外す。中身が \(\ge0\) の所はそのまま、\(&lt;0\) の所は符号を変えて \(-(\ \ )\)。そのあと、区間ごとに定積分を計算して足す。</p></div></section>
 <section class="bar navy"><h2>解答</h2><div class="step" data-v="s1"><div class="step-h"><span class="badge">STEP 1</span> 境目を見つける</div><div class="step-b">\(x-1=0\) の \(x=1\)。\(0\le x\le1\) で \(|x-1|=-(x-1)\)、\(1\le x\le3\) で \(|x-1|=x-1\)</div></div><div class="step" data-v="s2"><div class="step-h"><span class="badge">STEP 2</span> 区間ごとに積分</div><div class="step-b">\(\int_0^1(-x+1)dx=\Big[-\frac{x^2}{2}+x\Big]_0^1=\frac12\)、\(\int_1^3(x-1)dx=\Big[\frac{x^2}{2}-x\Big]_1^3=2\)</div></div><div class="step" data-v="s3"><div class="step-h"><span class="badge">STEP 3</span> 足す</div><div class="step-b">\(\frac12+2=\frac52\)</div></div></section>
 <div class="abox tx" data-v="a"><p class="ah">【答案（テストに書く形）】</p><p>\(\displaystyle\int_0^3|x-1|\,dx=\int_0^1\{-(x-1)\}dx+\int_1^3(x-1)\,dx\)</p><p>\(=\Big[-\dfrac{x^2}{2}+x\Big]_0^1+\Big[\dfrac{x^2}{2}-x\Big]_1^3=\dfrac12+2=\dfrac52\)</p><p class="ans-mark">答</p><p class="check">グラフ（V字）と \(x\) 軸の間の面積：三角形 \(\frac12\cdot1\cdot1\) と \(\frac12\cdot2\cdot2\) の和 \(=\frac52\)。</p></div>
-<section class="bar navy"><h2>練習問題 3</h2><ol class="prac txt"><li data-v="p1">\(\displaystyle\int_0^4|x-2|\,dx\) を求めよ。</li><li data-v="p2">\(\displaystyle\int_{-1}^2|x|\,dx\) を求めよ。</li><li data-v="p3">\(\displaystyle\int_0^5|x-3|\,dx\) を求めよ。</li></ol></section>
+<section class="bar navy"><h2>練習問題 4</h2><ol class="prac txt"><li data-v="p1">\(\displaystyle\int_0^4|x-2|\,dx\) を求めよ。</li><li data-v="p2">\(\displaystyle\int_{-1}^2|x|\,dx\) を求めよ。</li><li data-v="p3">\(\displaystyle\int_0^5|x-3|\,dx\) を求めよ。</li></ol></section>
 <p><a class="btn" href="kaito-sb-3.html">解答を見る（別冊）</a></p>
 <!-- 広告枠（中）：AdSense承認後、ここに広告コードを貼る -->
-<nav class="pn"><a href="sb-2.html">← 前の例題</a><a href="sb-4.html">次の例題 →</a></nav>
+<nav class="pn"><a href="sb-9.html">← 前の例題</a><a href="sb-4.html">次の例題 →</a></nav>
 <!-- 広告枠（下）：AdSense承認後、ここに広告コードを貼る -->
 </main>
 <footer class="site-f"><div class="wrap">
@@ -42,6 +42,6 @@
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],throwOnError:false});
 </script>
-<link rel="stylesheet" href="voice.css"><!--voice--><script type="application/json" id="voice-data">{"parts": [{"id": "q", "label": "問題", "text": "例題3。\n積分\n定積分、インテグラル、ゼロから3、ぜったいちエックスひく1ぜったいち、ディーエックス、を求めます。", "h": "d7f469c508"}, {"id": "h", "label": "考え方", "text": "使う公式とコツです。\n公式。\nぜったいちは、中身が、ゼロ、になる点で区間を分けて外す。\n中身が、大なりイコール、ゼロ、の所はそのまま、ゼロより小さい、の所は符号を変えて、マイナスかっこ。\nそのあと、区間ごとに定積分を計算して足す。", "h": "142c7bbf53"}, {"id": "s1", "label": "STEP 1", "text": "ステップ1。\n境目を見つけます。", "h": "6385482c5f"}, {"id": "s2", "label": "STEP 2", "text": "ステップ2。\n区間ごとに積分。", "h": "c170bb4c63"}, {"id": "s3", "label": "STEP 3", "text": "ステップ3。\n足します。", "h": "67a40e3c55"}, {"id": "a", "label": "答案", "text": "答案は\nインテグラル、ゼロから3、ぜったいちエックスひく1ぜったいちディーエックスは、インテグラル、ゼロから1、かっこ、ひくかっこ、エックスひく1、ディーエックスたす、インテグラル、1から3、かっこ、エックスひく1、ディーエックス\nは、かっこ、マイナス、2、分の、エックスの、にじょう、たすエックス、ゼロから1、たすかっこ、2、分の、エックスの、にじょう、ひくエックス、1から3。\n2分の1たす2。\nこれを計算して、2分の5になります\nグラフ（ブイ字）と、エックス、軸の間の面積：三角形、2分の1かける1かける1、と、2分の1かける2かける2、の和は、2分の5。\nグラフ（ブイ字）と、エックス、軸の間の面積：三角形、2分の1かける1かける1、と、2分の1かける2かける2、の和は、2分の5。", "h": "431b87a119"}, {"id": "p1", "label": "練習1", "text": "練習問題、1。\nインテグラル、ゼロから4、ぜったいちエックスひく2ぜったいち、ディーエックス、を求めよ。", "h": "f9732546a7"}, {"id": "p2", "label": "練習2", "text": "練習問題、2。\nインテグラル、マイナス1から2、ぜったいちエックスぜったいち、ディーエックス、を求めよ。", "h": "26478a46c1"}, {"id": "p3", "label": "練習3", "text": "練習問題、3。\nインテグラル、ゼロから5、ぜったいちエックスひく3ぜったいち、ディーエックス、を求めよ。", "h": "cad3d497bc"}]}</script><!--/voice--><script src="voice.js" defer></script><script src="sfx.js" defer></script><script src="stars.js"></script>
+<link rel="stylesheet" href="voice.css"><!--voice--><script type="application/json" id="voice-data">{"parts": [{"id": "q", "label": "問題", "text": "レイダイ3。\nセキブン\nテイセキブン、インテグラル、ゼロから3、ぜったいちエックスひく1ぜったいち、ディーエックス、をモトメます。", "h": "d7f469c508"}, {"id": "h", "label": "考え方", "text": "ツカウコウシキとコツです。\nコウシキ。\nぜったいちは、ナカミが、ゼロ、になるテンでクカンをワケてハズス。\nナカミが、オオナリイコール、ゼロ、のトコロはそのまま、ゼロよりチイサイ、のトコロはフゴウをカエて、マイナスかっこ。\nそのあと、クカンごとにテイセキブンをケイサンしてタス。", "h": "142c7bbf53"}, {"id": "s1", "label": "STEP 1", "text": "ステップ1。\nサカイメをミツケます。", "h": "6385482c5f"}, {"id": "s2", "label": "STEP 2", "text": "ステップ2。\nクカンごとにセキブン。", "h": "c170bb4c63"}, {"id": "s3", "label": "STEP 3", "text": "ステップ3。\nタシます。", "h": "67a40e3c55"}, {"id": "a", "label": "答案", "text": "トウアンは\nインテグラル、ゼロから3、ぜったいちエックスひく1ぜったいちディーエックスは、インテグラル、ゼロから1、かっこ、ひくかっこ、エックスひく1、ディーエックスたす、インテグラル、1から3、かっこ、エックスひく1、ディーエックス\nは、かっこ、マイナス、2、ブンの、エックスの、にじょう、たすエックス、ゼロから1、たすかっこ、2、ブンの、エックスの、にじょう、ひくエックス、1から3。\n2ブンの1たす2。\nこれをケイサンして、2ブンの5になります\nグラフ（ブイジ）と、エックス、ジクのアイダのメンセキ：サンカクケイ、2ブンの1かける1かける1、と、2ブンの1かける2かける2、のワは、2ブンの5。\nグラフ（ブイジ）と、エックス、ジクのアイダのメンセキ：サンカクケイ、2ブンの1かける1かける1、と、2ブンの1かける2かける2、のワは、2ブンの5。", "h": "431b87a119"}, {"id": "p1", "label": "練習1", "text": "レンシュウモンダイ、1。\nインテグラル、ゼロから4、ぜったいちエックスひく2ぜったいち、ディーエックス、をモトメヨ。", "h": "f9732546a7"}, {"id": "p2", "label": "練習2", "text": "レンシュウモンダイ、2。\nインテグラル、マイナス1から2、ぜったいちエックスぜったいち、ディーエックス、をモトメヨ。", "h": "26478a46c1"}, {"id": "p3", "label": "練習3", "text": "レンシュウモンダイ、3。\nインテグラル、ゼロから5、ぜったいちエックスひく3ぜったいち、ディーエックス、をモトメヨ。", "h": "cad3d497bc"}]}</script><!--/voice--><script src="voice.js" defer></script><script src="sfx.js" defer></script><script src="stars.js"></script>
 <script src="ask-ai.js" defer></script></body>
 </html>

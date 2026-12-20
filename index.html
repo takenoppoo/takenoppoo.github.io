@@ -13,6 +13,8 @@
 <meta name="description" content="高校数学（数学I・A・II・B・III・C）を、例題の手順を追って練習できる問題集。目次から単元を選べます。">
 <link rel="stylesheet" href="katex/katex.min.css">
 <link rel="stylesheet" href="style.css">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#1f4e99">
 
 
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"数ラボ","alternateName":["数ラボ（SUU LAB）","SUU LAB"],"url":"https://takenoppoo.github.io/"}</script>
@@ -28,6 +30,25 @@
 <section class="hero hero-big"><h1><img src="logo-hero.png" alt="数ラボ（SUU LAB）" width="700" height="308"></h1>
 <p>高校数学（数学I・A・II・B・III・C）の問題集。「目次 → 単元 → 例題」の順にたどれます。例題の手順を1つずつ追えば、同じ手順で練習問題が解けます。単元は順に追加していきます。</p></section>
 <!-- 広告枠（上）：AdSense承認後、ここに広告コードを貼る -->
+<h2 class="sh">テスト予定カレンダー</h2>
+<section class="calw">
+<div class="inst" id="inst"><button type="button" class="cb pri" id="instBtn" hidden>📱 アプリとして入れる</button><span id="instHint" hidden>iPhone：画面下の「共有」→「ホーム画面に追加」で、アプリとして入れられます。</span></div>
+<div id="cal">
+ <div class="cal-top"><button class="cb" id="prev" aria-label="前の月">◀</button><h3 id="ttl"></h3><button class="cb" id="next" aria-label="次の月">▶</button><button class="cb" id="tod">今日</button><button class="cb pri" id="add">＋ 予定を入れる</button></div>
+ <div class="cal-layout"><div><div class="grid" id="grid"></div><div class="legend" id="legend"></div></div>
+ <div class="side"><h4>これからの予定</h4><ul class="up" id="up"></ul><div class="empty" id="upE" hidden>これからの予定はまだありません。「＋ 予定を入れる」から追加できます。</div></div></div>
+ <p class="note">予定は、この端末のブラウザに保存されます（ほかの端末とは共有されません）。</p>
+</div>
+<dialog id="dlg"><div class="dh"><span id="dT">予定を入れる</span><button type="button" id="dX" aria-label="閉じる">×</button></div>
+<form class="fm" id="fm">
+ <label>種類<div class="types" id="types"></div></label>
+ <label>タイトル<input id="fT" required maxlength="30" placeholder="例：数学II 定期試験"></label>
+ <label>日付<input id="fD" type="date" required></label>
+ <label>メモ（範囲など）<textarea id="fM" rows="2" maxlength="120" placeholder="例：微分・積分 例題1〜14"></textarea></label>
+ <div class="acts"><button type="button" class="cb del" id="fDel" hidden>削除</button><button type="button" class="cb" id="fC">やめる</button><button class="cb pri">保存</button></div>
+</form></dialog>
+</section>
+<p style="margin:10px 0"><a class="btn" href="scores.html" style="display:inline-block">📈 テスト結果の記録・点数の推移を見る</a></p>
 <h2 class="sh">目次</h2>
 <div class="cards"><a class="card" href="subject-1.html"><span class="lbadge">数学I</span><strong>5分野・15単元</strong><span class="small">公開済み 15 単元</span></a><a class="card" href="subject-A.html"><span class="lbadge">数学A</span><strong>3分野・8単元</strong><span class="small">公開済み 8 単元</span></a><a class="card" href="subject-2.html"><span class="lbadge">数学II</span><strong>5分野・16単元</strong><span class="small">公開済み 16 単元</span></a><a class="card" href="subject-B.html"><span class="lbadge">数学B</span><strong>2分野・7単元</strong><span class="small">公開済み 7 単元</span></a><a class="card" href="subject-3.html"><span class="lbadge">数学III</span><strong>3分野・7単元</strong><span class="small">公開済み 7 単元</span></a><a class="card" href="subject-C.html"><span class="lbadge">数学C</span><strong>2分野・5単元</strong><span class="small">公開済み 5 単元</span></a></div>
 <p class="small">※「準備中」の単元は、できあがり次第公開します。</p>
@@ -45,5 +66,5 @@
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],throwOnError:false});
 </script>
-<script src="sfx.js" defer></script><script src="ask-ai.js" defer></script></body>
+<script src="cal.js" defer></script><script src="sfx.js" defer></script><script src="ask-ai.js" defer></script></body>
 </html>

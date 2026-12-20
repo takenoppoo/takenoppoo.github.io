@@ -24,7 +24,7 @@
 <section class="bar navy"><h2>管理キー</h2><p><input id="k" type="password" placeholder="管理キー" style="font:16px inherit;padding:8px;width:100%;max-width:320px"> <button class="btn" id="kb" style="border:0;cursor:pointer;font:inherit">表示</button></p><p id="e" style="color:#c0283c"></p></section>
 <section class="bar navy"><h2>ユーザー一覧</h2><div style="overflow:auto"><table class="tbl" id="ut" style="border-collapse:collapse;width:100%"></table></div></section>
 <section class="bar navy"><h2>操作ログ</h2>
-<p>名前 <input id="fu" style="font:16px inherit;padding:6px;width:9em"> 種類 <select id="fk" style="font:16px inherit;padding:6px"><option value="">すべて</option><option value="page">見たページ</option><option value="star">正解ボタン</option><option value="ai">AI質問</option></select> <button class="btn" id="fb" style="border:0;cursor:pointer;font:inherit">絞り込み</button> <button class="btn" id="cb" style="border:0;cursor:pointer;font:inherit;background:#2E7D5B">CSV保存</button></p>
+<p>名前 <input id="fu" style="font:16px inherit;padding:6px;width:9em"> 種類 <select id="fk" style="font:16px inherit;padding:6px"><option value="">すべて</option><option value="page">見たページ</option><option value="star">正解ボタン</option><option value="ai">AI質問</option><option value="admin">パスワード変更・再発行</option><option value="score">成績の追加・修正・削除</option></select> <button class="btn" id="fb" style="border:0;cursor:pointer;font:inherit">絞り込み</button> <button class="btn" id="cb" style="border:0;cursor:pointer;font:inherit;background:#2E7D5B">CSV保存</button></p>
 <div style="overflow:auto"><table class="tbl" id="lt" style="border-collapse:collapse;width:100%;font-size:.9rem"></table></div></section>
 </main>
 <footer class="site-f"><div class="wrap">
@@ -40,9 +40,15 @@ function fill(tb,head,data){tb.textContent='';var h=tb.insertRow();head.forEach(
 function get(path){var k=document.getElementById('k').value||sessionStorage.getItem('suulab_adm')||'';return fetch(API+path,{headers:{'X-Admin-Key':k}}).then(function(r){if(r.status===401)throw 'キーがちがいます';return r.json()})}
 function load(){var e=document.getElementById('e');e.textContent='';
  get('/admin/users').then(function(u){sessionStorage.setItem('suulab_adm',document.getElementById('k').value||sessionStorage.getItem('suulab_adm'));
-  fill(document.getElementById('ut'),['名前','登録日','最終操作','閲覧数','正解ボタン','AI質問'],u.map(function(x){return [x.name,T(x.created),x.last?T(x.last):'',x.pv,x.stars,x.ai]}));logs()}).catch(function(x){e.textContent=String(x)})}
+  fill(document.getElementById('ut'),['ID','パスワード','最終操作','閲覧数','正解ボタン','AI質問','再発行'],u.map(function(x){var n=String(x.name);return [/^\d{10}$/.test(n)?n.slice(0,3)+'-'+n.slice(3,5)+'-'+n.slice(5,7)+'-'+n.slice(7):n,x.must_change?'初期のまま':'変更済み',x.last?T(x.last):'',x.pv,x.stars,x.ai,'']}));
+  var tb=document.getElementById('ut');u.forEach(function(x,i){var c=tb.rows[i+1].cells[6],b=document.createElement('button');b.textContent='再発行';b.style.cssText='font:inherit;cursor:pointer';b.onclick=function(){reset(x.name,c,b)};c.appendChild(b)});logs()}).catch(function(x){e.textContent=String(x)})}
+function reset(name,cell,btn){if(!confirm(name+' のパスワードを新しく作り直します。いまのパスワードでは入れなくなります。よろしいですか？'))return;btn.disabled=true;
+ var k=document.getElementById('k').value||sessionStorage.getItem('suulab_adm')||'';
+ fetch(API+'/admin/reset',{method:'POST',headers:{'Content-Type':'application/json','X-Admin-Key':k},body:JSON.stringify({name:name})}).then(function(r){return r.json().then(function(j){return [r.ok,j]})})
+ .then(function(x){if(!x[0]){document.getElementById('e').textContent=x[1].error||'失敗しました';btn.disabled=false;return}
+  var s=document.createElement('b');s.textContent=' 新しいパスワード：'+x[1].password;s.style.color='#c0283c';cell.appendChild(s);btn.remove()}).catch(function(){document.getElementById('e').textContent='つながりませんでした';btn.disabled=false})}
 function logs(){var q='/admin/logs?limit=500&user='+encodeURIComponent(document.getElementById('fu').value)+'&kind='+document.getElementById('fk').value;
- get(q).then(function(l){rows=l.map(function(x){var d=x.data;if(x.kind==='ai'){try{var j=JSON.parse(d);d='Q: '+j.q+'\nA: '+j.a}catch(e){}}var kn={page:'閲覧',star:'正解ボタン',ai:'AI質問'}[x.kind]||x.kind;return [T(x.t),x.name,kn,x.page,d]});
+ get(q).then(function(l){rows=l.map(function(x){var d=x.data;if(x.kind==='ai'){try{var j=JSON.parse(d);d='Q: '+j.q+'\nA: '+j.a}catch(e){}}var kn={page:'閲覧',star:'正解ボタン',ai:'AI質問',admin:'パスワード',score:'成績'}[x.kind]||x.kind;return [T(x.t),x.name,kn,x.page,d]});
   fill(document.getElementById('lt'),['日時','名前','種類','ページ','内容'],rows)}).catch(function(x){document.getElementById('e').textContent=String(x)})}
 document.getElementById('kb').onclick=load;document.getElementById('fb').onclick=logs;
 document.getElementById('cb').onclick=function(){var s='\ufeff'+[['日時','名前','種類','ページ','内容']].concat(rows).map(function(r){return r.map(function(c){return '"'+String(c==null?'':c).replace(/"/g,'""')+'"'}).join(',')}).join('\r\n');

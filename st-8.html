@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+
+<html lang="ja">
+<head>
+<meta charset="utf-8"/><script src="auth.js"></script>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<link href="icon/icon-light.svg" rel="icon" type="image/svg+xml"/>
+<link href="icon/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="icon/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon/manifest.webmanifest" rel="manifest"/>
+<title>例題6 信頼区間の幅から標本の大きさを決める（推定と仮説検定） | 数ラボ</title>
+<meta content="推定と仮説検定「信頼区間の幅から標本の大きさを決める」を、例題の手順どおりに解説。練習問題と別冊の解答つき。" name="description"/>
+<link href="katex/katex.min.css" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259"></script>
+<link href="keiryo.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&amp;display=swap" rel="stylesheet"/></head>
+<body>
+<header class="site-h"><div class="wrap">
+<a class="logo" href="index.html"><img alt="数ラボ（SUU LAB）" height="108" src="logo.png" width="291"/></a>
+<nav><a href="index.html">ホーム</a><a href="about.html">このサイトについて</a><a href="contact.html">お問い合わせ</a></nav>
+</div></header>
+<main class="wrap">
+<p class="crumb"><a href="index.html">ホーム</a> ＞ <a href="subject-B.html">数学B</a> ＞ <a href="unit-suitei.html">推定と仮説検定</a> ＞ 例題6</p>
+<!-- 広告枠（上）：AdSense承認後、ここに広告コードを貼る -->
+<h1 class="lh"><span class="lbadge">例題 6</span><span class="lsub">統計的な推測　信頼区間の幅から標本の大きさを決める</span></h1>
+<div class="qbox" data-v="q"><p>母標準偏差が \(10\) の母集団から大きさ \(n\) の標本を取り、母平均の信頼度 \(95\%\) の信頼区間をつくる。区間の幅を \(4\) 以下にするには、\(n\) をいくつ以上にすればよいか。（信頼度 \(95\%\) では \(1.96\)）</p></div>
+<section class="bar navy" data-v="h"><h2>使う公式とコツ</h2><div class="tip"><span class="tip-h">ポイント</span>\[ \left[\bar X-1.96\frac{\sigma}{\sqrt n},\ \ \bar X+1.96\frac{\sigma}{\sqrt n}\right] \]<p>区間の幅は \(2\times1.96\cdot\dfrac{\sigma}{\sqrt n}\)。これを条件の値以下とおいて \(n\) の範囲を求める。</p></div></section>
+<section class="bar navy"><h2>解答</h2><div class="step" data-v="s1"><div class="step-h"><span class="badge">STEP 1</span> 幅を式にする</div><div class="step-b"><p>幅 \(=2\times1.96\times\dfrac{10}{\sqrt n}=\dfrac{39.2}{\sqrt n}\)</p></div></div><div class="step" data-v="s2"><div class="step-h"><span class="badge">STEP 2</span> 不等式をつくる</div><div class="step-b"><p>\(\dfrac{39.2}{\sqrt n}\le4\) より \(\sqrt n\ge9.8\)</p></div></div><div class="step" data-v="s3"><div class="step-h"><span class="badge">STEP 3</span> \(n\) を求める</div><div class="step-b"><p>\(n\ge9.8^2=96.04\)。整数なので \(n\ge97\)</p></div></div></section>
+<div class="abox tx" data-v="a"><p class="ah">【答案（テストに書く形）】</p><p>幅 \(=\dfrac{2\times1.96\times10}{\sqrt n}\le4\)</p><p>\(\sqrt n\ge9.8\)、\(n\ge96.04\)</p><p>\(97\) 以上</p><p class="ans-mark">答</p></div>
+<section class="bar navy"><h2>練習問題 6</h2><ol class="prac txt"><li data-v="p1">母標準偏差が \(20\) の母集団で、母平均の信頼度 \(95\%\) の信頼区間の幅を \(8\) 以下にするには、標本の大きさ \(n\) をいくつ以上にすればよいか。（\(1.96\)）</li><li data-v="p2">母標準偏差が \(5\) の母集団で、母平均の信頼度 \(95\%\) の信頼区間の幅を \(1\) 以下にするには、標本の大きさ \(n\) をいくつ以上にすればよいか。（\(1.96\)）</li><li data-v="p3">母標準偏差が \(15\) の母集団で、母平均の信頼度 \(95\%\) の信頼区間の幅を \(6\) 以下にするには、標本の大きさ \(n\) をいくつ以上にすればよいか。（\(1.96\)）</li></ol></section>
+<p><a class="btn" href="kaito-st-8.html">解答を見る（別冊）</a></p>
+<!-- 広告枠（中）：AdSense承認後、ここに広告コードを貼る -->
+<nav class="pn"><a href="st-9.html">← 前の例題</a><a href="t12.html">次の例題 →</a></nav>
+<!-- 広告枠（下）：AdSense承認後、ここに広告コードを貼る -->
+</main>
+<footer class="site-f"><div class="wrap">
+<p><a href="index.html">ホーム</a>｜<a href="about.html">このサイトについて</a>｜<a href="contact.html">お問い合わせ</a>｜<a href="privacy.html">プライバシーポリシー</a></p>
+<p>© 数ラボ　掲載の問題・解説はすべてオリジナルです。</p>
+</div></footer>
+<script src="katex/katex.min.js"></script>
+<script src="katex/auto-render.min.js"></script>
+<script>
+renderMathInElement(document.body,{delimiters:[{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],throwOnError:false});
+</script>
+</body>
+</html>

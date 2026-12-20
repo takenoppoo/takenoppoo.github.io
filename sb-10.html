@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+
+<html lang="ja">
+<head>
+<meta charset="utf-8"/><script src="auth.js"></script>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<link href="icon/icon-light.svg" rel="icon" type="image/svg+xml"/>
+<link href="icon/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="icon/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon/manifest.webmanifest" rel="manifest"/>
+<title>例題7 定積分で表された関数の極値（積分） | 数ラボ</title>
+<meta content="上端が x の定積分で表された関数の極大・極小を、微分して求める方法を、例題1つで手順どおりに解説。" name="description"/>
+<link href="katex/katex.min.css" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259"></script>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&amp;display=swap" rel="stylesheet"/></head>
+<body class="ch2 zk">
+<header class="site-h"><div class="wrap">
+<a class="logo" href="index.html"><img alt="数ラボ（SUU LAB）" height="108" src="logo.png" width="291"/></a>
+<nav><a href="index.html">ホーム</a><a href="about.html">このサイトについて</a><a href="contact.html">お問い合わせ</a></nav>
+</div></header>
+<main class="wrap">
+<p class="crumb"><a href="index.html">ホーム</a> ＞ <a href="subject-2.html">数学II</a> ＞ <a href="unit-sekibun.html">積分</a> ＞ 例題7</p>
+<!-- 広告枠（上）：AdSense承認後、ここに広告コードを貼る -->
+<h1 class="lh"><span class="lbadge">例題 7</span><span class="lsub">数学II　微分・積分　積分</span></h1>
+<div class="qbox" data-v="q"><p>\(F(x)=\displaystyle\int_0^x(t^2-4t+3)\,dt\) の極値と、そのときの \(x\) の値を求めよ。</p></div>
+<section class="bar navy" data-v="h"><h2>使う公式とコツ</h2><div class="tip"><span class="tip-h">ポイント</span><p>\(F^{\prime}(x)\) は、積分の中の \(t\) を \(x\) に変えるだけで求まる。</p><p>\(\displaystyle\frac{d}{dx}\int_a^xf(t)\,dt=f(x)\)。あとは \(F^{\prime}(x)=0\) の前後の符号を調べる。</p></div></section>
+<section class="bar navy"><h2>解答</h2><div class="step" data-v="s1"><div class="step-h"><span class="badge">STEP 1</span> 微分して \(F^{\prime}(x)\) を求める</div><div class="step-b">\(F^{\prime}(x)=x^2-4x+3=(x-1)(x-3)\)</div></div><div class="step" data-v="s2"><div class="step-h"><span class="badge">STEP 2</span> 増減を調べる</div><div class="step-b">\(F^{\prime}(x)=0\) のとき \(x=1,\ 3\)。\(x&lt;1\) で \(+\)、\(1&lt;x&lt;3\) で \(-\)、\(x>3\) で \(+\)。よって \(x=1\) で極大、\(x=3\) で極小</div></div><div class="step" data-v="s3"><div class="step-h"><span class="badge">STEP 3</span> 積分して極値を求める</div><div class="step-b">\(F(x)=\Bigl[\dfrac{t^3}{3}-2t^2+3t\Bigr]_0^x=\dfrac{x^3}{3}-2x^2+3x\)。\(F(1)=\dfrac43,\ F(3)=0\)<p>増減表をかく（\(F(x)\) の値は上の積分の結果）</p><table class="tbl"><tr><th>\(x\)</th><td>\(\cdots\)</td><td>\(1\)</td><td>\(\cdots\)</td><td>\(3\)</td><td>\(\cdots\)</td></tr><tr><th>\(f'(x)\)</th><td>\(+\)</td><td>\(0\)</td><td>\(-\)</td><td>\(0\)</td><td>\(+\)</td></tr><tr><th>\(f(x)\)</th><td>\(\nearrow\)</td><td>\(\dfrac{4}{3}\)</td><td>\(\searrow\)</td><td>\(0\)</td><td>\(\nearrow\)</td></tr></table></div></div></section>
+<div class="abox tx" data-v="a"><p class="ah">【答案（テストに書く形）】</p><p>\(F^{\prime}(x)=x^2-4x+3=(x-1)(x-3)\)</p><p>増減表</p><table class="tbl"><tr><th>\(x\)</th><td>\(\cdots\)</td><td>\(1\)</td><td>\(\cdots\)</td><td>\(3\)</td><td>\(\cdots\)</td></tr><tr><th>\(f'(x)\)</th><td>\(+\)</td><td>\(0\)</td><td>\(-\)</td><td>\(0\)</td><td>\(+\)</td></tr><tr><th>\(f(x)\)</th><td>\(\nearrow\)</td><td>\(\dfrac{4}{3}\)</td><td>\(\searrow\)</td><td>\(0\)</td><td>\(\nearrow\)</td></tr></table><p>\(x=1\) で極大、\(x=3\) で極小</p><p>\(F(x)=\dfrac{x^3}{3}-2x^2+3x\) より \(F(1)=\dfrac43,\ F(3)=0\)</p><p>\(x=1\) で極大値 \(\dfrac43\)、\(x=3\) で極小値 \(0\)</p><p class="ans-mark">答</p></div>
+<section class="bar navy"><h2>練習問題 7</h2><ol class="prac txt"><li data-v="p1">\(F(x)=\displaystyle\int_0^x(t^2-2t-3)\,dt\) の極値と、そのときの \(x\) の値を求めよ。</li><li data-v="p2">\(F(x)=\displaystyle\int_0^x(t^2-6t+8)\,dt\) の極値と、そのときの \(x\) の値を求めよ。</li><li data-v="p3">\(F(x)=\displaystyle\int_0^x(3t^2-6t)\,dt\) の極値と、そのときの \(x\) の値を求めよ。</li></ol></section>
+<p><a class="btn" href="kaito-sb-10.html">解答を見る（別冊）</a></p>
+<!-- 広告枠（中）：AdSense承認後、ここに広告コードを貼る -->
+<nav class="pn"><a href="sb-8.html">← 前の例題</a><a href="sb-5.html">次の例題 →</a></nav>
+<!-- 広告枠（下）：AdSense承認後、ここに広告コードを貼る -->
+</main>
+<footer class="site-f"><div class="wrap">
+<p><a href="index.html">ホーム</a>｜<a href="about.html">このサイトについて</a>｜<a href="contact.html">お問い合わせ</a>｜<a href="privacy.html">プライバシーポリシー</a></p>
+<p>© 数ラボ　掲載の問題・解説はすべてオリジナルです。</p>
+</div></footer>
+<script src="katex/katex.min.js"></script>
+<script src="katex/auto-render.min.js"></script>
+<script>
+renderMathInElement(document.body,{delimiters:[{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],throwOnError:false});
+</script>
+</body>
+</html>

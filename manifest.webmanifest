@@ -1,0 +1,16 @@
+{
+  "name": "数ラボ（SUU LAB）",
+  "short_name": "数ラボ",
+  "description": "高校数学の問題集。テスト予定カレンダーつき。",
+  "lang": "ja",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1f4e99",
+  "icons": [
+    {"src": "pwa-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "pwa-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "pwa-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}

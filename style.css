@@ -245,3 +245,62 @@ main.wrap.panel{background:#fff;border-radius:12px;box-shadow:0 1px 8px rgba(0,0
 .site-h nav{display:flex;flex-wrap:wrap;gap:6px}
 .site-h nav a{margin-left:0;padding:10px 12px;display:inline-block}
 @media(max-width:560px){.site-h .wrap{justify-content:center}.site-h nav a{font-size:.9rem;background:#fff;border:1px solid #cfd6e0;border-radius:6px}.site-f a{display:inline-block;padding:8px 6px}}
+
+/* ===== ホームのテスト予定カレンダー ===== */
+.calw{--bg:#fff;--ink:#222;--sub:#667;--line:#cfd6e0;--card:#f4f6fa;--t1:#c0283c;--t2:#d9822b;--t3:#7a4fc2;--t4:#2a8a4a;--t5:#667}
+.calw #cal{border:2px solid var(--navy);border-radius:14px;padding:12px;background:var(--bg)}
+.calw .cal-top{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.calw .cal-top h3{margin:0;font-size:19px;flex:1;min-width:120px}
+.calw .cb{background:var(--card);border:1.5px solid var(--line);border-radius:8px;padding:6px 12px;font:700 14px "Zen Maru Gothic",sans-serif;color:var(--ink);cursor:pointer}
+.calw .cb:hover{border-color:var(--navy)}
+.calw .cb.pri{background:var(--navy);color:#fff;border-color:var(--navy)}
+.calw .cal-layout{display:grid;grid-template-columns:1fr;gap:12px;margin-top:10px}
+@media (min-width:760px){.calw .cal-layout{grid-template-columns:1.6fr 1fr}
+}.calw .grid{display:grid;grid-template-columns:repeat(7,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.calw .dow,.calw .day{border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.calw .dow{text-align:center;font-size:12px;font-weight:700;padding:3px 0;background:var(--card)}
+.calw .dow:first-child{color:var(--t1)}
+.calw .dow:nth-child(7){color:#2a6fd0}
+.calw .day{min-height:78px;padding:3px;cursor:pointer;position:relative;overflow:hidden;background:var(--bg)}
+.calw .day:hover{background:var(--card)}
+.calw .day.out{opacity:.4}
+.calw .day .n{font-size:12.5px;font-weight:700;display:inline-block;min-width:22px;height:22px;line-height:22px;text-align:center;border-radius:11px}
+.calw .day:nth-child(7n+1) .n{color:var(--t1)}
+.calw .day:nth-child(7n) .n{color:#2a6fd0}
+.calw .day.today .n{background:var(--navy);color:#fff}
+.calw .day.sel{outline:3px solid #e0a800;outline-offset:-3px}
+.calw .ev{display:block;font-size:11px;line-height:1.35;color:#fff;border-radius:4px;padding:0 4px;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.calw .more{font-size:10.5px;color:var(--sub)}
+@media (max-width:560px){.calw .day{min-height:54px}
+.calw .ev{font-size:0;height:7px;width:7px;border-radius:50%;padding:0;display:inline-block;margin:2px 1px 0}
+}.calw .legend{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:12px;margin-top:8px;color:var(--sub)}
+.calw .legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:4px;vertical-align:-1px}
+.calw .side h4{margin:0 0 6px;font-size:15px}
+.calw .up{list-style:none;margin:0;padding:0}
+.calw .up li{display:flex;gap:10px;align-items:center;border:1.5px solid var(--line);border-left-width:6px;border-radius:10px;padding:6px 10px;margin-bottom:6px;background:var(--card);cursor:pointer}
+.calw .up .dl{min-width:52px;text-align:center;font-weight:700;line-height:1.2}
+.calw .up .dl b{font-size:22px;display:block}
+.calw .up .dl span{font-size:11px;color:var(--sub)}
+.calw .up .tt{flex:1;min-width:0}
+.calw .up .tt div{font-size:14px;font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.calw .up .tt small{color:var(--sub);font-size:12px}
+.calw .empty{color:var(--sub);font-size:13px;padding:8px 2px}
+.calw dialog{border:3px solid var(--navy);border-radius:14px;padding:0;width:min(420px,94vw);background:var(--bg);color:var(--ink);font-family:inherit}
+.calw dialog::backdrop{background:rgba(0,0,0,.4)}
+.calw .dh{background:var(--navy);color:#fff;padding:10px 14px;font-weight:700;display:flex;justify-content:space-between}
+.calw .dh button{background:none;border:0;color:#fff;font-size:22px;cursor:pointer;line-height:1}
+.calw .fm{padding:12px 14px;display:grid;gap:10px}
+.calw .fm label{font-size:13px;font-weight:700;display:grid;gap:3px}
+.calw .fm input,.calw .fm select,.calw .fm textarea{font:16px "Zen Maru Gothic",sans-serif;padding:8px;border:1.5px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+.calw .types{display:flex;flex-wrap:wrap;gap:6px}
+.calw .types label{font-weight:700;display:flex;gap:0}
+.calw .types input{position:absolute;opacity:0}
+.calw .types span{border:2px solid var(--c);border-radius:999px;padding:3px 12px;font-size:13px;cursor:pointer;color:var(--c)}
+.calw .types input:checked+span{background:var(--c);color:#fff}
+.calw .acts{display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap}
+.calw .cb.del{border-color:var(--t1);color:var(--t1);margin-right:auto}
+.calw .note{font-size:12px;color:var(--sub);margin:8px 2px 0}
+.calw .inst{display:none;margin:0 0 8px;font-size:13px}
+.calw .inst.show{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+@media print{.calw{display:none}
+}
