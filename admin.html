@@ -23,8 +23,9 @@
 <h1>管理画面</h1>
 <section class="bar navy"><h2>管理キー</h2><p><input id="k" type="password" placeholder="管理キー" style="font:16px inherit;padding:8px;width:100%;max-width:320px"> <button class="btn" id="kb" style="border:0;cursor:pointer;font:inherit">表示</button></p><p id="e" style="color:#c0283c"></p></section>
 <section class="bar navy"><h2>学校用の登録QRコード</h2>
-<p class="small">学校の生徒が、数字10けたのIDで自分で登録するためのQRコードです。合言葉は、Worker の <b>SCHOOL_KEY</b> に入れた文字と同じものを入れてください（この画面の中でだけ使い、サーバーには送りません）。QRコードは、学校の先生にだけ渡してください。</p>
+<p class="small">学校の生徒が、数字10けたのIDで自分で登録するためのQRコードです。合言葉は、Worker の <b>SCHOOL_KEY</b> に入れた文字と同じものを入れてください（正しい合言葉のときだけ、QRコードが出ます）。QRコードは、学校の先生にだけ渡してください。</p>
 <p><input id="sk" type="password" autocomplete="off" placeholder="合言葉（SCHOOL_KEY）" style="font:16px inherit;padding:8px;width:100%;max-width:320px"> <button class="btn" id="skb" style="border:0;cursor:pointer;font:inherit">QRコードを作る</button></p>
+<p id="ske" style="color:#c0283c;font-weight:700;min-height:1.4em"></p>
 <div id="qrb" hidden><p><img id="qri" alt="学校用の登録QRコード" style="width:240px;height:240px;image-rendering:pixelated;border:1px solid #cfd6e0"></p><p><a id="qrd" class="btn" download="suulab-school-qr.png" href="#">画像（PNG）を保存</a></p></div></section>
 <section class="bar navy"><h2>ユーザー一覧</h2><div style="overflow:auto"><table class="tbl" id="ut" style="border-collapse:collapse;width:100%"></table></div></section>
 <section class="bar navy"><h2>操作ログ</h2>
@@ -62,11 +63,16 @@ if(sessionStorage.getItem('suulab_adm'))load();
 </script>
 <script src="sfx.js" defer></script><script src="ask-ai.js" defer></script><script src="qrgen.js"></script>
 <script>
-document.getElementById('skb').onclick=function(){var k=document.getElementById('sk').value;if(!k)return;
- var url='https://takenoppoo.github.io/login.html?reg=school&k='+encodeURIComponent(k),q=qrcode(0,'M');q.addData(url);q.make();
- var n=q.getModuleCount(),c=8,mg=4,sz=(n+mg*2)*c,cv=document.createElement('canvas');cv.width=cv.height=sz;var x=cv.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,sz,sz);x.fillStyle='#000';
- for(var r=0;r<n;r++)for(var cc=0;cc<n;cc++)if(q.isDark(r,cc))x.fillRect((cc+mg)*c,(r+mg)*c,c,c);
- var u=cv.toDataURL('image/png');document.getElementById('qri').src=u;document.getElementById('qrd').href=u;document.getElementById('qrb').hidden=false};
+document.getElementById('skb').onclick=function(){var key=document.getElementById('sk').value,ak=document.getElementById('k').value||sessionStorage.getItem('suulab_adm')||'',er=document.getElementById('ske'),bx=document.getElementById('qrb');er.textContent='';bx.hidden=true;
+ if(!key){er.textContent='合言葉を入れてください';return}
+ if(!ak){er.textContent='先に、いちばん上の「管理キー」を入れて「表示」を押してください';return}
+ fetch(window.suulabAPI+'/admin/schoolqr',{method:'POST',headers:{'Content-Type':'application/json','X-Admin-Key':ak},body:JSON.stringify({key:key})}).then(function(r){return r.json().then(function(j){return [r.status,j]})}).then(function(x){
+  if(x[0]===401){er.textContent='管理キーがちがいます';return}
+  if(x[0]!==200){er.textContent=x[1].error||'うまくいきませんでした';return}
+  var url='https://takenoppoo.github.io/login.html?reg=school&k='+encodeURIComponent(key),q=qrcode(0,'M');q.addData(url);q.make();
+  var n=q.getModuleCount(),c=8,mg=4,sz=(n+mg*2)*c,cv=document.createElement('canvas');cv.width=cv.height=sz;var g=cv.getContext('2d');g.fillStyle='#fff';g.fillRect(0,0,sz,sz);g.fillStyle='#000';
+  for(var r=0;r<n;r++)for(var cc=0;cc<n;cc++)if(q.isDark(r,cc))g.fillRect((cc+mg)*c,(r+mg)*c,c,c);
+  var u=cv.toDataURL('image/png');document.getElementById('qri').src=u;document.getElementById('qrd').href=u;bx.hidden=false}).catch(function(){er.textContent='つながりませんでした'})};
 </script>
 </body>
 </html>
