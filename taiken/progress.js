@@ -10,30 +10,33 @@ function pick(list,n,rand){var a=list.slice();if(rand){for(var i=a.length-1;i>0;
  a.sort(function(x,y){return sum(x.id)-sum(y.id)||x.ord-y.ord});return a.slice(0,n)}
 function today(){var d=new Date();d.setHours(0,0,0,0);return d}
 function pd(s){var a=s.split('-');return new Date(+a[0],+a[1]-1,+a[2])}
-function qli(e){return '<a class="rq" href="'+e.id+'.html"><span>'+esc(e.name)+'　'+esc(e.no)+'　'+esc(e.t)+'</span>'+sgrid(e.id)+'</a>'}
-function listHtml(list){return list.map(qli).join('')}
-// ===== おすすめ =====
+function qli0(e){return '<a class="rq" href="'+e.id+'.html"><span>'+esc(e.name)+'　'+esc(e.no)+'　'+esc(e.t)+'</span>'+sgrid(e.id)+'</a>'}
+function listHtml(list){return list.map(function(e){return row(e)}).join("")}
+// ===== おすすめ（予定表の範囲から） =====
+var curTab=0;
+function row(e,d){return '<a class="rq'+(d?' done':'')+'" href="'+e.id+'.html"><span><b class="rno">'+esc(e.no.replace('例題 ','例'))+'</b>'+esc(e.t)+'<br><span class="ru">'+esc(e.name)+'</span></span>'+sgrid(e.id)+'</a>'}
 function rec(){var box=document.getElementById('recBox');if(!box)return;
  var ev=[];try{ev=JSON.parse(localStorage.getItem('taiken_cal')||'[]')||[]}catch(e){}
- var t=today();ev=ev.filter(function(e){return e&&e.date&&pd(e.date)>=t&&e.rng&&e.rng.length}).sort(function(a,b){return a.date<b.date?-1:1});
- var h='<h2 class="sh">おすすめの問題</h2>';
+ var t=today();ev=ev.filter(function(e){return e&&e.date&&pd(e.date)>=t&&e.rng&&e.rng.length}).sort(function(a,b){return a.date<b.date?-1:1}).slice(0,4);
+ var h='<h2 class="sh">おすすめの例題（予定表の範囲から）</h2>';
  if(!ev.length){box.innerHTML=h+'<div class="stbox"><div class="sm">予定表に試験を入れて、範囲（単元）を選ぶと、その範囲のおすすめがここに出ます。</div></div>';return}
- var done=0,shown=false;
- ev.forEach(function(e){
-  var inR=all.filter(function(x){return e.rng.some(function(r){return r.s===x.s&&r.u===x.r})});
-  var dl=Math.round((pd(e.date)-t)/864e5),when=dl===0?'今日':dl===1?'明日':'あと'+dl+'日';
-  var tags=e.rng.map(function(r){return r.s+' '+r.u.replace(/（.*$/,'')}).join('・');
-  if(!inR.length){if(shown)return;box.innerHTML+='';return}
-  var left=inR.filter(function(x){return sum(x.id)<MAXE});
-  if(!left.length)return; if(shown)return; shown=true;
-  var p=pick(left,4,false),p10=pick(left,10,false),id='rb'+done++;
-  h+='<div class="stbox recb"><div class="r"><b>📅 '+(pd(e.date).getMonth()+1)+'/'+pd(e.date).getDate()+'　'+esc(e.title)+'　'+when+'</b><span class="tg">範囲：'+esc(tags)+'</span></div>'+
-   '<div class="sm" style="margin:6px 0">予定表の範囲から、★が少ない例題を先に出しています（体験版では、式の展開だけ）。</div>'+listHtml(p)+
-   '<button class="sb p" type="button" id="'+id+'">この範囲の10問をはじめる</button><div id="'+id+'L"></div>'+
-   '<p class="small" style="margin:8px 0 0">範囲の例題がすべて★3つになったら、次の予定のおすすめに切り替わります。</p></div>';
-  setTimeout(function(){var b=document.getElementById(id);if(b)b.onclick=function(){var L=document.getElementById(id+'L');L.innerHTML='<div class="sm" style="margin:8px 0 4px">★の少ない順：</div>'+listHtml(p10);b.hidden=true}},0)});
- if(!shown)h+='<div class="stbox"><div class="sm">予定の範囲の例題は、すべて★3つになりました。すごい！</div></div>';
- box.innerHTML=h}
+ if(curTab>=ev.length)curTab=0;
+ h+='<div class="rtabs">'+ev.map(function(e,i){var dl=Math.round((pd(e.date)-t)/864e5);return '<button type="button" class="rtb'+(i===curTab?' on':'')+'" data-i="'+i+'">'+esc(e.title)+'<small>'+(pd(e.date).getMonth()+1)+'/'+pd(e.date).getDate()+'　'+(dl===0?'今日':dl===1?'明日':'あと'+dl+'日')+'</small></button>'}).join('')+'</div>';
+ var e=ev[curTab],inR=all.filter(function(x){return e.rng.some(function(r){return r.s===x.s&&r.u===x.r})});
+ var tags=e.rng.map(function(r){return r.s+' '+r.u.replace(/（.*$/,'')}).join('・');
+ h+='<div class="stbox recb"><div class="r"><b>📅 '+esc(e.title)+'</b><span class="tg">範囲：'+esc(tags)+'</span></div>';
+ if(!inR.length){h+='<div class="sm" style="margin-top:8px">この範囲の例題は、体験版にはありません（製品版で出ます）。体験版で試せるのは、数学Iの「式の展開」です。</div></div>';box.innerHTML=h;wire(box);return}
+ var tot=inR.length*MAXE,got=inR.reduce(function(a,x){return a+sum(x.id)},0),pct=Math.round(got*100/tot);
+ var todo=inR.filter(function(x){return sum(x.id)<MAXE}).sort(function(a,b){return sum(a.id)-sum(b.id)||a.ord-b.ord}),fin=inR.filter(function(x){return sum(x.id)>=MAXE});
+ h+='<div class="r" style="margin-top:8px"><span class="stbig">★ '+got+'<small>／'+tot+'（範囲の例題 '+inR.length+'問）</small></span><span class="sm">この範囲の達成 '+pct+'％</span></div><div class="stbar"><i style="width:'+pct+'%"></i></div>';
+ if(!todo.length)h+='<div class="rgrp">🎉 完了！この範囲の例題は、ぜんぶ★3つです</div>';
+ else{var z=todo.filter(function(x){return sum(x.id)===0}),q=todo.filter(function(x){return sum(x.id)>0});
+  if(z.length)h+='<div class="rgrp">まだ解いていない<span>'+z.length+'問</span></div>'+z.slice(0,6).map(function(x){return row(x)}).join('')+(z.length>6?'<div class="sm" style="padding:6px 0">…ほか'+(z.length-6)+'問</div>':'');
+  if(q.length)h+='<div class="rgrp">もう少しで★3つ<span>'+q.length+'問</span></div>'+q.slice(0,6).map(function(x){return row(x)}).join('');
+  h+='<a class="sb p" style="display:inline-block;text-decoration:none" href="'+todo[0].id+'.html">この順で、はじめる（最初：'+esc(todo[0].no)+'）</a>'}
+ if(fin.length)h+='<div class="rgrp" style="margin-top:16px">★3つ達成ずみ<span>'+fin.length+'問</span></div>'+fin.map(function(x){return row(x,1)}).join('');
+ box.innerHTML=h+'</div>';wire(box)}
+function wire(box){Array.prototype.forEach.call(box.querySelectorAll('.rtb'),function(b){b.onclick=function(){curTab=+b.dataset.i;rec()}})}
 // ===== 星の進み具合 =====
 function prog(){var box=document.getElementById('progBox');if(!box)return;var h='<h2 class="sh">星の進み具合</h2>';
  var subs={};all.forEach(function(x){(subs[x.s]=subs[x.s]||[]).push(x)});
@@ -48,9 +51,19 @@ function prog(){var box=document.getElementById('progBox');if(!box)return;var h=
  box.innerHTML=h;
  var keys=Object.keys(subs);
  Array.prototype.forEach.call(box.querySelectorAll('button[data-s]'),function(b){b.onclick=function(){var s=keys[+b.dataset.s],p=pick(subs[s],10,b.dataset.k==='r');document.getElementById('pl'+b.dataset.s).innerHTML='<div class="sm" style="margin:8px 0 4px">'+(b.dataset.k==='r'?'ランダム10問':'★の少ない順に10問')+'：</div>'+listHtml(p)}})}
-var css=document.createElement('style');css.textContent='.stbox{background:#fff;border:1px solid #dfe6ee;border-radius:14px;padding:16px 18px;margin:0 0 14px}.stbox .r{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap}.stbox .nm{font-size:20px;font-weight:700;color:#1f9a8a}.stbox .sm{color:#5a6a7a;font-size:14px}.stbar{height:14px;background:#e6ecf1;border-radius:9px;overflow:hidden;margin:10px 0 6px}.stbar i{display:block;height:100%;background:linear-gradient(90deg,#e0a800,#ee6a8c,#2f9fd8);border-radius:9px}.stbig{font-size:26px;font-weight:700}.stbig small{font-size:14px;color:#5a6a7a;font-weight:500}.sb{border:2px solid #1f4e99;background:#fff;color:#1f4e99;border-radius:12px;padding:9px 16px;font-weight:700;font-family:inherit;font-size:15px;margin:8px 8px 0 0;cursor:pointer}.sb.p{background:#1f4e99;color:#fff}.recb{border-left:6px solid #ee6a8c}.tg{display:inline-block;font-size:12px;background:#ffe9ef;color:#c23a63;border-radius:99px;padding:2px 10px;font-weight:700}.rq{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-top:1px solid #eef1f4;gap:8px;color:inherit;text-decoration:none}.rst{display:inline-grid;grid-template-columns:repeat(3,1fr);gap:0 1px;font-size:14px;line-height:1.15;white-space:nowrap}';document.head.appendChild(css);
+var css=document.createElement('style');css.textContent='.stbox{background:#fff;border:1px solid #dfe6ee;border-radius:14px;padding:16px 18px;margin:0 0 14px}.stbox .r{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap}.stbox .nm{font-size:20px;font-weight:700;color:#1f9a8a}.stbox .sm{color:#5a6a7a;font-size:14px}.stbar{height:14px;background:#e6ecf1;border-radius:9px;overflow:hidden;margin:10px 0 6px}.stbar i{display:block;height:100%;background:#1f4e99;border-radius:9px}.stbig{font-size:26px;font-weight:700}.stbig small{font-size:14px;color:#5a6a7a;font-weight:500}.sb{border:2px solid #1f4e99;background:#fff;color:#1f4e99;border-radius:12px;padding:9px 16px;font-weight:700;font-family:inherit;font-size:15px;margin:8px 8px 0 0;cursor:pointer}.sb.p{background:#1f4e99;color:#fff}.recb{border-left:6px solid #ee6a8c}.tg{display:inline-block;font-size:12px;background:#ffe9ef;color:#c23a63;border-radius:99px;padding:2px 10px;font-weight:700}.rq{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-top:1px solid #eef1f4;gap:8px;color:inherit;text-decoration:none}.rst{display:inline-grid;grid-template-columns:repeat(3,1fr);gap:0 1px;font-size:14px;line-height:1.15;white-space:nowrap}'+'.rtabs{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 10px}.rtb{border:2px solid #1f4e99;background:#fff;color:#1f4e99;border-radius:12px;padding:8px 14px;font:700 14px inherit;cursor:pointer;text-align:left}.rtb small{display:block;font-weight:500;color:#5a6a7a}.rtb.on{background:#1f4e99;color:#fff}.rtb.on small{color:#dbe6f7}.rgrp{margin:14px 0 4px;font-weight:700;font-size:15px}.rgrp span{font-weight:500;color:#7a8a99;font-size:13px;margin-left:6px}.rno{display:inline-block;background:#1f4e99;color:#fff;border-radius:6px;padding:0 8px;font-size:12px;margin-right:8px}.ru{font-size:12px;color:#7a8a99}.rq.done{opacity:.6}';document.head.appendChild(css);
 function go(){rec();prog();var r=document.getElementById('tkReset');if(r)r.onclick=function(){if(!confirm('体験版の予定・星・記録を、はじめの状態にもどします。よろしいですか？'))return;try{Object.keys(localStorage).forEach(function(k){if(/^taiken/.test(k))localStorage.removeItem(k)})}catch(e){}location.reload()}}
 go();
 // 予定を変えたら、おすすめを更新
 document.addEventListener('click',function(ev){if(ev.target.closest&&ev.target.closest('#cal,#dlg'))setTimeout(rec,400)});
 })();
+
+// ===== 単元リストの進行度バー =====
+(function(){var L=document.querySelector('.ulist');if(!L||typeof MAN==='undefined')return;
+var P='taiken-star:';
+function sm(id){try{var a=JSON.parse(localStorage.getItem(P+id));if(a&&a.length===3)return a.reduce(function(t,v){return t+Math.max(0,Math.min(3,+v||0))},0)}catch(e){}return 0}
+function paint(){MAN.forEach(function(m){var a=document.querySelector('.ulist a[href$="'+m.u+'.html"]');if(!a||!m.ex.length)return;var li=a.parentNode,max=m.ex.length*9,got=m.ex.reduce(function(t,e){return t+sm(e.id)},0),pct=Math.round(got*100/max);
+ var b=li.querySelector('.ubar');if(!b){b=document.createElement('div');b.className='ubar';li.appendChild(b)}
+ b.innerHTML='<div class="ubt"><i style="width:'+pct+'%"></i></div><span>★ '+got+'／'+max+'（'+pct+'％）</span>'});}
+var c=document.createElement('style');c.textContent='.ubar{display:flex;align-items:center;gap:10px;margin:6px 0 2px}.ubt{flex:1;max-width:320px;height:10px;background:#e6ecf1;border-radius:6px;overflow:hidden}.ubt i{display:block;height:100%;background:#1f4e99;border-radius:6px}.ubar span{font-size:13px;color:#5a6a7a;white-space:nowrap}';document.head.appendChild(c);
+paint();setInterval(paint,3000)})();
