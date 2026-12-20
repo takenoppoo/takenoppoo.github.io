@@ -8,7 +8,7 @@
 <link rel="apple-touch-icon" href="icon/apple-touch-icon.png">
 <link rel="manifest" href="icon/manifest.webmanifest">
 <title>ログイン | 数ラボ</title>
-<meta name="description" content="数ラボのログイン。"><meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer"><meta name="description" content="数ラボのログイン。"><meta name="robots" content="noindex">
 <link rel="stylesheet" href="katex/katex.min.css">
 <link rel="stylesheet" href="style.css">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259" crossorigin="anonymous"></script>
@@ -30,8 +30,8 @@
 <p><button class="btn" style="border:0;cursor:pointer;font:inherit">ログイン</button></p></form></section>
 
 <section class="bar navy" id="sr" hidden><h2>新規登録</h2>
-<form id="fr"><p><label>ID（自分で決める）<br><input id="rn" autocomplete="username" maxlength="30" placeholder="例：hiroto_01" style="font:16px inherit;padding:8px;width:100%;max-width:320px"></label></p>
-<p class="small" style="margin-top:-6px">半角の英数字と「_」で、3〜30文字。大文字・小文字は区別しません。</p>
+<form id="fr"><p><label><span id="rl">ID（自分で決める）</span><br><input id="rn" autocomplete="username" maxlength="30" placeholder="例：hiroto_01" style="font:16px inherit;padding:8px;width:100%;max-width:320px"></label></p>
+<p class="small" style="margin-top:-6px" id="rh"></p>
 <p><label>パスワード（8文字以上）<br><input id="rp" type="password" autocomplete="new-password" style="font:16px inherit;padding:8px;width:100%;max-width:320px"></label></p>
 <p><label>パスワード（もう一度）<br><input id="rp2" type="password" autocomplete="new-password" style="font:16px inherit;padding:8px;width:100%;max-width:320px"></label></p>
 <p class="small">IDは、ほかの人から見えません。パスワードを忘れると、こちらでは調べられません。<br>登録すると、<a href="privacy.html" target="_blank">プライバシーポリシー</a>（見たページ・「正解できた」ボタンの回数・AIへの質問と返事を記録します）に同意したものとします。</p>
@@ -60,24 +60,31 @@ function go(path,body,btn){m.textContent='';btn.disabled=true;
  .then(function(x){if(x[0]&&x[1].token){try{localStorage.setItem('suulab_tok',x[1].token);localStorage.setItem('suulab_user',x[1].name)}catch(e){m.textContent='このブラウザでは保存できません（プライベートモードを解除してください）';btn.disabled=false;return}if(x[1].must){CH=x[1].token;try{localStorage.setItem('suulab_must','1')}catch(e){}document.getElementById('sl').hidden=true;document.getElementById('sr').hidden=true;document.getElementById('tabs').hidden=true;document.getElementById('cw').hidden=false;btn.disabled=false;return}try{localStorage.removeItem('suulab_must')}catch(e){}location.replace(nx)}
   else{m.textContent=x[1].error||'うまくいきませんでした';btn.disabled=false}})
  .catch(function(){m.textContent='つながりませんでした。少し待ってからもう一度お試しください';btn.disabled=false})}
-function norm(v){v=String(v).trim().replace(/[\uFF10-\uFF19]/g,function(c){return String.fromCharCode(c.charCodeAt(0)-0xFEE0)}).replace(/[\uFF21-\uFF3A\uFF41-\uFF5A]/g,function(c){return String.fromCharCode(c.charCodeAt(0)-0xFEE0)}).replace(/[\uFF0D\u2010-\u2015\u30FC]/g,'-');
- if(/^[0-9\-\s]+$/.test(v))return v.replace(/[^0-9]/g,'');return v.toLowerCase()}
+function norm(v){v=String(v).trim().replace(/[\uFF01-\uFF5E]/g,function(c){return String.fromCharCode(c.charCodeAt(0)-0xFEE0)}).replace(/[\u2010-\u2015\u30FC]/g,'-').replace(/\s/g,'');
+ if(/^\d{3}-?\d{2}-?\d{2}-?\d{3}$/.test(v))return v.replace(/-/g,'');return v.toLowerCase()}
+var SK=new URLSearchParams(location.search).get('k')||'',SCH=!!SK;
+(function(){var rl=document.getElementById('rl'),rh=document.getElementById('rh'),rn=document.getElementById('rn'),tr=document.getElementById('tr');
+ if(SCH){rl.textContent='ID（学校で決められた、数字10けた）';rn.placeholder='例：003-26-02-015';rn.inputMode='numeric';tr.textContent='学校の登録';
+  rh.innerHTML='学校番号3けた＋入学年2けた＋組2けた＋出席番号3けたです（例：003-26-02-015）。ハイフンはなくても入れます。<br>自分のIDを、まちがえずに入れてください。'}
+ else{rh.innerHTML='半角の英数字と記号で3〜30文字。<b>記号を1文字以上</b>入れてください（例：hiroto_01、hiroto#1）。<br>使える記号：<b>_ - . # $ ! @ % &amp; * + = ~</b>　大文字・小文字は区別しません。<br>学校で配られた数字10けたのIDは、ここでは登録できません。「ログイン」から入ってください。'}})();
 document.getElementById('fl').onsubmit=function(e){e.preventDefault();
  var id=norm(document.getElementById('ln').value);
  if(!id){m.textContent='IDを入れてください';return}
  go('/login',{name:id,password:document.getElementById('lp').value},e.target.querySelector('button'))};
 document.getElementById('fr').onsubmit=function(e){e.preventDefault();
  var id=norm(document.getElementById('rn').value),p=document.getElementById('rp').value;
- if(!/^[a-z0-9_]{3,30}$/.test(id)){m.textContent='IDは、半角の英数字と _ で3〜30文字にしてください';return}
- if(/^\d{10}$/.test(id)){m.textContent='10けたの数字のIDは、学校で配るIDなので使えません。ほかのIDにしてください';return}
+ if(SCH){if(!/^\d{10}$/.test(id)){m.textContent='IDは、数字10けたです（例：003-26-02-015）';return}}
+ else{if(!/^[a-z0-9_.\-#$!@%&*+=~]{3,30}$/.test(id)){m.textContent='IDは、半角の英数字と記号（_ - . # $ ! @ % & * + = ~）で3〜30文字にしてください';return}
+  if(!/[_.\-#$!@%&*+=~]/.test(id)){m.textContent='IDには、記号（_ - . # $ ! @ % & * + = ~ のどれか）を1文字以上入れてください';return}}
  if(p.length<8){m.textContent='パスワードは8文字以上にしてください';return}
  if(p!==document.getElementById('rp2').value){m.textContent='パスワードが、2回で合っていません';return}
- go('/register',{name:id,password:p},e.target.querySelector('button'))};
+ var body={name:id,password:p};if(SCH)body.school_key=SK;
+ go('/register',body,e.target.querySelector('button'))};
 function tab(r){document.getElementById('sl').hidden=r;document.getElementById('sr').hidden=!r;m.textContent='';
  var a=document.getElementById('tl'),b=document.getElementById('tr');
  a.style.cssText=b.style.cssText='border:2px solid #1f4e99;cursor:pointer;font:inherit;background:#fff;color:#1f4e99';
  (r?b:a).style.cssText='border:2px solid #1f4e99;cursor:pointer;font:inherit;background:#1f4e99;color:#fff'}
-document.getElementById('tl').onclick=function(){tab(false)};document.getElementById('tr').onclick=function(){tab(true)};tab(new URLSearchParams(location.search).get('reg')?true:false);
+document.getElementById('tl').onclick=function(){tab(false)};document.getElementById('tr').onclick=function(){tab(true)};tab(SCH||new URLSearchParams(location.search).get('reg')?true:false);if(SCH)try{history.replaceState(null,'','login.html?reg=school')}catch(e){}
 document.getElementById('fc').onsubmit=function(e){e.preventDefault();var n=document.getElementById('cn').value;
  if(n!==document.getElementById('cn2').value){m.textContent='新しいパスワードが、2回で合っていません';return}
  var btn=e.target.querySelector('button');btn.disabled=true;m.textContent='';
