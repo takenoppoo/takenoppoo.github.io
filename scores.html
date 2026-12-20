@@ -122,7 +122,7 @@
  <div class="two"><label>実施した月<input id="fMo" type="month" required></label><label>日付 <span class="hint">わかれば</span><input id="fD" type="date"></label></div>
  <div><b style="font-size:13px" id="rT">範囲（単元を選ぶ・いくつでも）</b><div id="rBox" style="margin-top:4px"></div></div>
  <div class="three"><label>点数<input id="fP" type="number" min="0" step="0.5" required inputmode="decimal"></label><label>満点<input id="fF" type="number" min="1" step="1" value="100" required inputmode="numeric"></label><label>平均点<input id="fA" type="number" min="0" step="0.1" placeholder="わかれば" inputmode="decimal"></label></div>
- <div class="three"><label><span id="lR">校内順位</span><input id="fR" type="number" min="1" step="1" placeholder="わかれば" inputmode="numeric"></label><label><span id="lRN">校内人数</span><input id="fRN" type="number" min="1" step="1" placeholder="受けた人数" inputmode="numeric"></label><label id="dvW" hidden>全国偏差値<input id="fDV" type="number" min="0" step="0.1" placeholder="模試など" inputmode="decimal"></label></div>
+ <div class="three"><label><span id="lR">校内順位</span><input id="fR" type="number" min="1" step="1" placeholder="わかれば" inputmode="numeric"></label><label><span id="lRN">校内人数</span><input id="fRN" type="number" min="1" step="1" placeholder="受けた人数" inputmode="numeric"></label><label id="dvW" hidden>全国偏差値<input id="fDV" type="number" min="0" step="0.1" placeholder="わかれば" inputmode="decimal"></label></div>
  <div class="pv" id="pv">得点率：―</div>
  <label>ふり返りメモ<textarea id="fM" rows="2" maxlength="150" placeholder="例：積分の計算ミスが多かった"></textarea></label>
  <p id="fErr" role="alert" style="color:#c0283c;font-weight:700;margin:6px 0 0;min-height:1.2em"></p>
@@ -222,7 +222,7 @@ function rows(){var tb=$('rows');tb.innerHTML='';var list=R.slice().sort(functio
   var tags=allS(r).map(function(s){return '<span class="tag" style="background:'+COL[s]+'">'+s+'</span>'}).join(' ');
   c.innerHTML='<div class="rate"><b style="color:'+col+'">'+fmt(rt)+'<small>%</small></b><i><span style="width:'+Math.min(100,rt)+'%;background:'+col+'"></span></i></div>'
    +'<div class="rm"><div class="pt">'+r.p+' / '+r.f+' 点</div><div>'+tags+'</div><small class="rg"></small></div>'
-   +'<div class="rk">'+(r.rk?'<div>'+(r.k==='模試'?'全国':'校内')+' <b>'+r.rk+'</b>位</div>'+(r.rn?'<small>'+r.rn+'人中・上位'+fmt(r.rk/r.rn*100)+'%</small>':''):'')+(r.dv?'<div class="dv">偏差値 <b>'+r.dv+'</b></div>':'')+'</div>';
+   +'<div class="rk">'+(r.rk?'<div>'+(r.k==='模試'?'全国':'校内')+' <b>'+r.rk+'</b>位</div>'+(r.rn?'<small>'+r.rn+'人中・上位'+fmt(r.rk/r.rn*100)+'%</small>':''):'')+(r.k==='模試'&&r.dv?'<div class="dv">偏差値 <b>'+r.dv+'</b></div>':'')+'</div>';
   c.querySelector('.rg').textContent=rngText(r);c.onclick=function(){openD(r)};c.onkeydown=function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();openD(r)}};tb.appendChild(c)})});
 }
 function pend(){var L=$('pendL');L.innerHTML='';var done=R.map(function(r){return r.cal}).filter(Boolean);
@@ -254,7 +254,7 @@ function openD(r,pre){editId=r?r.id:null;pre=pre||{};calOpts(r?r.cal:pre.id);fK.
 function closeD(){if(dlg.close)dlg.close();else dlg.removeAttribute('open')}
 $('dX').onclick=closeD;$('fC').onclick=closeD;
 $('fm').onsubmit=function(e){e.preventDefault();var m=fK.value==='模試';
- var o={d:fD.value,ym:fMo.value,n:fN.value.trim(),k:fK.value,org:m?fOrg.value:'',rng:P.get(fK.value),p:parseFloat(fP.value),f:parseFloat(fF.value),a:fA.value===''?null:parseFloat(fA.value),rk:fR.value===''?null:parseInt(fR.value),rn:fRN.value===''?null:parseInt(fRN.value),dv:fDV.value===''?null:parseFloat(fDV.value),m:fM.value.trim(),cal:fCal.value||''};
+ var o={d:fD.value,ym:fMo.value,n:fN.value.trim(),k:fK.value,org:m?fOrg.value:'',rng:P.get(fK.value),p:parseFloat(fP.value),f:parseFloat(fF.value),a:fA.value===''?null:parseFloat(fA.value),rk:fR.value===''?null:parseInt(fR.value),rn:fRN.value===''?null:parseInt(fRN.value),dv:(m&&fDV.value!=='')?parseFloat(fDV.value):null,m:fM.value.trim(),cal:fCal.value||''};
  if(!o.n||!o.ym||isNaN(o.p)||!(o.f>0))return;
  var payload={};for(var k in o)payload[k]=o[k];
  var btn=$('fm').querySelector('.pri');if(btn)btn.disabled=true;say('');$('fErr').textContent='';
