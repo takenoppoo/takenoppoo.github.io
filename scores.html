@@ -266,7 +266,10 @@ $('fDel').onclick=function(){if(!confirm('この記録を消します。よろ�
 $('add').onclick=function(){openD(null)};
 $('avg').onchange=$('goal').onchange=chart;
 Array.prototype.forEach.call(document.querySelectorAll('#view button'),function(b){b.onclick=function(){view=b.dataset.v;mode=view==='mock'?'dev':'rate';Array.prototype.forEach.call(document.querySelectorAll('#view button'),function(x){x.classList.toggle('on',x===b)});draw()}});
-load(function(){draw()});var rt;window.addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(chart,120)});
+function setCal(arr){CAL=(arr||[]).filter(function(e){return e&&e.date&&e.type<3&&e.type>=0}).map(function(e){return{id:'c'+e.id,d:e.date,t:CT[e.type],title:e.title,rng:e.rng||[]}})}
+load(function(){draw();call('/events/list').then(function(j){var a=(j.rows||[]).map(function(r){var d=r.data;return{id:d.cid||r.id,date:d.date,type:d.type,title:d.title,rng:d.rng}});
+ var sv={};a.forEach(function(e){sv[e.id]=1});JSON.parse(localStorage.getItem('suulab_cal')||'[]').forEach(function(e){if(e&&!e.sid&&!sv[e.id])a.push(e)});
+ setCal(a);draw()}).catch(function(){})});var rt;window.addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(chart,120)});
 })();
 
 </script>

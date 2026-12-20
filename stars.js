@@ -1,7 +1,23 @@
 (function(){
 var COL=['#e0a800','#ee6a8c','#2f9fd8'];
 function load(id){try{var a=JSON.parse(localStorage.getItem('suulab-star:'+id));if(a&&a.length===3)return a.map(function(v){return v===true?1:(v===false?0:Math.max(0,Math.min(3,+v||0)))})}catch(e){}return [0,0,0]}
-function save(id,a){try{localStorage.setItem('suulab-star:'+id,JSON.stringify(a))}catch(e){}}
+var QK='suulab-star-q',TK='suulab-star-t:';
+function LG(k){try{return localStorage.getItem(k)}catch(e){return null}}function LS(k,v){try{localStorage.setItem(k,v)}catch(e){}}
+function tok(){return window.suulabToken&&window.suulabToken()}
+function api(path,body){return fetch(window.suulabAPI+path,{method:'POST',headers:{'Content-Type':'application/json',Authorization:'Bearer '+tok()},body:JSON.stringify(body||{})}).then(function(r){return r.json().then(function(j){if(!r.ok)throw new Error(j.error||'err');return j})})}
+function qget(){try{return JSON.parse(LG(QK)||'[]')||[]}catch(e){return[]}}
+function qadd(id){var q=qget();if(q.indexOf(id)<0)q.push(id);LS(QK,JSON.stringify(q))}
+function qdel(id){LS(QK,JSON.stringify(qget().filter(function(x){return x!==id})))}
+function push(id){if(!tok()||!window.suulabAPI)return Promise.resolve();var a=load(id);return api('/stars/save',{id:id,v:a}).then(function(j){LS(TK+id,String(j.t));qdel(id)}).catch(function(){qadd(id)})}
+function save(id,a){LS('suulab-star:'+id,JSON.stringify(a));qadd(id);push(id)}
+// 端末どうしで星をそろえる（ログインしているときだけ）
+(function(){if(!tok()||!window.suulabAPI)return;var now=Date.now(),last=+LG('suulab-star-sync')||0;if(now-last<60000)return;LS('suulab-star-sync',String(now));
+ api('/stars/list').then(function(j){var srv={},changed=false,q=qget();(j.rows||[]).forEach(function(r){srv[r.id]=r});
+  Object.keys(srv).forEach(function(id){var r=srv[id];if(q.indexOf(id)>=0)return;var lt=+LG(TK+id)||0;
+   if(r.t>lt){var cur=load(id).join(),nv=r.v.join();LS(TK+id,String(r.t));if(cur!==nv){LS('suulab-star:'+id,JSON.stringify(r.v));changed=true}}});
+  var ps=[];try{for(var i=0;i<localStorage.length;i++){var k=localStorage.key(i);if(k&&k.indexOf('suulab-star:')===0)ps.push(k.slice(12))}}catch(e){}
+  ps.forEach(function(id){if(q.indexOf(id)>=0||(!srv[id]&&load(id).join()!=='0,0,0'))push(id)});
+  if(changed)location.reload()}).catch(function(){})})();
 function grid(st,big){var g=document.createElement('span');g.className='stg'+(big?' big':'');g.setAttribute('aria-label','正解した回数');
  for(var r=0;r<3;r++)for(var c=0;c<3;c++){var s=document.createElement('span');var on=c<st[r];s.textContent=on?'★':'☆';s.style.color=on?COL[r]:'#c9ced6';g.appendChild(s)}return g}
 var css=document.createElement('style');

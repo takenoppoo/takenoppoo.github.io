@@ -8,6 +8,25 @@ function add(n){var d=new Date(today);d.setDate(d.getDate()+n);return iso(d)}
 function load(){try{var r=localStorage.getItem(KEY);if(r){ev=JSON.parse(r);return}}catch(e){}
  ev=[]}
 function sm(){}
+// ===== サーバーに保存して、端末どうしでそろえる =====
+var DK='suulab_cal_del';
+function tok(){return window.suulabToken&&window.suulabToken()}
+function api(path,body){return fetch(window.suulabAPI+path,{method:'POST',headers:{'Content-Type':'application/json',Authorization:'Bearer '+tok()},body:JSON.stringify(body||{})}).then(function(r){return r.json().then(function(j){if(!r.ok)throw new Error(j.error||'err');return j})})}
+function can(){return !!(tok()&&window.suulabAPI)}
+function pay(e){return{cid:e.id,type:e.type,title:e.title,date:e.date,memo:e.memo||'',rng:e.rng||[]}}
+function dels(){try{return JSON.parse(localStorage.getItem(DK)||'[]')||[]}catch(x){return[]}}
+function setDels(a){try{localStorage.setItem(DK,JSON.stringify(a))}catch(x){}}
+function pushEv(e){if(!can())return Promise.resolve();return api('/events/save',{id:e.sid||null,data:pay(e)}).then(function(j){e.sid=j.id;delete e.dirty;save()}).catch(function(){e.dirty=1;save()})}
+function delEv(sid){if(!sid||!can())return;api('/events/delete',{id:sid}).then(function(){setDels(dels().filter(function(x){return x!==sid}))}).catch(function(){var d=dels();if(d.indexOf(sid)<0)d.push(sid);setDels(d)})}
+function syncEv(){if(!can())return;var dd=dels();
+ Promise.all(dd.map(function(s){return api('/events/delete',{id:s}).then(function(){setDels(dels().filter(function(x){return x!==s}))}).catch(function(){})})).then(function(){return api('/events/list')}).then(function(j){
+  var rows=(j.rows||[]).filter(function(r){return dd.indexOf(r.id)<0}),bySid={};rows.forEach(function(r){bySid[r.id]=r});
+  var out=[],seen={};
+  rows.forEach(function(r){var d=r.data,loc=ev.filter(function(e){return e.sid===r.id})[0];
+   if(loc&&loc.dirty){out.push(loc)}else{out.push({id:d.cid||r.id,sid:r.id,type:d.type,title:d.title,date:d.date,memo:d.memo||'',rng:d.rng||[]})}seen[r.id]=1});
+  var up=[];ev.forEach(function(e){if(e.sid&&!seen[e.sid])return;if(!e.sid){out.push(e);up.push(e)}});
+  ev=out;save();render();
+  up.forEach(function(e){pushEv(e)});ev.forEach(function(e){if(e.dirty&&e.sid&&!up.some(function(u){return u===e}))pushEv(e)})}).catch(function(){})}
 function save(){try{localStorage.setItem(KEY,JSON.stringify(ev))}catch(e){}}
 function col(i){return TYPES[i][1]}
 var grid=document.getElementById('grid');
@@ -42,13 +61,13 @@ function closeD(){if(dlg.close)dlg.close();else dlg.removeAttribute('open')}
 document.getElementById('dX').onclick=closeD;document.getElementById('fC').onclick=closeD;
 document.getElementById('fm').onsubmit=function(x){x.preventDefault();var o={type:sel,title:fT.value.trim(),date:fD.value,memo:fM.value.trim(),rng:sel<=2?RP.get(RN[sel]):[]};if(!o.title||!o.date)return;
  if(editId){ev.forEach(function(e){if(e.id===editId){e.type=o.type;e.title=o.title;e.date=o.date;e.memo=o.memo;e.rng=o.rng;delete e.s}})}else{o.id=Date.now();ev.push(o)}
- save();closeD();var p=parse(o.date);cur=new Date(p.getFullYear(),p.getMonth(),1);render()};
-document.getElementById('fDel').onclick=function(){ev=ev.filter(function(e){return e.id!==editId});save();closeD();render()};
+ save();pushEv(ev.filter(function(e){return e.id===(editId||o.id)})[0]);closeD();var p=parse(o.date);cur=new Date(p.getFullYear(),p.getMonth(),1);render()};
+document.getElementById('fDel').onclick=function(){var d=ev.filter(function(e){return e.id===editId})[0];ev=ev.filter(function(e){return e.id!==editId});save();if(d)delEv(d.sid);closeD();render()};
 document.getElementById('prev').onclick=function(){cur=new Date(cur.getFullYear(),cur.getMonth()-1,1);render()};
 document.getElementById('next').onclick=function(){cur=new Date(cur.getFullYear(),cur.getMonth()+1,1);render()};
 document.getElementById('tod').onclick=function(){cur=new Date(today.getFullYear(),today.getMonth(),1);render()};
 document.getElementById('add').onclick=function(){openD(null)};
-load();render();
+load();render();syncEv();
 })();
 // ===== アプリとして入れる =====
 (function(){var box=document.getElementById('inst');if(!box)return;var dp=null,btn=document.getElementById('instBtn'),hint=document.getElementById('instHint');
