@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head><base href="/"><meta name="robots" content="noindex">
+  <meta name="google-site-verification" content="yKRrb8Fs5_vkhbQmChXElg0cKY8KjjNyH272im4-hss" />
+  <meta name="msvalidate.01" content="CFCDB3E8756A24EC1750D831144CA299" />
+<meta charset="utf-8"><script src="/taiken/auth.js"></script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" type="image/svg+xml" href="icon/icon-light.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="icon/favicon-32.png">
+<link rel="apple-touch-icon" href="icon/apple-touch-icon.png">
+
+<title>高校数学の問題集 | 数ラボ｜体験版</title>
+<meta name="description" content="高校数学（数学I・A・II・B・III・C）を、例題の手順を追って練習できる問題集。目次から単元を選べます。">
+<link rel="stylesheet" href="katex/katex.min.css">
+<link rel="stylesheet" href="style.css">
+
+<meta name="theme-color" content="#1f4e99">
+
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"数ラボ","alternateName":["数ラボ（SUU LAB）","SUU LAB"],"url":"https://takenoppoo.github.io/"}</script>
+<meta property="og:site_name" content="数ラボ">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&display=swap" rel="stylesheet"><style>.tkbar{background:#fff7d6;border-bottom:1px solid #ecd98a;padding:7px 12px;font-size:13px;text-align:center;font-family:inherit}.tkbar b{background:#e0a800;color:#fff;border-radius:99px;padding:1px 10px;margin-right:6px}.tkbar a{margin-left:10px;font-weight:700}.lockbox{max-width:560px;margin:40px auto;text-align:center;background:#fff;border-radius:14px;padding:26px}</style></head>
+<body><div class="tkbar"><b>体験版</b>　数学Iの「式の展開」だけ開けます。記録はこの端末だけに保存されます。<a href="/taiken/index.html">体験版ホーム</a></div>
+<header class="site-h"><div class="wrap">
+<a class="logo" href="/taiken/index.html"><img src="logo.png" alt="数ラボ（SUU LAB）" width="291" height="108"></a>
+<nav><a href="/taiken/index.html">ホーム</a><a href="/about.html">このサイトについて</a><a href="/contact.html">お問い合わせ</a></nav>
+</div></header>
+<main class="wrap">
+
+<section class="hero hero-big"><h1><img src="logo-hero.png" alt="数ラボ（SUU LAB）" width="700" height="308"></h1><p><b>体験版</b>です。数学Iの「式の展開」の1単元だけ、例題から練習問題まで試せます。そのほかの単元は、製品版で公開します。予定表・星・テスト記録は、ぜんぶ使えます（記録はこの端末だけに保存されます）。</p></section>
+<!-- 広告枠（上）：AdSense承認後、ここに広告コードを貼る -->
+<h2 class="sh">テスト予定カレンダー</h2>
+<section class="calw">
+<div class="inst" id="inst"><button type="button" class="cb pri" id="instBtn" hidden>📱 アプリとして入れる</button><span id="instHint" hidden>iPhone：画面下の「共有」→「ホーム画面に追加」で、アプリとして入れられます。</span></div>
+<div id="cal">
+ <div class="cal-top"><button class="cb" id="prev" aria-label="前の月">◀</button><h3 id="ttl"></h3><button class="cb" id="next" aria-label="次の月">▶</button><button class="cb" id="tod">今日</button><button class="cb pri" id="add">＋ 予定を入れる</button></div>
+ <div class="cal-layout"><div><div class="grid" id="grid"></div><div class="legend" id="legend"></div></div>
+ <div class="side"><h4>これからの予定</h4><ul class="up" id="up"></ul><div class="empty" id="upE" hidden>これからの予定はまだありません。「＋ 予定を入れる」から追加できます。</div></div></div>
+ <p class="note">予定は、この端末のブラウザに保存されます（体験版）。</p>
+</div>
+<dialog id="dlg"><div class="dh"><span id="dT">予定を入れる</span><button type="button" id="dX" aria-label="閉じる">×</button></div>
+<form class="fm" id="fm">
+ <label>種類<div class="types" id="types"></div></label>
+ <label>タイトル<input id="fT" required maxlength="30" placeholder="例：数学II 定期試験"></label>
+ <label>日付<input id="fD" type="date" required></label>
+ <div id="rgW"><b style="font-size:13px" id="rgT">範囲（単元を選ぶ・いくつでも）</b><div id="rgBox" style="margin-top:4px"></div></div>
+ <label>メモ<textarea id="fM" rows="2" maxlength="120" placeholder="例：ワークp.30まで"></textarea></label>
+ <div class="acts"><button type="button" class="cb del" id="fDel" hidden>削除</button><button type="button" class="cb" id="fC">やめる</button><button class="cb pri">保存</button></div>
+</form></dialog>
+</section>
+<p style="margin:10px 0"><a class="btn" href="/taiken/scores.html" style="display:inline-block">📈 テスト結果の記録・点数の推移を見る</a></p>
+<div id="recBox"></div>
+<h2 class="sh">目次</h2>
+<div class="cards"><a class="card" href="/taiken/subject-1.html"><span class="lbadge">数学I</span><strong>5分野・15単元</strong><span class="small">体験版：「式の展開」だけ開けます</span></a><a class="card" href="/taiken/locked.html" style="opacity:.55"><span class="lbadge">数学A</span><strong>3分野・8単元</strong><span class="small">製品版で公開</span></a><a class="card" href="/taiken/locked.html" style="opacity:.55"><span class="lbadge">数学II</span><strong>5分野・16単元</strong><span class="small">製品版で公開</span></a><a class="card" href="/taiken/locked.html" style="opacity:.55"><span class="lbadge">数学B</span><strong>2分野・7単元</strong><span class="small">製品版で公開</span></a><a class="card" href="/taiken/locked.html" style="opacity:.55"><span class="lbadge">数学III</span><strong>3分野・7単元</strong><span class="small">製品版で公開</span></a><a class="card" href="/taiken/locked.html" style="opacity:.55"><span class="lbadge">数学C</span><strong>2分野・5単元</strong><span class="small">製品版で公開</span></a></div>
+<!-- 広告枠（下）：AdSense承認後、ここに広告コードを貼る -->
+
+<div id="progBox"></div>
+<p style="margin:18px 0"><button class="sb" id="tkReset" type="button">体験版のデータをもとにもどす</button></p>
+</main>
+<footer class="site-f"><div class="wrap">
+<p><a href="/taiken/index.html">ホーム</a>｜<a href="/about.html">このサイトについて</a>｜<a href="/contact.html">お問い合わせ</a>｜<a href="/privacy.html">プライバシーポリシー</a></p>
+<p>© 数ラボ　掲載の問題・解説はすべてオリジナルです。</p>
+</div></footer>
+<script src="katex/katex.min.js"></script>
+<script src="katex/auto-render.min.js"></script>
+<script>
+renderMathInElement(document.body,{delimiters:[{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],throwOnError:false});
+</script>
+<script src="range.js" defer></script><script src="/taiken/seed.js"></script><script src="/taiken/cal.js" defer></script><script src="/taiken/progress.js" defer></script><script src="sfx.js" defer></script></body>
+</html>

@@ -1,4 +1,4 @@
-(function(){
+(function boot(){if(!window.SuuRange){setTimeout(boot,40);return}
 var TYPES=[['定期試験','var(--t1)'],['小テスト','var(--t2)'],['模試','var(--t3)'],['提出','var(--t4)'],['その他','var(--t5)']];
 var KEY='suulab_cal',ev=[],today=new Date();today.setHours(0,0,0,0);
 var cur=new Date(today.getFullYear(),today.getMonth(),1),editId=null;
