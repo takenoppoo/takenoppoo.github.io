@@ -14,8 +14,7 @@
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5593352645322259" crossorigin="anonymous"></script>
 
 <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&amp;display=swap" rel="stylesheet"/><style>
-.scw{--navy:#1f4e99;--bg:#fff;--ink:#222;--sub:#667;--line:#cfd6e0;--card:#f4f6fa;font-family:"Zen Maru Gothic",sans-serif;color:var(--ink)}
-@media (prefers-color-scheme:dark){.scw{--bg:#171b22;--ink:#e8ecf2;--sub:#9aa7bd;--line:#3a4352;--card:#232a35;--navy:#6ea0ec}}
+.scw{color-scheme:light;--navy:#1f4e99;--bg:#fff;--ink:#222;--sub:#667;--line:#cfd6e0;--card:#f4f6fa;font-family:"Zen Maru Gothic",sans-serif;color:var(--ink)}
 .scw h2.sh{border-left:6px solid var(--navy);padding-left:10px;font-size:19px;margin:20px 0 10px}
 .scw .cb{background:var(--card);border:1.5px solid var(--line);border-radius:8px;padding:6px 12px;font:700 14px "Zen Maru Gothic",sans-serif;color:var(--ink);cursor:pointer}
 .scw .cb:hover{border-color:var(--navy)}
@@ -79,6 +78,16 @@
 .scw .hint{font-size:12px;color:var(--sub);font-weight:400}
 .scw td small{display:block;color:var(--sub);font-size:11.5px;line-height:1.35}
 .scw .fm .req{color:#c0283c}
+.scw .rl{margin-top:4px}
+.scw .gh{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin:20px 0 4px;padding:0 2px 4px;border-bottom:2.5px solid var(--navy);font-weight:700;font-size:16px;color:var(--navy)}.scw .gh .gd{font-size:13px;color:var(--sub);font-weight:400}
+.scw .rc{display:grid;grid-template-columns:84px 1fr auto;gap:14px;align-items:center;padding:12px 6px;border-bottom:1px solid var(--line);cursor:pointer;border-radius:8px}.scw .rc:hover,.scw .rc:focus-visible{background:var(--card);outline:none}
+.scw .rate{text-align:center}.scw .rate b{display:block;font-size:30px;line-height:1.05;font-weight:700}.scw .rate b small{font-size:15px;margin-left:1px}
+.scw .rate i{display:block;height:7px;border-radius:4px;background:var(--line);margin-top:6px;overflow:hidden}.scw .rate i span{display:block;height:100%;border-radius:4px}
+.scw .rm .pt{font-size:16px;font-weight:700;margin-bottom:2px}.scw .rm .rg{display:block;color:var(--sub);font-size:12.5px;line-height:1.4;margin-top:2px}
+.scw .rk{text-align:right;font-size:13.5px;line-height:1.45}.scw .rk b{font-size:20px}.scw .rk small{display:block;color:var(--sub);font-size:12px}.scw .rk .dv{margin-top:2px;color:var(--navy)}
+.scw .st{padding:10px 12px}.scw .st b{font-size:28px;line-height:1.2}.scw .st i{display:block;margin-top:2px}.scw .stats{gap:10px}
+.scw #chart{border-width:1.5px}.scw #tip{font-size:14px;padding:8px 12px;line-height:1.6}
+@media (max-width:480px){.scw .rc{grid-template-columns:72px 1fr;grid-template-areas:'a b' 'a c';row-gap:2px;align-items:center;padding:10px 4px}.scw .rc .rate{grid-area:a}.scw .rc .rm{grid-area:b}.scw .rc .rk{grid-area:c;text-align:left;display:flex;gap:12px;flex-wrap:wrap;align-items:baseline}}
 </style></head>
 <body>
 <header class="site-h"><div class="wrap">
@@ -98,7 +107,7 @@
  <div class="stats" id="stats"></div>
  <div class="pend" id="pend" hidden><h4>カレンダーの予定から入力（結果がまだのもの）</h4><div id="pendL"></div></div>
  <h3 style="font-size:16px;margin:14px 0 0">記録の一覧</h3>
- <table class="rs"><thead><tr><th>日付</th><th>テスト・範囲</th><th style="text-align:right">点数</th><th style="text-align:right">得点率</th><th style="text-align:right">順位</th></tr></thead><tbody id="rows"></tbody></table>
+ <div id="rows" class="rl"></div>
  <div class="empty" id="emp" hidden>まだ記録がありません。「＋ 結果を入れる」から追加できます。</div>
  
  <p id="srvMsg" style="color:#c0283c;font-weight:700;min-height:1.4em;margin:6px 2px 0"></p><p class="note">記録は、ログインしたIDにひもづけて、サーバーに保存されます。ほかの人には見えません。別の端末でも、同じIDで入れば見られます。</p>
@@ -107,7 +116,7 @@
 <dialog id="dlg"><div class="dh"><span id="dT">結果を入れる</span><button type="button" id="dX" aria-label="閉じる">×</button></div>
 <form class="fm" id="fm">
  <label>種類<select id="fK"><option>定期試験</option><option>小テスト</option><option>模試</option><option>その他</option></select></label>
- <label>カレンダーの予定から選ぶ <span class="hint">選ぶと、名前・日付・月が自動で入ります</span><select id="fCal"></select></label>
+ <label>カレンダーの予定から選ぶ <span class="hint">選ぶと、名前・日付・月・範囲が自動で入ります</span><select id="fCal"></select></label>
  <label id="orgW" hidden>全国模試の主催 <span class="hint">選ばなければ、名前を自分で書けます</span><select id="fOrg"><option value="">選ばない（自分で書く）</option><option>進研模試</option><option>東進模試</option><option>駿台模試</option><option>河合塾 全統模試</option></select></label>
  <label>テストの名前<input id="fN" required maxlength="30" placeholder="例：2学期期末テスト／第3回 ○○模試"></label>
  <div class="two"><label>実施した月<input id="fMo" type="month" required></label><label>日付 <span class="hint">わかれば</span><input id="fD" type="date"></label></div>
@@ -116,19 +125,19 @@
  <div class="three"><label><span id="lR">校内順位</span><input id="fR" type="number" min="1" step="1" placeholder="わかれば" inputmode="numeric"></label><label><span id="lRN">校内人数</span><input id="fRN" type="number" min="1" step="1" placeholder="受けた人数" inputmode="numeric"></label><label id="dvW" hidden>全国偏差値<input id="fDV" type="number" min="0" step="0.1" placeholder="模試など" inputmode="decimal"></label></div>
  <div class="pv" id="pv">得点率：―</div>
  <label>ふり返りメモ<textarea id="fM" rows="2" maxlength="150" placeholder="例：積分の計算ミスが多かった"></textarea></label>
+ <p id="fErr" role="alert" style="color:#c0283c;font-weight:700;margin:6px 0 0;min-height:1.2em"></p>
  <div class="acts"><button type="button" class="cb del" id="fDel" hidden>削除</button><button type="button" class="cb" id="fC">やめる</button><button class="cb pri">保存</button></div>
 </form></dialog>
 
 </div>
 </main>
+<script src="range.js"></script>
 <script>
 
 (function(){
-var UNITS=[["数学I",[["数と式","式の展開"],["数と式","因数分解"],["数と式","実数（平方根・絶対値）"],["数と式","1次不等式"],["集合と命題","集合"],["集合と命題","命題と条件・必要十分条件"],["2次関数","2次関数のグラフ"],["2次関数","2次関数の最大・最小"],["2次関数","2次方程式"],["2次関数","2次不等式"],["図形と計量","三角比"],["図形と計量","正弦定理・余弦定理"],["図形と計量","図形の面積・空間図形の計量"],["データの分析","代表値・四分位数・箱ひげ図"],["データの分析","分散・標準偏差・相関"]]],["数学A",[["場合の数と確率","場合の数（順列・組合せ）"],["場合の数と確率","確率"],["場合の数と確率","条件付き確率・期待値"],["図形の性質","三角形の性質"],["図形の性質","円の性質"],["図形の性質","作図・空間図形"],["数学と人間の活動","約数と倍数・互除法"],["数学と人間の活動","不定方程式・n進法"]]],["数学II",[["いろいろな式","二項定理"],["いろいろな式","整式の割り算・分数式"],["いろいろな式","恒等式・等式の証明・不等式の証明"],["いろいろな式","複素数と2次方程式"],["いろいろな式","剰余定理・因数定理・高次方程式"],["図形と方程式","点と直線"],["図形と方程式","円"],["図形と方程式","軌跡と領域"],["三角関数","一般角と三角関数のグラフ"],["三角関数","加法定理"],["三角関数","三角関数の方程式・不等式・最大最小"],["指数関数・対数関数","指数関数"],["指数関数・対数関数","対数関数"],["指数関数・対数関数","常用対数"],["微分・積分","微分法（接線・増減・極値）"],["微分・積分","積分法（定積分・面積）"]]],["数学B",[["数列","等差数列・等比数列"],["数列","和の記号Σ"],["数列","漸化式"],["数列","数学的帰納法"],["統計的な推測","確率分布"],["統計的な推測","二項分布・正規分布"],["統計的な推測","推定と仮説検定"]]],["数学III",[["極限","数列の極限"],["極限","無限級数"],["極限","関数の極限・連続"],["微分法","導関数の計算"],["微分法","微分法の応用"],["積分法","不定積分・置換積分・部分積分"],["積分法","定積分と面積・体積"]]],["数学C",[["ベクトル","平面ベクトル"],["ベクトル","空間ベクトル"],["平面上の曲線と複素数平面","2次曲線"],["平面上の曲線と複素数平面","媒介変数表示・極座標"],["平面上の曲線と複素数平面","複素数平面"]]]]; // [[科目,[[分野,単元],…]],…]
+var UNITS=SuuRange.UNITS;
 var SN=UNITS.map(function(x){return x[0]}).concat(['その他']);
-var COL={'数学I':'#1f4e99','数学A':'#2a8a4a','数学II':'#c0283c','数学B':'#d9822b','数学III':'#7a4fc2','数学C':'#0f8f9a','その他':'#667'};
-function short(u){return u.replace(/（.*?）/g,'')}
-function uOf(s){for(var i=0;i<UNITS.length;i++)if(UNITS[i][0]===s)return UNITS[i][1];return[]}
+var COL=SuuRange.COL,short=SuuRange.short,uOf=SuuRange.uOf;
 function find(s,part){var l=uOf(s);for(var i=0;i<l.length;i++)if(l[i][1].indexOf(part)>=0)return{s:s,u:l[i][1]};return{s:s,u:part}}
 var LOG=[],view='school',series='',skind='定期試験',R=[],mode='rate',on={'模試':true},editId=null,today=new Date();today.setHours(0,0,0,0);
 function iso(d){return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
@@ -137,7 +146,7 @@ function ago(n){var d=new Date(today);d.setDate(d.getDate()-n);return iso(d)}
 function $(i){return document.getElementById(i)}
 // ★カレンダーの予定（本番では、ホームのカレンダーに入れた予定がここに出る）
 var CT=['定期試験','小テスト','模試','提出','その他'];
-var CAL=[];try{CAL=(JSON.parse(localStorage.getItem('suulab_cal')||'[]')||[]).filter(function(e){return e&&e.date&&e.type<3&&e.type>=0}).map(function(e){return{id:'c'+e.id,d:e.date,t:CT[e.type],title:e.title}})}catch(e){CAL=[]}
+var CAL=[];try{CAL=(JSON.parse(localStorage.getItem('suulab_cal')||'[]')||[]).filter(function(e){return e&&e.date&&e.type<3&&e.type>=0}).map(function(e){return{id:'c'+e.id,d:e.date,t:CT[e.type],title:e.title,rng:e.rng||[]}})}catch(e){CAL=[]}
 function pm(d){return d.slice(0,7)}
 var API=window.suulabAPI,TOK=function(){return window.suulabToken&&window.suulabToken()};
 function call(path,body){return fetch(API+path,{method:'POST',headers:{'Content-Type':'application/json',Authorization:'Bearer '+TOK()},body:JSON.stringify(body||{})}).then(function(r){return r.json().then(function(j){if(!r.ok)throw new Error(j.error||'失敗しました');return j})})}
@@ -163,7 +172,7 @@ function chips(){var c=$('chips');c.innerHTML='';
 function vis(){return R.filter(function(r){return view==='mock'?(r.k==='模試'&&ser(r)===series):(r.k||'その他')===skind}).sort(function(a,b){var x=when(a),y=when(b);return x<y?-1:x>y?1:0})}
 var MODEL={rate:{lab:'得点率',get:function(r){return rate(r)},has:function(r){return true}},score:{get:function(r){return r.p},has:function(r){return true}},
  rank:{get:function(r){return r.rk},has:function(r){return r.rk>0}},dev:{get:function(r){return r.dv},has:function(r){return r.dv>0}}};
-function chart(){var svg=$('chart'),W=Math.max(300,Math.round(svg.getBoundingClientRect().width||640)),H=W<500?260:300,L=W<500?40:46,Rr=14,T=16,B=36,pw=W-L-Rr,ph=H-T-B;
+function chart(){var svg=$('chart'),W=Math.max(300,Math.round(svg.getBoundingClientRect().width||640)),H=W<500?300:340,L=W<500?40:46,Rr=14,T=16,B=36,pw=W-L-Rr,ph=H-T-B;
  var M=MODEL[mode],list=vis().filter(M.has);svg.setAttribute('viewBox','0 0 '+W+' '+H);svg.innerHTML='';
  function el(n,a,t){var e=document.createElementNS('http://www.w3.org/2000/svg',n);for(var k in a)e.setAttribute(k,a[k]);if(t!=null)e.textContent=t;svg.appendChild(e);return e}
  if(!list.length){el('text',{x:W/2,y:H/2,'text-anchor':'middle'},mode==='rank'?(view==='mock'?'全国順位の記録がありません':'校内順位の記録がありません'):mode==='dev'?'全国偏差値の記録がありません':'表示する記録がありません');return}
@@ -184,8 +193,9 @@ function chart(){var svg=$('chart'),W=Math.max(300,Math.round(svg.getBoundingCli
   if(showAvg){var av=pts.filter(function(r){return r.a>0});var ay=function(r){return mode==='rate'?r.a/r.f*100:+r.a};
    if(av.length>1)el('polyline',{points:av.map(function(r){return X(r)+','+Y(ay(r))}).join(' '),fill:'none',stroke:c,'stroke-width':1.5,'stroke-dasharray':'4 4',opacity:.55});
    av.forEach(function(r){el('circle',{cx:X(r),cy:Y(ay(r)),r:3,fill:'var(--bg)',stroke:c,'stroke-width':1.5,opacity:.7})})}
-  if(pts.length>1)el('polyline',{points:pts.map(function(r){return X(r)+','+Y(M.get(r))}).join(' '),fill:'none',stroke:c,'stroke-width':2.5});
-  pts.forEach(function(r){var e=el('circle',{cx:X(r),cy:Y(M.get(r)),r:6,fill:c,stroke:'var(--bg)','stroke-width':2,style:'cursor:pointer'});e.addEventListener('click',function(){tip(r)})})})}
+  if(pts.length>1)el('polyline',{points:pts.map(function(r){return X(r)+','+Y(M.get(r))}).join(' '),fill:'none',stroke:c,'stroke-width':3});
+  pts.forEach(function(r){var v=M.get(r),cx=X(r),cy=Y(v),e=el('circle',{cx:cx,cy:cy,r:7,fill:c,stroke:'var(--bg)','stroke-width':2.5,style:'cursor:pointer'});e.addEventListener('click',function(){tip(r)});
+   var lab=mode==='rate'?fmt(v)+'%':mode==='rank'?v+'位':String(fmt(v));var anc=cx<L+22?'start':cx>W-Rr-22?'end':'middle';el('text',{x:cx,y:inv?cy+22:cy-13,'text-anchor':anc,style:'fill:var(--ink);font-weight:700;font-size:12.5px;paint-order:stroke;stroke:var(--bg);stroke-width:3px'},lab)})})}
 function tip(r){var t=[(r.d?r.d.replace(/-/g,'/'):r.ym.replace('-','/')+'月')+'　'+r.n+'　'+r.p+'/'+r.f+'点（'+fmt(rate(r))+'%）'];
  if(r.a>0)t.push('平均点 '+r.a+'（差 '+(r.p-r.a>=0?'+':'')+fmt(r.p-r.a)+'点）');if(r.rk)t.push((r.k==='模試'?'全国順位 ':'校内順位 ')+r.rk+'位'+(r.rn?'（'+r.rn+'人中・上位'+fmt(r.rk/r.rn*100)+'%）':''));if(r.dv)t.push('全国偏差値 '+r.dv);
  var g=rngText(r);if(g)t.push('範囲 '+g);if(r.m)t.push('メモ：'+r.m);$('tip').textContent=t.join('　')}
@@ -193,25 +203,27 @@ function stats(){var box=$('stats');box.innerHTML='';var list=vis();if(!list.len
  function card(t,b,i,cls){var d=document.createElement('div');d.className='st';d.innerHTML='<small>'+t+'</small><b class="'+(cls||'')+'">'+b+'</b> <i></i>';d.querySelector('i').textContent=i;box.appendChild(d)}
  if(view==='mock'){var dv=list.filter(function(r){return r.dv>0});if(dv.length){var l=dv[dv.length-1];card('最新の全国偏差値',l.dv,l.n);if(dv.length>1){var df=l.dv-dv[dv.length-2].dv;card('前回との偏差値の差',(df>=0?'+':'')+fmt(df),series+'の前回比',df>=0?'up':'dn')}
    var bd=dv.reduce(function(a,b){return b.dv>a.dv?b:a});card('自己ベスト偏差値',bd.dv,bd.n)}
-  if(list.length>1){var pr=list[list.length-2],dr=rate(last)-rate(pr);card('前回との得点差（100点あたり）',(dr>=0?'+':'')+fmt(dr)+'点',series+'：100点満点に直した差',dr>=0?'up':'dn')}
+  if(list.length>1){var pr=list[list.length-2],dr=rate(last)-rate(pr);card('前回との差',(dr>=0?'+':'')+fmt(dr)+'点','100点あたり（'+series+'）',dr>=0?'up':'dn')}
   var rk=list.filter(function(r){return r.rk>0&&r.rn>0});if(rk.length){var br=rk.reduce(function(a,b){return b.rk/b.rn<a.rk/a.rn?b:a});card('全国順位のベスト',br.rk+'位',br.rn+'人中・上位'+fmt(br.rk/br.rn*100)+'%')}
   return}
  var prev=null;for(var i=list.length-2;i>=0;i--){prev=list[i];break}
  var best=list.reduce(function(a,b){return rate(b)>rate(a)?b:a}),avgAll=list.reduce(function(a,r){return a+rate(r)},0)/list.length;
  card('最新',fmt(rate(last))+'%',last.n);
- if(prev){var df2=rate(last)-rate(prev);card('前回との差（100点あたり）',(df2>=0?'+':'')+fmt(df2)+'点','前回のテストとの差（100点満点に直した値）',df2>=0?'up':'dn')}
+ if(prev){var df2=rate(last)-rate(prev);card('前回との差',(df2>=0?'+':'')+fmt(df2)+'点','100点あたり',df2>=0?'up':'dn')}
  card('自己ベスト',fmt(rate(best))+'%',best.n+'（'+mainS(best)+'）');
  var rk2=list.filter(function(r){return r.rk>0&&r.rn>0});if(rk2.length){var bk=rk2.reduce(function(a,b){return b.rk/b.rn<a.rk/a.rn?b:a});card('校内ベスト順位',bk.rk+'位',bk.n+'（'+bk.rn+'人中）')}
  card('平均得点率',fmt(avgAll)+'%',list.length+'回ぶん')}
+function lvl(p){return p>=80?'#2a8a4a':p>=60?'#1f4e99':p>=40?'#d9822b':'#c0283c'}
 function rows(){var tb=$('rows');tb.innerHTML='';var list=R.slice().sort(function(a,b){var x=when(a),y=when(b);return x<y?1:x>y?-1:0});$('emp').hidden=list.length>0;
  var groups=[],gm={};list.forEach(function(r){var key=r.n+'|'+(r.k==='模試'?'m':'s');if(!gm[key]){gm[key]={n:r.n,k:r.k,rs:[]};groups.push(gm[key])}gm[key].rs.push(r)});
- groups.forEach(function(g){var h=document.createElement('tr'),f=g.rs[0],p0=(f.d||f.ym+'-').split('-');
-  h.innerHTML='<td colspan="5" style="background:#eef3fb;font-weight:700;color:#1f4e99;padding:8px 6px"></td>';
-  h.firstChild.textContent=g.n+(g.k==='模試'&&g.n.indexOf('模試')<0?'（模試）':'')+'　'+(f.d?(+p0[1])+'/'+(+p0[2]):(+p0[1])+'月')+'　'+g.rs.length+'件';tb.appendChild(h);
-  g.rs.forEach(function(r){var tr=document.createElement('tr'),p=(r.d||r.ym+'-').split('-');
+ groups.forEach(function(g){var f=g.rs[0],p0=(f.d||f.ym+'-').split('-'),h=document.createElement('div');h.className='gh';
+  var a=document.createElement('span');a.textContent=g.n+(g.k==='模試'&&g.n.indexOf('模試')<0?'（模試）':'');var b=document.createElement('span');b.className='gd';b.textContent=(f.d?(+p0[1])+'/'+(+p0[2]):(+p0[1])+'月');h.appendChild(a);h.appendChild(b);tb.appendChild(h);
+  g.rs.forEach(function(r){var c=document.createElement('div');c.className='rc';c.tabIndex=0;c.setAttribute('role','button');var rt=rate(r),col=lvl(rt);
   var tags=allS(r).map(function(s){return '<span class="tag" style="background:'+COL[s]+'">'+s+'</span>'}).join(' ');
-  tr.innerHTML='<td>'+(r.d?(+p[1])+'/'+(+p[2]):(+p[1])+'月')+'</td><td>'+tags+'<small></small></td><td class="n">'+r.p+'/'+r.f+'</td><td class="n"><b>'+fmt(rate(r))+'%</b></td><td class="n">'+(r.rk?(r.k==='模試'?'全国':'校内')+r.rk+'位'+(r.rn?'<small>'+r.rn+'人中</small>':''):'―')+(r.dv?'<small>偏差値 '+r.dv+'</small>':'')+'</td>';
-  tr.querySelector('small').textContent=rngText(r);tr.onclick=function(){openD(r)};tb.appendChild(tr)})});
+  c.innerHTML='<div class="rate"><b style="color:'+col+'">'+fmt(rt)+'<small>%</small></b><i><span style="width:'+Math.min(100,rt)+'%;background:'+col+'"></span></i></div>'
+   +'<div class="rm"><div class="pt">'+r.p+' / '+r.f+' 点</div><div>'+tags+'</div><small class="rg"></small></div>'
+   +'<div class="rk">'+(r.rk?'<div>'+(r.k==='模試'?'全国':'校内')+' <b>'+r.rk+'</b>位</div>'+(r.rn?'<small>'+r.rn+'人中・上位'+fmt(r.rk/r.rn*100)+'%</small>':''):'')+(r.dv?'<div class="dv">偏差値 <b>'+r.dv+'</b></div>':'')+'</div>';
+  c.querySelector('.rg').textContent=rngText(r);c.onclick=function(){openD(r)};c.onkeydown=function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();openD(r)}};tb.appendChild(c)})});
 }
 function pend(){var L=$('pendL');L.innerHTML='';var done=R.map(function(r){return r.cal}).filter(Boolean);
  var ex=CAL.filter(function(e){return e.d<=iso(today)&&done.indexOf(e.id)<0&&!R.some(function(r){return r.n===e.title&&r.d===e.d})});
@@ -221,55 +233,36 @@ function modes(){var M=view==='mock'?[['dev','全国偏差値'],['rank','全国�
 function draw(){modes();var sn=$('sn');var multi=mode==='score'&&new Set(vis().map(function(r){return r.f})).size>1;sn.hidden=!(multi||view==='mock'||mode==='rank');sn.textContent=view==='mock'?'同じ主催の模試どうしだけを比べています。ちがう主催の偏差値は、受ける人の層がちがうので比べられません。':mode==='rank'?'順位は、学校のテストだけです。':'満点がちがうテストが混ざっているときは、「得点率」で見るのがおすすめです。';chips();chart();stats();rows();pend()}
 // ===== 入力 =====
 var dlg=$('dlg'),fK=$('fK'),fCal=$('fCal'),fOrg=$('fOrg'),fN=$('fN'),fMo=$('fMo'),fD=$('fD'),fP=$('fP'),fF=$('fF'),fA=$('fA'),fR=$('fR'),fRN=$('fRN'),fDV=$('fDV'),fM=$('fM'),rBox=$('rBox');
-var sel=[],until=[];
+var P=SuuRange.create(rBox);
 function pv(){var p=parseFloat(fP.value),F=parseFloat(fF.value);$('pv').textContent=(p>=0&&F>0)?'得点率：'+fmt(p/F*100)+'%'+(fA.value?'　平均との差：'+(p-fA.value>=0?'+':'')+fmt(p-fA.value)+'点':''):'得点率：―'}
 ['fP','fF','fA'].forEach(function(i){$(i).oninput=pv});
 function calOpts(selId){fCal.innerHTML='';var o=document.createElement('option');o.value='';o.textContent='カレンダーにない（自分で入力）';fCal.appendChild(o);
  CAL.slice().sort(function(a,b){return a.d<b.d?1:-1}).forEach(function(e){var p=document.createElement('option');p.value=e.id;p.textContent=e.d.slice(5).replace('-','/')+'　'+e.title+'（'+e.t+'）';fCal.appendChild(p)});fCal.value=selId||''}
-fCal.onchange=function(){var e=CAL.filter(function(x){return x.id===fCal.value})[0];if(!e)return;fN.value=e.title;fD.value=e.d;fMo.value=pm(e.d);fK.value=e.t==='模試'||e.t==='小テスト'||e.t==='定期試験'?e.t:'その他';kindUI();
+fCal.onchange=function(){var e=CAL.filter(function(x){return x.id===fCal.value})[0];if(!e)return;fN.value=e.title;fD.value=e.d;fMo.value=pm(e.d);fK.value=e.t==='模試'||e.t==='小テスト'||e.t==='定期試験'?e.t:'その他';kindUI();P.set(fK.value,e.rng);
  if(fK.value==='模試'){for(var i=0;i<fOrg.options.length;i++){if(e.title.indexOf(fOrg.options[i].value)>=0&&fOrg.options[i].value){fOrg.value=fOrg.options[i].value;break}}}}
 fD.onchange=function(){if(fD.value)fMo.value=pm(fD.value)};
 fMo.onchange=function(){if(fD.value&&pm(fD.value)!==fMo.value)fD.value=''};
 fOrg.onchange=function(){if(fOrg.value){if(!fN.value||ORGS.indexOf(fN.value)>=0)fN.value=fOrg.value}else{if(ORGS.indexOf(fN.value)>=0)fN.value='';fN.focus()}};
 var ORGS=['進研模試','東進模試','駿台模試','河合塾 全統模試'];
 fK.onchange=kindUI;
-function kindUI(){var m=fK.value==='模試';$('lR').textContent=m?'全国順位':'校内順位';$('lRN').textContent=m?'全国人数':'校内人数';$('dvW').hidden=!m;$('orgW').hidden=!m;$('rT').textContent=m?'範囲（科目ごとに「どの単元まで」を選ぶ）':'範囲（単元を選ぶ・いくつでも）';drawRange()}
-function drawRange(){rBox.innerHTML='';fK.value==='模試'?drawUntil():drawMulti()}
-function drawMulti(){var has={};sel.forEach(function(x){has[x.s+'|'+x.u]=1});
- UNITS.forEach(function(S){var d=document.createElement('details');d.className='acc';var cnt=S[1].filter(function(u){return has[S[0]+'|'+u[1]]}).length;
-  var sm=document.createElement('summary');sm.innerHTML='<b></b><span></span>';sm.querySelector('b').textContent=S[0];sm.querySelector('span').textContent=cnt?cnt+'個選択中':'';d.appendChild(sm);if(cnt)d.open=true;
-  var inn=document.createElement('div');inn.className='in';var g='';
-  S[1].forEach(function(u){if(u[0]!==g){g=u[0];var h=document.createElement('h5');h.textContent=g;inn.appendChild(h)}
-   var l=document.createElement('label');l.className='cbx';var c=document.createElement('input');c.type='checkbox';c.checked=!!has[S[0]+'|'+u[1]];
-   c.onchange=function(){if(c.checked)sel.push({s:S[0],u:u[1]});else sel=sel.filter(function(x){return !(x.s===S[0]&&x.u===u[1])});sm.querySelector('span').textContent=(function(){var n=sel.filter(function(x){return x.s===S[0]}).length;return n?n+'個選択中':''})();chipsSel()};
-   l.appendChild(c);l.appendChild(document.createTextNode(u[1]));inn.appendChild(l)});
-  d.appendChild(inn);rBox.appendChild(d)});
- var cs=document.createElement('div');cs.className='sel';cs.id='selCh';rBox.appendChild(cs);chipsSel()}
-function chipsSel(){var c=$('selCh');if(!c)return;c.innerHTML='';sel.forEach(function(x){var t=document.createElement('span');t.className='tag';t.style.background=COL[x.s];t.textContent=x.s+' '+short(x.u);c.appendChild(t)})}
-function drawUntil(){until.forEach(function(row,i){var w=document.createElement('div');w.className='rowx';var a=document.createElement('select'),b=document.createElement('select');
-  UNITS.forEach(function(S){var o=document.createElement('option');o.textContent=S[0];a.appendChild(o)});a.value=row.s;
-  uOf(row.s).forEach(function(u){var o=document.createElement('option');o.value=u[1];o.textContent=short(u[1])+' まで';b.appendChild(o)});b.value=row.u;
-  a.onchange=function(){row.s=a.value;row.u=uOf(row.s)[0][1];drawRange()};b.onchange=function(){row.u=b.value};
-  var x=document.createElement('button');x.type='button';x.className='cb';x.textContent='×';x.onclick=function(){until.splice(i,1);if(!until.length)until.push({s:'数学I',u:uOf('数学I')[0][1]});drawRange()};
-  w.appendChild(a);w.appendChild(b);w.appendChild(x);rBox.appendChild(w)});
- var add=document.createElement('button');add.type='button';add.className='cb';add.textContent='＋ 科目を足す';add.onclick=function(){var used=until.map(function(r){return r.s});var s=UNITS.map(function(x){return x[0]}).filter(function(x){return used.indexOf(x)<0})[0]||'数学I';until.push({s:s,u:uOf(s)[0][1]});drawRange()};rBox.appendChild(add)}
+function kindUI(){var m=fK.value==='模試';$('lR').textContent=m?'全国順位':'校内順位';$('lRN').textContent=m?'全国人数':'校内人数';$('dvW').hidden=!m;$('orgW').hidden=!m;$('rT').textContent=m?'範囲（科目ごとに「どの単元まで」を選ぶ）':'範囲（単元を選ぶ・いくつでも）';P.kind(fK.value)}
 function openD(r,pre){editId=r?r.id:null;pre=pre||{};calOpts(r?r.cal:pre.id);fK.value=r?r.k:(pre.t||'定期試験');fN.value=r?r.n:(pre.title||'');fD.value=r?r.d||'':(pre.d||'');fMo.value=r?r.ym:(pre.d?pm(pre.d):pm(iso(today)));
  fOrg.value=r&&r.org?r.org:'';fP.value=r?r.p:'';fF.value=r?r.f:100;fA.value=r&&r.a>0?r.a:'';fR.value=r&&r.rk?r.rk:'';fRN.value=r&&r.rn?r.rn:'';fDV.value=r&&r.dv?r.dv:'';fM.value=r?r.m||'':'';
- var rg=r?JSON.parse(JSON.stringify(r.rng||[])):[];if(fK.value==='模試'){until=rg.length?rg:[{s:'数学I',u:uOf('数学I')[0][1]}];sel=[]}else{sel=rg;until=[{s:'数学I',u:uOf('数学I')[0][1]}]}
+ P.set(fK.value,r?r.rng:(pre.rng||[]));
  if(pre.t==='模試'&&!r){for(var i=0;i<fOrg.options.length;i++){if(fOrg.options[i].value&&(pre.title||'').indexOf(fOrg.options[i].value)>=0){fOrg.value=fOrg.options[i].value}}}
  $('dT').textContent=r?'記録をなおす':'結果を入れる';$('fDel').hidden=!r;kindUI();pv();if(dlg.showModal)dlg.showModal();else dlg.setAttribute('open','');setTimeout(function(){fP.focus()},60)}
 function closeD(){if(dlg.close)dlg.close();else dlg.removeAttribute('open')}
 $('dX').onclick=closeD;$('fC').onclick=closeD;
 $('fm').onsubmit=function(e){e.preventDefault();var m=fK.value==='模試';
- var o={d:fD.value,ym:fMo.value,n:fN.value.trim(),k:fK.value,org:m?fOrg.value:'',rng:m?until.map(function(x){return{s:x.s,u:x.u}}):sel.slice(),p:parseFloat(fP.value),f:parseFloat(fF.value),a:fA.value===''?null:parseFloat(fA.value),rk:fR.value===''?null:parseInt(fR.value),rn:fRN.value===''?null:parseInt(fRN.value),dv:fDV.value===''?null:parseFloat(fDV.value),m:fM.value.trim(),cal:fCal.value||''};
+ var o={d:fD.value,ym:fMo.value,n:fN.value.trim(),k:fK.value,org:m?fOrg.value:'',rng:P.get(fK.value),p:parseFloat(fP.value),f:parseFloat(fF.value),a:fA.value===''?null:parseFloat(fA.value),rk:fR.value===''?null:parseInt(fR.value),rn:fRN.value===''?null:parseInt(fRN.value),dv:fDV.value===''?null:parseFloat(fDV.value),m:fM.value.trim(),cal:fCal.value||''};
  if(!o.n||!o.ym||isNaN(o.p)||!(o.f>0))return;
  var payload={};for(var k in o)payload[k]=o[k];
- var btn=$('fm').querySelector('.pri');if(btn)btn.disabled=true;say('');
+ var btn=$('fm').querySelector('.pri');if(btn)btn.disabled=true;say('');$('fErr').textContent='';
  call('/scores/save',{id:editId||null,data:payload}).then(function(res){
   if(editId){R.forEach(function(r){if(r.id===editId){for(var k in o)r[k]=o[k]}});o.id=editId}else{o.id=res.id;R.push(o)}
   allS(o).forEach(function(s){on[s]=true});closeD();draw();tip(R.filter(function(r){return r.id===o.id})[0]||o)
- }).catch(function(er){say('保存できませんでした：'+er.message)}).then(function(){if(btn)btn.disabled=false})};
-$('fDel').onclick=function(){if(!confirm('この記録を消します。よろしいですか？'))return;call('/scores/delete',{id:editId}).then(function(){R=R.filter(function(r){return r.id!==editId});closeD();draw()}).catch(function(er){say('消せませんでした：'+er.message)})};
+ }).catch(function(er){var m=er.message||'';if(/JSON|fetch|Failed|Network|undefined/i.test(m))m='サーバーにつながりません（サーバー側の更新がまだの可能性があります）';$('fErr').textContent='保存できませんでした：'+m}).then(function(){if(btn)btn.disabled=false})};
+$('fDel').onclick=function(){if(!confirm('この記録を消します。よろしいですか？'))return;call('/scores/delete',{id:editId}).then(function(){R=R.filter(function(r){return r.id!==editId});closeD();draw()}).catch(function(er){$('fErr').textContent='消せませんでした：'+er.message})};
 $('add').onclick=function(){openD(null)};
 $('avg').onchange=$('goal').onchange=chart;
 Array.prototype.forEach.call(document.querySelectorAll('#view button'),function(b){b.onclick=function(){view=b.dataset.v;mode=view==='mock'?'dev':'rate';Array.prototype.forEach.call(document.querySelectorAll('#view button'),function(x){x.classList.toggle('on',x===b)});draw()}});
