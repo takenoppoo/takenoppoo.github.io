@@ -25,12 +25,12 @@
 <!-- 広告枠（上）：AdSense承認後、ここに広告コードを貼る -->
 
 <h1 class="lh"><span class="lbadge">例題 14</span><span class="lsub">第1章　因数分解　共通因数→たすき掛け</span></h1>
-<div class="qbox"><p>次の式を因数分解せよ。</p>\[ 6x^2y-21xy+9y \]</div>
-<section class="bar navy"><h2>解き方（まず考え方）</h2><p>まず<b>共通因数をくくる</b>。かっこの中が \(x^2\) の係数が \(1\) でない2次式なら、続けて<b>たすき掛け</b>で因数分解する。</p>
+<div class="qbox" data-v="q"><p>次の式を因数分解せよ。</p>\[ 6x^2y-21xy+9y \]</div>
+<section class="bar navy" data-v="h"><h2>解き方（まず考え方）</h2><p>まず<b>共通因数をくくる</b>。かっこの中が \(x^2\) の係数が \(1\) でない2次式なら、続けて<b>たすき掛け</b>で因数分解する。</p>
 <ol class="cond"><li>係数の最大公約数と、すべての項に入っている文字をくくる</li><li>かっこの中を、たすき掛けで因数分解する</li></ol></section>
-<section class="bar navy"><h2>解答</h2><div class="step"><div class="step-h"><span class="badge">STEP 1</span> 共通因数をくくる</div><div class="step-b"><p>係数 \(6,\ 21,\ 9\) の最大公約数は \(3\)。\(y\) も全部の項に入っている。\(6x^2y-21xy+9y=3y(2x^2-7x+3)\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 2</span> かっこの中をたすき掛けで考える</div><div class="step-b"><p>\(2x^2-7x+3\)：\(2=2\times1\)、\(3=(-1)\times(-3)\) と組むと、斜めにかけて足して \(2\times(-3)+1\times(-1)=-7\) \(\checkmark\)</p></div></div><div class="step"><div class="step-h"><span class="badge">STEP 3</span> 因数分解する</div><div class="step-b"><p>\(2x^2-7x+3=(2x-1)(x-3)\) より \(3y(2x-1)(x-3)\)</p></div></div></section>
-<div class="abox"><p class="ah">【答案（テストに書く形）】 </p>\[ \begin{aligned}(\text{与式})&=3y(2x^2-7x+3)\\&=3y(2x-1)(x-3)\end{aligned} \]<p class="ans-mark">答</p><p class="check">かっこの外の \(3y\) を書き忘れないこと。展開してもとの式にもどるか確かめる。</p></div>
-<section class="bar navy"><h2>練習問題 14</h2><ol class="prac"><li>\(4x^2-10x-6\)</li><li>\(3x^2y+3xy-18y\)</li><li>\(6x^3-x^2-2x\)</li></ol></section>
+<section class="bar navy"><h2>解答</h2><div class="step" data-v="s1"><div class="step-h"><span class="badge">STEP 1</span> 共通因数をくくる</div><div class="step-b"><p>係数 \(6,\ 21,\ 9\) の最大公約数は \(3\)。\(y\) も全部の項に入っている。\(6x^2y-21xy+9y=3y(2x^2-7x+3)\)</p></div></div><div class="step" data-v="s2"><div class="step-h"><span class="badge">STEP 2</span> かっこの中をたすき掛けで考える</div><div class="step-b"><p>\(2x^2-7x+3\)：\(2=2\times1\)、\(3=(-1)\times(-3)\) と組むと、斜めにかけて足して \(2\times(-3)+1\times(-1)=-7\) \(\checkmark\)</p></div></div><div class="step" data-v="s3"><div class="step-h"><span class="badge">STEP 3</span> 因数分解する</div><div class="step-b"><p>\(2x^2-7x+3=(2x-1)(x-3)\) より \(3y(2x-1)(x-3)\)</p></div></div></section>
+<div class="abox" data-v="a"><p class="ah">【答案（テストに書く形）】 </p>\[ \begin{aligned}(\text{与式})&=3y(2x^2-7x+3)\\&=3y(2x-1)(x-3)\end{aligned} \]<p class="ans-mark">答</p><p class="check">かっこの外の \(3y\) を書き忘れないこと。展開してもとの式にもどるか確かめる。</p></div>
+<section class="bar navy"><h2>練習問題 14</h2><ol class="prac"><li data-v="p1">\(4x^2-10x-6\)</li><li data-v="p2">\(3x^2y+3xy-18y\)</li><li data-v="p3">\(6x^3-x^2-2x\)</li></ol></section>
 
 <p><a class="btn" href="kaito-kumiawase-2.html">解答を見る（別冊）</a></p>
 <!-- 広告枠（中）：AdSense承認後、ここに広告コードを貼る -->
@@ -48,6 +48,6 @@
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],throwOnError:false});
 </script>
-<script src="stars.js"></script>
-<script src="sfx.js" defer></script><script src="ask-ai.js" defer></script></body>
+<script defer="" src="sfx.js"></script><link rel="stylesheet" href="voice.css"><!--voice--><script type="application/json" id="voice-data">{"parts": [{"id": "q", "label": "問題", "text": "レイダイ14。\nキョウツウインスウ、タスキガケ\nツギのシキをインスウブンカイせよ。\n6エックスの、にじょうワイひく21エックスワイたす9ワイ", "h": "0b572adfa2"}, {"id": "h", "label": "考え方", "text": "トキカタ、まずカンガエカタです。\nまずキョウツウインスウをくくる。かっこのナカがエックスの、にじょうのケイスウが1でない2ジシキなら、ツヅケてタスキガケでインスウブンカイする。\nケイスウのサイダイコウヤクスウと、すべてのコウにハイッているモジをくくる\nかっこのナカを、タスキガケでインスウブンカイする", "h": "5fabfb260b"}, {"id": "s1", "label": "STEP 1", "text": "ステップ1。\nキョウツウインスウをくくる。\nケイスウ6、21、9のサイダイコウヤクスウは3。ワイもゼンブのコウにハイッている。6エックスの、にじょうワイひく21エックスワイたす9ワイ、イコール、3ワイかっこ、2エックスの、にじょうひく7エックスたす3、", "h": "6dddf5e313"}, {"id": "s2", "label": "STEP 2", "text": "ステップ2。\nかっこのナカをタスキガケでカンガエル。\n2エックスの、にじょうひく7エックスたす3：2、イコール、2かける1、3、イコール、かっこ、マイナス1、かけるかっこ、マイナス3、とクムと、ナナメにかけてタシて2かけるかっこ、マイナス3、たす1かけるかっこ、マイナス1、イコール、マイナス7", "h": "fd05bb07d3"}, {"id": "s3", "label": "STEP 3", "text": "ステップ3。\nインスウブンカイする。\n2エックスの、にじょうひく7エックスたす3、イコール、かっこ、2エックスひく1、かっこ、エックスひく3、より3ワイかっこ、2エックスひく1、かっこ、エックスひく3、", "h": "c2ab99a339"}, {"id": "a", "label": "答案", "text": "トウアンは、ヨシキ、は、3ワイかっこ、2エックスの、にじょうひく7エックスたす3、は、3ワイかっこ、2エックスひく1、かっこ、エックスひく3になります\nケンザン、かっこのソトの3ワイをカキワスレないこと。テンカイしてもとのシキにもどるかタシカメル。", "h": "13522fcbf3"}, {"id": "p1", "label": "練習1", "text": "レンシュウモンダイ、1。\n4エックスの、にじょうひく10エックスひく6", "h": "297fe51628"}, {"id": "p2", "label": "練習2", "text": "レンシュウモンダイ、2。\n3エックスの、にじょうワイたす3エックスワイひく18ワイ", "h": "e38bcc0719"}, {"id": "p3", "label": "練習3", "text": "レンシュウモンダイ、3。\n6エックスの、さんじょうひくエックスの、にじょうひく2エックス", "h": "29f850387f"}]}</script><!--/voice--><script src="voice.js" defer></script><script src="stars.js"></script>
+<script src="ask-ai.js" defer></script></body>
 </html>
