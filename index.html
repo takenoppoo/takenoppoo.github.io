@@ -44,7 +44,8 @@
  <label>種類<div class="types" id="types"></div></label>
  <label>タイトル<input id="fT" required maxlength="30" placeholder="例：数学II 定期試験"></label>
  <label>日付<input id="fD" type="date" required></label>
- <label>メモ（範囲など）<textarea id="fM" rows="2" maxlength="120" placeholder="例：微分・積分 例題1〜14"></textarea></label>
+ <div id="rgW"><b style="font-size:13px" id="rgT">範囲（単元を選ぶ・いくつでも）</b><div id="rgBox" style="margin-top:4px"></div></div>
+ <label>メモ<textarea id="fM" rows="2" maxlength="120" placeholder="例：ワークp.30まで"></textarea></label>
  <div class="acts"><button type="button" class="cb del" id="fDel" hidden>削除</button><button type="button" class="cb" id="fC">やめる</button><button class="cb pri">保存</button></div>
 </form></dialog>
 </section>
@@ -66,5 +67,5 @@
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],throwOnError:false});
 </script>
-<script src="cal.js" defer></script><script src="sfx.js" defer></script><script src="ask-ai.js" defer></script></body>
+<script src="range.js" defer></script><script src="cal.js" defer></script><script src="sfx.js" defer></script><script src="ask-ai.js" defer></script></body>
 </html>
