@@ -14,14 +14,16 @@ import time, json, re, io, wave, shutil, subprocess, urllib.request, urllib.pars
 from concurrent.futures import ThreadPoolExecutor
 def arg(name, default=None):
     return next((a.split("=", 1)[1] for a in sys.argv if a.startswith(name + "=")), default)
-SPEAKER = int(arg("--speaker", 3))   # 3=ずんだもん（ノーマル）
+VOICE = arg("--voice", "zunda")      # zunda=ずんだもん（audio/）  mochiko=もち子さん（audio_mochiko/）
+SPEAKER = int(arg("--speaker", 20 if VOICE == "mochiko" else 3))   # 3=ずんだもん（ノーマル） 20=もち子さん（ノーマル）
+AUD = "audio_mochiko" if VOICE == "mochiko" else "audio"
 LIMIT = int(arg("--limit", 10**9))
 ONLY = arg("--only"); ONLY = ONLY.split(",") if ONLY else None
 ALL = "--all" in sys.argv
 FORCE = "--force" in sys.argv
 BITRATE = arg("--bitrate", "40k")
 ffmpeg = shutil.which("ffmpeg")
-os.makedirs("audio", exist_ok=True)
+os.makedirs(AUD, exist_ok=True)
 
 # ---------- エンジンの検出（50021〜50030 で動いているものを全部使う） ----------
 def alive(host):
@@ -35,7 +37,7 @@ else:
     HOSTS = [h for h in ("http://127.0.0.1:%d" % p for p in range(50021, 50031)) if alive(h)]
 if not HOSTS or not all(alive(h) for h in HOSTS):
     print("VOICEVOXにつながりません。VOICEVOXを起動してから、もう一度実行してください。"); sys.exit(1)
-JOBS = int(arg("--jobs", min(48, 6 * len(HOSTS))))
+JOBS = int(arg("--jobs", min(48, 3 * len(HOSTS))))
 print("エンジン %d 個 / 同時 %d 件で作ります" % (len(HOSTS), JOBS))
 
 # ---------- 接続の使い回し（毎回つなぎ直さない） ----------
@@ -45,7 +47,7 @@ def post(host, path, data=None, ctype=None):
     for attempt in range(2):
         c = conns.get(host)
         if c is None:
-            u = urllib.parse.urlparse(host); c = conns[host] = http.client.HTTPConnection(u.hostname, u.port, timeout=180)
+            u = urllib.parse.urlparse(host); c = conns[host] = http.client.HTTPConnection(u.hostname, u.port, timeout=600)
         try:
             c.request("POST", path, body=data, headers={"Content-Type": ctype} if ctype else {})
             r = c.getresponse(); body = r.read()
@@ -60,7 +62,7 @@ def load_dict():
     try: return json.load(open("yomi_dict.json", encoding="utf-8"))
     except Exception: return {}
 YOMI = load_dict()
-SNAP = "audio/_dict_snapshot.json"
+SNAP = AUD + "/_dict_snapshot.json"
 # 記録がないときは、この辞書を作る前の語（旧23語）だけ登録済みだったものとして比べる
 V0 = {"底面積":"テイメンセキ","底面":"テイメン","底辺":"テイヘン","正四面体":"セイシメンタイ","正八面体":"セイハチメンタイ","正六面体":"セイロクメンタイ","正四角錐":"セイシカクスイ","正三角錐":"セイサンカクスイ","外心":"ガイシン","内心":"ナイシン","垂心":"スイシン","傍心":"ボウシン","重心":"ジュウシン","外接円":"ガイセツエン","内接円":"ナイセツエン","外接":"ガイセツ","内接":"ナイセツ","正三角形":"セイサンカッケイ","正六角形":"セイロッカッケイ","正八角形":"セイハッカッケイ","外れ値":"ハズレチ","真偽":"シンギ","偽":"ギ"}
 try: OLD = json.load(open(SNAP, encoding="utf-8"))
@@ -117,8 +119,8 @@ def make(idx, h, text):
     wav = speak(host, text)
     if ffmpeg:
         wav = subprocess.run([ffmpeg, "-y", "-loglevel", "error", "-threads", "1", "-i", "-", "-ac", "1", "-b:a", BITRATE, "-f", "mp3", "-"], input=wav, capture_output=True, check=True).stdout
-    tmp = "audio/" + fn + ".tmp"
-    open(tmp, "wb").write(wav); os.replace(tmp, "audio/" + fn)   # 途中で止めても壊れたファイルを残さない
+    tmp = AUD + "/" + fn + ".tmp"
+    open(tmp, "wb").write(wav); os.replace(tmp, AUD + "/" + fn)   # 途中で止めても壊れたファイルを残さない
     return h, fn
 
 texts = json.load(open("voice_texts.json", encoding="utf-8"))
@@ -136,11 +138,11 @@ if CHANGED:
     redo = [h for h, t in want.items() if any(w in t for w in CHANGED)]
     for h in redo:
         for e in (".mp3", ".wav"):
-            try: os.remove("audio/%s%s" % (h, e))
+            try: os.remove("%s/%s%s" % (AUD, h, e))
             except OSError: pass
     print("辞書の変更（%d 語）にともない %d 件をつくり直します" % (len(CHANGED), len(redo)))
 
-todo = [(h, t) for h, t in want.items() if FORCE or not (os.path.exists("audio/%s.mp3" % h) or os.path.exists("audio/%s.wav" % h))]
+todo = [(h, t) for h, t in want.items() if FORCE or not (os.path.exists("%s/%s.mp3" % (AUD, h)) or os.path.exists("%s/%s.wav" % (AUD, h)))]
 print("対象 %d 件のうち、これから作るのは %d 件" % (len(want), len(todo)))
 todo = todo[:LIMIT]
 done = 0; fail = 0
@@ -148,11 +150,15 @@ t0 = time.time(); lock = threading.Lock()
 def safe(it):
     global done, fail
     i, (h, t) = it
-    try:
-        make(i, h, t)
-    except Exception as e:
+    err = None
+    for attempt in range(3):          # 時間切れなどは、少し待って3回までやり直す
+        try:
+            make(i, h, t); err = None; break
+        except Exception as e:
+            err = e; time.sleep(3 * (attempt + 1))
+    if err is not None:
         with lock: fail += 1
-        print("失敗", h, e, flush=True); return
+        print("失敗", h, err, flush=True); return
     with lock:
         done += 1
         if done % 50 == 0:
@@ -162,8 +168,8 @@ with ThreadPoolExecutor(max_workers=JOBS) as ex:
     list(ex.map(safe, enumerate(todo)))
 if not fail: json.dump(YOMI, open(SNAP, "w", encoding="utf-8"), ensure_ascii=False)   # 全部できたら辞書の状態を記録
 man = {}
-for fn in os.listdir("audio"):
+for fn in os.listdir(AUD):
     b, e = os.path.splitext(fn)
     if e in (".mp3", ".wav") and (b not in man or e == ".mp3"): man[b] = fn
-json.dump(man, open("audio/manifest.json", "w"), ensure_ascii=False)
+json.dump(man, open(AUD + "/manifest.json", "w"), ensure_ascii=False)
 print("完了: 目録に %d ファイル（%d 秒）%s" % (len(man), int(time.time() - t0), "" if not fail else " ／ 失敗 %d 件（もう一度実行すると続きから作ります）" % fail))
