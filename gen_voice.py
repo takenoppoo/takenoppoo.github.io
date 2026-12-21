@@ -133,6 +133,13 @@ for f in sorted(glob.glob("*.html")):
         core = p["id"] in ("q", "h", "a") or re.match(r"s\d+$", p["id"])
         if ALL or (core and not f.startswith("kaito-")): want[p["h"]] = texts.get(p["h"]) or p["text"]
 
+if "--fromjson" in sys.argv:   # ページではなく voice_texts.json を基準に、足りないものを全部つくる
+    want = {h: t for h, t in texts.items() if t}
+    miss = [h for h in want if not (os.path.exists("%s/%s.mp3" % (AUD, h)) or os.path.exists("%s/%s.wav" % (AUD, h)))]
+    with open("missing_%s.txt" % VOICE, "w", encoding="utf-8") as f:
+        for h in miss: f.write("%s\t%s\n" % (h, want[h].replace("\n", " / ")[:60]))
+    print("voice_texts.json %d 件のうち、足りないのは %d 件（一覧: missing_%s.txt）" % (len(want), len(miss), VOICE))
+
 # 辞書に足した・直した語を含む音声は、作ってあっても消して作り直す
 if CHANGED:
     redo = [h for h, t in want.items() if any(w in t for w in CHANGED)]
@@ -158,7 +165,8 @@ def safe(it):
             err = e; time.sleep(3 * (attempt + 1))
     if err is not None:
         with lock: fail += 1
-        print("失敗", h, err, flush=True); return
+        print("失敗", h, err, flush=True)
+        open("failed_%s.txt" % VOICE, "a", encoding="utf-8").write("%s\t%s\n" % (h, err)); return
     with lock:
         done += 1
         if done % 50 == 0:
