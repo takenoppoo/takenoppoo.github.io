@@ -50,7 +50,7 @@ document.addEventListener('DOMContentLoaded',function(){
   }
   // ログイン画面・新規登録画面：画面の上に動画を置く（ログイン／新規登録どちらのタブでも見える）
   if(f==='login.html'){
-    var tb=document.getElementById('tabs');
+    var tb=document.querySelector('main h1')||document.getElementById('tabs');
     if(tb&&!document.getElementById('guideInline')){
       var d=document.createElement('section');d.id='guideInline';
       d.style.cssText='background:#fff;border:2px solid #1F4E9A;border-radius:14px;padding:10px 12px 12px;margin:0 0 16px';
