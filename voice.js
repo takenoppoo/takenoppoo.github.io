@@ -3,7 +3,7 @@
 var node=document.getElementById('voice-data'); if(!node)return;
 var P=JSON.parse(node.textContent).parts, els=[], cur=-1, token=0, audio=null, playing=false, manifests={}, vvOK=null;
 /* 声の種類：ずんだもん（audio/）・もち子さん（audio_mochiko/） */
-var VOICES={zunda:{name:'ずんだもん',dir:'audio',spk:3,cred:'VOICEVOX:ずんだもん'},mochiko:{name:'もち子さん',dir:'audio_mochiko',spk:20,cred:'VOICEVOX:もち子さん'}};
+var VOICES={zunda:{name:'ずんだもん',dir:'audio',spk:3,cred:'VOICEVOX:ずんだもん'},mochiko:{name:'もち子さん',dir:'audio_mochiko',spk:20,cred:'VOICEVOX:もち子(cv 明日葉よもぎ)'}};
 var LS=function(k,v){try{if(v===undefined)return localStorage.getItem('suulab_'+k);localStorage.setItem('suulab_'+k,v)}catch(e){return null}};
 var cfg={speed:parseFloat(LS('speed'))||1, mode:'auto', host:LS('host')||'http://127.0.0.1:50021', voice:(LS('voice')==='mochiko'?'mochiko':'zunda'), cont:LS('cont')!=='0'};
 cfg.spk=VOICES[cfg.voice].spk;
@@ -53,12 +53,11 @@ function loadManifest(k){
   if(manifests[k])return Promise.resolve(manifests[k]);
   return fetch(VOICES[k].dir+'/manifest.json').then(function(r){return r.ok?r.json():{}}).catch(function(){return {}}).then(function(m){manifests[k]=m;return m});
 }
-/* 選んだ声のファイルを探す。なければもう一方の声のファイルを使う */
+/* 選んだ声のファイルだけを探す（別の声には切りかえない。なければVOICEVOX本体かブラウザの音声） */
 function findFile(p){
-  var mine=cfg.voice, other=(mine==='zunda'?'mochiko':'zunda');
+  var mine=cfg.voice;
   return loadManifest(mine).then(function(m){
-    if(m[p.h])return {v:mine,url:VOICES[mine].dir+'/'+m[p.h]};
-    return loadManifest(other).then(function(m2){return m2[p.h]?{v:other,url:VOICES[other].dir+'/'+m2[p.h]}:null});
+    return m[p.h]?{v:mine,url:VOICES[mine].dir+'/'+m[p.h]}:null;
   });
 }
 function vvCheck(){

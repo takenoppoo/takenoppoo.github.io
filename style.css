@@ -308,3 +308,9 @@ main.wrap.panel{background:#fff;border-radius:12px;box-shadow:0 1px 8px rgba(0,0
 .site-h nav{flex-wrap:nowrap!important;width:100%;gap:6px}
 .site-h nav a{flex:1 1 0;min-width:0;text-align:center;white-space:nowrap;padding:10px 4px!important;font-size:clamp(.68rem,3.4vw,.9rem)!important}
 @media(min-width:561px){.site-h nav{width:auto}.site-h nav a{flex:0 0 auto;padding:10px 12px!important}}
+
+/* ヘッダーのナビ：「このサイト／について」を2行にして、白い枠に収める。収まらないときは文字を小さくする */
+.site-h nav a{white-space:normal!important;line-height:1.2!important;display:flex!important;align-items:center;justify-content:center;word-break:keep-all;overflow-wrap:anywhere}
+.site-h nav a br{display:inline}
+@media(max-width:560px){.site-h nav a{font-size:clamp(.62rem,3.2vw,.85rem)!important;padding:8px 3px!important;min-height:44px}}
+@media(min-width:561px){.site-h nav a br{display:none}}
