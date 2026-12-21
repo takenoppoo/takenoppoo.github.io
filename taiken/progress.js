@@ -14,18 +14,22 @@ function qli0(e){return '<a class="rq" href="'+e.id+'.html"><span>'+esc(e.name)+
 function listHtml(list){return list.map(function(e){return row(e)}).join("")}
 // ===== おすすめ（予定表の範囲から） =====
 var curTab=0;
+function scs(){try{return JSON.parse(localStorage.getItem('taiken_scores')||'[]')||[]}catch(x){return[]}}
+function tgLine(e){var t=window.SuuTarget&&SuuTarget.calc(e,scs());return t?'<div class="sm" style="margin-top:6px;color:#1f7a3f;font-weight:700">'+esc(SuuTarget.note(t))+'</div>':''}
+function isOK(r){return r.s==='数学I'&&r.u==='式の展開'}
+try{var _si=Storage.prototype.setItem;Storage.prototype.setItem=function(k){_si.apply(this,arguments);if(k==='taiken_cal'||k==='taiken_scores'||/^taiken-star:/.test(k))setTimeout(function(){try{rec();prog()}catch(e){}},0)}}catch(e){}
 function row(e,d){return '<a class="rq'+(d?' done':'')+'" href="'+e.id+'.html"><span><b class="rno">'+esc(e.no.replace('例題 ','例'))+'</b>'+esc(e.t)+'<br><span class="ru">'+esc(e.name)+'</span></span>'+sgrid(e.id)+'</a>'}
 function rec(){var box=document.getElementById('recBox');if(!box)return;
  var ev=[];try{ev=JSON.parse(localStorage.getItem('taiken_cal')||'[]')||[]}catch(e){}
- var t=today();ev=ev.filter(function(e){return e&&e.date&&pd(e.date)>=t&&e.rng&&e.rng.length}).sort(function(a,b){return a.date<b.date?-1:1}).slice(0,4);
+ var t=today();ev=ev.filter(function(e){return e&&e.date&&pd(e.date)>=t&&e.type<=2}).sort(function(a,b){return a.date<b.date?-1:1}).slice(0,4);
  var h='<h2 class="sh">おすすめの例題（予定表の範囲から）</h2>';
- if(!ev.length){box.innerHTML=h+'<div class="stbox"><div class="sm">予定表に試験を入れて、範囲（単元）を選ぶと、その範囲のおすすめがここに出ます。</div></div>';return}
+ if(!ev.length){box.innerHTML=h+'<div class="stbox"><div class="sm">予定表に試験（定期試験・小テスト・模試）を入れると、おすすめの勉強がここに出ます。</div></div>';return}
  if(curTab>=ev.length)curTab=0;
  h+='<div class="rtabs">'+ev.map(function(e,i){var dl=Math.round((pd(e.date)-t)/864e5);return '<button type="button" class="rtb'+(i===curTab?' on':'')+'" data-i="'+i+'">'+esc(e.title)+'<small>'+(pd(e.date).getMonth()+1)+'/'+pd(e.date).getDate()+'　'+(dl===0?'今日':dl===1?'明日':'あと'+dl+'日')+'</small></button>'}).join('')+'</div>';
- var e=ev[curTab],inR=all.filter(function(x){return e.rng.some(function(r){return r.s===x.s&&r.u===x.r})});
- var tags=e.rng.map(function(r){return r.s+' '+r.u.replace(/（.*$/,'')}).join('・');
- h+='<div class="stbox recb"><div class="r"><b>📅 '+esc(e.title)+'</b><span class="tg">範囲：'+esc(tags)+'</span></div>';
- if(!inR.length){h+='<div class="sm" style="margin-top:8px">この範囲の例題は、体験版にはありません（製品版で出ます）。体験版で試せるのは、数学Iの「式の展開」です。</div></div>';box.innerHTML=h;wire(box);return}
+ var e=ev[curTab],rr=e.rng||[],inR=rr.length?all.filter(function(x){return rr.some(function(r){return r.s===x.s&&r.u===x.r})}):all.slice(),outR=rr.filter(function(r){return !isOK(r)});
+ var tags=rr.length?rr.map(function(r){return r.s+' '+r.u.replace(/（.*$/,'')}).join('・'):'体験版の範囲（数学I 式の展開）';var redMsg=outR.length?'<div class="tk-red" style="margin:8px 0">「'+esc(outR.map(function(r){return r.u.replace(/（.*$/,'')}).join('・'))+'」は、本サイトに登録すると利用できます。</div>':'';
+ h+='<div class="stbox recb"><div class="r"><b>📅 '+esc(e.title)+'</b><span class="tg">範囲：'+esc(tags)+'</span></div>'+tgLine(e)+redMsg;
+ if(!inR.length){h+='<div class="sm" style="margin-top:8px"></div><div class="tk-red" style="margin-top:8px">この範囲は、本サイトに登録すると利用できます。体験版で試せるのは、数学Iの「式の展開」だけです。</div></div>';box.innerHTML=h;wire(box);return}
  var tot=inR.length*MAXE,got=inR.reduce(function(a,x){return a+sum(x.id)},0),pct=Math.round(got*100/tot);
  var todo=inR.filter(function(x){return sum(x.id)<MAXE}).sort(function(a,b){return sum(a.id)-sum(b.id)||a.ord-b.ord}),fin=inR.filter(function(x){return sum(x.id)>=MAXE});
  h+='<div class="r" style="margin-top:8px"><span class="stbig">★ '+got+'<small>／'+tot+'（範囲の例題 '+inR.length+'問）</small></span><span class="sm">この範囲の達成 '+pct+'％</span></div><div class="stbar"><i style="width:'+pct+'%"></i></div>';

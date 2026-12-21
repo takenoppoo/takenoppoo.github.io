@@ -1,9 +1,12 @@
 /* 数ラボ 音声読み上げ（VOICEVOXの音声ファイル → このパソコンのVOICEVOX → ブラウザの音声、の順に使う） */
 (function(){
 var node=document.getElementById('voice-data'); if(!node)return;
-var P=JSON.parse(node.textContent).parts, els=[], cur=-1, token=0, audio=null, playing=false, manifest=null, vvOK=null;
+var P=JSON.parse(node.textContent).parts, els=[], cur=-1, token=0, audio=null, playing=false, manifests={}, vvOK=null;
+/* 声の種類：ずんだもん（audio/）・もち子さん（audio_mochiko/） */
+var VOICES={zunda:{name:'ずんだもん',dir:'audio',spk:3,cred:'VOICEVOX:ずんだもん'},mochiko:{name:'もち子さん',dir:'audio_mochiko',spk:20,cred:'VOICEVOX:もち子さん'}};
 var LS=function(k,v){try{if(v===undefined)return localStorage.getItem('suulab_'+k);localStorage.setItem('suulab_'+k,v)}catch(e){return null}};
-var cfg={speed:parseFloat(LS('speed'))||1, mode:'auto', host:LS('host')||'http://127.0.0.1:50021', spk:parseInt(LS('spk'),10)||3, cont:LS('cont')!=='0'};
+var cfg={speed:parseFloat(LS('speed'))||1, mode:'auto', host:LS('host')||'http://127.0.0.1:50021', voice:(LS('voice')==='mochiko'?'mochiko':'zunda'), cont:LS('cont')!=='0'};
+cfg.spk=VOICES[cfg.voice].spk;
 function $(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
 document.body.classList.add('vpad');
 
@@ -31,20 +34,32 @@ var row=$('div','vrow');
 var bPrev=$('button',0,'⏮'), bPlay=$('button','main','▶'), bNext=$('button',0,'⏭'), lab=$('span','vlab','全部を通して聞く');
 var sel=$('select'); [0.75,1,1.25,1.5,1.75,2,2.5,3].forEach(function(s){var o=$('option',0,s+'×');o.value=s;if(s===cfg.speed)o.selected=true;sel.appendChild(o)});
 sel.setAttribute('aria-label','速度');
+var vsel=$('select','vvoice'); Object.keys(VOICES).forEach(function(k){var o=$('option',0,VOICES[k].name);o.value=k;if(k===cfg.voice)o.selected=true;vsel.appendChild(o)});
+vsel.setAttribute('aria-label','声の種類');
 [bPrev,bPlay,bNext].forEach(function(b){b.type='button'});
 bPrev.setAttribute('aria-label','前へ');bNext.setAttribute('aria-label','次へ');bPlay.setAttribute('aria-label','再生・停止');
-row.appendChild(bPrev);row.appendChild(bPlay);row.appendChild(bNext);row.appendChild(lab);row.appendChild(sel);bar.appendChild(row);
+row.appendChild(bPrev);row.appendChild(bPlay);row.appendChild(bNext);row.appendChild(lab);row.appendChild(vsel);row.appendChild(sel);bar.appendChild(row);
 var cred=$('div','vcred',''); bar.appendChild(cred);
 var msg=$('div','vmsg',''); bar.appendChild(msg);
 document.body.appendChild(bar);
 function fit(){document.documentElement.style.setProperty('--vbh',(bar.offsetHeight+8)+'px')}
 fit();window.addEventListener('resize',fit);setTimeout(fit,300);
 sel.onchange=function(){cfg.speed=parseFloat(sel.value);LS('speed',cfg.speed);if(audio)audio.playbackRate=cfg.speed};
+vsel.onchange=function(){cfg.voice=vsel.value;LS('voice',cfg.voice);cfg.spk=VOICES[cfg.voice].spk;
+  if(playing){var i=cur;start(i,false,allMode)}};
 
 /* ---- 音声の取得 ---- */
-function loadManifest(){
-  if(manifest)return Promise.resolve(manifest);
-  return fetch('audio/manifest.json').then(function(r){return r.ok?r.json():{}}).catch(function(){return {}}).then(function(m){manifest=m;return m});
+function loadManifest(k){
+  if(manifests[k])return Promise.resolve(manifests[k]);
+  return fetch(VOICES[k].dir+'/manifest.json').then(function(r){return r.ok?r.json():{}}).catch(function(){return {}}).then(function(m){manifests[k]=m;return m});
+}
+/* 選んだ声のファイルを探す。なければもう一方の声のファイルを使う */
+function findFile(p){
+  var mine=cfg.voice, other=(mine==='zunda'?'mochiko':'zunda');
+  return loadManifest(mine).then(function(m){
+    if(m[p.h])return {v:mine,url:VOICES[mine].dir+'/'+m[p.h]};
+    return loadManifest(other).then(function(m2){return m2[p.h]?{v:other,url:VOICES[other].dir+'/'+m2[p.h]}:null});
+  });
 }
 function vvCheck(){
   if(vvOK!==null)return Promise.resolve(vvOK);
@@ -52,12 +67,11 @@ function vvCheck(){
   return fetch(cfg.host+'/version',{signal:c.signal}).then(function(r){clearTimeout(t);vvOK=r.ok;return vvOK}).catch(function(){clearTimeout(t);vvOK=false;return false});
 }
 function chooseEngine(p){
-  if(cfg.mode==='web')return Promise.resolve('web');
-  return loadManifest().then(function(m){
-    if((cfg.mode==='auto'||cfg.mode==='file')&&m[p.h])return 'file';
-    if(cfg.mode==='file')return 'none';
-    if(cfg.mode==='web')return 'web';
-    return vvCheck().then(function(ok){return ok?'vv':(cfg.mode==='vv'?'none':'web')});
+  if(cfg.mode==='web')return Promise.resolve({e:'web'});
+  return findFile(p).then(function(f){
+    if((cfg.mode==='auto'||cfg.mode==='file')&&f)return {e:'file',f:f};
+    if(cfg.mode==='file')return {e:'none'};
+    return vvCheck().then(function(ok){return {e:ok?'vv':(cfg.mode==='vv'?'none':'web')}});
   });
 }
 function vvLine(text){
@@ -83,11 +97,12 @@ function speakWeb(lines,tk){
 }
 function readPart(i,tk){
   var p=P[i], lines=p.text.split('\n').filter(Boolean);
-  return chooseEngine(p).then(function(eng){
+  return chooseEngine(p).then(function(r){
+    var eng=r.e;
     if(tk!==token)return false;
     if(eng==='none'){msg.textContent='この部分の音声ファイルはまだありません。「声の出し方」を変えてください。';return true}
-    cred.textContent=(eng==='web')?'ブラウザの音声で読んでいます（VOICEVOXの音声ではありません）':'音声：VOICEVOX:ずんだもん';
-    if(eng==='file')return playBlobUrl('audio/'+manifest[p.h],tk);
+    cred.textContent=(eng==='web')?'ブラウザの音声で読んでいます（VOICEVOXの音声ではありません）':'音声：'+VOICES[eng==='file'?r.f.v:cfg.voice].cred;
+    if(eng==='file')return playBlobUrl(r.f.url,tk);
     if(eng==='web')return speakWeb(lines,tk);
     /* vv: 1文ずつ作って、次の文を先に用意しながら再生 */
     var next=vvLine(lines[0]), k=0;

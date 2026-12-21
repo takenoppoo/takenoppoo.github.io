@@ -44,11 +44,11 @@
  <label>タイトル<input id="fT" required maxlength="30" placeholder="例：数学II 定期試験"></label>
  <label>日付<input id="fD" type="date" required></label>
  <div id="rgW"><b style="font-size:13px" id="rgT">範囲（単元を選ぶ・いくつでも）</b><div id="rgBox" style="margin-top:4px"></div></div>
+ <label id="tgW">目標点数 <span class="hint">空なら、前回の同じ分野の点数＋10点（90点より上は100点）</span><input id="fTg" type="number" min="1" step="1" inputmode="numeric" placeholder="空なら自動"><small id="tgHint" style="color:#1f7a3f;font-weight:700"></small></label>
  <label>メモ<textarea id="fM" rows="2" maxlength="120" placeholder="例：ワークp.30まで"></textarea></label>
  <div class="acts"><button type="button" class="cb del" id="fDel" hidden>削除</button><button type="button" class="cb" id="fC">やめる</button><button class="cb pri">保存</button></div>
 </form></dialog>
 </section>
-<div id="recBox"></div>
 <div id="recBox"></div>
 <p style="margin:10px 0"><a class="btn" href="/taiken/scores.html" style="display:inline-block">📈 テスト結果の記録・点数の推移を見る</a></p>
 <h2 class="sh">目次</h2>
@@ -67,5 +67,5 @@
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],throwOnError:false});
 </script>
-<script src="range.js" defer></script><script src="/taiken/seed.js"></script><script src="/taiken/cal.js" defer></script><script src="/taiken/progress.js" defer></script><script src="reco.js" defer></script><script src="sfx.js" defer></script><script src="/taiken/ask-ai.js" defer></script></body>
+<script src="range.js" defer></script><script src="/taiken/seed.js"></script><script src="/taiken/cal.js" defer></script><script src="/taiken/progress.js" defer></script><script src="sfx.js" defer></script><script src="/taiken/ask-ai.js" defer></script></body>
 </html>

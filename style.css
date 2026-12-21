@@ -304,3 +304,7 @@ main.wrap.panel{background:#fff;border-radius:12px;box-shadow:0 1px 8px rgba(0,0
 .calw .inst.show{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
 @media print{.calw{display:none}
 }
+/* ヘッダーのナビを常に1行にする */
+.site-h nav{flex-wrap:nowrap!important;width:100%;gap:6px}
+.site-h nav a{flex:1 1 0;min-width:0;text-align:center;white-space:nowrap;padding:10px 4px!important;font-size:clamp(.68rem,3.4vw,.9rem)!important}
+@media(min-width:561px){.site-h nav{width:auto}.site-h nav a{flex:0 0 auto;padding:10px 12px!important}}

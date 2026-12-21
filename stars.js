@@ -21,7 +21,7 @@ function save(id,a){LS('suulab-star:'+id,JSON.stringify(a));qadd(id);push(id)}
 function grid(st,big){var g=document.createElement('span');g.className='stg'+(big?' big':'');g.setAttribute('aria-label','正解した回数');
  for(var r=0;r<3;r++)for(var c=0;c<3;c++){var s=document.createElement('span');var on=c<st[r];s.textContent=on?'★':'☆';s.style.color=on?COL[r]:'#c9ced6';g.appendChild(s)}return g}
 var css=document.createElement('style');
-css.textContent='.stg{display:inline-grid;grid-template-columns:repeat(3,1fr);gap:0 1px;font-size:15px;line-height:1.15;align-self:flex-end;margin-top:4px}.stg.big{font-size:22px;align-self:center;margin-left:auto}.card{position:relative}.card .stg{position:absolute;right:12px;top:10px;margin:0}.okbtn{display:block;margin:12px 0 4px auto;padding:10px 20px;border:2px solid #1f4e99;border-radius:999px;background:#fff;color:#1f4e99;font:700 16px "Zen Maru Gothic",sans-serif;cursor:pointer}.okbtn.on{background:#1f4e99;color:#fff}@media print{.okbtn,.stg{display:none!important}}.card:has(.stg){padding-right:72px}';
+css.textContent='.stg{display:inline-grid;grid-template-columns:repeat(3,1fr);gap:0 1px;font-size:15px;line-height:1.15;align-self:flex-end;margin-top:4px}.stg.big{font-size:22px;align-self:center;margin-left:auto}.card{position:relative}.card .stg{position:absolute;right:12px;top:10px;margin:0}.okrow{display:flex;justify-content:flex-end;align-items:center;flex-wrap:wrap;gap:8px;margin:12px 0 4px}.askbtn{padding:10px 18px;border:2px solid #2e8b57;border-radius:999px;background:#fff;color:#2e8b57;font:700 16px "Zen Maru Gothic",sans-serif;cursor:pointer}.askbtn.on{background:#2e8b57;color:#fff}.okbtn{display:block;margin:0;padding:10px 20px;border:2px solid #1f4e99;border-radius:999px;background:#fff;color:#1f4e99;font:700 16px "Zen Maru Gothic",sans-serif;cursor:pointer}.okbtn.on{background:#1f4e99;color:#fff}@media print{.okrow,.okbtn,.askbtn,.stg{display:none!important}}.card:has(.stg){padding-right:72px}';
 document.head.appendChild(css);
 var f=location.pathname.split('/').pop()||'index.html';
 var isK=/^kaito-/.test(f),id=f.replace(/\.html$/,'').replace(/^kaito-/,'');
@@ -40,5 +40,9 @@ var cur=grid(st,true);hd.appendChild(cur);
 function redraw(){var n=grid(st,true);hd.replaceChild(n,cur);cur=n}
 if(isK)secs.forEach(function(sec,i){var b=document.createElement('button');b.type='button';
  function lab(){b.className='okbtn'+(st[i]>0?' on':'');b.textContent=st[i]>=3?'★★★ 3回正解！（押すとリセット）':(st[i]>0?'★ '+st[i]+'回 正解。もう一度できた！':'☆ 正解できた！')}
- lab();b.onclick=function(){st[i]=st[i]>=3?0:st[i]+1;save(id,st);if(window.suulabLog)suulabLog('star',id+' 練習'+(i+1)+' → '+st[i]+'回');lab();redraw()};sec.appendChild(b)});
+ lab();b.onclick=function(){st[i]=st[i]>=3?0:st[i]+1;if(st[i]>0&&window.suulabSE)try{suulabSE('correct')}catch(e){}save(id,st);if(window.suulabLog)suulabLog('star',id+' 練習'+(i+1)+' → '+st[i]+'回');lab();redraw()};var row=document.createElement('div');row.className='okrow';
+ var ab=document.createElement('button');ab.type='button';var ak='suulab-ask:'+id+':'+(i+1);
+ function alab(){var on=LG(ak)==='1';ab.className='askbtn'+(on?' on':'');ab.textContent=on?'✓ 先生に聞いた（押すと戻す）':'🙋 先生に聞いた'}
+ alab();ab.onclick=function(){var on=LG(ak)==='1';LS(ak,on?'0':'1');if(!on&&window.suulabLog)suulabLog('ask',id+' 練習'+(i+1)+' 先生に聞いた');alab()};
+ row.appendChild(b);row.appendChild(ab);sec.appendChild(row)});
 })();

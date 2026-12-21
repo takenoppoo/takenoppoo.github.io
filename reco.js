@@ -14,6 +14,8 @@ function qli0(e){return '<a class="rq" href="'+e.id+'.html"><span>'+esc(e.name)+
 function listHtml(list){return list.map(function(e){return row(e)}).join("")}
 // ===== おすすめ（予定表の範囲から） =====
 var curTab=0;
+function scs(){try{return JSON.parse(localStorage.getItem('suulab_scores_cache')||'[]')||[]}catch(x){return[]}}
+function tgLine(e){var t=window.SuuTarget&&SuuTarget.calc(e,scs());return t?'<div class="sm" style="margin-top:6px;color:#1f7a3f;font-weight:700">'+esc(SuuTarget.note(t))+'</div>':''}
 function row(e,d){return '<a class="rq'+(d?' done':'')+'" href="'+e.id+'.html"><span><b class="rno">'+esc(e.no.replace('例題 ','例'))+'</b>'+esc(e.t)+'<br><span class="ru">'+esc(e.name)+'</span></span>'+sgrid(e.id)+'</a>'}
 function rec(){var box=document.getElementById('recBox');if(!box)return;
  var ev=[];try{ev=JSON.parse(localStorage.getItem('suulab_cal')||'[]')||[]}catch(e){}
@@ -24,7 +26,7 @@ function rec(){var box=document.getElementById('recBox');if(!box)return;
  h+='<div class="rtabs">'+ev.map(function(e,i){var dl=Math.round((pd(e.date)-t)/864e5);return '<button type="button" class="rtb'+(i===curTab?' on':'')+'" data-i="'+i+'">'+esc(e.title)+'<small>'+(pd(e.date).getMonth()+1)+'/'+pd(e.date).getDate()+'　'+(dl===0?'今日':dl===1?'明日':'あと'+dl+'日')+'</small></button>'}).join('')+'</div>';
  var e=ev[curTab],inR=all.filter(function(x){return e.rng.some(function(r){return r.s===x.s&&r.u===x.r})});
  var tags=e.rng.map(function(r){return r.s+' '+r.u.replace(/（.*$/,'')}).join('・');
- h+='<div class="stbox recb"><div class="r"><b>📅 '+esc(e.title)+'</b><span class="tg">範囲：'+esc(tags)+'</span></div>';
+ h+='<div class="stbox recb"><div class="r"><b>📅 '+esc(e.title)+'</b><span class="tg">範囲：'+esc(tags)+'</span></div>'+tgLine(e);
  if(!inR.length){h+='<div class="sm" style="margin-top:8px">この範囲の例題は、まだありません。</div></div>';box.innerHTML=h;wire(box);return}
  var tot=inR.length*MAXE,got=inR.reduce(function(a,x){return a+sum(x.id)},0),pct=Math.round(got*100/tot);
  var todo=inR.filter(function(x){return sum(x.id)<MAXE}).sort(function(a,b){return sum(a.id)-sum(b.id)||a.ord-b.ord}),fin=inR.filter(function(x){return sum(x.id)>=MAXE});
