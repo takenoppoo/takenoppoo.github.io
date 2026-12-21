@@ -5,7 +5,7 @@ var P=JSON.parse(node.textContent).parts, els=[], cur=-1, token=0, audio=null, p
 /* 声の種類：ずんだもん（audio/）・もち子さん（audio_mochiko/） */
 var VOICES={zunda:{name:'ずんだもん',dir:'audio',spk:3,cred:'VOICEVOX:ずんだもん'},mochiko:{name:'もち子さん',dir:'audio_mochiko',spk:20,cred:'VOICEVOX:もち子(cv 明日葉よもぎ)'}};
 var LS=function(k,v){try{if(v===undefined)return localStorage.getItem('suulab_'+k);localStorage.setItem('suulab_'+k,v)}catch(e){return null}};
-var cfg={speed:parseFloat(LS('speed'))||1, mode:'auto', host:LS('host')||'http://127.0.0.1:50021', voice:(LS('voice')==='mochiko'?'mochiko':'zunda'), cont:LS('cont')!=='0'};
+var cfg={speed:parseFloat(LS('speed'))||1, mode:'auto', host:LS('host')||'http://127.0.0.1:50021', voice:(LS('voice')==='zunda'?'zunda':'mochiko'), cont:LS('cont')!=='0'};
 cfg.spk=VOICES[cfg.voice].spk;
 function $(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
 document.body.classList.add('vpad');
