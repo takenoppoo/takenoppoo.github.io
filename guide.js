@@ -48,6 +48,18 @@ document.addEventListener('DOMContentLoaded',function(){
     var k='suulab_guide_seen_'+u;
     if(!get(k)){set(k,'1');open({label:'本編へ進む →',href:'index.html',onclick:function(e){if(f==='index.html'||f===''){e.preventDefault();close()}}})}
   }
+  // ログイン画面・新規登録画面：画面の上に動画を置く（ログイン／新規登録どちらのタブでも見える）
+  if(f==='login.html'){
+    var tb=document.querySelector('main h1')||document.getElementById('tabs');
+    if(tb&&!document.getElementById('guideInline')){
+      var d=document.createElement('section');d.id='guideInline';
+      d.style.cssText='background:#fff;border:2px solid #1F4E9A;border-radius:14px;padding:10px 12px 12px;margin:0 0 16px';
+      d.innerHTML='<div style="font-weight:700;color:#1F4E9A;margin:0 0 8px">まずは、このサイトの使い方（約4分）</div>'
+        +'<video controls playsinline preload="metadata" style="display:block;width:100%;aspect-ratio:16/9;background:#000;border-radius:8px" src="'+base+'guide/suulab_guide.mp4"></video>'
+        +'<p style="font-size:.8rem;color:#555;margin:8px 0 0;line-height:1.5">音声が出ます。VOICEVOX:ずんだもん／VOICEVOX:春日部つむぎ</p>';
+      tb.parentNode.insertBefore(d,tb);
+    }
+  }
   // ログイン画面の「体験版をひらく」：動画を見てから体験版へ
   if(f==='login.html'){
     Array.prototype.forEach.call(document.querySelectorAll('a[href$="taiken/index.html"]'),function(t){
