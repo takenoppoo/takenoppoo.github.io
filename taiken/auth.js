@@ -1,3 +1,4 @@
+(function(){var g=document.createElement('script');g.src='/guide.js';g.defer=true;document.head.appendChild(g)})();
 window.SUU_TAIKEN=true;
 (function(){var css=document.createElement('style');css.textContent='.tk-lock{pointer-events:none!important;opacity:.5!important;cursor:not-allowed}.tk-red{color:#c0283c;font-weight:700;font-size:14px;margin:8px 0 14px}';document.head.appendChild(css)})();
 document.addEventListener('DOMContentLoaded',function(){var L=document.querySelectorAll('a[href$="locked.html"]');if(!L.length)return;var last=null;

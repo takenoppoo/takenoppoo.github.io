@@ -314,3 +314,9 @@ main.wrap.panel{background:#fff;border-radius:12px;box-shadow:0 1px 8px rgba(0,0
 .site-h nav a br{display:inline}
 @media(max-width:560px){.site-h nav a{font-size:clamp(.62rem,3.2vw,.85rem)!important;padding:8px 3px!important;min-height:44px}}
 @media(min-width:561px){.site-h nav a br{display:none}}
+
+/* スマホ：ヘッダーのボタンを、同じ大きさの正方形にして2つずつ並べる */
+@media(max-width:560px){
+ .site-h nav{display:grid!important;grid-template-columns:1fr 1fr;gap:8px;width:100%}
+ .site-h nav a{flex:none!important;aspect-ratio:1/1;min-height:0!important;padding:6px!important;font-size:clamp(.95rem,4.4vw,1.15rem)!important;border-radius:10px;font-weight:700;color:#1F4E9A}
+}

@@ -1,3 +1,4 @@
+(function(){var g=document.createElement('script');g.src='guide.js';g.defer=true;document.head.appendChild(g)})();
 (function(){
 var API='https://empty-resonance-4281.dainamaito1028.workers.dev';
 var f=location.pathname.split('/').pop()||'index.html';
