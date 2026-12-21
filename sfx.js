@@ -114,8 +114,22 @@ function swap(html){
     document.body.appendChild(document.importNode(n,true))});
   runScripts(scripts);
 }
+/* ログインの確認（auth.js）を飛ばさないために、確認が要るページへは、ページ全体を読み直して移る */
+function lsget(k){try{return localStorage.getItem(k)}catch(e){return null}}
+function needFull(u){
+  var a=/^\/taiken\//.test(u.pathname),b=/^\/taiken\//.test(location.pathname);
+  if(a!==b)return true;
+  if(a)return false;
+  var f=u.pathname.split('/').pop()||'index.html';
+  if(/^(login|admin)\.html$/.test(f))return true;
+  var open=/^(about|contact|privacy)\.html$/.test(f);
+  var tok=lsget('suulab_tok');
+  if(!open&&!tok)return true;
+  if(tok&&lsget('suulab_must')&&!open)return true;
+  return false}
 function go(url,push){
   var u=new URL(url,location.href);
+  if(needFull(u)){location.href=u.href;return}
   var key=u.origin+u.pathname;
   var p=cache[key]?Promise.resolve(cache[key]):fetch(u.origin+u.pathname+u.search,{credentials:'same-origin'}).then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(h){if(!/<body[\s>]/i.test(h)||!/id="sfxbox"|sfx\.js/.test(h))throw 0;cache[key]=h;return h});
   p.then(function(h){try{swap(h)}catch(x){location.href=u.href;return}if(push)history.pushState({spa:1},'',u.href);
