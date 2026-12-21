@@ -2,6 +2,8 @@
 (function(){
 var node=document.getElementById('voice-data'); if(!node)return;
 var P=JSON.parse(node.textContent).parts, els=[], cur=-1, token=0, audio=null, playing=false, manifests={}, vvOK=null;
+/* 体験版のページは、本編の同じページの台本・音声名をそのまま使う（本編を直せば体験版も自動で同じになる） */
+if(/^\/taiken\//.test(location.pathname)){try{fetch(location.pathname.replace('/taiken/','/'),{cache:'no-cache'}).then(function(r){return r.ok?r.text():''}).then(function(t){var m=t.match(/id="voice-data">([\s\S]*?)<\/script>/);if(!m)return;JSON.parse(m[1]).parts.forEach(function(q){for(var i=0;i<P.length;i++)if(P[i].id===q.id){P[i].text=q.text;P[i].h=q.h}})}).catch(function(){})}catch(e){}}
 /* 声の種類：ずんだもん（audio/）・もち子さん（audio_mochiko/） */
 var VOICES={zunda:{name:'ずんだもん',dir:'audio',spk:3,cred:'VOICEVOX:ずんだもん'},mochiko:{name:'もち子さん',dir:'audio_mochiko',spk:20,cred:'VOICEVOX:もち子(cv 明日葉よもぎ)'}};
 var LS=function(k,v){try{if(v===undefined)return localStorage.getItem('suulab_'+k);localStorage.setItem('suulab_'+k,v)}catch(e){return null}};
