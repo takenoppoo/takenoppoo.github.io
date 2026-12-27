@@ -110,7 +110,7 @@
  <div id="rows" class="rl"></div>
  <div class="empty" id="emp" hidden>まだ記録がありません。「＋ 結果を入れる」から追加できます。</div>
  
- <p id="srvMsg" style="color:#c0283c;font-weight:700;min-height:1.4em;margin:6px 2px 0"></p><p class="note">記録は、ログインしたIDにひもづけて、サーバーに保存されます。ほかの人には見えません。別の端末でも、同じIDで入れば見られます。</p>
+ <p id="srvMsg" style="color:#c0283c;font-weight:700;min-height:1.4em;margin:6px 2px 0"></p><p class="note">記録は、ログインしたIDにひもづけて、サーバーに保存されます。ほかの利用者には見えません。運営者は、前回との比較などの研究のために見ることがあります。別の端末でも、同じIDで入れば見られます。</p>
 </section>
 
 <dialog id="dlg"><div class="dh"><span id="dT">結果を入れる</span><button type="button" id="dX" aria-label="閉じる">×</button></div>
@@ -139,7 +139,7 @@ var UNITS=SuuRange.UNITS;
 var SN=UNITS.map(function(x){return x[0]}).concat(['その他']);
 var COL=SuuRange.COL,short=SuuRange.short,uOf=SuuRange.uOf;
 function find(s,part){var l=uOf(s);for(var i=0;i<l.length;i++)if(l[i][1].indexOf(part)>=0)return{s:s,u:l[i][1]};return{s:s,u:part}}
-var LOG=[],view='school',series='',skind='定期試験',R=[],mode='rate',on={'模試':true},editId=null,today=new Date();today.setHours(0,0,0,0);
+var LOG=[],view='school',series='',autoM=true,skind='定期試験',R=[],mode='rate',on={'模試':true},editId=null,today=new Date();today.setHours(0,0,0,0);
 function iso(d){return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
 function parse(s){var a=s.split('-');return new Date(+a[0],+a[1]-1,+a[2]||15)}
 function ago(n){var d=new Date(today);d.setDate(d.getDate()-n);return iso(d)}
@@ -165,7 +165,7 @@ function rngText(r){var m={};(r.rng||[]).forEach(function(x){(m[x.s]=m[x.s]||[])
 SN.forEach(function(s){on[s]=true});
 function chips(){var c=$('chips');c.innerHTML='';
  if(view==='mock'){var ss=[];R.forEach(function(r){if(r.k==='模試'&&ss.indexOf(ser(r))<0)ss.push(ser(r))});if(ss.indexOf(series)<0)series=ss[0]||'';
-  ss.forEach(function(n){var b=document.createElement('button');b.type='button';b.className='chip'+(n===series?' on':'');b.style.setProperty('--c','#1f4e99');b.textContent=n;b.onclick=function(){series=n;draw()};c.appendChild(b)});
+  ss.forEach(function(n){var b=document.createElement('button');b.type='button';b.className='chip'+(n===series?' on':'');b.style.setProperty('--c','#1f4e99');b.textContent=n;b.onclick=function(){series=n;autoM=true;draw()};c.appendChild(b)});
   if(!ss.length){c.textContent='全国模試の記録はまだありません。'}return}
  var ks=['定期試験','小テスト','その他'].filter(function(k){return R.some(function(r){return r.k!=='模試'&&(r.k||'その他')===k})});if(ks.indexOf(skind)<0)skind=ks[0]||'定期試験';
  ks.forEach(function(n){var b=document.createElement('button');b.type='button';b.className='chip'+(n===skind?' on':'');b.style.setProperty('--c','#1f4e99');b.textContent=n;b.onclick=function(){skind=n;draw()};c.appendChild(b)})}
@@ -230,8 +230,9 @@ function pend(){var L=$('pendL');L.innerHTML='';var done=R.map(function(r){retur
  var ex=CAL.filter(function(e){return e.d<=iso(today)&&done.indexOf(e.id)<0&&!R.some(function(r){return r.n===e.title&&r.d===e.d})});
  $('pend').hidden=!ex.length;
  ex.forEach(function(e){var c=document.createElement('button');c.type='button';c.className='cb';c.textContent=e.d.slice(5).replace('-','/')+' '+e.title+' → 結果を入れる';c.onclick=function(){openD(null,e)};L.appendChild(c)})}
-function modes(){var M=view==='mock'?[['dev','全国偏差値'],['rank','全国順位'],['rate','得点率']]:[['rate','得点率'],['score','点数'],['rank','校内順位']];if(!M.some(function(x){return x[0]===mode}))mode=M[0][0];var b=$('mode');b.innerHTML='';M.forEach(function(x){var e=document.createElement('button');e.type='button';e.textContent=x[1];e.className=x[0]===mode?'on':'';e.onclick=function(){mode=x[0];draw()};b.appendChild(e)});$('goal').disabled=mode!=='rate';$('avg').disabled=!(mode==='rate'||mode==='score')}
-function draw(){modes();var sn=$('sn');var multi=mode==='score'&&new Set(vis().map(function(r){return r.f})).size>1;sn.hidden=!(multi||view==='mock'||mode==='rank');sn.textContent=view==='mock'?'同じ主催の模試どうしだけを比べています。ちがう主催の偏差値は、受ける人の層がちがうので比べられません。':mode==='rank'?'順位は、学校のテストだけです。':'満点がちがうテストが混ざっているときは、「得点率」で見るのがおすすめです。';chips();chart();stats();rows();pend()}
+function modes(){var M=view==='mock'?[['dev','全国偏差値'],['rank','全国順位'],['rate','得点率']]:[['rate','得点率'],['score','点数'],['rank','校内順位']];if(!M.some(function(x){return x[0]===mode}))mode=M[0][0];var b=$('mode');b.innerHTML='';M.forEach(function(x){var e=document.createElement('button');e.type='button';e.textContent=x[1];e.className=x[0]===mode?'on':'';e.onclick=function(){mode=x[0];autoM=false;draw()};b.appendChild(e)});$('goal').disabled=mode!=='rate';$('avg').disabled=!(mode==='rate'||mode==='score')}
+// 偏差値がない模試がまざるときは、得点率のグラフを先に見せる（グラフが空にならないように）
+function draw(){chips();if(autoM&&view==='mock'){var vl=vis();mode=vl.length&&vl.every(function(r){return r.dv>0})?'dev':'rate'}modes();var sn=$('sn');var multi=mode==='score'&&new Set(vis().map(function(r){return r.f})).size>1;sn.hidden=!(multi||view==='mock'||mode==='rank');sn.textContent=view==='mock'?'同じ主催の模試どうしだけを比べています。ちがう主催の偏差値は、受ける人の層がちがうので比べられません。':mode==='rank'?'順位は、学校のテストだけです。':'満点がちがうテストが混ざっているときは、「得点率」で見るのがおすすめです。';chart();stats();rows();pend()}
 // ===== 入力 =====
 var dlg=$('dlg'),fK=$('fK'),fCal=$('fCal'),fOrg=$('fOrg'),fN=$('fN'),fMo=$('fMo'),fD=$('fD'),fP=$('fP'),fF=$('fF'),fA=$('fA'),fR=$('fR'),fRN=$('fRN'),fDV=$('fDV'),fM=$('fM'),rBox=$('rBox');
 var P=SuuRange.create(rBox);
@@ -266,9 +267,12 @@ $('fm').onsubmit=function(e){e.preventDefault();var m=fK.value==='模試';
 $('fDel').onclick=function(){if(!confirm('この記録を消します。よろしいですか？'))return;call('/scores/delete',{id:editId}).then(function(){R=R.filter(function(r){return r.id!==editId});closeD();draw()}).catch(function(er){$('fErr').textContent='消せませんでした：'+er.message})};
 $('add').onclick=function(){openD(null)};
 $('avg').onchange=$('goal').onchange=chart;$('last3').onchange=draw;
-Array.prototype.forEach.call(document.querySelectorAll('#view button'),function(b){b.onclick=function(){view=b.dataset.v;mode=view==='mock'?'dev':'rate';Array.prototype.forEach.call(document.querySelectorAll('#view button'),function(x){x.classList.toggle('on',x===b)});draw()}});
+Array.prototype.forEach.call(document.querySelectorAll('#view button'),function(b){b.onclick=function(){setView(b.dataset.v);draw()}});
+function setView(v){view=v;autoM=true;mode=v==='mock'?'dev':'rate';Array.prototype.forEach.call(document.querySelectorAll('#view button'),function(x){x.classList.toggle('on',x.dataset.v===v)})}
+// 最初に見せるほう：#mock で来たとき、または模試の記録しかないときは全国模試
+var first=true;function firstView(){if(!first)return;first=false;var mk=R.some(function(r){return r.k==='模試'}),sc=R.some(function(r){return r.k!=='模試'});if(mk&&(location.hash==='#mock'||!sc))setView('mock')}
 function setCal(arr){CAL=(arr||[]).filter(function(e){return e&&e.date&&e.type<3&&e.type>=0}).map(function(e){return{id:'c'+e.id,d:e.date,t:CT[e.type],title:e.title,rng:e.rng||[],ty:e.type,tg:e.tg||0}})}
-load(function(){draw();call('/events/list').then(function(j){var a=(j.rows||[]).map(function(r){var d=r.data;return{id:d.cid||r.id,date:d.date,type:d.type,title:d.title,rng:d.rng,tg:d.tg}});
+load(function(){firstView();draw();call('/events/list').then(function(j){var a=(j.rows||[]).map(function(r){var d=r.data;return{id:d.cid||r.id,date:d.date,type:d.type,title:d.title,rng:d.rng,tg:d.tg}});
  var sv={};a.forEach(function(e){sv[e.id]=1});JSON.parse(localStorage.getItem('suulab_cal')||'[]').forEach(function(e){if(e&&!e.sid&&!sv[e.id])a.push(e)});
  setCal(a);draw()}).catch(function(){})});var rt;window.addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(chart,120)});
 })();
