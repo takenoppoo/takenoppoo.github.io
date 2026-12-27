@@ -89,14 +89,23 @@ function addEv(date){
   if(!document.body.contains(dlg)||dlg.open||document.getElementById('zdlg'))return;
   if(!ZR||zAll()){openD(null,date);if(!ZR)cacheScores();return}
   zOpen(date)})}
-function zOpen(date){
+// 「＋ 予定を入れる」の隣の「前回の結果」ボタン。いつでも開いて、入れる・見る・グラフへ行ける
+function zBtn(){var a=document.getElementById('add');if(KEY==='taiken_cal'||!can()||document.getElementById('zadd'))return;
+ var b=document.createElement('button');b.type='button';b.className='cb';b.id='zadd';b.textContent='前回の結果';a.parentNode.insertBefore(b,a.nextSibling);
+ b.onclick=function(){if(zBusy)return;zBusy=true;Promise.race([ZP||Promise.resolve(),new Promise(function(ok){setTimeout(ok,3000)})]).then(function(){zBusy=false;
+  if(!document.body.contains(dlg)||dlg.open||document.getElementById('zdlg'))return;
+  if(ZR){zOpen(null,true);return}
+  b.textContent='つながりません';setTimeout(function(){b.textContent='前回の結果'},3000);cacheScores()})}}
+function zLast(k){return (ZR||[]).filter(function(r){return r.k===k}).sort(function(a,b){var x=a.d||a.ym+'-15',y=b.d||b.ym+'-15';return x<y?1:x>y?-1:0})[0]}
+// view：ボタンから開いたとき（終わっても予定の画面には進まない）
+function zOpen(date,view){
  var d=document.createElement('dialog');d.id='zdlg';d.setAttribute('aria-labelledby','zT');
  var mo='<option value="">選ぶ</option>';for(var i=0;i<24;i++){var m=new Date(today.getFullYear(),today.getMonth()-i,1);mo+='<option value="'+iso(m).slice(0,7)+'">'+m.getFullYear()+'年'+(m.getMonth()+1)+'月</option>'}
  function nm(k){return k==='模試'?'全国模試':'定期試験'}
  function num(k,t,ph,at){return '<label>'+t+'<input type="number" data-f="'+k+'" min="0" '+(at||'step="1" inputmode="numeric"')+' placeholder="'+ph+'"></label>'}
  var dec='step="0.1" inputmode="decimal"',req='<i class="zrq">必須</i>';
  function sec(k){var mk=k==='模試';return '<form class="zs" data-k="'+k+'" novalidate hidden><h4>前回の'+nm(k)+'（数学）</h4>'
-  +'<div class="zd" hidden><span></span><button type="button" class="cb" data-redo>やり直す</button></div>'
+  +'<div class="zd" hidden><span></span><button type="button" class="cb" data-redo>やり直す</button><a class="cb pri" data-go href="scores.html'+(mk?'#mock':'')+'">グラフで見る</a></div>'
   +'<div class="zi"><button type="button" class="cb zno" data-none>'+nm(k)+'は受けてない</button>'
   +(mk?'<label>模試の種類<select data-f="org"><option value="">選ばない・そのほか</option><option>進研模試</option><option>東進模試</option><option>駿台模試</option><option>河合塾 全統模試</option></select></label>'
       :'<label>テストの名前<input data-f="n" maxlength="30" placeholder="例：2学期期末テスト（なくてもよい）"></label>')
@@ -110,25 +119,26 @@ function zOpen(date){
   +'#zdlg .zs{border:1.5px solid var(--line);border-radius:10px;padding:10px}#zdlg h4{margin:0 0 8px;font-size:15px;color:var(--navy)}#zdlg .zi{display:grid;gap:9px}#zdlg .zi>*{min-width:0}#zdlg label{font-size:13px;font-weight:700;display:grid;gap:3px}#zdlg .zrq{font-style:normal;font-size:10px;color:#c0283c;margin-left:3px}'
   +'#zdlg input:not([type=checkbox]),#zdlg select{font:16px "Zen Maru Gothic",sans-serif;padding:8px;border:1.5px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);width:100%;min-width:0}'
   +'#zdlg .z3{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) minmax(0,1fr);gap:8px;align-items:end}#zdlg .z3 select{padding:8px 2px;height:38px}#zdlg .z3 input{padding:8px 6px;height:38px;appearance:textfield;-moz-appearance:textfield}#zdlg .z3 input::placeholder{font-size:14px}#zdlg .z3 input::-webkit-inner-spin-button{display:none}'
-  +'#zdlg .zno{border:2px dashed var(--navy);color:var(--navy);padding:9px}#zdlg .zsv{padding:10px}#zdlg .zd{display:flex;align-items:center;justify-content:space-between;gap:8px;font-weight:700}#zdlg .zd span{font-size:14px}#zdlg .zd .cb{white-space:nowrap}'
+  +'#zdlg .zno{border:2px dashed var(--navy);color:var(--navy);padding:9px}#zdlg .zsv{padding:10px}#zdlg .zd{display:flex;align-items:center;justify-content:space-between;gap:8px;font-weight:700}#zdlg .zd span{font-size:14px}#zdlg .zd .cb{white-space:nowrap;text-decoration:none}#zdlg .zd a.cb.pri{color:#fff}'
   +'#zdlg summary{cursor:pointer;font-size:13px;font-weight:700}#zdlg .zr{margin-top:6px}#zdlg .zr .rowx select{padding:6px 2px;font-size:14px}#zdlg .zerr{color:#c0283c;font-weight:700;font-size:13px}#zdlg .zerr:empty{display:none}</style>'
-  +'<div class="dh"><span id="zT">先に、前回の結果を入れてください</span><button type="button" data-x aria-label="閉じる">×</button></div>'
-  +'<div class="zb"><p>定期試験と全国模試の<b>両方が終わると、予定を入れられます。</b>受けていなければ「受けてない」を押してください。</p>'
+  +'<div class="dh"><span id="zT">'+(view?'前回の結果':'先に、前回の結果を入れてください')+'</span><button type="button" data-x aria-label="閉じる">×</button></div>'
+  +'<div class="zb"><p>'+(view?'入れた結果は、「テスト結果の記録」のグラフに出ます。直すときや、ほかの回を足すときも、グラフのページでできます。':'定期試験と全国模試の<b>両方が終わると、予定を入れられます。</b>受けていなければ「受けてない」を押してください。')+'</p>'
   +'<div class="ztab" role="tablist">'+ZK.map(function(k){return '<button type="button" role="tab" data-t="'+k+'">'+nm(k)+'<small></small></button>'}).join('')+'</div>'+ZK.map(sec).join('')
   +'<p class="s">入れた結果は、あなたのIDに保存されます。運営者が、前回との比較などの研究のために見ることがあります。</p></div>';
  dlg.parentNode.appendChild(d);
  var cur='';
+ function zText(k){var r=zLast(k);return r?(r.ym||(r.d||'').slice(0,7)).replace('-','/')+'　'+r.n+'　'+r.p+' / '+r.f+'点'+(r.dv?'　偏差値 '+r.dv:''):'結果は入力ずみです'}
  function close(){if(d.close)d.close();d.remove()}
  function el(k){return d.querySelector('.zs[data-k="'+k+'"]')}
  function show(k){cur=k;ZK.forEach(function(q){var s=zState(q),t=d.querySelector('[data-t="'+q+'"]'),e=el(q);
    t.setAttribute('aria-selected',q===k?'true':'false');t.querySelector('small').textContent=s===1?'✓ 入力ずみ':s===2?'✓ 受けてない':'まだ';
-   e.hidden=q!==k;e.querySelector('.zi').hidden=!!s;e.querySelector('.zd').hidden=!s;e.querySelector('.zd span').textContent=s===1?'✓ 結果は入力ずみです':'✓ 「受けてない」にしました';e.querySelector('[data-redo]').hidden=s!==2})}
+   e.hidden=q!==k;e.querySelector('.zi').hidden=!!s;e.querySelector('.zd').hidden=!s;e.querySelector('.zd span').textContent=s===2?'✓ 「受けてない」にしました':'✓ '+zText(q);e.querySelector('[data-go]').hidden=s!==1;e.querySelector('[data-redo]').hidden=s!==2})}
  // 終わったら、残っているほうへ。両方終わったら予定の画面へ
- function step(){if(zAll()){close();openD(null,date);return}show(ZK.filter(function(k){return !zState(k)})[0]);d.scrollTop=0}
+ function step(k){if(view){show(k||ZK.filter(function(q){return !zState(q)})[0]||ZK[0]);d.scrollTop=0;return}if(zAll()){close();openD(null,date);return}show(ZK.filter(function(k){return !zState(k)})[0]);d.scrollTop=0}
  ZK.forEach(function(k){var e=el(k),err=e.querySelector('.zerr'),touched=false,b=e.querySelector('.zr'),P=SuuRange.create(b);P.set(k,[]);
   b.addEventListener('change',function(){touched=true});b.addEventListener('click',function(x){if(x.target.closest('button'))touched=true});
   d.querySelector('[data-t="'+k+'"]').onclick=function(){show(k)};
-  e.querySelector('[data-none]').onclick=function(){zSet(k,2);step()};
+  e.querySelector('[data-none]').onclick=function(){zSet(k,2);step(k)};
   e.querySelector('[data-redo]').onclick=function(){zSet(k,0);show(k)};
   function read(){var v={},bad=false;Array.prototype.forEach.call(e.querySelectorAll('[data-f]'),function(i){v[i.getAttribute('data-f')]=i.value.trim();if(i.validity&&i.validity.badInput)bad=true});
    function N(q){return v[q]===''||v[q]==null?null:Number(v[q])}
@@ -144,11 +154,11 @@ function zOpen(date){
    return{r:{d:'',ym:v.ym,n:k==='模試'?(v.org||'前回の全国模試'):(v.n||'前回の定期試験'),k:k,org:v.org||'',rng:touched?P.get(k):[],p:p,f:f,a:N('a'),rk:N('rk')?Math.round(N('rk')):null,rn:N('rn')?Math.round(N('rn')):null,dv:N('dv')||null,m:'前回の結果（はじめに入力）',cal:''}}}
   e.onsubmit=function(x){x.preventDefault();err.textContent='';var q=read(),btn=e.querySelector('.zsv');if(btn.disabled)return;if(q.e){err.textContent=q.e;return}
    btn.disabled=true;api('/scores/save',{id:null,data:q.r}).then(function(){ZR=(ZR||[]).concat([q.r]);zSet(k,1);try{localStorage.setItem(SK,JSON.stringify(ZR))}catch(z){}
-     render();if(document.body.contains(d))step()},function(){btn.disabled=false;err.textContent='保存できませんでした。少し待って、もう一度押してください。'})}});
+     render();if(document.body.contains(d))step(k)},function(){btn.disabled=false;err.textContent='保存できませんでした。少し待って、もう一度押してください。'})}});
  d.querySelector('[data-x]').onclick=close;
  d.addEventListener('cancel',function(x){x.preventDefault();close()});
  step();if(d.showModal)d.showModal();else d.setAttribute('open','')}
-load();render();syncEv();cacheScores();
+load();render();syncEv();cacheScores();zBtn();
 })();
 // ===== アプリとして入れる =====
 (function(){var box=document.getElementById('inst');if(!box)return;var dp=null,btn=document.getElementById('instBtn'),hint=document.getElementById('instHint');
