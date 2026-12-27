@@ -151,3 +151,5 @@ window.addEventListener('pagehide',stop);
 })();
 /* 解説動画：例題のページだけ、問題文の下に動画を出す video.js を読む（動画の一覧は videos.txt） */
 if(document.querySelector('main .qbox')&&!/\/(kaito-|taiken\/)/.test(location.pathname)){var vj=document.createElement('script');vj.src='video.js?t='+Date.now();document.body.appendChild(vj)}
+/* 体験版の例題ページにも動画を出す */
+if(document.querySelector('main .qbox')&&/^\/taiken\/(?!kaito-)/.test(location.pathname)){var tv=document.createElement('script');tv.src='/taiken-video.js?t='+Date.now();document.body.appendChild(tv)}
