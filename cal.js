@@ -94,7 +94,7 @@ function zOpen(date){
  var mo='<option value="">選ぶ</option>';for(var i=0;i<24;i++){var m=new Date(today.getFullYear(),today.getMonth()-i,1);mo+='<option value="'+iso(m).slice(0,7)+'">'+m.getFullYear()+'年'+(m.getMonth()+1)+'月</option>'}
  function nm(k){return k==='模試'?'全国模試':'定期試験'}
  function num(k,t,ph,at){return '<label>'+t+'<input type="number" data-f="'+k+'" min="0" '+(at||'step="1" inputmode="numeric"')+' placeholder="'+ph+'"></label>'}
- var dec='step="0.1" inputmode="decimal"',req='<i class="rq">必須</i>';
+ var dec='step="0.1" inputmode="decimal"',req='<i class="zrq">必須</i>';
  function sec(k){var mk=k==='模試';return '<form class="zs" data-k="'+k+'" novalidate hidden><h4>前回の'+nm(k)+'（数学）</h4>'
   +'<div class="zd" hidden><span></span><button type="button" class="cb" data-redo>やり直す</button></div>'
   +'<div class="zi"><button type="button" class="cb zno" data-none>'+nm(k)+'は受けてない</button>'
@@ -107,10 +107,10 @@ function zOpen(date){
   +'<p class="zerr" role="alert"></p><button class="cb pri zsv">'+nm(k)+'の結果を保存</button></div></form>'}
  d.innerHTML='<style>#zdlg{max-height:94vh;overflow:auto;width:min(460px,94vw)}#zdlg .zb{padding:12px 14px;display:grid;gap:10px}#zdlg .zb>*{min-width:0}#zdlg p{margin:0;font-size:14px;line-height:1.6}#zdlg p.s{font-size:12px;color:var(--sub)}#zdlg [hidden]{display:none!important}'
   +'#zdlg .ztab{display:grid;grid-template-columns:1fr 1fr;gap:8px}#zdlg .ztab button{border:2px solid var(--navy);border-radius:10px;background:var(--bg);color:var(--navy);font:700 16px "Zen Maru Gothic",sans-serif;padding:8px 4px;cursor:pointer}#zdlg .ztab button small{display:block;font-size:12px}#zdlg .ztab button[aria-selected=true]{background:var(--navy);color:#fff}'
-  +'#zdlg .zs{border:1.5px solid var(--line);border-radius:10px;padding:10px}#zdlg h4{margin:0 0 8px;font-size:15px;color:var(--navy)}#zdlg .zi{display:grid;gap:9px}#zdlg .zi>*{min-width:0}#zdlg label{font-size:13px;font-weight:700;display:grid;gap:3px}#zdlg .rq{font-style:normal;font-size:10px;color:#c0283c;margin-left:3px}'
+  +'#zdlg .zs{border:1.5px solid var(--line);border-radius:10px;padding:10px}#zdlg h4{margin:0 0 8px;font-size:15px;color:var(--navy)}#zdlg .zi{display:grid;gap:9px}#zdlg .zi>*{min-width:0}#zdlg label{font-size:13px;font-weight:700;display:grid;gap:3px}#zdlg .zrq{font-style:normal;font-size:10px;color:#c0283c;margin-left:3px}'
   +'#zdlg input:not([type=checkbox]),#zdlg select{font:16px "Zen Maru Gothic",sans-serif;padding:8px;border:1.5px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);width:100%;min-width:0}'
   +'#zdlg .z3{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) minmax(0,1fr);gap:8px;align-items:end}#zdlg .z3 select{padding:8px 2px;height:38px}#zdlg .z3 input{padding:8px 6px;height:38px;appearance:textfield;-moz-appearance:textfield}#zdlg .z3 input::placeholder{font-size:14px}#zdlg .z3 input::-webkit-inner-spin-button{display:none}'
-  +'#zdlg .zno{border:2px dashed var(--navy);color:var(--navy);padding:9px}#zdlg .zsv{padding:10px}#zdlg .zd{display:flex;align-items:center;justify-content:space-between;gap:8px;font-weight:700}'
+  +'#zdlg .zno{border:2px dashed var(--navy);color:var(--navy);padding:9px}#zdlg .zsv{padding:10px}#zdlg .zd{display:flex;align-items:center;justify-content:space-between;gap:8px;font-weight:700}#zdlg .zd span{font-size:14px}#zdlg .zd .cb{white-space:nowrap}'
   +'#zdlg summary{cursor:pointer;font-size:13px;font-weight:700}#zdlg .zr{margin-top:6px}#zdlg .zr .rowx select{padding:6px 2px;font-size:14px}#zdlg .zerr{color:#c0283c;font-weight:700;font-size:13px}#zdlg .zerr:empty{display:none}</style>'
   +'<div class="dh"><span id="zT">先に、前回の結果を入れてください</span><button type="button" data-x aria-label="閉じる">×</button></div>'
   +'<div class="zb"><p>定期試験と全国模試の<b>両方が終わると、予定を入れられます。</b>受けていなければ「受けてない」を押してください。</p>'
