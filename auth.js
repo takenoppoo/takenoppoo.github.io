@@ -1,4 +1,5 @@
 (function(){var g=document.createElement('script');g.src='guide.js';g.defer=true;document.head.appendChild(g)})();
+(function(){var g=document.createElement('script');g.src='/gakunen.js';g.defer=true;document.head.appendChild(g)})();
 (function(){
 var API='https://empty-resonance-4281.dainamaito1028.workers.dev';
 var f=location.pathname.split('/').pop()||'index.html';
@@ -30,7 +31,7 @@ document.addEventListener('DOMContentLoaded',function(){
   var ft=document.querySelector('.site-f .wrap');if(!ft||/^(login|admin)\.html$/.test(f))return;
   var p=document.createElement('p');p.className='small';p.style.cssText='margin:6px 0';
   var u=get('suulab_user');if(u&&/^\d{10}$/.test(u))u=u.slice(0,3)+'-'+u.slice(3,5)+'-'+u.slice(5,7)+'-'+u.slice(7);
-  if(get('suulab_tok')&&u){p.appendChild(document.createTextNode('ログイン中：'+u+'　'));var a=document.createElement('a');a.href='#';a.textContent='ログアウト';a.onclick=function(e){e.preventDefault();window.suulabLogout()};p.appendChild(a)}
+  if(get('suulab_tok')&&u){p.appendChild(document.createTextNode('ログイン中：'+u+'　'));var gk=document.createElement('span');gk.setAttribute('data-gakunen','');p.appendChild(gk);var a=document.createElement('a');a.href='#';a.textContent='ログアウト';a.onclick=function(e){e.preventDefault();window.suulabLogout()};p.appendChild(a)}
   else{var a2=document.createElement('a');a2.href='login.html';a2.textContent='ログイン・新規登録';p.appendChild(a2)}
-  ft.insertBefore(p,ft.firstChild)});
+  ft.insertBefore(p,ft.firstChild);if(window.suulabGakunen)window.suulabGakunen.fill()});
 })();

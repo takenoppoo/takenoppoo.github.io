@@ -12,7 +12,8 @@ function push(id){if(!tok()||!window.suulabAPI)return Promise.resolve();var a=lo
 function save(id,a){LS('suulab-star:'+id,JSON.stringify(a));qadd(id);push(id)}
 // 端末どうしで星をそろえる（ログインしているときだけ）
 (function(){if(!tok()||!window.suulabAPI)return;var now=Date.now(),last=+LG('suulab-star-sync')||0;if(now-last<60000)return;LS('suulab-star-sync',String(now));
- api('/stars/list').then(function(j){var srv={},changed=false,q=qget();(j.rows||[]).forEach(function(r){srv[r.id]=r});
+ api('/stars/list').then(function(j){var srv={},changed=false,q=qget();(j.rows||[]).forEach(function(r){if(r.id!=='suulab-gakunen')srv[r.id]=r}); // 学年（gakunen.js）は星ではないので、のぞく
+
   Object.keys(srv).forEach(function(id){var r=srv[id];if(q.indexOf(id)>=0)return;var lt=+LG(TK+id)||0;
    if(r.t>lt){var cur=load(id).join(),nv=r.v.join();LS(TK+id,String(r.t));if(cur!==nv){LS('suulab-star:'+id,JSON.stringify(r.v));changed=true}}});
   var ps=[];try{for(var i=0;i<localStorage.length;i++){var k=localStorage.key(i);if(k&&k.indexOf('suulab-star:')===0)ps.push(k.slice(12))}}catch(e){}
