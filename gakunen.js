@@ -14,7 +14,12 @@ function send(g){return api('/stars/save',{id:SID,v:g===9?[0,1,0]:[g,0,0]}).then
 function read(rows){var r=(rows||[]).filter(function(x){return x.id===SID})[0];if(!r||!r.v)return 0;var a=+r.v[0]||0;return a>=1&&a<=3?a:(+r.v[1]?9:0)}
 // 保存する。つながらないときは端末に覚えておき、あとで開いたときに送り直す
 function save(g){put(g,true);fill();if(window.suulabLog)window.suulabLog('page','学年：'+NAMES[g]);return send(g).catch(function(){})}
-function fill(){var o=mine();Array.prototype.forEach.call(document.querySelectorAll('[data-gakunen]'),function(s){s.textContent='';if(!o)return;
+// 上のメニューの「高2（変える）」ボタン。どのページからでも、いつでも変えられる
+function menu(){var nav=document.querySelector('.site-h nav');if(!nav||!get('suulab_tok')||!get('suulab_user')||get('suulab_must')||/^(login|admin)\.html$/.test(location.pathname.split('/').pop()))return;
+  var a=nav.querySelector('.gaku-btn');if(!a){if(!document.getElementById('gakuCss')){var c=document.createElement('style');c.id='gakuCss';c.textContent='.site-h nav .gaku-btn{order:9}@media(max-width:560px){.site-h nav .gaku-btn{grid-column:1/-1}}@media(min-width:561px){.site-h nav a{padding-left:7px!important;padding-right:7px!important}'+(oni?'.site-h nav a{margin-left:2px}':'')+'}';document.head.appendChild(c)}
+    a=document.createElement('a');a.href='#';a.className='gaku-btn';a.onclick=function(e){e.preventDefault();ask(true)};nav.appendChild(a)}
+  var o=mine(),t=!o?'学年を入れる':o.g===9?'学年を変える':'高'+o.g+'（変える）';if(a.textContent!==t)a.textContent=t}
+function fill(){menu();var o=mine();Array.prototype.forEach.call(document.querySelectorAll('[data-gakunen]'),function(s){s.textContent='';if(!o)return;
   s.appendChild(document.createTextNode(NAMES[o.g]+'（'));var a=document.createElement('a');a.href='#';a.textContent='学年を変える';a.onclick=function(e){e.preventDefault();ask(true)};s.appendChild(a);s.appendChild(document.createTextNode('）　'))})}
 function shut(){var m=document.getElementById('gakuM');if(m)m.remove()}
 function ask(change){if(document.getElementById('gakuM'))return;var now=change&&mine(),back=document.activeElement;
@@ -30,10 +35,16 @@ function ask(change){if(document.getElementById('gakuM'))return;var now=change&&
 window.suulabGakunen={names:NAMES,save:save,fill:fill};
 function start(){fill();
   if(!get('suulab_tok')||!get('suulab_user')||get('suulab_must')||/^(login|admin|about|contact|privacy)\.html$/.test(f))return;
-  var o=mine();if(o){if(o.wait&&Date.now()-(o.at||0)>60000){put(o.g,true);send(o.g).catch(function(){})}return}
+  var o=mine();if(o){if(o.wait){if(Date.now()-(o.at||0)>60000){put(o.g,true);send(o.g).catch(function(){})}return}
+    // 別の端末で変えたときのために、10分に1回だけサーバーの学年にそろえる
+    var ck=key()+'_t';if(Date.now()-(+get(ck)||0)<600000)return;set(ck,String(Date.now()));
+    api('/stars/list',{}).then(function(j){var g=read(j.rows),n=mine();if(g&&n&&!n.wait&&n.g===o.g&&g!==n.g){put(g);fill()}}).catch(function(){});return}
   // サーバーにつながらないときは聞かない（次に開いたときに確かめる）
   api('/stars/list',{}).then(function(j){if(mine())return;var g=read(j.rows);if(g){put(g);fill()}else ask()}).catch(function(){})}
 // 別のタブ（もう片方のサイトなど）で入れたら、この画面も閉じる
 window.addEventListener('storage',function(e){if(e.key===key()&&mine()){shut();fill()}});
+// 中身だけ入れ替えて移動したとき（sfx.js・oni-sound.js）も、ボタンを出しなおす
+function watch(){new MutationObserver(function(){if(!document.querySelector('.site-h nav .gaku-btn'))fill()}).observe(document.body,{childList:true})}
+document.addEventListener('DOMContentLoaded',watch);if(document.readyState!=='loading')watch();
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);else start();
 })();
