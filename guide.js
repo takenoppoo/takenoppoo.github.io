@@ -20,23 +20,23 @@ var m=null,v=null;
 function build(){
   if(m)return;
   m=document.createElement('div');m.id='guideM';m.setAttribute('role','dialog');m.setAttribute('aria-label','このサイトの使い方');
-  m.innerHTML='<div class="gb"><div class="gh"><span>このサイトの使い方（約4分）</span><button type="button" class="gx">とじる ✕</button></div>'
+  m.innerHTML='<div class="gb"><div class="gh"><span>このサイトの使い方（約3分）</span><button type="button" class="gx">とじる ✕</button></div>'
    +'<video controls playsinline preload="metadata"></video>'
-   +'<div class="gf"><p class="gn">音声が出ます。いつでも、ヘッダーの「このサイトの使い方」からもう一度見られます。<br>VOICEVOX:ずんだもん／VOICEVOX:春日部つむぎ</p><a class="go" href="#"></a></div></div>';
+   +'<div class="gf"><p class="gn">音声が出ます。いつでも、ヘッダーの「このサイトの使い方」からもう一度見られます。<br>VOICEVOX:ずんだもん／VOICEVOX:春日部つむぎ／VOICEVOX:あんこもん</p><a class="go" href="#"></a></div></div>';
   document.body.appendChild(m);
   v=m.querySelector('video');
   m.querySelector('.gx').onclick=close;
   m.addEventListener('click',function(e){if(e.target===m)close()});
   document.addEventListener('keydown',function(e){if(e.key==='Escape'&&m.classList.contains('on'))close()});
 }
-function open(o){o=o||{};build();if(!v.getAttribute('src'))v.src=base+'guide/suulab_guide.mp4';
+function open(o){o=o||{};build();if(!v.getAttribute('src'))v.src=base+'guide/suulab_guide.mp4?v=3';
   var go=m.querySelector('.go');
   if(o.label){go.textContent=o.label;go.href=o.href||'#';go.onclick=o.onclick||null;go.classList.add('on')}else{go.classList.remove('on');go.onclick=null}
   m.classList.add('on');try{v.currentTime=0}catch(e){}
   if(o.play){try{var pr=v.play();if(pr&&pr.catch)pr.catch(function(){})}catch(e){}}}
 function close(){if(!m)return;try{v.pause()}catch(e){}m.classList.remove('on')}
 window.suulabGuide={open:open,close:close};
-document.addEventListener('DOMContentLoaded',function(){
+function start(){
   var nav=document.querySelector('.site-h nav');
   if(nav&&!nav.querySelector('.guide-btn')){
     var a=document.createElement('a');a.href='#';a.className='guide-btn';a.innerHTML='このサイトの<br>使い方';
@@ -54,9 +54,9 @@ document.addEventListener('DOMContentLoaded',function(){
     if(tb&&!document.getElementById('guideInline')){
       var d=document.createElement('section');d.id='guideInline';
       d.style.cssText='background:#fff;border:2px solid #1F4E9A;border-radius:14px;padding:10px 12px 12px;margin:0 0 16px';
-      d.innerHTML='<div style="font-weight:700;color:#1F4E9A;margin:0 0 8px">まずは、このサイトの使い方（約4分）</div>'
-        +'<video controls playsinline preload="metadata" style="display:block;width:100%;aspect-ratio:16/9;background:#000;border-radius:8px" src="'+base+'guide/suulab_guide.mp4"></video>'
-        +'<p style="font-size:.8rem;color:#555;margin:8px 0 0;line-height:1.5">音声が出ます。VOICEVOX:ずんだもん／VOICEVOX:春日部つむぎ</p>';
+      d.innerHTML='<div style="font-weight:700;color:#1F4E9A;margin:0 0 8px">まずは、このサイトの使い方（約3分）</div>'
+        +'<video controls playsinline preload="metadata" style="display:block;width:100%;aspect-ratio:16/9;background:#000;border-radius:8px" src="'+base+'guide/suulab_guide.mp4?v=3"></video>'
+        +'<p style="font-size:.8rem;color:#555;margin:8px 0 0;line-height:1.5">音声が出ます。VOICEVOX:ずんだもん／VOICEVOX:春日部つむぎ／VOICEVOX:あんこもん</p>';
       tb.parentNode.insertBefore(d,tb);
     }
   }
@@ -65,5 +65,7 @@ document.addEventListener('DOMContentLoaded',function(){
     Array.prototype.forEach.call(document.querySelectorAll('a[href$="taiken/index.html"]'),function(t){
       t.addEventListener('click',function(e){if(e.metaKey||e.ctrlKey||e.shiftKey)return;e.preventDefault();open({label:'体験版へ進む →',href:t.getAttribute('href'),play:true})})});
   }
-});
+}
+// このファイルがページより遅れて届いたときも、ボタンと動画を必ず出す
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);else start();
 })();
